@@ -1,0 +1,3208 @@
+[
+ {
+  "id": "r1",
+  "date": "2026-11-30",
+  "nicho": "confeitaria",
+  "pilar": "dor",
+  "formato": "conta animada",
+  "handle": "@rodrigo_gpsdopreco",
+  "music": "trilha1.m4a",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "bolo de andar",
+    "lines": [
+     "Bolo de *2 andares*",
+     "por _R$ 150_?"
+    ],
+    "dur": 4.11,
+    "say": "Bolo de dois andares por cento e cinquenta reais? Faz essa conta comigo.",
+    "voice": "voz/ig1130-r1-01.mp3",
+    "words": [
+     {
+      "w": "Bolo",
+      "s": 0.0,
+      "e": 0.244
+     },
+     {
+      "w": "de",
+      "s": 0.279,
+      "e": 0.337
+     },
+     {
+      "w": "dois",
+      "s": 0.383,
+      "e": 0.546
+     },
+     {
+      "w": "andares",
+      "s": 0.604,
+      "e": 0.952
+     },
+     {
+      "w": "por",
+      "s": 1.01,
+      "e": 1.161
+     },
+     {
+      "w": "cento",
+      "s": 1.219,
+      "e": 1.498
+     },
+     {
+      "w": "e",
+      "s": 1.521,
+      "e": 1.544
+     },
+     {
+      "w": "cinquenta",
+      "s": 1.579,
+      "e": 1.95
+     },
+     {
+      "w": "reais?",
+      "s": 2.009,
+      "e": 2.415
+     },
+     {
+      "w": "Faz",
+      "s": 2.485,
+      "e": 2.67
+     },
+     {
+      "w": "essa",
+      "s": 2.728,
+      "e": 2.879
+     },
+     {
+      "w": "conta",
+      "s": 2.937,
+      "e": 3.17
+     },
+     {
+      "w": "comigo.",
+      "s": 3.216,
+      "e": 3.715
+     }
+    ]
+   },
+   {
+    "type": "rows",
+    "title": "1 bolo de 2 andares",
+    "sub": "valores de exemplo",
+    "rows": [
+     {
+      "label": "Ingredientes",
+      "value": "R$ 60"
+     },
+     {
+      "label": "Caixa, base, gás e luz",
+      "value": "R$ 25"
+     },
+     {
+      "label": "5 horas × R$ 15",
+      "value": "R$ 75",
+      "tone": "y"
+     },
+     {
+      "label": "Custo de verdade",
+      "value": "R$ 160",
+      "total": true
+     }
+    ],
+    "step": 16,
+    "dur": 7.4,
+    "say": "Sessenta de ingrediente, vinte e cinco de caixa, gás e luz, e cinco horas do seu trabalho: cento e sessenta reais.",
+    "voice": "voz/ig1130-r1-02.mp3",
+    "words": [
+     {
+      "w": "Sessenta",
+      "s": 0.0,
+      "e": 0.511
+     },
+     {
+      "w": "de",
+      "s": 0.557,
+      "e": 0.604
+     },
+     {
+      "w": "ingrediente,",
+      "s": 0.627,
+      "e": 1.474
+     },
+     {
+      "w": "vinte",
+      "s": 1.683,
+      "e": 2.043
+     },
+     {
+      "w": "e",
+      "s": 2.067,
+      "e": 2.09
+     },
+     {
+      "w": "cinco",
+      "s": 2.125,
+      "e": 2.392
+     },
+     {
+      "w": "de",
+      "s": 2.438,
+      "e": 2.508
+     },
+     {
+      "w": "caixa,",
+      "s": 2.566,
+      "e": 3.019
+     },
+     {
+      "w": "gás",
+      "s": 3.088,
+      "e": 3.332
+     },
+     {
+      "w": "e",
+      "s": 3.402,
+      "e": 3.425
+     },
+     {
+      "w": "luz,",
+      "s": 3.471,
+      "e": 3.843
+     },
+     {
+      "w": "e",
+      "s": 3.878,
+      "e": 3.994
+     },
+     {
+      "w": "cinco",
+      "s": 4.029,
+      "e": 4.296
+     },
+     {
+      "w": "horas",
+      "s": 4.331,
+      "e": 4.528
+     },
+     {
+      "w": "do",
+      "s": 4.551,
+      "e": 4.609
+     },
+     {
+      "w": "seu",
+      "s": 4.656,
+      "e": 4.772
+     },
+     {
+      "w": "trabalho:",
+      "s": 4.818,
+      "e": 5.317
+     },
+     {
+      "w": "cento",
+      "s": 5.526,
+      "e": 5.828
+     },
+     {
+      "w": "e",
+      "s": 5.851,
+      "e": 5.875
+     },
+     {
+      "w": "sessenta",
+      "s": 5.921,
+      "e": 6.351
+     },
+     {
+      "w": "reais.",
+      "s": 6.397,
+      "e": 7.012
+     }
+    ]
+   },
+   {
+    "type": "big",
+    "pre": "R$ 150 − R$ 160",
+    "value": 10,
+    "prefix": "− R$ ",
+    "tone": "bad",
+    "post": "em cada bolo.\nE a decoração saiu de graça.",
+    "size": 200,
+    "dur": 3.82,
+    "say": "Menos dez reais em cada bolo. E a decoração saiu de graça.",
+    "voice": "voz/ig1130-r1-03.mp3",
+    "words": [
+     {
+      "w": "Menos",
+      "s": 0.0,
+      "e": 0.441
+     },
+     {
+      "w": "dez",
+      "s": 0.511,
+      "e": 0.731
+     },
+     {
+      "w": "reais",
+      "s": 0.778,
+      "e": 1.068
+     },
+     {
+      "w": "em",
+      "s": 1.115,
+      "e": 1.173
+     },
+     {
+      "w": "cada",
+      "s": 1.219,
+      "e": 1.428
+     },
+     {
+      "w": "bolo.",
+      "s": 1.474,
+      "e": 1.73
+     },
+     {
+      "w": "E",
+      "s": 1.881,
+      "e": 1.962
+     },
+     {
+      "w": "a",
+      "s": 2.009,
+      "e": 2.032
+     },
+     {
+      "w": "decoração",
+      "s": 2.078,
+      "e": 2.601
+     },
+     {
+      "w": "saiu",
+      "s": 2.635,
+      "e": 2.833
+     },
+     {
+      "w": "de",
+      "s": 2.879,
+      "e": 2.937
+     },
+     {
+      "w": "graça.",
+      "s": 2.984,
+      "e": 3.437
+     }
+    ]
+   },
+   {
+    "type": "rows",
+    "title": "O preço certo",
+    "rows": [
+     {
+      "label": "Custo de verdade",
+      "value": "R$ 160"
+     },
+     {
+      "label": "Com 20% de lucro",
+      "value": "R$ 200",
+      "tone": "good",
+      "total": true
+     }
+    ],
+    "step": 20,
+    "note": "160 ÷ 0,8 = R$ 200",
+    "dur": 4.01,
+    "say": "Com vinte por cento de lucro, esse bolo sai por duzentos reais.",
+    "voice": "voz/ig1130-r1-04.mp3",
+    "words": [
+     {
+      "w": "Com",
+      "s": 0.0,
+      "e": 0.174
+     },
+     {
+      "w": "vinte",
+      "s": 0.244,
+      "e": 0.499
+     },
+     {
+      "w": "por",
+      "s": 0.546,
+      "e": 0.662
+     },
+     {
+      "w": "cento",
+      "s": 0.685,
+      "e": 0.929
+     },
+     {
+      "w": "de",
+      "s": 0.975,
+      "e": 1.045
+     },
+     {
+      "w": "lucro,",
+      "s": 1.091,
+      "e": 1.393
+     },
+     {
+      "w": "esse",
+      "s": 1.44,
+      "e": 1.625
+     },
+     {
+      "w": "bolo",
+      "s": 1.683,
+      "e": 1.881
+     },
+     {
+      "w": "sai",
+      "s": 1.916,
+      "e": 2.032
+     },
+     {
+      "w": "por",
+      "s": 2.078,
+      "e": 2.206
+     },
+     {
+      "w": "duzentos",
+      "s": 2.264,
+      "e": 2.752
+     },
+     {
+      "w": "reais.",
+      "s": 2.81,
+      "e": 3.622
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "top": "Quanto você cobra no *bolo de andar*?",
+    "keyword": "Comenta o seu preço",
+    "bottom": "e segue pra mais contas de confeitaria",
+    "dur": 4.64,
+    "say": "Quanto você cobra no bolo de andar? Comenta aí, e segue pra mais contas.",
+    "voice": "voz/ig1130-r1-05.mp3",
+    "words": [
+     {
+      "w": "Quanto",
+      "s": 0.0,
+      "e": 0.255
+     },
+     {
+      "w": "você",
+      "s": 0.279,
+      "e": 0.453
+     },
+     {
+      "w": "cobra",
+      "s": 0.534,
+      "e": 0.789
+     },
+     {
+      "w": "no",
+      "s": 0.836,
+      "e": 0.906
+     },
+     {
+      "w": "bolo",
+      "s": 0.952,
+      "e": 1.126
+     },
+     {
+      "w": "de",
+      "s": 1.161,
+      "e": 1.219
+     },
+     {
+      "w": "andar?",
+      "s": 1.242,
+      "e": 1.521
+     },
+     {
+      "w": "Comenta",
+      "s": 1.544,
+      "e": 1.892
+     },
+     {
+      "w": "aí,",
+      "s": 1.916,
+      "e": 2.159
+     },
+     {
+      "w": "e",
+      "s": 2.206,
+      "e": 2.287
+     },
+     {
+      "w": "segue",
+      "s": 2.345,
+      "e": 2.577
+     },
+     {
+      "w": "pra",
+      "s": 2.624,
+      "e": 2.74
+     },
+     {
+      "w": "mais",
+      "s": 2.786,
+      "e": 2.961
+     },
+     {
+      "w": "contas.",
+      "s": 3.019,
+      "e": 3.808
+     }
+    ]
+   }
+  ],
+  "caption": "Bolo de 2 andares por R$ 150? Faz a conta comigo.\n\nIngredientes R$ 60, caixa, base, gás e luz R$ 25 e 5 horas do seu trabalho a R$ 15: custo de R$ 160. Vendendo a R$ 150, você perde R$ 10 e ainda dá a decoração de graça. Com 20% de lucro, o preço é R$ 200.\n\nQuanto você cobra no bolo de andar? Comenta 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #bolodeandar #precodebolo #precificacao #confeitariacaseira #bolodecorado",
+  "narrado": true
+ },
+ {
+  "id": "r2",
+  "date": "2026-12-01",
+  "nicho": "barbearia",
+  "pilar": "educativo",
+  "formato": "comparação",
+  "handle": "@rodrigo_gpsdopreco",
+  "music": "trilha2.m4a",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "barbeiro",
+    "lines": [
+     "Comissão de *50%*",
+     "ou aluguel de",
+     "_R$ 1.200_?"
+    ],
+    "dur": 4.24,
+    "say": "Comissão de cinquenta por cento ou aluguel de cadeira? Depende de um número.",
+    "voice": "voz/ig1130-r2-01.mp3",
+    "words": [
+     {
+      "w": "Comissão",
+      "s": 0.0,
+      "e": 0.511
+     },
+     {
+      "w": "de",
+      "s": 0.546,
+      "e": 0.627
+     },
+     {
+      "w": "cinquenta",
+      "s": 0.662,
+      "e": 1.057
+     },
+     {
+      "w": "por",
+      "s": 1.103,
+      "e": 1.254
+     },
+     {
+      "w": "cento",
+      "s": 1.3,
+      "e": 1.672
+     },
+     {
+      "w": "ou",
+      "s": 1.846,
+      "e": 1.974
+     },
+     {
+      "w": "aluguel",
+      "s": 2.032,
+      "e": 2.357
+     },
+     {
+      "w": "de",
+      "s": 2.392,
+      "e": 2.438
+     },
+     {
+      "w": "cadeira?",
+      "s": 2.473,
+      "e": 2.891
+     },
+     {
+      "w": "Depende",
+      "s": 2.914,
+      "e": 3.251
+     },
+     {
+      "w": "de",
+      "s": 3.297,
+      "e": 3.344
+     },
+     {
+      "w": "um",
+      "s": 3.39,
+      "e": 3.46
+     },
+     {
+      "w": "número.",
+      "s": 3.483,
+      "e": 3.855
+     }
+    ]
+   },
+   {
+    "type": "rows",
+    "title": "120 cortes de R$ 40",
+    "sub": "R$ 4.800 no mês",
+    "rows": [
+     {
+      "label": "Comissão 50%: fica",
+      "value": "R$ 2.400"
+     },
+     {
+      "label": "Aluguel + produto: fica",
+      "value": "R$ 3.240",
+      "tone": "good",
+      "total": true
+     }
+    ],
+    "step": 18,
+    "note": "4.800 − 1.200 − 360 de produto",
+    "dur": 7.12,
+    "say": "Com cento e vinte cortes, a comissão deixa dois mil e quatrocentos. O aluguel deixa três mil duzentos e quarenta.",
+    "voice": "voz/ig1130-r2-02.mp3",
+    "words": [
+     {
+      "w": "Com",
+      "s": 0.0,
+      "e": 0.186
+     },
+     {
+      "w": "cento",
+      "s": 0.221,
+      "e": 0.464
+     },
+     {
+      "w": "e",
+      "s": 0.488,
+      "e": 0.511
+     },
+     {
+      "w": "vinte",
+      "s": 0.557,
+      "e": 0.801
+     },
+     {
+      "w": "cortes,",
+      "s": 0.871,
+      "e": 1.486
+     },
+     {
+      "w": "a",
+      "s": 1.556,
+      "e": 1.614
+     },
+     {
+      "w": "comissão",
+      "s": 1.672,
+      "e": 2.067
+     },
+     {
+      "w": "deixa",
+      "s": 2.101,
+      "e": 2.322
+     },
+     {
+      "w": "dois",
+      "s": 2.368,
+      "e": 2.554
+     },
+     {
+      "w": "mil",
+      "s": 2.612,
+      "e": 2.728
+     },
+     {
+      "w": "e",
+      "s": 2.752,
+      "e": 2.775
+     },
+     {
+      "w": "quatrocentos.",
+      "s": 2.81,
+      "e": 3.901
+     },
+     {
+      "w": "O",
+      "s": 4.226,
+      "e": 4.284
+     },
+     {
+      "w": "aluguel",
+      "s": 4.342,
+      "e": 4.725
+     },
+     {
+      "w": "deixa",
+      "s": 4.807,
+      "e": 5.12
+     },
+     {
+      "w": "três",
+      "s": 5.178,
+      "e": 5.41
+     },
+     {
+      "w": "mil",
+      "s": 5.468,
+      "e": 5.573
+     },
+     {
+      "w": "duzentos",
+      "s": 5.608,
+      "e": 5.991
+     },
+     {
+      "w": "e",
+      "s": 6.037,
+      "e": 6.06
+     },
+     {
+      "w": "quarenta.",
+      "s": 6.107,
+      "e": 6.734
+     }
+    ]
+   },
+   {
+    "type": "rows",
+    "title": "Agora 60 cortes",
+    "sub": "R$ 2.400 no mês",
+    "rows": [
+     {
+      "label": "Comissão 50%: fica",
+      "value": "R$ 1.200",
+      "tone": "good"
+     },
+     {
+      "label": "Aluguel + produto: fica",
+      "value": "R$ 1.020",
+      "tone": "bad",
+      "total": true
+     }
+    ],
+    "step": 18,
+    "dur": 6.1,
+    "say": "Mas com sessenta cortes, vira: a comissão deixa mil e duzentos, o aluguel só mil e vinte.",
+    "voice": "voz/ig1130-r2-03.mp3",
+    "words": [
+     {
+      "w": "Mas",
+      "s": 0.0,
+      "e": 0.197
+     },
+     {
+      "w": "com",
+      "s": 0.244,
+      "e": 0.348
+     },
+     {
+      "w": "sessenta",
+      "s": 0.395,
+      "e": 0.755
+     },
+     {
+      "w": "cortes,",
+      "s": 0.801,
+      "e": 1.335
+     },
+     {
+      "w": "vira:",
+      "s": 1.405,
+      "e": 1.788
+     },
+     {
+      "w": "a",
+      "s": 1.939,
+      "e": 1.997
+     },
+     {
+      "w": "comissão",
+      "s": 2.055,
+      "e": 2.461
+     },
+     {
+      "w": "deixa",
+      "s": 2.496,
+      "e": 2.74
+     },
+     {
+      "w": "mil",
+      "s": 2.798,
+      "e": 2.937
+     },
+     {
+      "w": "e",
+      "s": 2.984,
+      "e": 3.007
+     },
+     {
+      "w": "duzentos,",
+      "s": 3.042,
+      "e": 3.704
+     },
+     {
+      "w": "o",
+      "s": 3.831,
+      "e": 3.878
+     },
+     {
+      "w": "aluguel",
+      "s": 3.901,
+      "e": 4.238
+     },
+     {
+      "w": "só",
+      "s": 4.319,
+      "e": 4.458
+     },
+     {
+      "w": "mil",
+      "s": 4.528,
+      "e": 4.702
+     },
+     {
+      "w": "e",
+      "s": 4.748,
+      "e": 4.772
+     },
+     {
+      "w": "vinte.",
+      "s": 4.807,
+      "e": 5.712
+     }
+    ]
+   },
+   {
+    "type": "big",
+    "pre": "o ponto de virada",
+    "value": 71,
+    "suffix": " cortes",
+    "tone": "good",
+    "post": "por mês.\nAcima disso, o aluguel compensa.",
+    "size": 170,
+    "dur": 4.71,
+    "say": "O ponto de virada é setenta e um cortes por mês. Acima disso, aluguel compensa.",
+    "voice": "voz/ig1130-r2-04.mp3",
+    "words": [
+     {
+      "w": "O",
+      "s": 0.0,
+      "e": 0.058
+     },
+     {
+      "w": "ponto",
+      "s": 0.128,
+      "e": 0.383
+     },
+     {
+      "w": "de",
+      "s": 0.43,
+      "e": 0.499
+     },
+     {
+      "w": "virada",
+      "s": 0.546,
+      "e": 0.906
+     },
+     {
+      "w": "é",
+      "s": 0.975,
+      "e": 1.01
+     },
+     {
+      "w": "setenta",
+      "s": 1.068,
+      "e": 1.428
+     },
+     {
+      "w": "e",
+      "s": 1.463,
+      "e": 1.486
+     },
+     {
+      "w": "um",
+      "s": 1.544,
+      "e": 1.591
+     },
+     {
+      "w": "cortes",
+      "s": 1.649,
+      "e": 1.974
+     },
+     {
+      "w": "por",
+      "s": 2.009,
+      "e": 2.148
+     },
+     {
+      "w": "mês.",
+      "s": 2.218,
+      "e": 2.659
+     },
+     {
+      "w": "Acima",
+      "s": 2.705,
+      "e": 3.065
+     },
+     {
+      "w": "disso,",
+      "s": 3.111,
+      "e": 3.379
+     },
+     {
+      "w": "aluguel",
+      "s": 3.402,
+      "e": 3.622
+     },
+     {
+      "w": "compensa.",
+      "s": 3.669,
+      "e": 4.319
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "top": "Você é *comissão* ou *aluguel*?",
+    "keyword": "Comenta COMISSÃO ou ALUGUEL",
+    "bottom": "e segue pra mais contas de barbearia",
+    "dur": 5.24,
+    "say": "E você, comissão ou aluguel? Comenta aí, e segue pra mais contas.",
+    "voice": "voz/ig1130-r2-05.mp3",
+    "words": [
+     {
+      "w": "E",
+      "s": 0.0,
+      "e": 0.07
+     },
+     {
+      "w": "você,",
+      "s": 0.116,
+      "e": 0.325
+     },
+     {
+      "w": "comissão",
+      "s": 0.348,
+      "e": 0.708
+     },
+     {
+      "w": "ou",
+      "s": 0.743,
+      "e": 0.813
+     },
+     {
+      "w": "aluguel?",
+      "s": 0.871,
+      "e": 1.3
+     },
+     {
+      "w": "Comenta",
+      "s": 1.625,
+      "e": 2.055
+     },
+     {
+      "w": "aí,",
+      "s": 2.078,
+      "e": 2.426
+     },
+     {
+      "w": "e",
+      "s": 2.705,
+      "e": 2.821
+     },
+     {
+      "w": "segue",
+      "s": 2.891,
+      "e": 3.146
+     },
+     {
+      "w": "pra",
+      "s": 3.193,
+      "e": 3.32
+     },
+     {
+      "w": "mais",
+      "s": 3.379,
+      "e": 3.541
+     },
+     {
+      "w": "contas.",
+      "s": 3.611,
+      "e": 4.412
+     }
+    ]
+   }
+  ],
+  "caption": "Comissão de 50% ou aluguel de cadeira? Depende de quantos cortes você faz.\n\nCorte a R$ 40, aluguel de R$ 1.200 e R$ 3 de produto por corte. Com 120 cortes: comissão deixa R$ 2.400, aluguel deixa R$ 3.240. Com 60 cortes: comissão R$ 1.200, aluguel R$ 1.020. O ponto de virada é 71 cortes por mês.\n\nVocê é comissão ou aluguel? Comenta 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\nValores de exemplo. Cada barbearia tem sua conta.\n\n#barbearia #barbeiro #comissao #precificacao #gestaodebarbearia #barber",
+  "narrado": true
+ },
+ {
+  "id": "r3",
+  "date": "2026-12-02",
+  "nicho": "confeitaria",
+  "pilar": "dor",
+  "formato": "conta animada",
+  "handle": "@rodrigo_gpsdopreco",
+  "music": "trilha0.m4a",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "cesta de Natal",
+    "lines": [
+     "Cesta a *R$ 120*.",
+     "Sobrou _R$ 0_."
+    ],
+    "dur": 3.09,
+    "say": "Cesta de Natal a cento e vinte reais. Sobrou zero.",
+    "voice": "voz/ig1130-r3-01.mp3",
+    "words": [
+     {
+      "w": "Cesta",
+      "s": 0.0,
+      "e": 0.36
+     },
+     {
+      "w": "de",
+      "s": 0.395,
+      "e": 0.464
+     },
+     {
+      "w": "Natal",
+      "s": 0.511,
+      "e": 0.836
+     },
+     {
+      "w": "a",
+      "s": 0.906,
+      "e": 0.952
+     },
+     {
+      "w": "cento",
+      "s": 0.987,
+      "e": 1.219
+     },
+     {
+      "w": "e",
+      "s": 1.242,
+      "e": 1.277
+     },
+     {
+      "w": "vinte",
+      "s": 1.312,
+      "e": 1.544
+     },
+     {
+      "w": "reais.",
+      "s": 1.591,
+      "e": 1.788
+     },
+     {
+      "w": "Sobrou",
+      "s": 1.811,
+      "e": 2.148
+     },
+     {
+      "w": "zero.",
+      "s": 2.264,
+      "e": 2.694
+     }
+    ]
+   },
+   {
+    "type": "rows",
+    "title": "1 cesta de Natal",
+    "sub": "valores de exemplo",
+    "rows": [
+     {
+      "label": "Itens da cesta",
+      "value": "R$ 72"
+     },
+     {
+      "label": "Cesta, papel e laço",
+      "value": "R$ 18"
+     },
+     {
+      "label": "2 h de montagem × R$ 15",
+      "value": "R$ 30",
+      "tone": "y"
+     },
+     {
+      "label": "Custo de verdade",
+      "value": "R$ 120",
+      "total": true
+     }
+    ],
+    "step": 16,
+    "dur": 5.39,
+    "say": "Setenta e dois de itens, dezoito de cesta e laço, e duas horas montando: cento e vinte.",
+    "voice": "voz/ig1130-r3-02.mp3",
+    "words": [
+     {
+      "w": "Setenta",
+      "s": 0.0,
+      "e": 0.43
+     },
+     {
+      "w": "e",
+      "s": 0.453,
+      "e": 0.476
+     },
+     {
+      "w": "dois",
+      "s": 0.511,
+      "e": 0.662
+     },
+     {
+      "w": "de",
+      "s": 0.697,
+      "e": 0.766
+     },
+     {
+      "w": "itens,",
+      "s": 0.836,
+      "e": 1.196
+     },
+     {
+      "w": "dezoito",
+      "s": 1.231,
+      "e": 1.567
+     },
+     {
+      "w": "de",
+      "s": 1.614,
+      "e": 1.707
+     },
+     {
+      "w": "cesta",
+      "s": 1.741,
+      "e": 2.043
+     },
+     {
+      "w": "e",
+      "s": 2.09,
+      "e": 2.125
+     },
+     {
+      "w": "laço,",
+      "s": 2.183,
+      "e": 2.554
+     },
+     {
+      "w": "e",
+      "s": 2.589,
+      "e": 2.659
+     },
+     {
+      "w": "duas",
+      "s": 2.705,
+      "e": 2.902
+     },
+     {
+      "w": "horas",
+      "s": 2.949,
+      "e": 3.146
+     },
+     {
+      "w": "montando:",
+      "s": 3.193,
+      "e": 3.587
+     },
+     {
+      "w": "cento",
+      "s": 3.634,
+      "e": 3.866
+     },
+     {
+      "w": "e",
+      "s": 3.889,
+      "e": 3.913
+     },
+     {
+      "w": "vinte.",
+      "s": 3.947,
+      "e": 5.016
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "lines": [
+     "Vendeu *10 cestas*?",
+     "Trabalhou 20 horas",
+     "pra lucrar _R$ 0_."
+    ],
+    "stagger": 12,
+    "dur": 3.95,
+    "say": "Vendeu dez cestas? Foram vinte horas de trabalho pra lucrar zero.",
+    "voice": "voz/ig1130-r3-03.mp3",
+    "words": [
+     {
+      "w": "Vendeu",
+      "s": 0.0,
+      "e": 0.372
+     },
+     {
+      "w": "dez",
+      "s": 0.441,
+      "e": 0.65
+     },
+     {
+      "w": "cestas?",
+      "s": 0.685,
+      "e": 1.265
+     },
+     {
+      "w": "Foram",
+      "s": 1.393,
+      "e": 1.625
+     },
+     {
+      "w": "vinte",
+      "s": 1.672,
+      "e": 1.858
+     },
+     {
+      "w": "horas",
+      "s": 1.881,
+      "e": 2.078
+     },
+     {
+      "w": "de",
+      "s": 2.101,
+      "e": 2.148
+     },
+     {
+      "w": "trabalho",
+      "s": 2.194,
+      "e": 2.624
+     },
+     {
+      "w": "pra",
+      "s": 2.659,
+      "e": 2.752
+     },
+     {
+      "w": "lucrar",
+      "s": 2.798,
+      "e": 3.111
+     },
+     {
+      "w": "zero.",
+      "s": 3.17,
+      "e": 3.576
+     }
+    ]
+   },
+   {
+    "type": "rows",
+    "title": "O preço certo",
+    "rows": [
+     {
+      "label": "Custo de verdade",
+      "value": "R$ 120"
+     },
+     {
+      "label": "Com 20% de lucro",
+      "value": "R$ 150",
+      "tone": "good",
+      "total": true
+     }
+    ],
+    "step": 20,
+    "note": "120 ÷ 0,8 = R$ 150",
+    "dur": 3.88,
+    "say": "Com vinte por cento de lucro, a cesta sai por cento e cinquenta.",
+    "voice": "voz/ig1130-r3-04.mp3",
+    "words": [
+     {
+      "w": "Com",
+      "s": 0.0,
+      "e": 0.116
+     },
+     {
+      "w": "vinte",
+      "s": 0.174,
+      "e": 0.372
+     },
+     {
+      "w": "por",
+      "s": 0.418,
+      "e": 0.522
+     },
+     {
+      "w": "cento",
+      "s": 0.546,
+      "e": 0.778
+     },
+     {
+      "w": "de",
+      "s": 0.824,
+      "e": 0.894
+     },
+     {
+      "w": "lucro,",
+      "s": 0.952,
+      "e": 1.393
+     },
+     {
+      "w": "a",
+      "s": 1.44,
+      "e": 1.509
+     },
+     {
+      "w": "cesta",
+      "s": 1.567,
+      "e": 1.869
+     },
+     {
+      "w": "sai",
+      "s": 1.916,
+      "e": 2.043
+     },
+     {
+      "w": "por",
+      "s": 2.078,
+      "e": 2.218
+     },
+     {
+      "w": "cento",
+      "s": 2.264,
+      "e": 2.485
+     },
+     {
+      "w": "e",
+      "s": 2.508,
+      "e": 2.531
+     },
+     {
+      "w": "cinquenta.",
+      "s": 2.554,
+      "e": 3.483
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "top": "Vai vender *cesta de Natal*?",
+    "keyword": "Comenta CESTA",
+    "bottom": "e segue pra mais contas de Natal",
+    "dur": 4.74,
+    "say": "Vai vender cesta esse Natal? Comenta cesta, e segue pra mais contas.",
+    "voice": "voz/ig1130-r3-05.mp3",
+    "words": [
+     {
+      "w": "Vai",
+      "s": 0.0,
+      "e": 0.128
+     },
+     {
+      "w": "vender",
+      "s": 0.151,
+      "e": 0.395
+     },
+     {
+      "w": "cesta",
+      "s": 0.418,
+      "e": 0.685
+     },
+     {
+      "w": "esse",
+      "s": 0.708,
+      "e": 0.836
+     },
+     {
+      "w": "Natal?",
+      "s": 0.871,
+      "e": 1.3
+     },
+     {
+      "w": "Comenta",
+      "s": 1.416,
+      "e": 1.834
+     },
+     {
+      "w": "cesta,",
+      "s": 1.881,
+      "e": 2.299
+     },
+     {
+      "w": "e",
+      "s": 2.322,
+      "e": 2.38
+     },
+     {
+      "w": "segue",
+      "s": 2.426,
+      "e": 2.694
+     },
+     {
+      "w": "pra",
+      "s": 2.74,
+      "e": 2.856
+     },
+     {
+      "w": "mais",
+      "s": 2.891,
+      "e": 3.053
+     },
+     {
+      "w": "contas.",
+      "s": 3.135,
+      "e": 3.901
+     }
+    ]
+   }
+  ],
+  "caption": "Cesta de Natal a R$ 120. Sobrou R$ 0.\n\nItens R$ 72, cesta, papel e laço R$ 18 e 2 horas de montagem a R$ 15: custo de R$ 120. Vender 10 cestas assim é trabalhar 20 horas sem lucro. Com 20% de lucro, o preço é R$ 150.\n\nVai vender cesta esse Natal? Comenta CESTA 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#cestadenatal #natal #confeitaria #precificacao #encomendasdenatal #rendaextra",
+  "narrado": true
+ },
+ {
+  "id": "r4",
+  "date": "2026-12-03",
+  "nicho": "salao",
+  "pilar": "educativo",
+  "formato": "conta animada",
+  "handle": "@rodrigo_gpsdopreco",
+  "music": "trilha1.m4a",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "manicure",
+    "lines": [
+     "Pé e mão",
+     "a *R$ 50*.",
+     "Sobram _R$ 2_."
+    ],
+    "dur": 2.67,
+    "say": "Pé e mão a cinquenta reais. Sobram dois.",
+    "voice": "voz/ig1130-r4-01.mp3",
+    "words": [
+     {
+      "w": "Pé",
+      "s": 0.0,
+      "e": 0.29
+     },
+     {
+      "w": "e",
+      "s": 0.325,
+      "e": 0.383
+     },
+     {
+      "w": "mão",
+      "s": 0.441,
+      "e": 0.72
+     },
+     {
+      "w": "a",
+      "s": 0.778,
+      "e": 0.801
+     },
+     {
+      "w": "cinquenta",
+      "s": 0.836,
+      "e": 1.173
+     },
+     {
+      "w": "reais.",
+      "s": 1.207,
+      "e": 1.428
+     },
+     {
+      "w": "Sobram",
+      "s": 1.602,
+      "e": 1.858
+     },
+     {
+      "w": "dois.",
+      "s": 1.916,
+      "e": 2.276
+     }
+    ]
+   },
+   {
+    "type": "rows",
+    "title": "1 pé e mão",
+    "sub": "valores de exemplo",
+    "rows": [
+     {
+      "label": "Esmalte, lixa, descartáveis",
+      "value": "R$ 10"
+     },
+     {
+      "label": "1h30 × R$ 20",
+      "value": "R$ 30",
+      "tone": "y"
+     },
+     {
+      "label": "Aluguel e luz",
+      "value": "R$ 8"
+     },
+     {
+      "label": "Custo de verdade",
+      "value": "R$ 48",
+      "total": true
+     }
+    ],
+    "step": 16,
+    "dur": 8.0,
+    "say": "Dez de material e descartáveis, uma hora e meia do seu trabalho e oito de aluguel e luz: quarenta e oito.",
+    "voice": "voz/ig1130-r4-02.mp3",
+    "words": [
+     {
+      "w": "Dez",
+      "s": 0.0,
+      "e": 0.476
+     },
+     {
+      "w": "de",
+      "s": 0.522,
+      "e": 0.58
+     },
+     {
+      "w": "material",
+      "s": 0.639,
+      "e": 1.091
+     },
+     {
+      "w": "e",
+      "s": 1.149,
+      "e": 1.173
+     },
+     {
+      "w": "descartáveis,",
+      "s": 1.219,
+      "e": 2.125
+     },
+     {
+      "w": "uma",
+      "s": 2.241,
+      "e": 2.473
+     },
+     {
+      "w": "hora",
+      "s": 2.496,
+      "e": 2.682
+     },
+     {
+      "w": "e",
+      "s": 2.705,
+      "e": 2.728
+     },
+     {
+      "w": "meia",
+      "s": 2.786,
+      "e": 2.984
+     },
+     {
+      "w": "do",
+      "s": 3.03,
+      "e": 3.1
+     },
+     {
+      "w": "seu",
+      "s": 3.146,
+      "e": 3.274
+     },
+     {
+      "w": "trabalho",
+      "s": 3.309,
+      "e": 3.878
+     },
+     {
+      "w": "e",
+      "s": 4.052,
+      "e": 4.226
+     },
+     {
+      "w": "oito",
+      "s": 4.342,
+      "e": 4.656
+     },
+     {
+      "w": "de",
+      "s": 4.702,
+      "e": 4.748
+     },
+     {
+      "w": "aluguel",
+      "s": 4.772,
+      "e": 5.132
+     },
+     {
+      "w": "e",
+      "s": 5.19,
+      "e": 5.213
+     },
+     {
+      "w": "luz:",
+      "s": 5.248,
+      "e": 5.782
+     },
+     {
+      "w": "quarenta",
+      "s": 5.956,
+      "e": 6.327
+     },
+     {
+      "w": "e",
+      "s": 6.362,
+      "e": 6.385
+     },
+     {
+      "w": "oito.",
+      "s": 6.444,
+      "e": 7.616
+     }
+    ]
+   },
+   {
+    "type": "big",
+    "pre": "R$ 2 ÷ R$ 50",
+    "value": 4,
+    "suffix": "%",
+    "tone": "bad",
+    "post": "de lucro.\nUm esmalte quebrado e já era.",
+    "dur": 4.56,
+    "say": "Dois reais é quatro por cento de lucro. Um esmalte quebrado e já era.",
+    "voice": "voz/ig1130-r4-03.mp3",
+    "words": [
+     {
+      "w": "Dois",
+      "s": 0.0,
+      "e": 0.302
+     },
+     {
+      "w": "reais",
+      "s": 0.348,
+      "e": 0.72
+     },
+     {
+      "w": "é",
+      "s": 0.789,
+      "e": 0.824
+     },
+     {
+      "w": "quatro",
+      "s": 0.906,
+      "e": 1.207
+     },
+     {
+      "w": "por",
+      "s": 1.265,
+      "e": 1.393
+     },
+     {
+      "w": "cento",
+      "s": 1.428,
+      "e": 1.695
+     },
+     {
+      "w": "de",
+      "s": 1.73,
+      "e": 1.8
+     },
+     {
+      "w": "lucro.",
+      "s": 1.846,
+      "e": 2.194
+     },
+     {
+      "w": "Um",
+      "s": 2.264,
+      "e": 2.368
+     },
+     {
+      "w": "esmalte",
+      "s": 2.415,
+      "e": 2.775
+     },
+     {
+      "w": "quebrado",
+      "s": 2.821,
+      "e": 3.297
+     },
+     {
+      "w": "e",
+      "s": 3.379,
+      "e": 3.46
+     },
+     {
+      "w": "já",
+      "s": 3.553,
+      "e": 3.727
+     },
+     {
+      "w": "era.",
+      "s": 3.773,
+      "e": 4.18
+     }
+    ]
+   },
+   {
+    "type": "rows",
+    "title": "O preço certo",
+    "rows": [
+     {
+      "label": "Custo de verdade",
+      "value": "R$ 48"
+     },
+     {
+      "label": "Com 20% de lucro",
+      "value": "R$ 60",
+      "tone": "good",
+      "total": true
+     }
+    ],
+    "step": 20,
+    "note": "48 ÷ 0,8 = R$ 60",
+    "dur": 3.69,
+    "say": "Com vinte por cento de lucro, o pé e mão sai por sessenta.",
+    "voice": "voz/ig1130-r4-04.mp3",
+    "words": [
+     {
+      "w": "Com",
+      "s": 0.0,
+      "e": 0.128
+     },
+     {
+      "w": "vinte",
+      "s": 0.197,
+      "e": 0.406
+     },
+     {
+      "w": "por",
+      "s": 0.441,
+      "e": 0.534
+     },
+     {
+      "w": "cento",
+      "s": 0.569,
+      "e": 0.801
+     },
+     {
+      "w": "de",
+      "s": 0.859,
+      "e": 0.929
+     },
+     {
+      "w": "lucro,",
+      "s": 0.975,
+      "e": 1.393
+     },
+     {
+      "w": "o",
+      "s": 1.463,
+      "e": 1.544
+     },
+     {
+      "w": "pé",
+      "s": 1.602,
+      "e": 1.753
+     },
+     {
+      "w": "e",
+      "s": 1.788,
+      "e": 1.811
+     },
+     {
+      "w": "mão",
+      "s": 1.858,
+      "e": 2.136
+     },
+     {
+      "w": "sai",
+      "s": 2.218,
+      "e": 2.368
+     },
+     {
+      "w": "por",
+      "s": 2.415,
+      "e": 2.519
+     },
+     {
+      "w": "sessenta.",
+      "s": 2.554,
+      "e": 3.297
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "top": "Quanto você cobra no *pé e mão*?",
+    "keyword": "Comenta o seu preço",
+    "bottom": "e segue pra mais contas de salão",
+    "dur": 4.74,
+    "say": "Quanto você cobra no pé e mão? Comenta aí, e segue pra mais contas.",
+    "voice": "voz/ig1130-r4-05.mp3",
+    "words": [
+     {
+      "w": "Quanto",
+      "s": 0.0,
+      "e": 0.232
+     },
+     {
+      "w": "você",
+      "s": 0.267,
+      "e": 0.441
+     },
+     {
+      "w": "cobra",
+      "s": 0.499,
+      "e": 0.72
+     },
+     {
+      "w": "no",
+      "s": 0.755,
+      "e": 0.824
+     },
+     {
+      "w": "pé",
+      "s": 0.871,
+      "e": 1.01
+     },
+     {
+      "w": "e",
+      "s": 1.045,
+      "e": 1.08
+     },
+     {
+      "w": "mão?",
+      "s": 1.126,
+      "e": 1.393
+     },
+     {
+      "w": "Comenta",
+      "s": 1.602,
+      "e": 2.078
+     },
+     {
+      "w": "aí,",
+      "s": 2.101,
+      "e": 2.368
+     },
+     {
+      "w": "e",
+      "s": 2.403,
+      "e": 2.485
+     },
+     {
+      "w": "segue",
+      "s": 2.543,
+      "e": 2.786
+     },
+     {
+      "w": "pra",
+      "s": 2.833,
+      "e": 2.949
+     },
+     {
+      "w": "mais",
+      "s": 2.984,
+      "e": 3.123
+     },
+     {
+      "w": "contas.",
+      "s": 3.193,
+      "e": 3.901
+     }
+    ]
+   }
+  ],
+  "caption": "Pé e mão a R$ 50. Sobram R$ 2.\n\nMaterial e descartáveis R$ 10, 1h30 do seu trabalho a R$ 20 e R$ 8 de aluguel e luz: custo de R$ 48. Sobram R$ 2, só 4% de lucro. Com 20% de lucro, o preço é R$ 60.\n\nQuanto você cobra no pé e mão? Comenta 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\nValores de exemplo. Cada salão tem sua conta.\n\n#manicure #nailartist #salaodebeleza #precificacao #manicureepedicure #mei",
+  "narrado": true
+ },
+ {
+  "id": "r5",
+  "date": "2026-12-04",
+  "nicho": "confeitaria",
+  "pilar": "educativo",
+  "formato": "custo invisível",
+  "handle": "@rodrigo_gpsdopreco",
+  "music": "trilha2.m4a",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "custo invisível",
+    "lines": [
+     "Seu forno come",
+     "*R$ 203*",
+     "por mês."
+    ],
+    "dur": 4.56,
+    "say": "Seu forno come duzentos e três reais por mês. E não tá no preço do bolo.",
+    "voice": "voz/ig1130-r5-01.mp3",
+    "words": [
+     {
+      "w": "Seu",
+      "s": 0.0,
+      "e": 0.174
+     },
+     {
+      "w": "forno",
+      "s": 0.232,
+      "e": 0.499
+     },
+     {
+      "w": "come",
+      "s": 0.546,
+      "e": 0.731
+     },
+     {
+      "w": "duzentos",
+      "s": 0.755,
+      "e": 1.219
+     },
+     {
+      "w": "e",
+      "s": 1.289,
+      "e": 1.312
+     },
+     {
+      "w": "três",
+      "s": 1.358,
+      "e": 1.579
+     },
+     {
+      "w": "reais",
+      "s": 1.649,
+      "e": 1.916
+     },
+     {
+      "w": "por",
+      "s": 1.962,
+      "e": 2.113
+     },
+     {
+      "w": "mês.",
+      "s": 2.171,
+      "e": 2.531
+     },
+     {
+      "w": "E",
+      "s": 2.682,
+      "e": 2.763
+     },
+     {
+      "w": "não",
+      "s": 2.833,
+      "e": 2.949
+     },
+     {
+      "w": "tá",
+      "s": 2.984,
+      "e": 3.065
+     },
+     {
+      "w": "no",
+      "s": 3.123,
+      "e": 3.181
+     },
+     {
+      "w": "preço",
+      "s": 3.216,
+      "e": 3.437
+     },
+     {
+      "w": "do",
+      "s": 3.46,
+      "e": 3.529
+     },
+     {
+      "w": "bolo.",
+      "s": 3.587,
+      "e": 4.18
+     }
+    ]
+   },
+   {
+    "type": "rows",
+    "title": "O gás de 1 bolo",
+    "sub": "valores de exemplo",
+    "rows": [
+     {
+      "label": "Botijão 13 kg",
+      "value": "R$ 120"
+     },
+     {
+      "label": "1 kg de gás",
+      "value": "R$ 9,23"
+     },
+     {
+      "label": "1 hora de forno (0,25 kg)",
+      "value": "R$ 2,31",
+      "tone": "y",
+      "total": true
+     }
+    ],
+    "step": 16,
+    "dur": 5.03,
+    "say": "Botijão de cento e vinte: cada hora de forno gasta dois reais e trinta e um.",
+    "voice": "voz/ig1130-r5-02.mp3",
+    "words": [
+     {
+      "w": "Botijão",
+      "s": 0.0,
+      "e": 0.36
+     },
+     {
+      "w": "de",
+      "s": 0.406,
+      "e": 0.464
+     },
+     {
+      "w": "cento",
+      "s": 0.499,
+      "e": 0.708
+     },
+     {
+      "w": "e",
+      "s": 0.731,
+      "e": 0.755
+     },
+     {
+      "w": "vinte:",
+      "s": 0.813,
+      "e": 1.254
+     },
+     {
+      "w": "cada",
+      "s": 1.858,
+      "e": 2.09
+     },
+     {
+      "w": "hora",
+      "s": 2.136,
+      "e": 2.299
+     },
+     {
+      "w": "de",
+      "s": 2.345,
+      "e": 2.415
+     },
+     {
+      "w": "forno",
+      "s": 2.473,
+      "e": 2.728
+     },
+     {
+      "w": "gasta",
+      "s": 2.775,
+      "e": 3.065
+     },
+     {
+      "w": "dois",
+      "s": 3.123,
+      "e": 3.32
+     },
+     {
+      "w": "reais",
+      "s": 3.355,
+      "e": 3.634
+     },
+     {
+      "w": "e",
+      "s": 3.692,
+      "e": 3.727
+     },
+     {
+      "w": "trinta",
+      "s": 3.773,
+      "e": 4.052
+     },
+     {
+      "w": "e",
+      "s": 4.075,
+      "e": 4.098
+     },
+     {
+      "w": "um.",
+      "s": 4.145,
+      "e": 4.644
+     }
+    ]
+   },
+   {
+    "type": "text",
+    "lines": [
+     "Parece pouco, né?",
+     "*4 bolos* por dia,",
+     "_22 dias_ no mês..."
+    ],
+    "stagger": 12,
+    "dur": 5.03,
+    "say": "Parece pouco, né? Mas quatro bolos por dia, vinte e dois dias no mês...",
+    "voice": "voz/ig1130-r5-03.mp3",
+    "words": [
+     {
+      "w": "Parece",
+      "s": 0.0,
+      "e": 0.302
+     },
+     {
+      "w": "pouco,",
+      "s": 0.36,
+      "e": 0.639
+     },
+     {
+      "w": "né?",
+      "s": 0.662,
+      "e": 0.766
+     },
+     {
+      "w": "Mas",
+      "s": 0.789,
+      "e": 0.952
+     },
+     {
+      "w": "quatro",
+      "s": 1.01,
+      "e": 1.324
+     },
+     {
+      "w": "bolos",
+      "s": 1.37,
+      "e": 1.614
+     },
+     {
+      "w": "por",
+      "s": 1.672,
+      "e": 1.811
+     },
+     {
+      "w": "dia,",
+      "s": 1.858,
+      "e": 2.241
+     },
+     {
+      "w": "vinte",
+      "s": 2.357,
+      "e": 2.821
+     },
+     {
+      "w": "e",
+      "s": 2.844,
+      "e": 2.868
+     },
+     {
+      "w": "dois",
+      "s": 2.926,
+      "e": 3.158
+     },
+     {
+      "w": "dias",
+      "s": 3.204,
+      "e": 3.413
+     },
+     {
+      "w": "no",
+      "s": 3.471,
+      "e": 3.553
+     },
+     {
+      "w": "mês...",
+      "s": 3.611,
+      "e": 4.644
+     }
+    ]
+   },
+   {
+    "type": "big",
+    "pre": "88 bolos × R$ 2,31",
+    "value": 203,
+    "prefix": "R$ ",
+    "tone": "bad",
+    "post": "de gás por mês\nsaindo do seu lucro.",
+    "dur": 4.35,
+    "say": "Dá duzentos e três reais de gás saindo do seu lucro.",
+    "voice": "voz/ig1130-r5-04.mp3",
+    "words": [
+     {
+      "w": "Dá",
+      "s": 0.0,
+      "e": 0.174
+     },
+     {
+      "w": "duzentos",
+      "s": 0.255,
+      "e": 0.731
+     },
+     {
+      "w": "e",
+      "s": 0.789,
+      "e": 0.813
+     },
+     {
+      "w": "três",
+      "s": 0.859,
+      "e": 1.126
+     },
+     {
+      "w": "reais",
+      "s": 1.173,
+      "e": 1.521
+     },
+     {
+      "w": "de",
+      "s": 1.556,
+      "e": 1.614
+     },
+     {
+      "w": "gás",
+      "s": 1.683,
+      "e": 2.043
+     },
+     {
+      "w": "saindo",
+      "s": 2.194,
+      "e": 2.682
+     },
+     {
+      "w": "do",
+      "s": 2.752,
+      "e": 2.844
+     },
+     {
+      "w": "seu",
+      "s": 2.902,
+      "e": 3.088
+     },
+     {
+      "w": "lucro.",
+      "s": 3.135,
+      "e": 3.947
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "top": "Você põe o *gás* no preço?",
+    "keyword": "Comenta SIM ou NÃO",
+    "bottom": "e segue pra mais contas de confeitaria",
+    "dur": 5.01,
+    "say": "Você põe o gás no preço? Comenta sim ou não, e segue pra mais contas.",
+    "voice": "voz/ig1130-r5-05.mp3",
+    "words": [
+     {
+      "w": "Você",
+      "s": 0.0,
+      "e": 0.244
+     },
+     {
+      "w": "põe",
+      "s": 0.302,
+      "e": 0.464
+     },
+     {
+      "w": "o",
+      "s": 0.488,
+      "e": 0.511
+     },
+     {
+      "w": "gás",
+      "s": 0.557,
+      "e": 0.743
+     },
+     {
+      "w": "no",
+      "s": 0.789,
+      "e": 0.859
+     },
+     {
+      "w": "preço?",
+      "s": 0.906,
+      "e": 1.44
+     },
+     {
+      "w": "Comenta",
+      "s": 1.509,
+      "e": 2.032
+     },
+     {
+      "w": "sim",
+      "s": 2.09,
+      "e": 2.299
+     },
+     {
+      "w": "ou",
+      "s": 2.38,
+      "e": 2.438
+     },
+     {
+      "w": "não,",
+      "s": 2.508,
+      "e": 2.763
+     },
+     {
+      "w": "e",
+      "s": 2.81,
+      "e": 2.833
+     },
+     {
+      "w": "segue",
+      "s": 2.891,
+      "e": 3.146
+     },
+     {
+      "w": "pra",
+      "s": 3.193,
+      "e": 3.274
+     },
+     {
+      "w": "mais",
+      "s": 3.309,
+      "e": 3.448
+     },
+     {
+      "w": "contas.",
+      "s": 3.518,
+      "e": 4.18
+     }
+    ]
+   }
+  ],
+  "caption": "Seu forno come R$ 203 por mês. E não está no preço do bolo.\n\nBotijão de 13 kg a R$ 120: R$ 9,23 o quilo. Uma hora de forno (uns 0,25 kg) custa R$ 2,31. Com 4 bolos por dia em 22 dias, são 88 bolos e R$ 203 de gás no mês.\n\nVocê coloca o gás no preço? Comenta SIM ou NÃO 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\nValores de exemplo. O consumo muda com o forno.\n\n#confeitaria #confeitariacaseira #precificacao #precodebolo #custos #mei",
+  "narrado": true
+ },
+ {
+  "id": "r6",
+  "date": "2026-12-05",
+  "nicho": "geral",
+  "pilar": "educativo",
+  "formato": "conta animada",
+  "handle": "@rodrigo_gpsdopreco",
+  "music": "trilha0.m4a",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "MEI e autônomo",
+    "lines": [
+     "Quem paga",
+     "o *seu 13º*?"
+    ],
+    "dur": 3.3,
+    "say": "Dezembro chegou. Quem paga o seu décimo terceiro?",
+    "voice": "voz/ig1130-r6-01.mp3",
+    "words": [
+     {
+      "w": "Dezembro",
+      "s": 0.0,
+      "e": 0.569
+     },
+     {
+      "w": "chegou.",
+      "s": 0.604,
+      "e": 0.998
+     },
+     {
+      "w": "Quem",
+      "s": 1.173,
+      "e": 1.37
+     },
+     {
+      "w": "paga",
+      "s": 1.44,
+      "e": 1.637
+     },
+     {
+      "w": "o",
+      "s": 1.66,
+      "e": 1.683
+     },
+     {
+      "w": "seu",
+      "s": 1.718,
+      "e": 1.823
+     },
+     {
+      "w": "décimo",
+      "s": 1.869,
+      "e": 2.159
+     },
+     {
+      "w": "terceiro?",
+      "s": 2.194,
+      "e": 2.926
+     }
+    ]
+   },
+   {
+    "type": "rows",
+    "title": "Se você se paga R$ 2.500",
+    "sub": "valores de exemplo",
+    "rows": [
+     {
+      "label": "12 salários",
+      "value": "R$ 30.000"
+     },
+     {
+      "label": "13º",
+      "value": "R$ 2.500"
+     },
+     {
+      "label": "Férias + 1/3",
+      "value": "R$ 3.333",
+      "tone": "y"
+     }
+    ],
+    "step": 16,
+    "dur": 5.63,
+    "say": "Se você se paga dois mil e quinhentos, faltam o décimo terceiro e as férias com um terço.",
+    "voice": "voz/ig1130-r6-02.mp3",
+    "words": [
+     {
+      "w": "Se",
+      "s": 0.0,
+      "e": 0.093
+     },
+     {
+      "w": "você",
+      "s": 0.128,
+      "e": 0.325
+     },
+     {
+      "w": "se",
+      "s": 0.441,
+      "e": 0.522
+     },
+     {
+      "w": "paga",
+      "s": 0.58,
+      "e": 0.848
+     },
+     {
+      "w": "dois",
+      "s": 0.894,
+      "e": 1.091
+     },
+     {
+      "w": "mil",
+      "s": 1.149,
+      "e": 1.3
+     },
+     {
+      "w": "e",
+      "s": 1.358,
+      "e": 1.405
+     },
+     {
+      "w": "quinhentos,",
+      "s": 1.451,
+      "e": 2.032
+     },
+     {
+      "w": "faltam",
+      "s": 2.067,
+      "e": 2.357
+     },
+     {
+      "w": "o",
+      "s": 2.392,
+      "e": 2.415
+     },
+     {
+      "w": "décimo",
+      "s": 2.461,
+      "e": 2.821
+     },
+     {
+      "w": "terceiro",
+      "s": 2.879,
+      "e": 3.46
+     },
+     {
+      "w": "e",
+      "s": 3.529,
+      "e": 3.622
+     },
+     {
+      "w": "as",
+      "s": 3.68,
+      "e": 3.762
+     },
+     {
+      "w": "férias",
+      "s": 3.82,
+      "e": 4.087
+     },
+     {
+      "w": "com",
+      "s": 4.145,
+      "e": 4.249
+     },
+     {
+      "w": "um",
+      "s": 4.307,
+      "e": 4.377
+     },
+     {
+      "w": "terço.",
+      "s": 4.447,
+      "e": 5.248
+     }
+    ]
+   },
+   {
+    "type": "big",
+    "pre": "R$ 5.833 por ano ÷ 12",
+    "value": 486,
+    "prefix": "R$ ",
+    "tone": "y",
+    "post": "por mês que precisam\nestar no seu preço.",
+    "dur": 4.61,
+    "say": "Dá quatrocentos e oitenta e seis reais por mês que precisam estar no seu preço.",
+    "voice": "voz/ig1130-r6-03.mp3",
+    "words": [
+     {
+      "w": "Dá",
+      "s": 0.0,
+      "e": 0.104
+     },
+     {
+      "w": "quatrocentos",
+      "s": 0.163,
+      "e": 0.72
+     },
+     {
+      "w": "e",
+      "s": 0.755,
+      "e": 0.778
+     },
+     {
+      "w": "oitenta",
+      "s": 0.801,
+      "e": 1.173
+     },
+     {
+      "w": "e",
+      "s": 1.207,
+      "e": 1.231
+     },
+     {
+      "w": "seis",
+      "s": 1.3,
+      "e": 1.579
+     },
+     {
+      "w": "reais",
+      "s": 1.625,
+      "e": 1.904
+     },
+     {
+      "w": "por",
+      "s": 1.974,
+      "e": 2.125
+     },
+     {
+      "w": "mês",
+      "s": 2.183,
+      "e": 2.426
+     },
+     {
+      "w": "que",
+      "s": 2.496,
+      "e": 2.566
+     },
+     {
+      "w": "precisam",
+      "s": 2.612,
+      "e": 3.042
+     },
+     {
+      "w": "estar",
+      "s": 3.1,
+      "e": 3.344
+     },
+     {
+      "w": "no",
+      "s": 3.367,
+      "e": 3.46
+     },
+     {
+      "w": "seu",
+      "s": 3.506,
+      "e": 3.646
+     },
+     {
+      "w": "preço.",
+      "s": 3.704,
+      "e": 4.226
+     }
+    ]
+   },
+   {
+    "type": "big",
+    "pre": "100 atendimentos no mês",
+    "value": 4.86,
+    "prefix": "+ R$ ",
+    "dec": 2,
+    "tone": "good",
+    "post": "em cada um.\nÉ isso que paga seu 13º.",
+    "size": 170,
+    "dur": 3.41,
+    "say": "Com cem atendimentos, são quatro e oitenta e seis em cada um.",
+    "voice": "voz/ig1130-r6-04.mp3",
+    "words": [
+     {
+      "w": "Com",
+      "s": 0.0,
+      "e": 0.197
+     },
+     {
+      "w": "cem",
+      "s": 0.244,
+      "e": 0.372
+     },
+     {
+      "w": "atendimentos,",
+      "s": 0.418,
+      "e": 1.045
+     },
+     {
+      "w": "são",
+      "s": 1.103,
+      "e": 1.358
+     },
+     {
+      "w": "quatro",
+      "s": 1.382,
+      "e": 1.66
+     },
+     {
+      "w": "e",
+      "s": 1.695,
+      "e": 1.718
+     },
+     {
+      "w": "oitenta",
+      "s": 1.753,
+      "e": 2.09
+     },
+     {
+      "w": "e",
+      "s": 2.113,
+      "e": 2.136
+     },
+     {
+      "w": "seis",
+      "s": 2.194,
+      "e": 2.438
+     },
+     {
+      "w": "em",
+      "s": 2.496,
+      "e": 2.554
+     },
+     {
+      "w": "cada",
+      "s": 2.601,
+      "e": 2.81
+     },
+     {
+      "w": "um.",
+      "s": 2.844,
+      "e": 3.019
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "top": "Você já se paga *13º*?",
+    "keyword": "Comenta SIM ou NÃO",
+    "bottom": "e segue pra mais contas de preço",
+    "dur": 5.29,
+    "say": "Você já se paga décimo terceiro? Comenta sim ou não, e segue pra mais contas.",
+    "voice": "voz/ig1130-r6-05.mp3",
+    "words": [
+     {
+      "w": "Você",
+      "s": 0.0,
+      "e": 0.244
+     },
+     {
+      "w": "já",
+      "s": 0.313,
+      "e": 0.383
+     },
+     {
+      "w": "se",
+      "s": 0.43,
+      "e": 0.522
+     },
+     {
+      "w": "paga",
+      "s": 0.58,
+      "e": 0.836
+     },
+     {
+      "w": "décimo",
+      "s": 0.882,
+      "e": 1.207
+     },
+     {
+      "w": "terceiro?",
+      "s": 1.231,
+      "e": 1.73
+     },
+     {
+      "w": "Comenta",
+      "s": 1.753,
+      "e": 2.194
+     },
+     {
+      "w": "sim",
+      "s": 2.252,
+      "e": 2.38
+     },
+     {
+      "w": "ou",
+      "s": 2.473,
+      "e": 2.519
+     },
+     {
+      "w": "não,",
+      "s": 2.577,
+      "e": 2.821
+     },
+     {
+      "w": "e",
+      "s": 2.844,
+      "e": 2.902
+     },
+     {
+      "w": "segue",
+      "s": 2.949,
+      "e": 3.216
+     },
+     {
+      "w": "pra",
+      "s": 3.251,
+      "e": 3.379
+     },
+     {
+      "w": "mais",
+      "s": 3.425,
+      "e": 3.587
+     },
+     {
+      "w": "contas.",
+      "s": 3.657,
+      "e": 4.458
+     }
+    ]
+   }
+  ],
+  "caption": "Dezembro chegou. Quem paga o seu 13º?\n\nSe você se paga R$ 2.500 por mês, o 13º (R$ 2.500) e as férias com 1/3 (R$ 3.333) somam R$ 5.833 por ano: R$ 486 por mês. Com 100 atendimentos no mês, são R$ 4,86 a mais em cada um.\n\nVocê já se paga 13º? Comenta SIM ou NÃO 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#mei #autonomo #decimoterceiro #precificacao #empreendedorismo #pequenosnegocios",
+  "narrado": true
+ },
+ {
+  "id": "r7",
+  "date": "2026-12-06",
+  "nicho": "confeitaria",
+  "pilar": "educativo",
+  "formato": "pote em camadas",
+  "handle": "@rodrigo_gpsdopreco",
+  "music": "trilha1.m4a",
+  "scenes": [
+   {
+    "type": "jar",
+    "static": true,
+    "title": "Caixa de brownie a *R$ 35*",
+    "max": 46,
+    "price": {
+     "value": 35,
+     "label": "preço"
+    },
+    "layers": [],
+    "dur": 6.51,
+    "say": "Caixa com seis brownies a trinta e cinco reais, pro amigo secreto. Vamos encher a caixa.",
+    "voice": "voz/ig1130-r7-01.mp3",
+    "words": [
+     {
+      "w": "Caixa",
+      "s": 0.0,
+      "e": 0.36
+     },
+     {
+      "w": "com",
+      "s": 0.406,
+      "e": 0.569
+     },
+     {
+      "w": "seis",
+      "s": 0.65,
+      "e": 0.882
+     },
+     {
+      "w": "brownies",
+      "s": 0.952,
+      "e": 1.324
+     },
+     {
+      "w": "a",
+      "s": 1.405,
+      "e": 1.428
+     },
+     {
+      "w": "trinta",
+      "s": 1.498,
+      "e": 1.73
+     },
+     {
+      "w": "e",
+      "s": 1.753,
+      "e": 1.776
+     },
+     {
+      "w": "cinco",
+      "s": 1.811,
+      "e": 2.09
+     },
+     {
+      "w": "reais,",
+      "s": 2.159,
+      "e": 2.775
+     },
+     {
+      "w": "pro",
+      "s": 2.949,
+      "e": 3.065
+     },
+     {
+      "w": "amigo",
+      "s": 3.111,
+      "e": 3.413
+     },
+     {
+      "w": "secreto.",
+      "s": 3.46,
+      "e": 3.994
+     },
+     {
+      "w": "Vamos",
+      "s": 4.435,
+      "e": 4.725
+     },
+     {
+      "w": "encher",
+      "s": 4.807,
+      "e": 5.085
+     },
+     {
+      "w": "a",
+      "s": 5.143,
+      "e": 5.166
+     },
+     {
+      "w": "caixa.",
+      "s": 5.213,
+      "e": 6.13
+     }
+    ]
+   },
+   {
+    "type": "jar",
+    "title": "O que tem na caixa",
+    "max": 46,
+    "price": {
+     "value": 35,
+     "label": "preço"
+    },
+    "layers": [
+     {
+      "label": "6 brownies",
+      "value": 13.2,
+      "kind": "ing",
+      "cue": "treze",
+      "at": 0
+     },
+     {
+      "label": "Caixa, laço, gás e luz",
+      "value": 6.8,
+      "kind": "emb",
+      "cue": "seis",
+      "at": 1.232
+     }
+    ],
+    "dur": 5.08,
+    "say": "Treze e vinte de brownie. Seis e oitenta de caixa, laço, gás e luz.",
+    "voice": "voz/ig1130-r7-02.mp3",
+    "words": [
+     {
+      "w": "Treze",
+      "s": 0.0,
+      "e": 0.29
+     },
+     {
+      "w": "e",
+      "s": 0.313,
+      "e": 0.337
+     },
+     {
+      "w": "vinte",
+      "s": 0.395,
+      "e": 0.627
+     },
+     {
+      "w": "de",
+      "s": 0.673,
+      "e": 0.743
+     },
+     {
+      "w": "brownie.",
+      "s": 0.801,
+      "e": 1.231
+     },
+     {
+      "w": "Seis",
+      "s": 1.382,
+      "e": 1.649
+     },
+     {
+      "w": "e",
+      "s": 1.683,
+      "e": 1.707
+     },
+     {
+      "w": "oitenta",
+      "s": 1.753,
+      "e": 2.055
+     },
+     {
+      "w": "de",
+      "s": 2.09,
+      "e": 2.148
+     },
+     {
+      "w": "caixa,",
+      "s": 2.183,
+      "e": 2.647
+     },
+     {
+      "w": "laço,",
+      "s": 2.74,
+      "e": 3.309
+     },
+     {
+      "w": "gás",
+      "s": 3.379,
+      "e": 3.785
+     },
+     {
+      "w": "e",
+      "s": 3.936,
+      "e": 4.063
+     },
+     {
+      "w": "luz.",
+      "s": 4.133,
+      "e": 4.69
+     }
+    ]
+   },
+   {
+    "type": "jar",
+    "title": "Agora, *o seu tempo*",
+    "max": 46,
+    "price": {
+     "value": 35,
+     "label": "preço"
+    },
+    "layers": [
+     {
+      "label": "6 brownies",
+      "value": 13.2,
+      "kind": "ing"
+     },
+     {
+      "label": "Caixa, laço, gás e luz",
+      "value": 6.8,
+      "kind": "emb"
+     },
+     {
+      "label": "40 min de trabalho",
+      "value": 10,
+      "kind": "hora",
+      "cue": "dez",
+      "at": 1.545
+     }
+    ],
+    "gap": {
+     "label": "sobra",
+     "tone": "bad"
+    },
+    "dur": 4.37,
+    "say": "Quarenta minutos do seu trabalho: dez reais. Sobram só cinco.",
+    "voice": "voz/ig1130-r7-03.mp3",
+    "words": [
+     {
+      "w": "Quarenta",
+      "s": 0.0,
+      "e": 0.372
+     },
+     {
+      "w": "minutos",
+      "s": 0.406,
+      "e": 0.639
+     },
+     {
+      "w": "do",
+      "s": 0.662,
+      "e": 0.708
+     },
+     {
+      "w": "seu",
+      "s": 0.755,
+      "e": 0.859
+     },
+     {
+      "w": "trabalho:",
+      "s": 0.906,
+      "e": 1.451
+     },
+     {
+      "w": "dez",
+      "s": 1.695,
+      "e": 2.09
+     },
+     {
+      "w": "reais.",
+      "s": 2.218,
+      "e": 2.879
+     },
+     {
+      "w": "Sobram",
+      "s": 3.007,
+      "e": 3.32
+     },
+     {
+      "w": "só",
+      "s": 3.367,
+      "e": 3.495
+     },
+     {
+      "w": "cinco.",
+      "s": 3.564,
+      "e": 3.994
+     }
+    ]
+   },
+   {
+    "type": "jar",
+    "title": "O preço *certo*",
+    "max": 46,
+    "price": {
+     "value": 42.86,
+     "from": 35,
+     "label": "preço certo",
+     "cue": "quarenta",
+     "at": 2.311
+    },
+    "layers": [
+     {
+      "label": "6 brownies",
+      "value": 13.2,
+      "kind": "ing"
+     },
+     {
+      "label": "Caixa, laço, gás e luz",
+      "value": 6.8,
+      "kind": "emb"
+     },
+     {
+      "label": "40 min de trabalho",
+      "value": 10,
+      "kind": "hora"
+     },
+     {
+      "label": "Lucro (30%)",
+      "value": 12.86,
+      "kind": "lucro",
+      "cue": "quarenta",
+      "at": 2.311
+     }
+    ],
+    "dur": 4.84,
+    "say": "Com trinta por cento de lucro, a caixa sai por quarenta e dois e oitenta e seis.",
+    "voice": "voz/ig1130-r7-04.mp3",
+    "words": [
+     {
+      "w": "Com",
+      "s": 0.0,
+      "e": 0.197
+     },
+     {
+      "w": "trinta",
+      "s": 0.244,
+      "e": 0.499
+     },
+     {
+      "w": "por",
+      "s": 0.546,
+      "e": 0.673
+     },
+     {
+      "w": "cento",
+      "s": 0.708,
+      "e": 0.964
+     },
+     {
+      "w": "de",
+      "s": 1.022,
+      "e": 1.091
+     },
+     {
+      "w": "lucro,",
+      "s": 1.138,
+      "e": 1.486
+     },
+     {
+      "w": "a",
+      "s": 1.556,
+      "e": 1.602
+     },
+     {
+      "w": "caixa",
+      "s": 1.66,
+      "e": 1.962
+     },
+     {
+      "w": "sai",
+      "s": 2.02,
+      "e": 2.194
+     },
+     {
+      "w": "por",
+      "s": 2.264,
+      "e": 2.403
+     },
+     {
+      "w": "quarenta",
+      "s": 2.461,
+      "e": 2.833
+     },
+     {
+      "w": "e",
+      "s": 2.856,
+      "e": 2.879
+     },
+     {
+      "w": "dois",
+      "s": 2.937,
+      "e": 3.297
+     },
+     {
+      "w": "e",
+      "s": 3.367,
+      "e": 3.483
+     },
+     {
+      "w": "oitenta",
+      "s": 3.518,
+      "e": 3.924
+     },
+     {
+      "w": "e",
+      "s": 3.959,
+      "e": 3.982
+     },
+     {
+      "w": "seis.",
+      "s": 4.052,
+      "e": 4.458
+     }
+    ]
+   },
+   {
+    "type": "cta",
+    "top": "Vai vender *kit de amigo secreto*?",
+    "keyword": "Comenta KIT",
+    "bottom": "e segue pra mais contas de confeitaria",
+    "dur": 4.82,
+    "say": "Vai vender kit de amigo secreto? Comenta kit, e segue pra mais contas.",
+    "voice": "voz/ig1130-r7-05.mp3",
+    "words": [
+     {
+      "w": "Vai",
+      "s": 0.0,
+      "e": 0.104
+     },
+     {
+      "w": "vender",
+      "s": 0.139,
+      "e": 0.43
+     },
+     {
+      "w": "kit",
+      "s": 0.476,
+      "e": 0.639
+     },
+     {
+      "w": "de",
+      "s": 0.755,
+      "e": 0.813
+     },
+     {
+      "w": "amigo",
+      "s": 0.848,
+      "e": 1.08
+     },
+     {
+      "w": "secreto?",
+      "s": 1.126,
+      "e": 1.637
+     },
+     {
+      "w": "Comenta",
+      "s": 1.753,
+      "e": 2.136
+     },
+     {
+      "w": "kit,",
+      "s": 2.194,
+      "e": 2.508
+     },
+     {
+      "w": "e",
+      "s": 2.554,
+      "e": 2.635
+     },
+     {
+      "w": "segue",
+      "s": 2.705,
+      "e": 2.949
+     },
+     {
+      "w": "pra",
+      "s": 2.984,
+      "e": 3.111
+     },
+     {
+      "w": "mais",
+      "s": 3.158,
+      "e": 3.32
+     },
+     {
+      "w": "contas.",
+      "s": 3.379,
+      "e": 3.994
+     }
+    ]
+   }
+  ],
+  "caption": "Caixa com 6 brownies a R$ 35 pro amigo secreto. Dá lucro?\n\nBrownies R$ 13,20, caixa, laço, gás e luz R$ 6,80 e 40 minutos do seu trabalho a R$ 15 (R$ 10): custo de R$ 30. Sobram R$ 5. Com 30% de lucro, o preço é R$ 42,86.\n\nVai vender kit de amigo secreto? Comenta KIT 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#brownie #amigosecreto #confeitaria #precificacao #docesdenatal #confeitariacaseira",
+  "narrado": true
+ }
+]

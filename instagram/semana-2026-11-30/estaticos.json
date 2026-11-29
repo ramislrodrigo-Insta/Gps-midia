@@ -1,0 +1,85 @@
+{"items": [
+ {"out": "posts/p1", "kind": "post", "slides": [
+  {"t": "cover", "title": "5 custos que *somem* do preço do bolo", "sub": "e fazem você trabalhar de graça", "size": 112},
+  {"t": "text", "kicker": "custo 1", "title": "Gás do forno", "body": "1 hora de forno gasta uns 0,25 kg de gás.\nCom botijão a R$ 120, são *R$ 2,31 por bolo*.", "ex": true},
+  {"t": "text", "kicker": "custo 2", "title": "Embalagem completa", "body": "Não é só a caixa: base, fita, tag, sacola e adesivo.\nSome tudo e divida por bolo."},
+  {"t": "text", "kicker": "custo 3", "title": "O seu tempo inteiro", "body": "Ir ao mercado, lavar louça, atender no WhatsApp e entregar também são trabalho.\nConta tudo, não só o forno."},
+  {"t": "text", "kicker": "custo 4", "title": "Taxa da maquininha", "body": "No crédito, uma parte do valor fica com a maquininha.\nSe o cliente paga no cartão, essa taxa *sai do seu lucro*."},
+  {"t": "text", "kicker": "custo 5", "title": "Perdas e testes", "body": "O bolo que rachou, a cobertura que desandou, a receita nova que você testou.\nReserve uma parte do preço pra isso."},
+  {"t": "list", "title": "Resumo pra salvar", "items": [["Gás do forno"], ["Embalagem completa"], ["Seu tempo inteiro"], ["Taxa da maquininha"], ["Perdas e testes"]], "size": 84},
+  {"t": "cta", "title": "Qual desses você *esquecia*?", "kw": "COMENTA O Nº", "body": "Ou comenta CONTA que eu te mando\na calculadora grátis do GPS do Preço."}
+ ]},
+ {"out": "posts/p2", "kind": "post", "slides": [
+  {"t": "table", "title": "Tabela do preço *com lucro*", "sub": "salva e usa no próximo orçamento", "head": ["custo", "20%", "30%", "40%"],
+   "rows": [["R$ 10", "12,50", "14,29", "16,67"], ["R$ 20", "25,00", "28,57", "33,33"], ["R$ 30", "37,50", "42,86", "50,00"], ["R$ 50", "62,50", "71,43", "83,33"], ["R$ 100", "125,00", "142,86", "166,67"]],
+   "note": "preço = custo ÷ (1 − *lucro*)", "size": 84, "ex": true}
+ ]},
+ {"out": "posts/p3", "kind": "post", "slides": [
+  {"t": "cover", "title": "Combo corte + barba por *R$ 55* compensa?", "sub": "a conta por minuto de cadeira", "size": 108},
+  {"t": "rows", "title": "Separado", "sub": "corte R$ 40 + barba R$ 30", "rows": [{"l": "Recebe", "v": "R$ 70"}, {"l": "Produto e lâmina", "v": "R$ 7"}, {"l": "Tempo de cadeira", "v": "70 min"}, {"l": "Sobra por minuto", "v": "R$ 0,90", "tone": "good", "total": true}], "ex": true},
+  {"t": "rows", "title": "No combo", "sub": "R$ 55 em 60 minutos", "rows": [{"l": "Recebe", "v": "R$ 55"}, {"l": "Produto e lâmina", "v": "R$ 7"}, {"l": "Tempo de cadeira", "v": "60 min"}, {"l": "Sobra por minuto", "v": "R$ 0,80", "tone": "bad", "total": true}], "ex": true},
+  {"t": "text", "title": "Cada minuto de cadeira vale _11% menos_", "body": "Agenda cheia de combo = trabalhar mais pra ganhar menos por hora.", "size": 92},
+  {"t": "rows", "title": "O combo justo", "rows": [{"l": "60 min × R$ 0,90", "v": "R$ 54"}, {"l": "+ produto e lâmina", "v": "R$ 7"}, {"l": "Preço do combo", "v": "R$ 61", "tone": "good", "total": true}], "note": "Mesma sobra por minuto do serviço separado.", "ex": true},
+  {"t": "list", "title": "Quando o combo *de R$ 55* compensa", "items": [["Pra encher horário vazio", "terça de manhã, por exemplo"], ["Pra trazer cliente novo", "que depois volta pelo preço cheio"], ["Com limite", "poucas vagas por semana"]], "size": 76},
+  {"t": "cta", "title": "Quanto custa o *seu combo*?", "kw": "COMENTA", "follow": "Salva e segue @rodrigo_gpsdopreco"}
+ ]},
+ {"out": "posts/p4", "kind": "post", "slides": [
+  {"t": "quote", "title": "Preço baixo não fideliza cliente.\n*Fideliza o desconto.*", "sub": "Quem chega pelo preço vai embora pelo próximo mais barato.", "size": 100}
+ ]},
+ {"out": "posts/p5", "kind": "post", "slides": [
+  {"t": "cover", "title": "4 regras antes de aceitar *encomenda de Natal*", "sub": "faça isso antes do 1º pedido", "size": 108},
+  {"t": "text", "kicker": "regra 1", "title": "Data limite de pedido", "body": "Escolha um dia e avise: *depois dele, não pego mais*.\nDezembro sem data limite vira madrugada na cozinha."},
+  {"t": "text", "kicker": "regra 2", "title": "Sinal de 50% pra reservar", "body": "Sem sinal, a encomenda não está confirmada.\nO sinal compra os ingredientes e segura o cliente."},
+  {"t": "text", "kicker": "regra 3", "title": "Cardápio curto", "body": "3 a 5 opções, de preferência com a mesma massa ou base.\nMenos variação = mais produção e menos perda."},
+  {"t": "text", "kicker": "regra 4", "title": "Limite de produção", "body": "Se você faz *8 por dia* e tem *10 dias*, são 80 encomendas.\nA 81ª é um não educado.", "ex": true},
+  {"t": "text", "kicker": "e a principal", "title": "Preço com lucro antes do 1º pedido", "body": "Some ingrediente, embalagem, gás e as suas horas.\nPreço = custo ÷ (1 − lucro).", "size": 88},
+  {"t": "cta", "title": "Qual regra você *já usa*?", "kw": "COMENTA CONTA", "body": "que eu te mando a calculadora grátis\npra montar a sua lista de Natal."}
+ ]},
+ {"out": "posts/p6", "kind": "post", "slides": [
+  {"t": "quote", "who": "o cliente:", "title": "“Faz mais barato que eu indico pras amigas.”", "sub": "Indicação de quem pede desconto\ntraz mais gente pedindo desconto.", "mark": false, "size": 96}
+ ]},
+ {"out": "posts/p7", "kind": "post", "slides": [
+  {"t": "cover", "title": "Kit de Natal a *R$ 40*: quanto sobra?", "sub": "a conta que a revenda esquece", "size": 116},
+  {"t": "rows", "title": "Você pensa assim", "rows": [{"l": "Vende o kit por", "v": "R$ 40"}, {"l": "Produtos do kit", "v": "R$ 25"}, {"l": "Lucro", "v": "R$ 15", "tone": "y", "total": true}], "ex": true},
+  {"t": "rows", "title": "A conta de verdade", "rows": [{"l": "Produtos do kit", "v": "R$ 25"}, {"l": "Caixa, papel e laço", "v": "R$ 6"}, {"l": "Frete da compra (rateado)", "v": "R$ 2"}, {"l": "Cartão 5% de R$ 40", "v": "R$ 2"}, {"l": "Sobra", "v": "R$ 5", "tone": "bad", "total": true}], "ex": true},
+  {"t": "text", "title": "E os _20 minutos_ montando cada kit?", "body": "A R$ 15 a hora, são R$ 5.\nSobra: *R$ 0*.", "size": 92},
+  {"t": "rows", "title": "O preço certo", "sub": "com 25% de lucro", "rows": [{"l": "Custo com seu tempo", "v": "R$ 38"}, {"l": "Cartão 5% + lucro 25%", "v": "30%"}, {"l": "Preço do kit", "v": "R$ 54,29", "tone": "good", "total": true}], "note": "38 ÷ (1 − 0,05 − 0,25)", "ex": true},
+  {"t": "cta", "title": "Vai vender *kit de Natal*?", "kw": "COMENTA KIT", "body": "e me conta o que vai no seu."}
+ ]},
+
+ {"out": "stories/s1", "kind": "story", "slides": [
+  {"t": "story", "kicker": "pergunta do dia", "title": "Você cobra a *decoração* do bolo à parte?", "body": "Responde no direct 👇", "size": 110},
+  {"t": "story", "kicker": "hoje 19h no reel", "title": "Bolo de 2 andares por *R$ 150*", "body": "dá lucro ou prejuízo?\nA conta sai hoje à noite.", "size": 110},
+  {"t": "story", "title": "Segue e ativa *o sininho*", "body": "Toda semana tem conta de preço\npra confeitaria, salão e barbearia.", "end": "@rodrigo_gpsdopreco", "size": 120}
+ ]},
+ {"out": "stories/s2", "kind": "story", "slides": [
+  {"t": "story", "kicker": "pergunta do dia", "title": "Barbeiro: você trabalha na *comissão* ou no *aluguel*?", "body": "Responde no direct 👇", "size": 104},
+  {"t": "story", "kicker": "dica rápida", "title": "Conte seus cortes do mês", "body": "Esse número decide se o aluguel de cadeira compensa.\nHoje 19h tem a conta no reel.", "size": 104},
+  {"t": "story", "kicker": "no feed hoje", "title": "A *tabela do preço* com lucro", "body": "custo de R$ 10 a R$ 100, com 20%, 30% e 40%.", "end": "Salva e segue @rodrigo_gpsdopreco", "size": 110}
+ ]},
+ {"out": "stories/s3", "kind": "story", "slides": [
+  {"t": "story", "kicker": "pergunta do dia", "title": "Vai vender *cesta de Natal* esse ano?", "body": "Responde SIM no direct 👇", "size": 110},
+  {"t": "story", "kicker": "spoiler do reel das 19h", "title": "Cesta a R$ 120 pode sobrar _R$ 0_", "body": "quando você não conta as horas de montagem.", "size": 110},
+  {"t": "story", "title": "Manda *CONTA* no direct", "body": "que eu te mando a calculadora grátis do GPS do Preço.", "end": "e segue @rodrigo_gpsdopreco", "size": 120}
+ ]},
+ {"out": "stories/s4", "kind": "story", "slides": [
+  {"t": "story", "kicker": "pergunta do dia", "title": "Manicure: quanto você cobra no *pé e mão*?", "body": "Responde no direct 👇", "size": 104},
+  {"t": "story", "kicker": "dica rápida", "title": "Sua hora entra no preço", "body": "1h30 de atendimento a R$ 20 a hora = R$ 30.\nSe não está no preço, você trabalha de graça.", "size": 110},
+  {"t": "story", "title": "Segue e ativa *o sininho*", "body": "Hoje 19h: pé e mão a R$ 50, quanto sobra?", "end": "@rodrigo_gpsdopreco", "size": 120}
+ ]},
+ {"out": "stories/s5", "kind": "story", "slides": [
+  {"t": "story", "kicker": "pergunta do dia", "title": "Você sabe quanto paga de *gás* por mês?", "body": "Responde no direct 👇", "size": 110},
+  {"t": "story", "kicker": "dica rápida", "title": "Anote quando o botijão acaba", "body": "Divida o preço do botijão pelos bolos que saíram dele.\nEsse é o gás de cada bolo.", "size": 104},
+  {"t": "story", "title": "Hoje 19h: o forno que come *R$ 203*", "body": "por mês.", "end": "Segue @rodrigo_gpsdopreco", "size": 110}
+ ]},
+ {"out": "stories/s6", "kind": "story", "slides": [
+  {"t": "story", "kicker": "pergunta do dia", "title": "Autônomo: você se paga *13º*?", "body": "Responde SIM ou NÃO no direct 👇", "size": 116},
+  {"t": "story", "kicker": "dica rápida", "title": "13º e férias cabem no preço", "body": "Divida o 13º e as férias por 12.\nEsse valor entra todo mês no seu preço.", "size": 104},
+  {"t": "story", "title": "Manda *CONTA* no direct", "body": "que eu te mando a calculadora grátis.", "end": "e segue @rodrigo_gpsdopreco", "size": 120}
+ ]},
+ {"out": "stories/s7", "kind": "story", "slides": [
+  {"t": "story", "kicker": "pergunta do dia", "title": "Vai vender kit de *amigo secreto*?", "body": "Responde no direct o que vai no seu 👇", "size": 110},
+  {"t": "story", "kicker": "hoje 19h no reel", "title": "Caixa de brownie a *R$ 35*", "body": "dá lucro? A conta com o seu tempo dentro.", "size": 110},
+  {"t": "story", "title": "Segue pra *semana que vem*", "body": "tem mais conta de Natal pra confeitaria.", "end": "@rodrigo_gpsdopreco", "size": 120}
+ ]}
+]}

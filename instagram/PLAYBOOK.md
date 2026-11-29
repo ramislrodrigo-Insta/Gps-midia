@@ -17,6 +17,8 @@ Todo conteúdo pede para seguir (no CTA da arte/vídeo e na legenda: "Segue @rod
 `{"date": "AAAA-MM-DD", "slot": "story|post|reel", "format": "carrossel|imagem|texto|video|story", "urls": [...], "caption": "..."}` (story: urls na ordem, caption vazia)
 URLs sempre jsDelivr com hash do commit: `https://cdn.jsdelivr.net/gh/ramislrodrigo-Insta/gps-midia@<sha>/<caminho>`.
 Arquivos em `instagram/semana-AAAA-MM-DD/{stories,posts,reels}`.
+Estáticos: `python3 instagram/engine/render_static.py instagram/semana-AAAA-MM-DD/estaticos.json` (tipos cover, rows, quote, text, list, table, cta, story).
+Reels: `reels/videos.json` + `narrate.py` + `render.mjs` do tiktok/engine → `reels/videos/rN.mp4`.
 
 ## Identidade visual
 Igual à semana `semana-2026-11-23` (raiz do repo): fundo azul-escuro, amarelo #F7B731, títulos condensados (Anton),
@@ -37,5 +39,20 @@ Reels animados saem NARRADOS por padrão (voz clonada do Rodrigo no ElevenLabs, 
 
 - 2026-11-27: Rodrigo aprovou narração como padrão nos reels.
 
+- 2026-11-29 — análise 15-29/11 (Windsor, puxado hoje 17:39 UTC; conta com 3 seguidores, amostra minúscula):
+  - Alcance médio por formato: reel 7,8 (n=5) · carrossel 3,0 (n=4) · imagem/frase 2,0 (n=4). Views: reel 8,6 · carrossel 5,0 · imagem 2,0.
+  - Melhor peça: reel "bolo × 3" (confeitaria, 24/11): alcance 15, 19 views, 17,7 s de retenção média, 50% pulam nos 3 s. Confeitaria = maior alcance médio por nicho (7,3).
+  - Piores: frases genéricas multi-nicho ("copiar concorrente", "vender mais e ganhar menos"): alcance 1. Carrossel barbearia 27/11: alcance 0.
+  - 0 salvamentos, 0 compartilhamentos, 0 comentários em 13 peças. Reels: retenção média 11,7 s, skip 46%.
+  - Nada publicado em 28-29/11 (agenda.json vazia) e sem dados de stories. Todos os reels até 27/11 eram SEM narração: a semana 30/11 é a 1ª narrada (comparar na próxima análise).
+  - Benchmarks 2026 (Metricool, Socialinsider, eMarketer): reels trazem alcance; carrosséis e perguntas trazem engajamento e salvamentos. Conta pequena cresce por alcance → reel diário é prioridade.
+  - MANTER: reel diário 19h, gancho com R$ no frame 0, confeitaria em foco (4 de 7 reels).
+  - MUDAR: mix do post de 2 carrosséis + 5 frases para 4 carrosséis + 2 imagens + 1 texto. Frase só 1x/semana e com um nicho claro.
+  - TESTAR (semana 30/11): (1) imagem "tabela de consulta" pra salvar (p2, ter); (2) CTA com palavra do tema (CESTA, KIT, COMISSÃO/ALUGUEL) x "comenta o seu preço" x "CONTA".
+  - PARAR: frase genérica para vários nichos ao mesmo tempo.
+  - Datas da semana: Cyber Monday (30/11), 13º caindo, encomendas de Natal, amigo secreto e confraternizações.
+  - Produção: ids de reel com prefixo da semana nos áudios (voz/ig1130-r1-01.mp3) para não sobrescrever vozes de outras semanas.
+
 ## Histórico de temas
 - 23-27/11: bolo x3, escova, panetone, vizinho, corte de R$ 30 (reels/carrosséis); posts: preço te pagando, faturar≠lucrar, medo de aumentar, copiar concorrente, vender mais ganhar menos.
+- 30/11-06/12 (reels narrados): bolo de 2 andares R$ 150 (conf) · comissão x aluguel de cadeira, 71 cortes (barb) · cesta de Natal R$ 120 sobra 0 (conf) · pé e mão R$ 50 sobra R$ 2 (salão) · gás do forno R$ 203/mês (conf) · quem paga seu 13º (MEI) · caixa de brownie amigo secreto R$ 35 (conf). Posts: 5 custos esquecidos do bolo (car) · tabela preço com lucro (img) · combo corte+barba R$ 55 por minuto (car) · "preço baixo fideliza o desconto" (texto) · 4 regras encomenda de Natal (car) · "faz mais barato que eu indico" (img) · kit de Natal revenda R$ 40 (car).
