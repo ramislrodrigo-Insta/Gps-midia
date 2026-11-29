@@ -601,5 +601,202 @@
    }
   ],
   "caption": "Multiplicou por 3? Perdeu R$ 12.\n\nNo bento cake, R$ 12 de ingredientes vezes 3 dá R$ 36. Mas com caixinha, gás e 2 horas do seu trabalho a R$ 15, o custo de verdade é R$ 48. Com 25% de lucro, o preço seria R$ 64.\n\nVocê usa a regra do vezes 3? Comenta SIM ou NÃO 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #bentocake #precificacao #confeitariacaseira #mei"
+ },
+ {
+  "id": "t17",
+  "dueAt": "2026-12-03T12:00:00-03:00",
+  "pilar": "educativo",
+  "nicho": "revenda",
+  "formato": "conta animada",
+  "narrado": false,
+  "music": "trilha1.m4a",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "revenda",
+    "lines": [
+     "Somou *50%*.",
+     "Lucro _não é 50%_."
+    ],
+    "dur": 2.8
+   },
+   {
+    "type": "rows",
+    "title": "1 produto de revenda",
+    "sub": "valores de exemplo",
+    "rows": [
+     {
+      "label": "Comprou por",
+      "value": "R$ 20"
+     },
+     {
+      "label": "Embalagem e sacola",
+      "value": "R$ 1"
+     },
+     {
+      "label": "Custo",
+      "value": "R$ 21",
+      "total": true
+     }
+    ],
+    "step": 16,
+    "dur": 4.4
+   },
+   {
+    "type": "text",
+    "lines": [
+     "Vende a *R$ 30*.",
+     "Sobram _R$ 9_.",
+     "Parece 50%, né?"
+    ],
+    "stagger": 12,
+    "dur": 3.4
+   },
+   {
+    "type": "big",
+    "pre": "R$ 9 ÷ R$ 30",
+    "value": 30,
+    "suffix": "%",
+    "tone": "bad",
+    "post": "de lucro de verdade.\nNão 50%.",
+    "dur": 3.8
+   },
+   {
+    "type": "text",
+    "lines": [
+     "Lucro se conta",
+     "sobre o *preço*,",
+     "não sobre o _custo_."
+    ],
+    "stagger": 12,
+    "dur": 3.4
+   },
+   {
+    "type": "rows",
+    "title": "O preço certo",
+    "rows": [
+     {
+      "label": "Custo",
+      "value": "R$ 21"
+     },
+     {
+      "label": "Com 50% de lucro",
+      "value": "R$ 42",
+      "tone": "good",
+      "total": true
+     }
+    ],
+    "step": 20,
+    "note": "21 ÷ 0,5 = 50% de lucro",
+    "dur": 4.4
+   },
+   {
+    "type": "cta",
+    "top": "Você soma os % no *custo*?",
+    "keyword": "Comenta SIM ou NÃO",
+    "bottom": "e segue pra mais contas de revenda",
+    "dur": 3.3
+   }
+  ],
+  "caption": "Somou 50% no preço? O lucro não é 50%.\n\nComprou por R$ 20, com embalagem o custo é R$ 21. Vendendo a R$ 30, sobram R$ 9: isso é 30% do preço, não 50%. Pra ter 50% de lucro de verdade, o preço seria R$ 42.\n\nVocê soma a porcentagem em cima do custo? Comenta SIM ou NÃO 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#revenda #precificacao #margemdelucro #mei #empreendedorismo"
+ },
+ {
+  "id": "t18",
+  "dueAt": "2026-12-03T20:00:00-03:00",
+  "pilar": "dor",
+  "nicho": "confeitaria",
+  "formato": "gancho de dor + virada",
+  "narrado": false,
+  "music": "trilha2.m4a",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "bolo no delivery",
+    "lines": [
+     "Bolo de *R$ 50*",
+     "no app.",
+     "Caiu _R$ 37_."
+    ],
+    "dur": 2.8
+   },
+   {
+    "type": "text",
+    "lines": [
+     "O app fica com",
+     "*26%*:",
+     "_R$ 13_ por bolo."
+    ],
+    "stagger": 12,
+    "dur": 3.4
+   },
+   {
+    "type": "rows",
+    "title": "1 bolo de R$ 50",
+    "sub": "valores de exemplo",
+    "rows": [
+     {
+      "label": "Ingredientes",
+      "value": "R$ 18"
+     },
+     {
+      "label": "Embalagem",
+      "value": "R$ 4"
+     },
+     {
+      "label": "Gás e luz",
+      "value": "R$ 2"
+     },
+     {
+      "label": "1 hora × R$ 15",
+      "value": "R$ 15",
+      "tone": "y"
+     },
+     {
+      "label": "Custo de verdade",
+      "value": "R$ 39",
+      "total": true
+     }
+    ],
+    "step": 16,
+    "dur": 5
+   },
+   {
+    "type": "big",
+    "pre": "R$ 37 − R$ 39",
+    "value": 2,
+    "prefix": "− R$ ",
+    "tone": "bad",
+    "post": "em cada bolo.\nVocê paga pra vender.",
+    "dur": 4,
+    "size": 200
+   },
+   {
+    "type": "rows",
+    "title": "O preço certo no app",
+    "rows": [
+     {
+      "label": "Custo de verdade",
+      "value": "R$ 39"
+     },
+     {
+      "label": "App 26% + lucro 20%",
+      "value": "R$ 72,22",
+      "tone": "good",
+      "total": true
+     }
+    ],
+    "step": 20,
+    "note": "39 ÷ (1 − 0,26 − 0,20)",
+    "dur": 4.6
+   },
+   {
+    "type": "cta",
+    "top": "Você cobra *mais caro* no app?",
+    "keyword": "Comenta SIM ou NÃO",
+    "bottom": "e segue pra mais contas de confeitaria",
+    "dur": 3.3
+   }
+  ],
+  "caption": "Bolo de R$ 50 no app. Caiu R$ 37.\n\nCom 26% de comissão, o app fica com R$ 13. Ingredientes, embalagem, gás e 1 hora do seu trabalho a R$ 15 somam R$ 39: você perde R$ 2 por bolo. Pra cobrir o app e ter 20% de lucro, o preço no app seria R$ 72,22.\n\nVocê cobra mais caro no app? Comenta SIM ou NÃO 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #delivery #ifood #precificacao #confeitariacaseira"
  }
 ]
