@@ -100,6 +100,7 @@ TikTok bloqueia leitura direta de vídeos; não inventar números de outros perf
 
 - 2026-11-27: Rodrigo aprovou narração como padrão (TikTok e Reels) depois do piloto p01. Comparar views/retenção narrado x sem narração nas próximas análises.
 
+- 2026-11-29: Rodrigo forneceu a chave do ElevenLabs; está nas instruções das tarefas agendadas (TikTok, Instagram semanal, série Ana), nunca no repositório. t15-t18 refeitos narrados (26-31 s). Tabelas com 5 linhas sobrepõem a legenda falada: em vídeo narrado, no máximo 4 linhas por tabela.
 - 2026-11-27 (YouTube): Ana Confeiteira vs Shorts comuns (Buffer, 27/11 17h45). Ep1 sem narração 48 views (2 curtidas); ep1 narrado 37 views; Shorts comuns de 25-26/11: 22, 11, 12, 12 (média ~14). Episódios têm ~3x as views, mas com 1 dia a mais no ar e amostra mínima; ainda sem comentários. Narração não superou a versão muda no ep1 (pode ser canibalização do mesmo tema). Ep2 (narrado) publicado 27/11 17h42. Rever na próxima sexta.
 
 ## Histórico de temas (não repetir em menos de 3 semanas)
@@ -108,5 +109,5 @@ TikTok bloqueia leitura direta de vídeos; não inventar números de outros perf
 - t08 agenda cheia, conta vazia · t09 quanto vale sua hora · t10 Erro nº2 copiar o vizinho
 - t11 bolo de pote a R$ 8 (confeitaria, educativo) · t12 40 panetones, sobrou quanto? (confeitaria, dor, Natal)
 - t13 quantos cortes pra tirar R$ 3.000 (barbearia, educativo) · t14 cento de brigadeiro a R$ 100, sobrou R$ 0 (confeitaria, dor)
-- t15 progressiva a R$ 120, sobra R$ 5 (salão, educativo) · t16 multiplicou por 3? perdeu R$ 12, bento cake (confeitaria, dor) — ambos sem narração (ELEVEN_API_KEY ausente na rotina de 27/11)
-- t17 somou 50%, lucro não é 50% (revenda, educativo, markup x margem) · t18 bolo de R$ 50 no app, caiu R$ 37 (confeitaria, dor, delivery) — ambos sem narração (ELEVEN_API_KEY ausente na rotina de 28/11)
+- t15 progressiva a R$ 120, sobra R$ 5 (salão, educativo) · t16 multiplicou por 3? perdeu R$ 12, bento cake (confeitaria, dor) — narrados em 29/11 (refeitos com a chave)
+- t17 somou 50%, lucro não é 50% (revenda, educativo, markup x margem) · t18 bolo de R$ 50 no app, caiu R$ 37 (confeitaria, dor, delivery) — narrados em 29/11 (refeitos com a chave)
