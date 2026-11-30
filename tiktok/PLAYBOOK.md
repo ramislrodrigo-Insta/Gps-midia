@@ -111,3 +111,4 @@ TikTok bloqueia leitura direta de vídeos; não inventar números de outros perf
 - t13 quantos cortes pra tirar R$ 3.000 (barbearia, educativo) · t14 cento de brigadeiro a R$ 100, sobrou R$ 0 (confeitaria, dor)
 - t15 progressiva a R$ 120, sobra R$ 5 (salão, educativo) · t16 multiplicou por 3? perdeu R$ 12, bento cake (confeitaria, dor) — narrados em 29/11 (refeitos com a chave)
 - t17 somou 50%, lucro não é 50% (revenda, educativo, markup x margem) · t18 bolo de R$ 50 no app, caiu R$ 37 (confeitaria, dor, delivery) — narrados em 29/11 (refeitos com a chave)
+- t19 comissão ou aluguel de cadeira? abaixo de 65 cortes a comissão ganha (barbearia, educativo) · t20 Erro nº3 esqueceu o gás (confeitaria, série) — narrados em 29/11
