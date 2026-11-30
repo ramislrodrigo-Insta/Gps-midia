@@ -73,6 +73,13 @@ TikTok bloqueia leitura direta de vídeos; não inventar números de outros perf
 
 ## Produção
 - Roteiros em `tiktok/semana-AAAA-MM-DD/videos.json` (cenas: hook, text, rows, big, steps, cta).
+- **Animações com metáfora visual (Rodrigo, 30/11/2026)**: não fazer reel só de tabela. Todo reel tem pelo menos 1-2 cenas animadas (src/Anim.jsx), escolhendo a que combina com a conta:
+  - `cake` (bolo fatiado: preço = bolo inteiro, cada custo é uma fatia que sai, o centro mostra a sobra): `{type:'cake', title, sub, total, slices:[{label, value, kind, at|cue}], rest:{label, tone, at|cue}}`.
+  - `scale` (balança: duas opções lado a lado, pende para a maior): `{type:'scale', title, sub, left:{label, value, at|cue}, right:{...}}`.
+  - `clock` (relógio girando horas e somando dinheiro): `{type:'clock', title, sub, hours, at, spin, hoursLabel, hoursFmt:'min'?, rate?, moneyLabel?, flame?, result:{label, value, tone, at|cue}?}`.
+  - `coins` drain (moedas do lucro voando para a chama): `{type:'coins', mode:'drain', pre, value, prefix, at, count, stackLabel, sinkLabel, post}`; stacks (pilhas comparando valores): `{type:'coins', mode:'stacks', title, stacks:[{label, value, tone, at|cue}]}`.
+  - `jar` (pote em camadas) continua valendo. Qualquer cena aceita `stamp: {text, at|cue, tone}` (carimbo). Cenas animadas ligam o granulado de fundo.
+  - Prévia rápida de frames: `node still.mjs <pasta> <id> 5.0,9.5 <saida>`.
 - **Narração é padrão (Rodrigo, 27/11/2026)**: todo vídeo novo sai narrado com a voz clonada do Rodrigo ("Rr") no ElevenLabs, no modelo do piloto `tiktok/piloto/videos.json` (p01).
   - Cada cena ganha `"say"`: a fala, escrita como se fala (números por extenso: "dez reais e trinta e seis"), batendo com os números da tela. A tela resume; a voz explica.
   - Roteiro inteiro com ~60-75 palavras para o vídeo ficar em 25-30 s (o p01, com 95 palavras, deu 37 s).

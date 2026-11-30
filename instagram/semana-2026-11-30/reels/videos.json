@@ -553,23 +553,19 @@
     ]
    },
    {
-    "type": "rows",
+    "type": "scale",
     "title": "120 cortes de R$ 40",
     "sub": "R$ 4.800 no mês",
-    "rows": [
-     {
-      "label": "Comissão 50%: fica",
-      "value": "R$ 2.400"
-     },
-     {
-      "label": "Aluguel + produto: fica",
-      "value": "R$ 3.240",
-      "tone": "good",
-      "total": true
-     }
-    ],
-    "step": 18,
-    "note": "4.800 − 1.200 − 360 de produto",
+    "left": {
+     "label": "Comissão 50%",
+     "value": 2400,
+     "at": 1.6
+    },
+    "right": {
+     "label": "Aluguel + produto",
+     "value": 3240,
+     "at": 4.2
+    },
     "dur": 7.12,
     "say": "Com cento e vinte cortes, a comissão deixa dois mil e quatrocentos. O aluguel deixa três mil duzentos e quarenta.",
     "voice": "voz/ig1130-r2-02.mp3",
@@ -677,23 +673,19 @@
     ]
    },
    {
-    "type": "rows",
+    "type": "scale",
     "title": "Agora 60 cortes",
     "sub": "R$ 2.400 no mês",
-    "rows": [
-     {
-      "label": "Comissão 50%: fica",
-      "value": "R$ 1.200",
-      "tone": "good"
-     },
-     {
-      "label": "Aluguel + produto: fica",
-      "value": "R$ 1.020",
-      "tone": "bad",
-      "total": true
-     }
-    ],
-    "step": 18,
+    "left": {
+     "label": "Comissão 50%",
+     "value": 1200,
+     "at": 1.9
+    },
+    "right": {
+     "label": "Aluguel + produto",
+     "value": 1020,
+     "at": 3.8
+    },
     "dur": 6.1,
     "say": "Mas com sessenta cortes, vira: a comissão deixa mil e duzentos, o aluguel só mil e vinte.",
     "voice": "voz/ig1130-r2-03.mp3",
@@ -1022,30 +1014,35 @@
     ]
    },
    {
-    "type": "rows",
+    "type": "cake",
     "title": "1 cesta de Natal",
-    "sub": "valores de exemplo",
-    "rows": [
+    "sub": "vendida a R$ 120",
+    "total": 120,
+    "slices": [
      {
       "label": "Itens da cesta",
-      "value": "R$ 72"
+      "value": 72,
+      "kind": "ing",
+      "at": 0.1
      },
      {
       "label": "Cesta, papel e laço",
-      "value": "R$ 18"
+      "value": 18,
+      "kind": "emb",
+      "at": 1.2
      },
      {
-      "label": "2 h de montagem × R$ 15",
-      "value": "R$ 30",
-      "tone": "y"
-     },
-     {
-      "label": "Custo de verdade",
-      "value": "R$ 120",
-      "total": true
+      "label": "2 h de montagem",
+      "value": 30,
+      "kind": "hora",
+      "at": 2.7
      }
     ],
-    "step": 16,
+    "rest": {
+     "label": "sobra",
+     "tone": "bad",
+     "at": 3.6
+    },
     "dur": 5.39,
     "say": "Setenta e dois de itens, dezoito de cesta e laço, e duas horas montando: cento e vinte.",
     "voice": "voz/ig1130-r3-02.mp3",
@@ -1138,13 +1135,18 @@
     ]
    },
    {
-    "type": "text",
-    "lines": [
-     "Vendeu *10 cestas*?",
-     "Trabalhou 20 horas",
-     "pra lucrar _R$ 0_."
-    ],
-    "stagger": 12,
+    "type": "clock",
+    "title": "Vendeu 10 cestas",
+    "hours": 20,
+    "at": 1.4,
+    "spin": 1.6,
+    "hoursLabel": "horas de trabalho",
+    "result": {
+     "label": "lucro:",
+     "value": "R$ 0",
+     "tone": "bad",
+     "at": 2.8
+    },
     "dur": 3.95,
     "say": "Vendeu dez cestas? Foram vinte horas de trabalho pra lucrar zero.",
     "voice": "voz/ig1130-r3-03.mp3",
@@ -1433,30 +1435,35 @@
     ]
    },
    {
-    "type": "rows",
+    "type": "cake",
     "title": "1 pé e mão",
-    "sub": "valores de exemplo",
-    "rows": [
+    "sub": "cobrando R$ 50",
+    "total": 50,
+    "slices": [
      {
-      "label": "Esmalte, lixa, descartáveis",
-      "value": "R$ 10"
+      "label": "Material e descartáveis",
+      "value": 10,
+      "kind": "ing",
+      "at": 0.1
      },
      {
-      "label": "1h30 × R$ 20",
-      "value": "R$ 30",
-      "tone": "y"
+      "label": "1h30 do seu trabalho",
+      "value": 30,
+      "kind": "hora",
+      "at": 2.2
      },
      {
       "label": "Aluguel e luz",
-      "value": "R$ 8"
-     },
-     {
-      "label": "Custo de verdade",
-      "value": "R$ 48",
-      "total": true
+      "value": 8,
+      "kind": "fixo",
+      "at": 4.3
      }
     ],
-    "step": 16,
+    "rest": {
+     "label": "sobra",
+     "tone": "bad",
+     "at": 6.0
+    },
     "dur": 8.0,
     "say": "Dez de material e descartáveis, uma hora e meia do seu trabalho e oito de aluguel e luz: quarenta e oito.",
     "voice": "voz/ig1130-r4-02.mp3",
@@ -1928,26 +1935,17 @@
     ]
    },
    {
-    "type": "rows",
-    "title": "O gás de 1 bolo",
-    "sub": "valores de exemplo",
-    "rows": [
-     {
-      "label": "Botijão 13 kg",
-      "value": "R$ 120"
-     },
-     {
-      "label": "1 kg de gás",
-      "value": "R$ 9,23"
-     },
-     {
-      "label": "1 hora de forno (0,25 kg)",
-      "value": "R$ 2,31",
-      "tone": "y",
-      "total": true
-     }
-    ],
-    "step": 16,
+    "type": "clock",
+    "title": "1 hora de forno",
+    "sub": "botijão de R$ 120",
+    "hours": 1,
+    "hoursFmt": "min",
+    "at": 1.9,
+    "spin": 2.2,
+    "rate": 2.31,
+    "moneyLabel": "gás:",
+    "moneyTone": "y",
+    "flame": true,
     "dur": 5.03,
     "say": "Botijão de cento e vinte: cada hora de forno gasta dois reais e trinta e um.",
     "voice": "voz/ig1130-r5-02.mp3",
@@ -2119,12 +2117,16 @@
     ]
    },
    {
-    "type": "big",
+    "type": "coins",
+    "mode": "drain",
     "pre": "88 bolos × R$ 2,31",
     "value": 203,
     "prefix": "R$ ",
-    "tone": "bad",
-    "post": "de gás por mês\nsaindo do seu lucro.",
+    "at": 0.3,
+    "count": 2.2,
+    "stackLabel": "seu lucro",
+    "sinkLabel": "gás",
+    "post": "de gás por mês",
     "dur": 4.35,
     "say": "Dá duzentos e três reais de gás saindo do seu lucro.",
     "voice": "voz/ig1130-r5-04.mp3",
@@ -2339,25 +2341,28 @@
     ]
    },
    {
-    "type": "rows",
+    "type": "coins",
+    "mode": "stacks",
     "title": "Se você se paga R$ 2.500",
-    "sub": "valores de exemplo",
-    "rows": [
+    "stacks": [
      {
       "label": "12 salários",
-      "value": "R$ 30.000"
+      "value": 30000,
+      "at": 0.9
      },
      {
       "label": "13º",
-      "value": "R$ 2.500"
+      "value": 2500,
+      "tone": "y",
+      "at": 2.5
      },
      {
       "label": "Férias + 1/3",
-      "value": "R$ 3.333",
-      "tone": "y"
+      "value": 3333,
+      "tone": "y",
+      "at": 3.7
      }
     ],
-    "step": 16,
     "dur": 5.63,
     "say": "Se você se paga dois mil e quinhentos, faltam o décimo terceiro e as férias com um terço.",
     "voice": "voz/ig1130-r6-02.mp3",

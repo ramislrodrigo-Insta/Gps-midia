@@ -3,6 +3,7 @@ import {AbsoluteFill, Sequence, useCurrentFrame, useVideoConfig, interpolate, sp
 import './fonts.css';
 import {Dialog, Montage, Statement, Reaction} from './Story.jsx';
 import {Jar, Captions} from './Visual.jsx';
+import {Cake, Scale, Clock, Coins, Stamp, Particles} from './Anim.jsx';
 const ANTON = 'AntonLocal';
 const INTER = 'InterLocal';
 
@@ -132,7 +133,7 @@ const Cta = ({s}) => {
   );
 };
 
-const MAP = {hook: Hook, text: TextScene, rows: Rows, big: Big, steps: Steps, cta: Cta, dialog: Dialog, montage: Montage, statement: Statement, reaction: Reaction, jar: Jar};
+const MAP = {hook: Hook, text: TextScene, rows: Rows, big: Big, steps: Steps, cta: Cta, dialog: Dialog, montage: Montage, statement: Statement, reaction: Reaction, jar: Jar, cake: Cake, scale: Scale, clock: Clock, coins: Coins};
 
 const Chrome = ({total, series, handle}) => {
   const f = useCurrentFrame();
@@ -154,12 +155,14 @@ export const Video = ({scenes, series, music, handle}) => {
   let start = 0;
   return (
     <AbsoluteFill style={{background: `radial-gradient(ellipse at 50% 35%, ${C.bg1} 0%, ${C.bg2} 75%)`}}>
+      {scenes.some((x) => ['cake', 'scale', 'clock', 'coins', 'jar'].includes(x.type)) && <Particles />}
       {scenes.map((s, i) => {
         const d = Math.round(s.dur * FPS);
         const Comp = MAP[s.type];
         const el = (
           <Sequence key={i} from={start} durationInFrames={d}>
             <Comp s={s} />
+            {s.stamp && <Stamp st={s.stamp} />}
             {s.voice && <Audio src={staticFile(s.voice)} />}
             {s.words && <Captions words={s.words} />}
           </Sequence>
