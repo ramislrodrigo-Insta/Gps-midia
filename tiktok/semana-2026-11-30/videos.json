@@ -3458,5 +3458,933 @@
    }
   ],
   "caption": "Erro de preço nº 3: esqueceu o gás.\n\nBolo de R$ 80: ingredientes, embalagem e 2 horas do seu trabalho a R$ 15 somam R$ 65. Parece que sobram R$ 15, mas o forno ligado 1h30 gasta uns R$ 5 de gás e luz: sobram R$ 10. Em 30 bolos no mês, são R$ 150 saindo do seu bolso. Com o gás na conta e 20% de lucro, o preço seria R$ 87,50.\n\nVocê põe o gás no preço? Comenta SIM ou NÃO 👇\n\nSegue o perfil pra não perder o erro nº 4.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #confeitariacaseira #precificacao #bolocaseiro #mei"
+ },
+ {
+  "id": "t21",
+  "dueAt": "2026-12-05T12:00:00-03:00",
+  "pilar": "educativo",
+  "nicho": "confeitaria",
+  "formato": "conta animada (bolo fatiado + relógio), Natal",
+  "narrado": true,
+  "music": "trilha1.m4a",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "confeitaria · Natal",
+    "lines": [
+     "Kit de trufas a *R$ 35*.",
+     "Sobra _R$ 5_."
+    ],
+    "size": 104,
+    "say": "Kit de trufas de Natal a trinta e cinco? Sobram só cinco reais.",
+    "voice": "voz/t21-01.mp3",
+    "words": [
+     {
+      "w": "Kit",
+      "s": 0.0,
+      "e": 0.499
+     },
+     {
+      "w": "de",
+      "s": 0.615,
+      "e": 0.685
+     },
+     {
+      "w": "trufas",
+      "s": 0.743,
+      "e": 1.022
+     },
+     {
+      "w": "de",
+      "s": 1.045,
+      "e": 1.103
+     },
+     {
+      "w": "Natal",
+      "s": 1.149,
+      "e": 1.416
+     },
+     {
+      "w": "a",
+      "s": 1.463,
+      "e": 1.486
+     },
+     {
+      "w": "trinta",
+      "s": 1.533,
+      "e": 1.776
+     },
+     {
+      "w": "e",
+      "s": 1.8,
+      "e": 1.823
+     },
+     {
+      "w": "cinco?",
+      "s": 1.869,
+      "e": 2.218
+     },
+     {
+      "w": "Sobram",
+      "s": 2.496,
+      "e": 2.786
+     },
+     {
+      "w": "só",
+      "s": 2.833,
+      "e": 2.949
+     },
+     {
+      "w": "cinco",
+      "s": 3.019,
+      "e": 3.286
+     },
+     {
+      "w": "reais.",
+      "s": 3.332,
+      "e": 3.901
+     }
+    ],
+    "dur": 4.29
+   },
+   {
+    "type": "cake",
+    "title": "1 kit com 6 trufas",
+    "sub": "vendido a R$ 35",
+    "total": 35,
+    "slices": [
+     {
+      "label": "Chocolate e recheio",
+      "value": 9,
+      "kind": "ing",
+      "cue": "chocolate",
+      "at": 0
+     },
+     {
+      "label": "Caixinha e fita",
+      "value": 6,
+      "kind": "emb",
+      "cue": "caixinha",
+      "at": 1.266
+     },
+     {
+      "label": "1 hora sua",
+      "value": 15,
+      "kind": "hora",
+      "cue": "hora",
+      "at": 2.973
+     }
+    ],
+    "rest": {
+     "label": "sobra",
+     "tone": "bad",
+     "cue": "sobram",
+     "at": 4.018
+    },
+    "say": "Chocolate e recheio, nove. Caixinha e fita, seis. Uma hora sua, quinze. Sobram cinco.",
+    "voice": "voz/t21-02.mp3",
+    "words": [
+     {
+      "w": "Chocolate",
+      "s": 0.0,
+      "e": 0.441
+     },
+     {
+      "w": "e",
+      "s": 0.464,
+      "e": 0.488
+     },
+     {
+      "w": "recheio,",
+      "s": 0.534,
+      "e": 0.94
+     },
+     {
+      "w": "nove.",
+      "s": 0.964,
+      "e": 1.393
+     },
+     {
+      "w": "Caixinha",
+      "s": 1.416,
+      "e": 1.811
+     },
+     {
+      "w": "e",
+      "s": 1.834,
+      "e": 1.869
+     },
+     {
+      "w": "fita,",
+      "s": 1.927,
+      "e": 2.322
+     },
+     {
+      "w": "seis.",
+      "s": 2.345,
+      "e": 2.902
+     },
+     {
+      "w": "Uma",
+      "s": 2.984,
+      "e": 3.1
+     },
+     {
+      "w": "hora",
+      "s": 3.123,
+      "e": 3.274
+     },
+     {
+      "w": "sua,",
+      "s": 3.332,
+      "e": 3.646
+     },
+     {
+      "w": "quinze.",
+      "s": 3.692,
+      "e": 4.133
+     },
+     {
+      "w": "Sobram",
+      "s": 4.168,
+      "e": 4.423
+     },
+     {
+      "w": "cinco.",
+      "s": 4.47,
+      "e": 4.876
+     }
+    ],
+    "dur": 5.26
+   },
+   {
+    "type": "clock",
+    "title": "Vendeu 20 kits?",
+    "hours": 20,
+    "at": 0.8,
+    "spin": 1.8,
+    "hoursLabel": "horas de trabalho",
+    "result": {
+     "label": "lucro:",
+     "value": "R$ 100",
+     "tone": "bad",
+     "cue": "cem",
+     "at": 3.136
+    },
+    "say": "Vendeu vinte kits? Parece bom. Mas são vinte horas pra lucrar só cem reais.",
+    "voice": "voz/t21-03.mp3",
+    "words": [
+     {
+      "w": "Vendeu",
+      "s": 0.0,
+      "e": 0.348
+     },
+     {
+      "w": "vinte",
+      "s": 0.395,
+      "e": 0.627
+     },
+     {
+      "w": "kits?",
+      "s": 0.685,
+      "e": 1.033
+     },
+     {
+      "w": "Parece",
+      "s": 1.149,
+      "e": 1.591
+     },
+     {
+      "w": "bom.",
+      "s": 1.649,
+      "e": 1.892
+     },
+     {
+      "w": "Mas",
+      "s": 1.927,
+      "e": 2.067
+     },
+     {
+      "w": "são",
+      "s": 2.09,
+      "e": 2.229
+     },
+     {
+      "w": "vinte",
+      "s": 2.276,
+      "e": 2.508
+     },
+     {
+      "w": "horas",
+      "s": 2.531,
+      "e": 2.694
+     },
+     {
+      "w": "pra",
+      "s": 2.74,
+      "e": 2.821
+     },
+     {
+      "w": "lucrar",
+      "s": 2.868,
+      "e": 3.111
+     },
+     {
+      "w": "só",
+      "s": 3.146,
+      "e": 3.239
+     },
+     {
+      "w": "cem",
+      "s": 3.286,
+      "e": 3.437
+     },
+     {
+      "w": "reais.",
+      "s": 3.495,
+      "e": 3.855
+     }
+    ],
+    "dur": 4.24
+   },
+   {
+    "type": "rows",
+    "title": "O preço certo",
+    "rows": [
+     {
+      "label": "Custo do kit",
+      "value": "R$ 30"
+     },
+     {
+      "label": "Com 25% de lucro",
+      "value": "R$ 40",
+      "tone": "good",
+      "total": true
+     }
+    ],
+    "step": 20,
+    "note": "30 ÷ (1 − 0,25)",
+    "say": "O custo é trinta. Com vinte e cinco por cento de lucro, o kit sai a quarenta.",
+    "voice": "voz/t21-04.mp3",
+    "words": [
+     {
+      "w": "O",
+      "s": 0.0,
+      "e": 0.081
+     },
+     {
+      "w": "custo",
+      "s": 0.151,
+      "e": 0.441
+     },
+     {
+      "w": "é",
+      "s": 0.476,
+      "e": 0.499
+     },
+     {
+      "w": "trinta.",
+      "s": 0.546,
+      "e": 1.01
+     },
+     {
+      "w": "Com",
+      "s": 1.033,
+      "e": 1.184
+     },
+     {
+      "w": "vinte",
+      "s": 1.242,
+      "e": 1.474
+     },
+     {
+      "w": "e",
+      "s": 1.498,
+      "e": 1.521
+     },
+     {
+      "w": "cinco",
+      "s": 1.556,
+      "e": 1.834
+     },
+     {
+      "w": "por",
+      "s": 1.881,
+      "e": 1.997
+     },
+     {
+      "w": "cento",
+      "s": 2.02,
+      "e": 2.264
+     },
+     {
+      "w": "de",
+      "s": 2.31,
+      "e": 2.38
+     },
+     {
+      "w": "lucro,",
+      "s": 2.426,
+      "e": 2.74
+     },
+     {
+      "w": "o",
+      "s": 2.798,
+      "e": 2.868
+     },
+     {
+      "w": "kit",
+      "s": 2.926,
+      "e": 3.123
+     },
+     {
+      "w": "sai",
+      "s": 3.181,
+      "e": 3.332
+     },
+     {
+      "w": "a",
+      "s": 3.367,
+      "e": 3.39
+     },
+     {
+      "w": "quarenta.",
+      "s": 3.437,
+      "e": 4.365
+     }
+    ],
+    "dur": 4.76
+   },
+   {
+    "type": "cta",
+    "top": "Quanto você cobra no *kit de trufas*?",
+    "keyword": "Comenta o valor",
+    "bottom": "e segue pra mais contas",
+    "say": "Quanto você cobra no seu kit? Comenta o valor, e segue pra mais contas.",
+    "voice": "voz/t21-05.mp3",
+    "words": [
+     {
+      "w": "Quanto",
+      "s": 0.0,
+      "e": 0.279
+     },
+     {
+      "w": "você",
+      "s": 0.313,
+      "e": 0.511
+     },
+     {
+      "w": "cobra",
+      "s": 0.557,
+      "e": 0.801
+     },
+     {
+      "w": "no",
+      "s": 0.848,
+      "e": 0.906
+     },
+     {
+      "w": "seu",
+      "s": 0.94,
+      "e": 1.057
+     },
+     {
+      "w": "kit?",
+      "s": 1.115,
+      "e": 1.486
+     },
+     {
+      "w": "Comenta",
+      "s": 1.509,
+      "e": 1.846
+     },
+     {
+      "w": "o",
+      "s": 1.869,
+      "e": 1.892
+     },
+     {
+      "w": "valor,",
+      "s": 1.939,
+      "e": 2.496
+     },
+     {
+      "w": "e",
+      "s": 2.519,
+      "e": 2.647
+     },
+     {
+      "w": "segue",
+      "s": 2.74,
+      "e": 3.065
+     },
+     {
+      "w": "pra",
+      "s": 3.111,
+      "e": 3.228
+     },
+     {
+      "w": "mais",
+      "s": 3.274,
+      "e": 3.46
+     },
+     {
+      "w": "contas.",
+      "s": 3.541,
+      "e": 4.319
+     }
+    ],
+    "dur": 5.16
+   }
+  ],
+  "caption": "Kit de trufas a R$ 35. Sobra R$ 5.\n\nNo kit com 6 trufas de Natal: chocolate e recheio R$ 9, caixinha e fita R$ 6 e 1 hora do seu trabalho a R$ 15 somam R$ 30. Vendendo 20 kits, são 20 horas pra lucrar R$ 100. Com 25% de lucro, o kit seria R$ 40.\n\nQuanto você cobra no kit de trufas? Comenta o valor 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #trufas #docesdenatal #precificacao #confeitariacaseira"
+ },
+ {
+  "id": "t22",
+  "dueAt": "2026-12-05T20:00:00-03:00",
+  "pilar": "dor",
+  "nicho": "salão/barbearia (geral)",
+  "formato": "dor emocional curta (estilo t08) + balança",
+  "narrado": true,
+  "music": "trilha0.m4a",
+  "scenes": [
+   {
+    "type": "hook",
+    "kicker": "salão e barbearia",
+    "lines": [
+     "Dezembro *lotado*.",
+     "Janeiro _no vermelho_."
+    ],
+    "size": 104,
+    "say": "Dezembro lotado. Janeiro no vermelho.",
+    "voice": "voz/t22-01.mp3",
+    "words": [
+     {
+      "w": "Dezembro",
+      "s": 0.0,
+      "e": 0.697
+     },
+     {
+      "w": "lotado.",
+      "s": 0.72,
+      "e": 1.335
+     },
+     {
+      "w": "Janeiro",
+      "s": 1.544,
+      "e": 2.078
+     },
+     {
+      "w": "no",
+      "s": 2.125,
+      "e": 2.194
+     },
+     {
+      "w": "vermelho.",
+      "s": 2.229,
+      "e": 3.39
+     }
+    ],
+    "dur": 3.77
+   },
+   {
+    "type": "rows",
+    "title": "Dezembro",
+    "sub": "160 atendimentos de R$ 50",
+    "rows": [
+     {
+      "label": "Faturou",
+      "value": "R$ 8.000"
+     },
+     {
+      "label": "Aluguel, luz e contas",
+      "value": "R$ 2.500"
+     },
+     {
+      "label": "Material",
+      "value": "R$ 1.600"
+     },
+     {
+      "label": "Sobrou",
+      "value": "R$ 3.900",
+      "tone": "good",
+      "total": true
+     }
+    ],
+    "step": 16,
+    "say": "Dezembro: cento e sessenta atendimentos de cinquenta. Tirando contas e material, sobram três mil e novecentos.",
+    "voice": "voz/t22-02.mp3",
+    "words": [
+     {
+      "w": "Dezembro:",
+      "s": 0.0,
+      "e": 0.766
+     },
+     {
+      "w": "cento",
+      "s": 1.37,
+      "e": 1.695
+     },
+     {
+      "w": "e",
+      "s": 1.718,
+      "e": 1.741
+     },
+     {
+      "w": "sessenta",
+      "s": 1.788,
+      "e": 2.194
+     },
+     {
+      "w": "atendimentos",
+      "s": 2.218,
+      "e": 2.81
+     },
+     {
+      "w": "de",
+      "s": 2.844,
+      "e": 2.914
+     },
+     {
+      "w": "cinquenta.",
+      "s": 2.949,
+      "e": 3.553
+     },
+     {
+      "w": "Tirando",
+      "s": 3.936,
+      "e": 4.319
+     },
+     {
+      "w": "contas",
+      "s": 4.365,
+      "e": 4.644
+     },
+     {
+      "w": "e",
+      "s": 4.69,
+      "e": 4.714
+     },
+     {
+      "w": "material,",
+      "s": 4.748,
+      "e": 5.364
+     },
+     {
+      "w": "sobram",
+      "s": 5.48,
+      "e": 5.84
+     },
+     {
+      "w": "três",
+      "s": 5.898,
+      "e": 6.165
+     },
+     {
+      "w": "mil",
+      "s": 6.223,
+      "e": 6.432
+     },
+     {
+      "w": "e",
+      "s": 6.525,
+      "e": 6.583
+     },
+     {
+      "w": "novecentos.",
+      "s": 6.641,
+      "e": 7.895
+     }
+    ],
+    "dur": 8.29
+   },
+   {
+    "type": "text",
+    "lines": [
+     "Aí vem *janeiro*.",
+     "Metade dos clientes.",
+     "E o _aluguel_ chega igual."
+    ],
+    "stagger": 12,
+    "say": "Aí vem janeiro. Metade dos clientes, e o aluguel chega igual.",
+    "voice": "voz/t22-03.mp3",
+    "words": [
+     {
+      "w": "Aí",
+      "s": 0.0,
+      "e": 0.267
+     },
+     {
+      "w": "vem",
+      "s": 0.302,
+      "e": 0.43
+     },
+     {
+      "w": "janeiro.",
+      "s": 0.476,
+      "e": 0.917
+     },
+     {
+      "w": "Metade",
+      "s": 1.521,
+      "e": 1.881
+     },
+     {
+      "w": "dos",
+      "s": 1.916,
+      "e": 2.02
+     },
+     {
+      "w": "clientes,",
+      "s": 2.078,
+      "e": 2.519
+     },
+     {
+      "w": "e",
+      "s": 2.543,
+      "e": 2.659
+     },
+     {
+      "w": "o",
+      "s": 2.705,
+      "e": 2.728
+     },
+     {
+      "w": "aluguel",
+      "s": 2.763,
+      "e": 3.019
+     },
+     {
+      "w": "chega",
+      "s": 3.042,
+      "e": 3.239
+     },
+     {
+      "w": "igual.",
+      "s": 3.262,
+      "e": 3.855
+     }
+    ],
+    "dur": 4.24
+   },
+   {
+    "type": "scale",
+    "title": "Quanto sobrou",
+    "sub": "valores de exemplo",
+    "left": {
+     "label": "Dezembro",
+     "value": 3900,
+     "cue": "dezembro",
+     "at": 0
+    },
+    "right": {
+     "label": "Janeiro",
+     "value": 700,
+     "cue": "janeiro",
+     "at": 2.671
+    },
+    "say": "Dezembro sobrou três mil e novecentos. Janeiro, só setecentos.",
+    "voice": "voz/t22-04.mp3",
+    "words": [
+     {
+      "w": "Dezembro",
+      "s": 0.0,
+      "e": 0.476
+     },
+     {
+      "w": "sobrou",
+      "s": 0.522,
+      "e": 0.836
+     },
+     {
+      "w": "três",
+      "s": 0.906,
+      "e": 1.207
+     },
+     {
+      "w": "mil",
+      "s": 1.277,
+      "e": 1.428
+     },
+     {
+      "w": "e",
+      "s": 1.463,
+      "e": 1.486
+     },
+     {
+      "w": "novecentos.",
+      "s": 1.533,
+      "e": 2.496
+     },
+     {
+      "w": "Janeiro,",
+      "s": 2.821,
+      "e": 3.32
+     },
+     {
+      "w": "só",
+      "s": 3.344,
+      "e": 3.471
+     },
+     {
+      "w": "setecentos.",
+      "s": 3.553,
+      "e": 4.644
+     }
+    ],
+    "dur": 5.03
+   },
+   {
+    "type": "big",
+    "pre": "Separe de dezembro",
+    "value": 1000,
+    "prefix": "R$ ",
+    "tone": "good",
+    "post": "e janeiro fecha com R$ 1.700.\nDezembro paga janeiro.",
+    "size": 200,
+    "say": "Separe mil reais de dezembro, e janeiro fecha com mil e setecentos.",
+    "voice": "voz/t22-05.mp3",
+    "words": [
+     {
+      "w": "Separe",
+      "s": 0.0,
+      "e": 0.464
+     },
+     {
+      "w": "mil",
+      "s": 0.511,
+      "e": 0.639
+     },
+     {
+      "w": "reais",
+      "s": 0.685,
+      "e": 0.894
+     },
+     {
+      "w": "de",
+      "s": 0.94,
+      "e": 1.01
+     },
+     {
+      "w": "dezembro,",
+      "s": 1.068,
+      "e": 1.649
+     },
+     {
+      "w": "e",
+      "s": 1.672,
+      "e": 1.741
+     },
+     {
+      "w": "janeiro",
+      "s": 1.811,
+      "e": 2.136
+     },
+     {
+      "w": "fecha",
+      "s": 2.183,
+      "e": 2.415
+     },
+     {
+      "w": "com",
+      "s": 2.45,
+      "e": 2.589
+     },
+     {
+      "w": "mil",
+      "s": 2.635,
+      "e": 2.81
+     },
+     {
+      "w": "e",
+      "s": 2.833,
+      "e": 2.856
+     },
+     {
+      "w": "setecentos.",
+      "s": 2.902,
+      "e": 3.855
+     }
+    ],
+    "dur": 4.24
+   },
+   {
+    "type": "cta",
+    "top": "Seu janeiro é *fraco*?",
+    "keyword": "Comenta SIM ou NÃO",
+    "bottom": "e segue pra mais contas",
+    "say": "Seu janeiro é fraco? Comenta sim ou não, e segue pra mais contas.",
+    "voice": "voz/t22-06.mp3",
+    "words": [
+     {
+      "w": "Seu",
+      "s": 0.0,
+      "e": 0.186
+     },
+     {
+      "w": "janeiro",
+      "s": 0.232,
+      "e": 0.546
+     },
+     {
+      "w": "é",
+      "s": 0.569,
+      "e": 0.592
+     },
+     {
+      "w": "fraco?",
+      "s": 0.662,
+      "e": 1.231
+     },
+     {
+      "w": "Comenta",
+      "s": 1.614,
+      "e": 2.055
+     },
+     {
+      "w": "sim",
+      "s": 2.101,
+      "e": 2.287
+     },
+     {
+      "w": "ou",
+      "s": 2.357,
+      "e": 2.403
+     },
+     {
+      "w": "não,",
+      "s": 2.473,
+      "e": 2.833
+     },
+     {
+      "w": "e",
+      "s": 2.926,
+      "e": 3.042
+     },
+     {
+      "w": "segue",
+      "s": 3.111,
+      "e": 3.32
+     },
+     {
+      "w": "pra",
+      "s": 3.355,
+      "e": 3.471
+     },
+     {
+      "w": "mais",
+      "s": 3.506,
+      "e": 3.692
+     },
+     {
+      "w": "contas.",
+      "s": 3.75,
+      "e": 4.551
+     }
+    ],
+    "dur": 5.4
+   }
+  ],
+  "caption": "Dezembro lotado. Janeiro no vermelho.\n\nEm dezembro, 160 atendimentos de R$ 50 faturam R$ 8.000: tirando R$ 2.500 de contas e R$ 1.600 de material, sobram R$ 3.900. Em janeiro vem metade dos clientes, o aluguel chega igual e sobram só R$ 700. Separando R$ 1.000 de dezembro, janeiro fecha com R$ 1.700.\n\nSeu janeiro é fraco? Comenta SIM ou NÃO 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#salaodebeleza #barbearia #precificacao #gestaofinanceira #mei"
  }
 ]

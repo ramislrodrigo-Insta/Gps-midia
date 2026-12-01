@@ -109,6 +109,12 @@ TikTok bloqueia leitura direta de vídeos; não inventar números de outros perf
 
 - 2026-11-29: Rodrigo forneceu a chave do ElevenLabs; está nas instruções das tarefas agendadas (TikTok, Instagram semanal, série Ana), nunca no repositório. t15-t18 refeitos narrados (26-31 s). Tabelas com 5 linhas sobrepõem a legenda falada: em vídeo narrado, no máximo 4 linhas por tabela.
 - 2026-11-27 (YouTube): Ana Confeiteira vs Shorts comuns (Buffer, 27/11 17h45). Ep1 sem narração 48 views (2 curtidas); ep1 narrado 37 views; Shorts comuns de 25-26/11: 22, 11, 12, 12 (média ~14). Episódios têm ~3x as views, mas com 1 dia a mais no ar e amostra mínima; ainda sem comentários. Narração não superou a versão muda no ep1 (pode ser canibalização do mesmo tema). Ep2 (narrado) publicado 27/11 17h42. Rever na próxima sexta.
+- 2026-11-30 (análise semanal, Buffer 30/11): t01-t10 (25-29/11) tiveram de 195 a 248 views (média 221) e retenção média de 2,2 s em vídeos de 21-22 s; 0 comentários, 0-3 curtidas. As views quase iguais indicam que nenhum saiu do lote inicial do TikTok. Destaque: t08 "Agenda cheia. Conta vazia." (dor emocional curta, sem tabela) teve 234 views e 5,3 s de retenção média (2,4x a média). Os vídeos mais vistos foram t09 "quanto vale sua hora" (248) e t04 "Faz por R$ 50?" (239). O pior foi t07 "Método Tabela GPS em 3 passos": 202 views, 1,46 s e 0 curtidas. Os vídeos antigos feitos à mão, com título emocional ("Empresário falido", "Atenção confeitarias"), também seguraram mais (5-7 s). t11/t12 ainda sem métricas. Narrado x sem narração: os primeiros narrados saem em 02/12, então ainda não há comparação. Shorts no YouTube: 11-23 views.
+  - Manter: dor/acusação curta no gancho, CTA de comentário e Natal na confeitaria (panetone, trufas, cestas e doces natalinos são as buscas da temporada).
+  - Testar (no máximo 2 variáveis): (1) narração, que já está na fila; (2) 1 vídeo de dor emocional curta por dia às 20:00, no estilo t08, com metáfora animada antes de qualquer tabela.
+  - Mudar: a primeira cena depois do gancho passa a ser animação (bolo, balança, relógio), não tabela, porque a retenção cai antes dos 2 s.
+  - Parar: o formato "Método em N passos" de lista seca (pior vídeo). A ferramenta volta como prova dentro de uma conta, não como lista.
+  - Mix de nichos sem mudança (dados insuficientes: só 10 vídeos, todos sem tração).
 
 ## Histórico de temas (não repetir em menos de 3 semanas)
 - t01 4 partes do preço · t02 sobrou R$ 0 · t03 taxa da maquininha · t04 desconto R$ 10 = 83% do lucro
@@ -119,3 +125,4 @@ TikTok bloqueia leitura direta de vídeos; não inventar números de outros perf
 - t15 progressiva a R$ 120, sobra R$ 5 (salão, educativo) · t16 multiplicou por 3? perdeu R$ 12, bento cake (confeitaria, dor) — narrados em 29/11 (refeitos com a chave)
 - t17 somou 50%, lucro não é 50% (revenda, educativo, markup x margem) · t18 bolo de R$ 50 no app, caiu R$ 37 (confeitaria, dor, delivery) — narrados em 29/11 (refeitos com a chave)
 - t19 comissão ou aluguel de cadeira? abaixo de 65 cortes a comissão ganha (barbearia, educativo) · t20 Erro nº3 esqueceu o gás (confeitaria, série) — narrados em 29/11
+- t21 kit de trufas a R$ 35, sobra R$ 5 (confeitaria, educativo, Natal, bolo + relógio) · t22 dezembro lotado, janeiro no vermelho (salão/barbearia, dor emocional, balança) — narrados em 30/11
