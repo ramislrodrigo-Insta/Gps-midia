@@ -13,6 +13,21 @@ Atualizar a seção "Aprendizados" toda semana com os números reais.
 - Os mesmos vídeos do TikTok viram Shorts às 12:09 e 20:09 (tarefa própria, mode shareNow, não ocupa a fila).
 - Na análise de segunda, incluir os números do canal YouTube (Buffer) e comparar com o TikTok.
 
+## PADRÃO VISUAL (Rodrigo, 01/12/2026) — vale para TODO vídeo novo: TikTok, Reels e YouTube (inclusive a série da Ana)
+Referências: `referencias/estilo-2026-12/` (4 vídeos). Piloto: `tiktok/piloto-claro/` (c01-cento). No `videos.json`, use
+`"estilo": "claro"`, `"bg": "rosa"|"creme"|"blush"|"branco"`, `"nicho_selo": "CONFEITARIA"|"BARBEARIA"|"SALÃO"|"MEI"`.
+- Fundo claro com grade ou pontinhos; selo GPS do Preço fixo embaixo; legenda karaokê (balão branco, palavra falada escura, números em verde) — sai sozinha das `words` do narrate.py.
+- Cenas (motor `src/Claro.jsx`), todas sincronizadas com `"cue": "palavra"`:
+  - `headline`: manchete gigante em caixa alta (`*rosa*`, `_vermelho_`, `+verde+`) + personagem (`who`: ana, bia, beto, cliente; `mood`/`moods`: neutral, happy, sad, tired, shock).
+  - `char`: personagem com cards em cima (`cards`: `{big:{label,value,tone}}`, `{rows:[{l,v,tone}]}`, `{kind:"agenda"}`; `until` para sumir).
+  - `receipt`: cupom "CUSTO REAL · EXEMPLO" montando linha a linha + `total`.
+  - `chat`: conversa de WhatsApp (`msgs` com `me`, `typing` digitando).
+  - `app`: tela do GPS do Preço com cronômetro e cards (custo, piso, preço sugerido).
+  - `end`: pergunta + Curte · Compartilha · Segue (YouTube: `"follow": "Se inscreve"`) + "Segue pra não perder a próxima conta". **Sem oferta/preço do produto** (Rodrigo: a oferta das referências era só exemplo).
+  - `stickers` em qualquer cena: adesivo inclinado ("NO CHUTE", "Trabalhou de graça").
+- Roteiro: gancho de dor/história em 1 frase falada + manchete; personagem/situação real (cliente pedindo desconto, agenda cheia e conta vazia); a conta no cupom; a virada no app; fim com pergunta + curte/compartilha/segue. 25-35 s, narrado.
+- Toda semana, compare os vídeos novos com os antigos (views e retenção média) e registre aqui o que funciona por plataforma.
+
 ## Pilares (mix semanal de 14 vídeos)
 | Pilar | Qtde | Horário preferido |
 |---|---|---|

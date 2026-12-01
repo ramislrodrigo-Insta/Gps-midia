@@ -23,3 +23,6 @@ O Rodrigo pode mandar um arquivo por episódio (`audio/ep02.mp3` …), gerado a 
 ## Chamada final (Rodrigo, 01/12/2026)
 - A última fala de todo episódio pede comentário + curtir + compartilhar + se inscrever. As falas finais dos eps. 4-9 foram regravadas no ElevenLabs (voz Jenifer, `GOkMqfyKMLVUcYfO2WbB`) com o texto novo, já em `roteiros-dez.json` e `audio/`.
 - Na cena `cta`, use `"follow": "Se inscreve"` (a fileira Curte · Compartilha · Se inscreve aparece sozinha).
+
+## Padrão visual (Rodrigo, 01/12/2026)
+A partir do ep. 4, episódios no estilo "claro" (ver PADRÃO VISUAL no tiktok/PLAYBOOK.md): `"estilo": "claro"`, Ana = personagem `who: "ana"`, cliente = `who: "cliente"`; diálogo vira `chat` (WhatsApp) ou `char` com cards; contas em `receipt`/`app`; fim `end` com `"follow": "Se inscreve"`.

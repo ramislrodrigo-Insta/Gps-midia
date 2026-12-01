@@ -30,7 +30,7 @@ Reels animados saem NARRADOS por padrão (voz clonada do Rodrigo no ElevenLabs, 
 ## Conteúdo
 - Mesmo mix de nichos do TikTok (confeitaria 50%, barbearia 20%, salão 15%, geral 15%).
 - Post imagem/frase: uma frase forte + pergunta. Carrossel: capa com promessa, conta passo a passo, slide final com CTA "Comenta CONTA" (calculadora grátis), "salva" e "segue".
-- Reel: gancho/corpo/CTA como no tiktok/PLAYBOOK.md (narrado; o fim pede comentário + curtir + compartilhar + seguir, Rodrigo 01/12/2026).
+- Reel: PADRÃO VISUAL "claro" do tiktok/PLAYBOOK.md (Rodrigo, 01/12/2026, referências em referencias/estilo-2026-12/); gancho/corpo/CTA como no tiktok/PLAYBOOK.md (narrado; o fim pede comentário + curtir + compartilhar + seguir, Rodrigo 01/12/2026).
 - Legendas: gancho na 1ª linha, a conta, CTA, "Valores de exemplo.", 5-8 hashtags.
 - Conferir toda conta numérica com Python.
 
