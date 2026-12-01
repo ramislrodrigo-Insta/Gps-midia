@@ -1,0 +1,705 @@
+[
+ {
+  "id": "c01-cento",
+  "estilo": "claro",
+  "bg": "rosa",
+  "nicho_selo": "CONFEITARIA",
+  "music": "trilha2.m4a",
+  "scenes": [
+   {
+    "type": "headline",
+    "lines": [
+     "Cento a *R$ 100*.",
+     "Sobrou _R$ 0_."
+    ],
+    "who": "ana",
+    "mood": "shock",
+    "moods": [
+     {
+      "mood": "sad",
+      "cue": "sobrou"
+     }
+    ],
+    "charTop": 640,
+    "voice": "voz/t14-01.mp3",
+    "dur": 3.41,
+    "words": [
+     {
+      "w": "Cento",
+      "s": 0.0,
+      "e": 0.406
+     },
+     {
+      "w": "de",
+      "s": 0.464,
+      "e": 0.522
+     },
+     {
+      "w": "brigadeiro",
+      "s": 0.569,
+      "e": 1.057
+     },
+     {
+      "w": "a",
+      "s": 1.138,
+      "e": 1.207
+     },
+     {
+      "w": "cem",
+      "s": 1.254,
+      "e": 1.428
+     },
+     {
+      "w": "reais?",
+      "s": 1.474,
+      "e": 2.009
+     },
+     {
+      "w": "Sobrou",
+      "s": 2.183,
+      "e": 2.577
+     },
+     {
+      "w": "zero.",
+      "s": 2.647,
+      "e": 3.019
+     }
+    ],
+    "say": "Cento de brigadeiro a cem reais? Sobrou zero."
+   },
+   {
+    "type": "receipt",
+    "title": "100 brigadeiros",
+    "lines": [
+     {
+      "l": "Ingredientes",
+      "v": "R$ 38,00",
+      "cue": "ingredientes"
+     },
+     {
+      "l": "Forminhas",
+      "v": "R$ 6,00",
+      "cue": "forminhas"
+     },
+     {
+      "l": "Caixa e embalagem",
+      "v": "R$ 8,00",
+      "cue": "caixa"
+     },
+     {
+      "l": "Gás e luz",
+      "v": "R$ 3,00",
+      "cue": "gas"
+     }
+    ],
+    "total": {
+     "l": "CUSTO",
+     "v": "R$ 55,00",
+     "cue": "custo"
+    },
+    "voice": "voz/t14-02.mp3",
+    "dur": 9.26,
+    "words": [
+     {
+      "w": "Ingredientes,",
+      "s": 0.0,
+      "e": 0.697
+     },
+     {
+      "w": "trinta",
+      "s": 0.731,
+      "e": 1.057
+     },
+     {
+      "w": "e",
+      "s": 1.103,
+      "e": 1.126
+     },
+     {
+      "w": "oito.",
+      "s": 1.161,
+      "e": 1.382
+     },
+     {
+      "w": "Forminhas,",
+      "s": 1.509,
+      "e": 2.159
+     },
+     {
+      "w": "seis.",
+      "s": 2.241,
+      "e": 2.763
+     },
+     {
+      "w": "Caixa",
+      "s": 2.879,
+      "e": 3.355
+     },
+     {
+      "w": "e",
+      "s": 3.413,
+      "e": 3.564
+     },
+     {
+      "w": "embalagem,",
+      "s": 3.599,
+      "e": 4.249
+     },
+     {
+      "w": "oito.",
+      "s": 4.319,
+      "e": 4.772
+     },
+     {
+      "w": "Gás",
+      "s": 4.899,
+      "e": 5.248
+     },
+     {
+      "w": "e",
+      "s": 5.329,
+      "e": 5.422
+     },
+     {
+      "w": "luz,",
+      "s": 5.48,
+      "e": 5.921
+     },
+     {
+      "w": "três.",
+      "s": 6.072,
+      "e": 6.641
+     },
+     {
+      "w": "Custo:",
+      "s": 6.792,
+      "e": 7.396
+     },
+     {
+      "w": "cinquenta",
+      "s": 7.512,
+      "e": 8.034
+     },
+     {
+      "w": "e",
+      "s": 8.057,
+      "e": 8.081
+     },
+     {
+      "w": "cinco.",
+      "s": 8.127,
+      "e": 8.87
+     }
+    ],
+    "say": "Ingredientes, trinta e oito. Forminhas, seis. Caixa e embalagem, oito. Gás e luz, três. Custo: cinquenta e cinco."
+   },
+   {
+    "type": "char",
+    "who": "ana",
+    "mood": "happy",
+    "moods": [
+     {
+      "mood": "shock",
+      "cue": "mas"
+     },
+     {
+      "mood": "tired",
+      "cue": "tres"
+     }
+    ],
+    "cards": [
+     {
+      "big": {
+       "label": "Parece que sobra",
+       "value": "+R$ 45",
+       "tone": "good"
+      },
+      "w": 460,
+      "at": 0,
+      "until": 1.7
+     },
+     {
+      "big": {
+       "label": "enrolando 100",
+       "value": "3 horas",
+       "tone": "bad"
+      },
+      "w": 460,
+      "cue": "enrolar"
+     }
+    ],
+    "charTop": 620,
+    "stickers": [
+     {
+      "text": "Parece bom, né?",
+      "cue": "parece",
+      "top": 505,
+      "rot": -5,
+      "color": "y"
+     }
+    ],
+    "voice": "voz/t14-03.mp3",
+    "dur": 3.77,
+    "words": [
+     {
+      "w": "Sobram",
+      "s": 0.0,
+      "e": 0.302
+     },
+     {
+      "w": "quarenta",
+      "s": 0.337,
+      "e": 0.604
+     },
+     {
+      "w": "e",
+      "s": 0.627,
+      "e": 0.65
+     },
+     {
+      "w": "cinco.",
+      "s": 0.673,
+      "e": 0.952
+     },
+     {
+      "w": "Parece",
+      "s": 0.987,
+      "e": 1.277
+     },
+     {
+      "w": "bom,",
+      "s": 1.324,
+      "e": 1.521
+     },
+     {
+      "w": "né?",
+      "s": 1.556,
+      "e": 1.695
+     },
+     {
+      "w": "Mas",
+      "s": 1.73,
+      "e": 1.892
+     },
+     {
+      "w": "enrolar",
+      "s": 1.95,
+      "e": 2.252
+     },
+     {
+      "w": "cem",
+      "s": 2.287,
+      "e": 2.473
+     },
+     {
+      "w": "leva",
+      "s": 2.554,
+      "e": 2.786
+     },
+     {
+      "w": "três",
+      "s": 2.821,
+      "e": 3.03
+     },
+     {
+      "w": "horas.",
+      "s": 3.1,
+      "e": 3.39
+     }
+    ],
+    "say": "Sobram quarenta e cinco. Parece bom, né? Mas enrolar cem leva três horas.",
+    "cardsTop": 270
+   },
+   {
+    "type": "receipt",
+    "title": "Cento a R$ 100",
+    "kicker": "A CONTA DE VERDADE",
+    "lines": [
+     {
+      "l": "Preço do cento",
+      "v": "R$ 100",
+      "at": 0
+     },
+     {
+      "l": "Custo",
+      "v": "− R$ 55",
+      "at": 0
+     },
+     {
+      "l": "Sua hora",
+      "v": "− R$ 45",
+      "tone": "bad",
+      "note": "3 horas × R$ 15, a que ninguém conta",
+      "cue": "quinze"
+     }
+    ],
+    "total": {
+     "l": "SOBRA",
+     "v": "R$ 0",
+     "tone": "bad",
+     "cue": "sobra"
+    },
+    "stickers": [
+     {
+      "text": "Trabalhou de graça",
+      "cue": "zero",
+      "color": "red",
+      "top": 900,
+      "rot": -7
+     }
+    ],
+    "voice": "voz/t14-04.mp3",
+    "dur": 5.63,
+    "words": [
+     {
+      "w": "Com",
+      "s": 0.0,
+      "e": 0.197
+     },
+     {
+      "w": "a",
+      "s": 0.244,
+      "e": 0.267
+     },
+     {
+      "w": "sua",
+      "s": 0.313,
+      "e": 0.464
+     },
+     {
+      "w": "hora",
+      "s": 0.499,
+      "e": 0.662
+     },
+     {
+      "w": "a",
+      "s": 0.685,
+      "e": 0.708
+     },
+     {
+      "w": "quinze",
+      "s": 0.778,
+      "e": 1.103
+     },
+     {
+      "w": "reais,",
+      "s": 1.149,
+      "e": 1.521
+     },
+     {
+      "w": "são",
+      "s": 1.672,
+      "e": 1.823
+     },
+     {
+      "w": "quarenta",
+      "s": 1.869,
+      "e": 2.252
+     },
+     {
+      "w": "e",
+      "s": 2.276,
+      "e": 2.31
+     },
+     {
+      "w": "cinco",
+      "s": 2.334,
+      "e": 2.647
+     },
+     {
+      "w": "de",
+      "s": 2.694,
+      "e": 2.74
+     },
+     {
+      "w": "trabalho.",
+      "s": 2.786,
+      "e": 3.274
+     },
+     {
+      "w": "A",
+      "s": 3.599,
+      "e": 3.657
+     },
+     {
+      "w": "sobra",
+      "s": 3.773,
+      "e": 4.087
+     },
+     {
+      "w": "é",
+      "s": 4.11,
+      "e": 4.133
+     },
+     {
+      "w": "zero.",
+      "s": 4.214,
+      "e": 5.248
+     }
+    ],
+    "say": "Com a sua hora a quinze reais, são quarenta e cinco de trabalho. A sobra é zero."
+   },
+   {
+    "type": "app",
+    "sub": "em 2 min",
+    "timer": 6,
+    "kicker": "EXEMPLO · CENTO DE BRIGADEIRO",
+    "cards": [
+     {
+      "label": "1 · Custo + seu trabalho",
+      "value": "R$ 100,00",
+      "sub": "ingredientes, embalagem, gás e as suas 3 horas",
+      "cue": "custo"
+     },
+     {
+      "label": "2 · Preço com 30% de lucro",
+      "value": "R$ 142,86",
+      "sub": "R$ 100 ÷ 0,7",
+      "tone": "good",
+      "color": "good",
+      "cue": "trinta"
+     }
+    ],
+    "voice": "voz/t14-05.mp3",
+    "dur": 6.57,
+    "words": [
+     {
+      "w": "Custo",
+      "s": 0.0,
+      "e": 0.348
+     },
+     {
+      "w": "mais",
+      "s": 0.418,
+      "e": 0.592
+     },
+     {
+      "w": "o",
+      "s": 0.639,
+      "e": 0.662
+     },
+     {
+      "w": "seu",
+      "s": 0.708,
+      "e": 0.801
+     },
+     {
+      "w": "trabalho",
+      "s": 0.848,
+      "e": 1.277
+     },
+     {
+      "w": "dá",
+      "s": 1.335,
+      "e": 1.451
+     },
+     {
+      "w": "cem.",
+      "s": 1.509,
+      "e": 1.892
+     },
+     {
+      "w": "Com",
+      "s": 2.043,
+      "e": 2.159
+     },
+     {
+      "w": "trinta",
+      "s": 2.206,
+      "e": 2.426
+     },
+     {
+      "w": "por",
+      "s": 2.461,
+      "e": 2.577
+     },
+     {
+      "w": "cento",
+      "s": 2.601,
+      "e": 2.81
+     },
+     {
+      "w": "de",
+      "s": 2.844,
+      "e": 2.891
+     },
+     {
+      "w": "lucro,",
+      "s": 2.949,
+      "e": 3.262
+     },
+     {
+      "w": "o",
+      "s": 3.309,
+      "e": 3.379
+     },
+     {
+      "w": "cento",
+      "s": 3.413,
+      "e": 3.727
+     },
+     {
+      "w": "sai",
+      "s": 3.773,
+      "e": 3.959
+     },
+     {
+      "w": "a",
+      "s": 4.005,
+      "e": 4.029
+     },
+     {
+      "w": "cento",
+      "s": 4.063,
+      "e": 4.272
+     },
+     {
+      "w": "e",
+      "s": 4.296,
+      "e": 4.319
+     },
+     {
+      "w": "quarenta",
+      "s": 4.354,
+      "e": 4.679
+     },
+     {
+      "w": "e",
+      "s": 4.702,
+      "e": 4.725
+     },
+     {
+      "w": "dois",
+      "s": 4.772,
+      "e": 5.039
+     },
+     {
+      "w": "e",
+      "s": 5.074,
+      "e": 5.097
+     },
+     {
+      "w": "oitenta",
+      "s": 5.143,
+      "e": 5.55
+     },
+     {
+      "w": "e",
+      "s": 5.573,
+      "e": 5.596
+     },
+     {
+      "w": "seis.",
+      "s": 5.654,
+      "e": 6.177
+     }
+    ],
+    "say": "Custo mais o seu trabalho dá cem. Com trinta por cento de lucro, o cento sai a cento e quarenta e dois e oitenta e seis."
+   },
+   {
+    "type": "end",
+    "question": "Quanto você cobra no *cento*? Comenta!",
+    "voice": "voz/t14-06.mp3",
+    "dur": 7.93,
+    "words": [
+     {
+      "w": "Quanto",
+      "s": 0.0,
+      "e": 0.29
+     },
+     {
+      "w": "você",
+      "s": 0.325,
+      "e": 0.511
+     },
+     {
+      "w": "cobra",
+      "s": 0.58,
+      "e": 0.848
+     },
+     {
+      "w": "no",
+      "s": 0.894,
+      "e": 0.998
+     },
+     {
+      "w": "cento?",
+      "s": 1.033,
+      "e": 1.474
+     },
+     {
+      "w": "Comenta",
+      "s": 1.533,
+      "e": 1.927
+     },
+     {
+      "w": "o",
+      "s": 1.95,
+      "e": 1.974
+     },
+     {
+      "w": "seu",
+      "s": 2.02,
+      "e": 2.148
+     },
+     {
+      "w": "preço.",
+      "s": 2.206,
+      "e": 2.647
+     },
+     {
+      "w": "Curte,",
+      "s": 3.03,
+      "e": 3.704
+     },
+     {
+      "w": "compartilha",
+      "s": 3.773,
+      "e": 4.377
+     },
+     {
+      "w": "com",
+      "s": 4.412,
+      "e": 4.528
+     },
+     {
+      "w": "quem",
+      "s": 4.563,
+      "e": 4.702
+     },
+     {
+      "w": "precisa,",
+      "s": 4.737,
+      "e": 5.422
+     },
+     {
+      "w": "e",
+      "s": 5.457,
+      "e": 5.573
+     },
+     {
+      "w": "segue",
+      "s": 5.666,
+      "e": 5.991
+     },
+     {
+      "w": "pra",
+      "s": 6.037,
+      "e": 6.165
+     },
+     {
+      "w": "mais",
+      "s": 6.211,
+      "e": 6.362
+     },
+     {
+      "w": "contas.",
+      "s": 6.432,
+      "e": 7.105
+     }
+    ],
+    "say": "Quanto você cobra no cento? Comenta o seu preço. Curte, compartilha com quem precisa, e segue pra mais contas."
+   }
+  ]
+ }
+]

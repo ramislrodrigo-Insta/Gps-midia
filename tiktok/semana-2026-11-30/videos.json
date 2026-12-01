@@ -310,7 +310,51 @@
      "Cento a *R$ 100*.",
      "Sobrou _R$ 0_."
     ],
-    "dur": 2.8
+    "dur": 3.41,
+    "say": "Cento de brigadeiro a cem reais? Sobrou zero.",
+    "voice": "voz/t14-01.mp3",
+    "words": [
+     {
+      "w": "Cento",
+      "s": 0.0,
+      "e": 0.406
+     },
+     {
+      "w": "de",
+      "s": 0.464,
+      "e": 0.522
+     },
+     {
+      "w": "brigadeiro",
+      "s": 0.569,
+      "e": 1.057
+     },
+     {
+      "w": "a",
+      "s": 1.138,
+      "e": 1.207
+     },
+     {
+      "w": "cem",
+      "s": 1.254,
+      "e": 1.428
+     },
+     {
+      "w": "reais?",
+      "s": 1.474,
+      "e": 2.009
+     },
+     {
+      "w": "Sobrou",
+      "s": 2.183,
+      "e": 2.577
+     },
+     {
+      "w": "zero.",
+      "s": 2.647,
+      "e": 3.019
+     }
+    ]
    },
    {
     "type": "rows",
@@ -339,8 +383,102 @@
       "total": true
      }
     ],
-    "step": 16,
-    "dur": 5
+    "step": 34,
+    "dur": 9.26,
+    "say": "Ingredientes, trinta e oito. Forminhas, seis. Caixa e embalagem, oito. Gás e luz, três. Custo: cinquenta e cinco.",
+    "voice": "voz/t14-02.mp3",
+    "words": [
+     {
+      "w": "Ingredientes,",
+      "s": 0.0,
+      "e": 0.697
+     },
+     {
+      "w": "trinta",
+      "s": 0.731,
+      "e": 1.057
+     },
+     {
+      "w": "e",
+      "s": 1.103,
+      "e": 1.126
+     },
+     {
+      "w": "oito.",
+      "s": 1.161,
+      "e": 1.382
+     },
+     {
+      "w": "Forminhas,",
+      "s": 1.509,
+      "e": 2.159
+     },
+     {
+      "w": "seis.",
+      "s": 2.241,
+      "e": 2.763
+     },
+     {
+      "w": "Caixa",
+      "s": 2.879,
+      "e": 3.355
+     },
+     {
+      "w": "e",
+      "s": 3.413,
+      "e": 3.564
+     },
+     {
+      "w": "embalagem,",
+      "s": 3.599,
+      "e": 4.249
+     },
+     {
+      "w": "oito.",
+      "s": 4.319,
+      "e": 4.772
+     },
+     {
+      "w": "Gás",
+      "s": 4.899,
+      "e": 5.248
+     },
+     {
+      "w": "e",
+      "s": 5.329,
+      "e": 5.422
+     },
+     {
+      "w": "luz,",
+      "s": 5.48,
+      "e": 5.921
+     },
+     {
+      "w": "três.",
+      "s": 6.072,
+      "e": 6.641
+     },
+     {
+      "w": "Custo:",
+      "s": 6.792,
+      "e": 7.396
+     },
+     {
+      "w": "cinquenta",
+      "s": 7.512,
+      "e": 8.034
+     },
+     {
+      "w": "e",
+      "s": 8.057,
+      "e": 8.081
+     },
+     {
+      "w": "cinco.",
+      "s": 8.127,
+      "e": 8.87
+     }
+    ]
    },
    {
     "type": "text",
@@ -351,7 +489,76 @@
      "leva _3 horas_."
     ],
     "stagger": 12,
-    "dur": 3.4
+    "dur": 3.77,
+    "say": "Sobram quarenta e cinco. Parece bom, né? Mas enrolar cem leva três horas.",
+    "voice": "voz/t14-03.mp3",
+    "words": [
+     {
+      "w": "Sobram",
+      "s": 0.0,
+      "e": 0.302
+     },
+     {
+      "w": "quarenta",
+      "s": 0.337,
+      "e": 0.604
+     },
+     {
+      "w": "e",
+      "s": 0.627,
+      "e": 0.65
+     },
+     {
+      "w": "cinco.",
+      "s": 0.673,
+      "e": 0.952
+     },
+     {
+      "w": "Parece",
+      "s": 0.987,
+      "e": 1.277
+     },
+     {
+      "w": "bom,",
+      "s": 1.324,
+      "e": 1.521
+     },
+     {
+      "w": "né?",
+      "s": 1.556,
+      "e": 1.695
+     },
+     {
+      "w": "Mas",
+      "s": 1.73,
+      "e": 1.892
+     },
+     {
+      "w": "enrolar",
+      "s": 1.95,
+      "e": 2.252
+     },
+     {
+      "w": "cem",
+      "s": 2.287,
+      "e": 2.473
+     },
+     {
+      "w": "leva",
+      "s": 2.554,
+      "e": 2.786
+     },
+     {
+      "w": "três",
+      "s": 2.821,
+      "e": 3.03
+     },
+     {
+      "w": "horas.",
+      "s": 3.1,
+      "e": 3.39
+     }
+    ]
    },
    {
     "type": "big",
@@ -361,7 +568,96 @@
     "prefix": "R$ ",
     "tone": "bad",
     "post": "de sobra no cento",
-    "dur": 4
+    "dur": 5.63,
+    "say": "Com a sua hora a quinze reais, são quarenta e cinco de trabalho. A sobra é zero.",
+    "voice": "voz/t14-04.mp3",
+    "words": [
+     {
+      "w": "Com",
+      "s": 0.0,
+      "e": 0.197
+     },
+     {
+      "w": "a",
+      "s": 0.244,
+      "e": 0.267
+     },
+     {
+      "w": "sua",
+      "s": 0.313,
+      "e": 0.464
+     },
+     {
+      "w": "hora",
+      "s": 0.499,
+      "e": 0.662
+     },
+     {
+      "w": "a",
+      "s": 0.685,
+      "e": 0.708
+     },
+     {
+      "w": "quinze",
+      "s": 0.778,
+      "e": 1.103
+     },
+     {
+      "w": "reais,",
+      "s": 1.149,
+      "e": 1.521
+     },
+     {
+      "w": "são",
+      "s": 1.672,
+      "e": 1.823
+     },
+     {
+      "w": "quarenta",
+      "s": 1.869,
+      "e": 2.252
+     },
+     {
+      "w": "e",
+      "s": 2.276,
+      "e": 2.31
+     },
+     {
+      "w": "cinco",
+      "s": 2.334,
+      "e": 2.647
+     },
+     {
+      "w": "de",
+      "s": 2.694,
+      "e": 2.74
+     },
+     {
+      "w": "trabalho.",
+      "s": 2.786,
+      "e": 3.274
+     },
+     {
+      "w": "A",
+      "s": 3.599,
+      "e": 3.657
+     },
+     {
+      "w": "sobra",
+      "s": 3.773,
+      "e": 4.087
+     },
+     {
+      "w": "é",
+      "s": 4.11,
+      "e": 4.133
+     },
+     {
+      "w": "zero.",
+      "s": 4.214,
+      "e": 5.248
+     }
+    ]
    },
    {
     "type": "rows",
@@ -380,17 +676,251 @@
     ],
     "step": 20,
     "note": "100 ÷ 0,7 = preço com 30% de lucro",
-    "dur": 4.6
+    "dur": 6.57,
+    "say": "Custo mais o seu trabalho dá cem. Com trinta por cento de lucro, o cento sai a cento e quarenta e dois e oitenta e seis.",
+    "voice": "voz/t14-05.mp3",
+    "words": [
+     {
+      "w": "Custo",
+      "s": 0.0,
+      "e": 0.348
+     },
+     {
+      "w": "mais",
+      "s": 0.418,
+      "e": 0.592
+     },
+     {
+      "w": "o",
+      "s": 0.639,
+      "e": 0.662
+     },
+     {
+      "w": "seu",
+      "s": 0.708,
+      "e": 0.801
+     },
+     {
+      "w": "trabalho",
+      "s": 0.848,
+      "e": 1.277
+     },
+     {
+      "w": "dá",
+      "s": 1.335,
+      "e": 1.451
+     },
+     {
+      "w": "cem.",
+      "s": 1.509,
+      "e": 1.892
+     },
+     {
+      "w": "Com",
+      "s": 2.043,
+      "e": 2.159
+     },
+     {
+      "w": "trinta",
+      "s": 2.206,
+      "e": 2.426
+     },
+     {
+      "w": "por",
+      "s": 2.461,
+      "e": 2.577
+     },
+     {
+      "w": "cento",
+      "s": 2.601,
+      "e": 2.81
+     },
+     {
+      "w": "de",
+      "s": 2.844,
+      "e": 2.891
+     },
+     {
+      "w": "lucro,",
+      "s": 2.949,
+      "e": 3.262
+     },
+     {
+      "w": "o",
+      "s": 3.309,
+      "e": 3.379
+     },
+     {
+      "w": "cento",
+      "s": 3.413,
+      "e": 3.727
+     },
+     {
+      "w": "sai",
+      "s": 3.773,
+      "e": 3.959
+     },
+     {
+      "w": "a",
+      "s": 4.005,
+      "e": 4.029
+     },
+     {
+      "w": "cento",
+      "s": 4.063,
+      "e": 4.272
+     },
+     {
+      "w": "e",
+      "s": 4.296,
+      "e": 4.319
+     },
+     {
+      "w": "quarenta",
+      "s": 4.354,
+      "e": 4.679
+     },
+     {
+      "w": "e",
+      "s": 4.702,
+      "e": 4.725
+     },
+     {
+      "w": "dois",
+      "s": 4.772,
+      "e": 5.039
+     },
+     {
+      "w": "e",
+      "s": 5.074,
+      "e": 5.097
+     },
+     {
+      "w": "oitenta",
+      "s": 5.143,
+      "e": 5.55
+     },
+     {
+      "w": "e",
+      "s": 5.573,
+      "e": 5.596
+     },
+     {
+      "w": "seis.",
+      "s": 5.654,
+      "e": 6.177
+     }
+    ]
    },
    {
     "type": "cta",
     "top": "Quanto você cobra no *cento*?",
     "keyword": "Comenta o seu preço",
     "bottom": "e segue pra mais contas de confeitaria",
-    "dur": 3.3
+    "dur": 7.93,
+    "say": "Quanto você cobra no cento? Comenta o seu preço. Curte, compartilha com quem precisa, e segue pra mais contas.",
+    "voice": "voz/t14-06.mp3",
+    "words": [
+     {
+      "w": "Quanto",
+      "s": 0.0,
+      "e": 0.29
+     },
+     {
+      "w": "você",
+      "s": 0.325,
+      "e": 0.511
+     },
+     {
+      "w": "cobra",
+      "s": 0.58,
+      "e": 0.848
+     },
+     {
+      "w": "no",
+      "s": 0.894,
+      "e": 0.998
+     },
+     {
+      "w": "cento?",
+      "s": 1.033,
+      "e": 1.474
+     },
+     {
+      "w": "Comenta",
+      "s": 1.533,
+      "e": 1.927
+     },
+     {
+      "w": "o",
+      "s": 1.95,
+      "e": 1.974
+     },
+     {
+      "w": "seu",
+      "s": 2.02,
+      "e": 2.148
+     },
+     {
+      "w": "preço.",
+      "s": 2.206,
+      "e": 2.647
+     },
+     {
+      "w": "Curte,",
+      "s": 3.03,
+      "e": 3.704
+     },
+     {
+      "w": "compartilha",
+      "s": 3.773,
+      "e": 4.377
+     },
+     {
+      "w": "com",
+      "s": 4.412,
+      "e": 4.528
+     },
+     {
+      "w": "quem",
+      "s": 4.563,
+      "e": 4.702
+     },
+     {
+      "w": "precisa,",
+      "s": 4.737,
+      "e": 5.422
+     },
+     {
+      "w": "e",
+      "s": 5.457,
+      "e": 5.573
+     },
+     {
+      "w": "segue",
+      "s": 5.666,
+      "e": 5.991
+     },
+     {
+      "w": "pra",
+      "s": 6.037,
+      "e": 6.165
+     },
+     {
+      "w": "mais",
+      "s": 6.211,
+      "e": 6.362
+     },
+     {
+      "w": "contas.",
+      "s": 6.432,
+      "e": 7.105
+     }
+    ]
    }
   ],
-  "caption": "Cento de brigadeiro a R$ 100. Sobrou R$ 0.\n\nIngredientes, forminhas, caixa e gás somam R$ 55. Parece que sobram R$ 45, mas enrolar 100 leva 3 horas: com a sua hora a R$ 15, a sobra é zero. Com 30% de lucro, o cento seria R$ 142,86.\n\nQuanto você cobra no cento? Comenta 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #brigadeiro #docesgourmet #precificacao #confeitariacaseira"
+  "caption": "Cento de brigadeiro a R$ 100. Sobrou R$ 0.\n\nIngredientes, forminhas, caixa e gás somam R$ 55. Parece que sobram R$ 45, mas enrolar 100 leva 3 horas: com a sua hora a R$ 15, a sobra é zero. Com 30% de lucro, o cento seria R$ 142,86.\n\nQuanto você cobra no cento? Comenta 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #brigadeiro #docesgourmet #precificacao #confeitariacaseira",
+  "narrado": true
  },
  {
   "id": "t15",
@@ -843,64 +1373,89 @@
     "top": "Quanto você cobra na *progressiva*?",
     "keyword": "Comenta o seu preço",
     "bottom": "e segue pra mais contas de salão",
-    "dur": 5.63,
-    "say": "Quanto você cobra na progressiva? Comenta, e segue pra mais contas.",
+    "dur": 7.44,
+    "say": "Quanto você cobra na progressiva? Comenta. Curte, compartilha com quem precisa, e segue pra mais contas.",
     "voice": "voz/t15-07.mp3",
     "words": [
      {
       "w": "Quanto",
       "s": 0.0,
-      "e": 0.302
+      "e": 0.267
      },
      {
       "w": "você",
-      "s": 0.348,
-      "e": 0.58
+      "s": 0.313,
+      "e": 0.511
      },
      {
       "w": "cobra",
-      "s": 0.662,
-      "e": 0.987
+      "s": 0.569,
+      "e": 0.848
      },
      {
       "w": "na",
-      "s": 1.045,
-      "e": 1.115
+      "s": 0.882,
+      "e": 0.952
      },
      {
       "w": "progressiva?",
-      "s": 1.161,
-      "e": 1.939
+      "s": 0.987,
+      "e": 1.649
      },
      {
-      "w": "Comenta,",
-      "s": 2.148,
-      "e": 2.833
+      "w": "Comenta.",
+      "s": 1.672,
+      "e": 2.148
+     },
+     {
+      "w": "Curte,",
+      "s": 2.589,
+      "e": 3.158
+     },
+     {
+      "w": "compartilha",
+      "s": 3.193,
+      "e": 3.82
+     },
+     {
+      "w": "com",
+      "s": 3.855,
+      "e": 3.982
+     },
+     {
+      "w": "quem",
+      "s": 4.029,
+      "e": 4.156
+     },
+     {
+      "w": "precisa,",
+      "s": 4.203,
+      "e": 4.865
      },
      {
       "w": "e",
-      "s": 3.042,
-      "e": 3.193
+      "s": 4.899,
+      "e": 4.992
      },
      {
       "w": "segue",
-      "s": 3.262,
-      "e": 3.529
+      "s": 5.108,
+      "e": 5.422
      },
      {
       "w": "pra",
-      "s": 3.576,
-      "e": 3.692
+      "s": 5.468,
+      "e": 5.584
      },
      {
       "w": "mais",
-      "s": 3.738,
-      "e": 3.913
+      "s": 5.631,
+      "e": 5.793
      },
      {
       "w": "contas.",
-      "s": 3.982,
-      "e": 4.783
+      "s": 5.851,
+      "e": 6.594
      }
     ]
    }
@@ -1321,89 +1876,114 @@
     "top": "Você usa a regra do *vezes 3*?",
     "keyword": "Comenta SIM ou NÃO",
     "bottom": "e segue pra mais contas de confeitaria",
-    "dur": 5.53,
-    "say": "Você usa a regra do vezes três? Comenta sim ou não, e segue pra mais contas.",
+    "dur": 7.51,
+    "say": "Você usa a regra do vezes três? Comenta sim ou não. Curte, compartilha com quem precisa, e segue pra mais contas.",
     "voice": "voz/t16-06.mp3",
     "words": [
      {
       "w": "Você",
       "s": 0.0,
-      "e": 0.221
+      "e": 0.244
      },
      {
       "w": "usa",
-      "s": 0.279,
-      "e": 0.418
+      "s": 0.313,
+      "e": 0.441
      },
      {
       "w": "a",
-      "s": 0.441,
-      "e": 0.464
+      "s": 0.464,
+      "e": 0.488
      },
      {
       "w": "regra",
-      "s": 0.522,
-      "e": 0.778
+      "s": 0.534,
+      "e": 0.743
      },
      {
       "w": "do",
-      "s": 0.824,
-      "e": 0.894
+      "s": 0.789,
+      "e": 0.859
      },
      {
       "w": "vezes",
-      "s": 0.94,
-      "e": 1.242
+      "s": 0.906,
+      "e": 1.196
      },
      {
       "w": "três?",
-      "s": 1.3,
-      "e": 1.892
+      "s": 1.254,
+      "e": 1.788
      },
      {
       "w": "Comenta",
-      "s": 1.985,
-      "e": 2.461
+      "s": 1.846,
+      "e": 2.252
      },
      {
       "w": "sim",
-      "s": 2.508,
-      "e": 2.67
+      "s": 2.299,
+      "e": 2.473
      },
      {
       "w": "ou",
-      "s": 2.74,
-      "e": 2.798
+      "s": 2.531,
+      "e": 2.577
      },
      {
-      "w": "não,",
-      "s": 2.856,
-      "e": 3.146
+      "w": "não.",
+      "s": 2.635,
+      "e": 2.81
+     },
+     {
+      "w": "Curte,",
+      "s": 2.833,
+      "e": 3.367
+     },
+     {
+      "w": "compartilha",
+      "s": 3.402,
+      "e": 3.971
+     },
+     {
+      "w": "com",
+      "s": 4.005,
+      "e": 4.11
+     },
+     {
+      "w": "quem",
+      "s": 4.156,
+      "e": 4.284
+     },
+     {
+      "w": "precisa,",
+      "s": 4.331,
+      "e": 4.992
      },
      {
       "w": "e",
-      "s": 3.193,
-      "e": 3.309
+      "s": 5.039,
+      "e": 5.097
      },
      {
       "w": "segue",
-      "s": 3.379,
-      "e": 3.599
+      "s": 5.166,
+      "e": 5.48
      },
      {
       "w": "pra",
-      "s": 3.646,
-      "e": 3.75
+      "s": 5.526,
+      "e": 5.654
      },
      {
       "w": "mais",
-      "s": 3.785,
-      "e": 3.913
+      "s": 5.7,
+      "e": 5.851
      },
      {
       "w": "contas.",
-      "s": 3.971,
-      "e": 4.69
+      "s": 5.921,
+      "e": 6.687
      }
     ]
    }
@@ -1842,84 +2422,109 @@
     "top": "Você soma os % no *custo*?",
     "keyword": "Comenta SIM ou NÃO",
     "bottom": "e segue pra mais contas de revenda",
-    "dur": 5.48,
-    "say": "Você soma a porcentagem no custo? Comenta sim ou não, e segue pra mais contas.",
+    "dur": 7.15,
+    "say": "Você soma a porcentagem no custo? Comenta sim ou não. Curte, compartilha com quem precisa, e segue pra mais contas.",
     "voice": "voz/t17-07.mp3",
     "words": [
      {
       "w": "Você",
       "s": 0.0,
-      "e": 0.244
+      "e": 0.232
      },
      {
       "w": "soma",
-      "s": 0.325,
-      "e": 0.592
+      "s": 0.29,
+      "e": 0.476
      },
      {
       "w": "a",
-      "s": 0.615,
-      "e": 0.639
+      "s": 0.511,
+      "e": 0.534
      },
      {
       "w": "porcentagem",
-      "s": 0.685,
-      "e": 1.184
+      "s": 0.58,
+      "e": 1.115
      },
      {
       "w": "no",
-      "s": 1.207,
-      "e": 1.277
+      "s": 1.138,
+      "e": 1.207
      },
      {
       "w": "custo?",
-      "s": 1.312,
-      "e": 1.765
+      "s": 1.254,
+      "e": 1.637
      },
      {
       "w": "Comenta",
-      "s": 2.148,
-      "e": 2.554
+      "s": 1.811,
+      "e": 2.241
      },
      {
       "w": "sim",
-      "s": 2.601,
-      "e": 2.763
+      "s": 2.287,
+      "e": 2.473
      },
      {
       "w": "ou",
-      "s": 2.821,
-      "e": 2.868
+      "s": 2.543,
+      "e": 2.589
      },
      {
-      "w": "não,",
-      "s": 2.926,
-      "e": 3.158
+      "w": "não.",
+      "s": 2.647,
+      "e": 2.833
      },
      {
-      "w": "e",
-      "s": 3.204,
-      "e": 3.262
+      "w": "Curte,",
+      "s": 2.961,
+      "e": 3.367
      },
      {
-      "w": "segue",
-      "s": 3.32,
-      "e": 3.587
-     },
-     {
-      "w": "pra",
-      "s": 3.634,
-      "e": 3.727
-     },
-     {
-      "w": "mais",
-      "s": 3.773,
+      "w": "compartilha",
+      "s": 3.402,
       "e": 3.901
      },
      {
+      "w": "com",
+      "s": 3.936,
+      "e": 4.052
+     },
+     {
+      "w": "quem",
+      "s": 4.098,
+      "e": 4.214
+     },
+     {
+      "w": "precisa,",
+      "s": 4.261,
+      "e": 4.76
+     },
+     {
+      "w": "e",
+      "s": 4.795,
+      "e": 4.853
+     },
+     {
+      "w": "segue",
+      "s": 4.911,
+      "e": 5.143
+     },
+     {
+      "w": "pra",
+      "s": 5.19,
+      "e": 5.294
+     },
+     {
+      "w": "mais",
+      "s": 5.329,
+      "e": 5.515
+     },
+     {
       "w": "contas.",
-      "s": 3.947,
-      "e": 4.644
+      "s": 5.584,
+      "e": 6.316
      }
     ]
    }
@@ -2381,8 +2986,8 @@
     "top": "Você cobra *mais caro* no app?",
     "keyword": "Comenta SIM ou NÃO",
     "bottom": "e segue pra mais contas de confeitaria",
-    "dur": 5.21,
-    "say": "Você cobra mais caro no app? Comenta sim ou não, e segue pra mais contas.",
+    "dur": 7.38,
+    "say": "Você cobra mais caro no app? Comenta sim ou não. Curte, compartilha com quem precisa, e segue pra mais contas.",
     "voice": "voz/t18-06.mp3",
     "words": [
      {
@@ -2393,22 +2998,22 @@
      {
       "w": "cobra",
       "s": 0.302,
-      "e": 0.569
+      "e": 0.522
      },
      {
       "w": "mais",
-      "s": 0.615,
+      "s": 0.569,
       "e": 0.755
      },
      {
       "w": "caro",
       "s": 0.813,
-      "e": 1.033
+      "e": 1.057
      },
      {
       "w": "no",
-      "s": 1.08,
-      "e": 1.173
+      "s": 1.115,
+      "e": 1.219
      },
      {
       "w": "app?",
@@ -2417,48 +3022,73 @@
      },
      {
       "w": "Comenta",
-      "s": 1.614,
-      "e": 1.974
-     },
-     {
-      "w": "sim",
-      "s": 2.032,
+      "s": 1.8,
       "e": 2.194
      },
      {
-      "w": "ou",
-      "s": 2.252,
-      "e": 2.299
+      "w": "sim",
+      "s": 2.241,
+      "e": 2.426
      },
      {
-      "w": "não,",
-      "s": 2.357,
-      "e": 2.612
+      "w": "ou",
+      "s": 2.496,
+      "e": 2.543
+     },
+     {
+      "w": "não.",
+      "s": 2.601,
+      "e": 2.798
+     },
+     {
+      "w": "Curte,",
+      "s": 2.914,
+      "e": 3.367
+     },
+     {
+      "w": "compartilha",
+      "s": 3.39,
+      "e": 3.924
+     },
+     {
+      "w": "com",
+      "s": 3.971,
+      "e": 4.075
+     },
+     {
+      "w": "quem",
+      "s": 4.122,
+      "e": 4.249
+     },
+     {
+      "w": "precisa,",
+      "s": 4.296,
+      "e": 4.83
      },
      {
       "w": "e",
-      "s": 2.67,
-      "e": 2.752
+      "s": 4.865,
+      "e": 4.957
      },
      {
       "w": "segue",
-      "s": 2.833,
-      "e": 3.088
+      "s": 5.016,
+      "e": 5.271
      },
      {
       "w": "pra",
-      "s": 3.135,
-      "e": 3.262
+      "s": 5.317,
+      "e": 5.433
      },
      {
       "w": "mais",
-      "s": 3.309,
-      "e": 3.483
+      "s": 5.48,
+      "e": 5.666
      },
      {
       "w": "contas.",
-      "s": 3.564,
-      "e": 4.365
+      "s": 5.747,
+      "e": 6.548
      }
     ]
    }
@@ -2881,69 +3511,94 @@
     "top": "Você é *comissão* ou *aluguel*?",
     "keyword": "Comenta qual é a sua",
     "bottom": "e segue pra mais contas de barbearia",
-    "dur": 4.98,
-    "say": "E você, comissão ou aluguel? Comenta aí, e segue pra mais contas.",
+    "dur": 7.72,
+    "say": "E você, comissão ou aluguel? Comenta aí. Curte, compartilha com quem precisa, e segue pra mais contas.",
     "voice": "voz/t19-06.mp3",
     "words": [
      {
       "w": "E",
       "s": 0.0,
-      "e": 0.035
+      "e": 0.07
      },
      {
       "w": "você,",
-      "s": 0.081,
-      "e": 0.313
+      "s": 0.139,
+      "e": 0.441
      },
      {
       "w": "comissão",
-      "s": 0.337,
-      "e": 0.708
+      "s": 0.464,
+      "e": 0.894
      },
      {
       "w": "ou",
-      "s": 0.755,
-      "e": 0.836
+      "s": 0.929,
+      "e": 0.998
      },
      {
       "w": "aluguel?",
-      "s": 0.859,
-      "e": 1.358
+      "s": 1.068,
+      "e": 1.544
      },
      {
       "w": "Comenta",
-      "s": 1.683,
-      "e": 2.09
+      "s": 1.869,
+      "e": 2.31
      },
      {
-      "w": "aí,",
-      "s": 2.113,
-      "e": 2.403
+      "w": "aí.",
+      "s": 2.345,
+      "e": 2.601
+     },
+     {
+      "w": "Curte,",
+      "s": 3.042,
+      "e": 3.529
+     },
+     {
+      "w": "compartilha",
+      "s": 3.564,
+      "e": 4.052
+     },
+     {
+      "w": "com",
+      "s": 4.087,
+      "e": 4.18
+     },
+     {
+      "w": "quem",
+      "s": 4.226,
+      "e": 4.342
+     },
+     {
+      "w": "precisa,",
+      "s": 4.389,
+      "e": 5.016
      },
      {
       "w": "e",
-      "s": 2.612,
-      "e": 2.728
+      "s": 5.108,
+      "e": 5.283
      },
      {
       "w": "segue",
-      "s": 2.775,
-      "e": 3.007
+      "s": 5.364,
+      "e": 5.677
      },
      {
       "w": "pra",
-      "s": 3.053,
-      "e": 3.146
+      "s": 5.724,
+      "e": 5.828
      },
      {
       "w": "mais",
-      "s": 3.193,
-      "e": 3.355
+      "s": 5.875,
+      "e": 6.002
      },
      {
       "w": "contas.",
-      "s": 3.413,
-      "e": 4.133
+      "s": 6.084,
+      "e": 6.873
      }
     ]
    }
@@ -3375,84 +4030,109 @@
     "top": "Você põe o *gás* no preço?",
     "keyword": "Comenta SIM ou NÃO",
     "bottom": "e segue pra não perder o nº 4",
-    "dur": 4.82,
-    "say": "Você põe o gás no preço? Comenta sim ou não, e segue pro número quatro.",
+    "dur": 6.55,
+    "say": "Você põe o gás no preço? Comenta sim ou não. Curte, compartilha com quem precisa, e segue pro número quatro.",
     "voice": "voz/t20-06.mp3",
     "words": [
      {
       "w": "Você",
       "s": 0.0,
-      "e": 0.209
+      "e": 0.221
      },
      {
       "w": "põe",
-      "s": 0.267,
-      "e": 0.406
+      "s": 0.279,
+      "e": 0.418
      },
      {
       "w": "o",
-      "s": 0.43,
-      "e": 0.453
+      "s": 0.453,
+      "e": 0.476
      },
      {
       "w": "gás",
-      "s": 0.499,
-      "e": 0.708
+      "s": 0.511,
+      "e": 0.662
      },
      {
       "w": "no",
-      "s": 0.743,
-      "e": 0.801
+      "s": 0.731,
+      "e": 0.778
      },
      {
       "w": "preço?",
-      "s": 0.859,
-      "e": 1.428
+      "s": 0.813,
+      "e": 1.057
      },
      {
       "w": "Comenta",
-      "s": 1.637,
-      "e": 1.997
+      "s": 1.08,
+      "e": 1.428
      },
      {
       "w": "sim",
-      "s": 2.055,
-      "e": 2.229
+      "s": 1.474,
+      "e": 1.625
      },
      {
       "w": "ou",
-      "s": 2.287,
-      "e": 2.357
+      "s": 1.683,
+      "e": 1.741
      },
      {
-      "w": "não,",
-      "s": 2.403,
-      "e": 2.589
+      "w": "não.",
+      "s": 1.811,
+      "e": 2.032
+     },
+     {
+      "w": "Curte,",
+      "s": 2.241,
+      "e": 2.879
+     },
+     {
+      "w": "compartilha",
+      "s": 2.902,
+      "e": 3.367
+     },
+     {
+      "w": "com",
+      "s": 3.402,
+      "e": 3.483
+     },
+     {
+      "w": "quem",
+      "s": 3.529,
+      "e": 3.657
+     },
+     {
+      "w": "precisa,",
+      "s": 3.704,
+      "e": 4.156
      },
      {
       "w": "e",
-      "s": 2.624,
-      "e": 2.647
+      "s": 4.18,
+      "e": 4.203
      },
      {
       "w": "segue",
-      "s": 2.682,
-      "e": 2.891
+      "s": 4.238,
+      "e": 4.447
      },
      {
       "w": "pro",
-      "s": 2.926,
-      "e": 2.995
+      "s": 4.493,
+      "e": 4.586
      },
      {
       "w": "número",
-      "s": 3.03,
-      "e": 3.274
+      "s": 4.621,
+      "e": 4.865
      },
      {
       "w": "quatro.",
-      "s": 3.309,
-      "e": 3.994
+      "s": 4.911,
+      "e": 5.712
      }
     ]
    }
@@ -3860,7 +4540,7 @@
     "top": "Quanto você cobra no *kit de trufas*?",
     "keyword": "Comenta o valor",
     "bottom": "e segue pra mais contas",
-    "say": "Quanto você cobra no seu kit? Comenta o valor, e segue pra mais contas.",
+    "say": "Quanto você cobra no seu kit? Comenta o valor. Curte, compartilha com quem precisa, e segue pra mais contas.",
     "voice": "voz/t21-05.mp3",
     "words": [
      {
@@ -3875,66 +4555,91 @@
      },
      {
       "w": "cobra",
-      "s": 0.557,
-      "e": 0.801
+      "s": 0.58,
+      "e": 0.859
      },
      {
       "w": "no",
-      "s": 0.848,
-      "e": 0.906
+      "s": 0.882,
+      "e": 0.952
      },
      {
       "w": "seu",
-      "s": 0.94,
-      "e": 1.057
+      "s": 0.987,
+      "e": 1.103
      },
      {
       "w": "kit?",
-      "s": 1.115,
-      "e": 1.486
+      "s": 1.138,
+      "e": 1.498
      },
      {
       "w": "Comenta",
-      "s": 1.509,
-      "e": 1.846
+      "s": 1.591,
+      "e": 1.95
      },
      {
       "w": "o",
-      "s": 1.869,
-      "e": 1.892
+      "s": 1.974,
+      "e": 1.997
      },
      {
-      "w": "valor,",
-      "s": 1.939,
-      "e": 2.496
+      "w": "valor.",
+      "s": 2.032,
+      "e": 2.426
+     },
+     {
+      "w": "Curte,",
+      "s": 2.635,
+      "e": 3.344
+     },
+     {
+      "w": "compartilha",
+      "s": 3.518,
+      "e": 4.11
+     },
+     {
+      "w": "com",
+      "s": 4.145,
+      "e": 4.238
+     },
+     {
+      "w": "quem",
+      "s": 4.272,
+      "e": 4.389
+     },
+     {
+      "w": "precisa,",
+      "s": 4.423,
+      "e": 5.132
      },
      {
       "w": "e",
-      "s": 2.519,
-      "e": 2.647
+      "s": 5.213,
+      "e": 5.329
      },
      {
       "w": "segue",
-      "s": 2.74,
-      "e": 3.065
+      "s": 5.422,
+      "e": 5.677
      },
      {
       "w": "pra",
-      "s": 3.111,
-      "e": 3.228
+      "s": 5.724,
+      "e": 5.828
      },
      {
       "w": "mais",
-      "s": 3.274,
-      "e": 3.46
+      "s": 5.875,
+      "e": 6.037
      },
      {
       "w": "contas.",
-      "s": 3.541,
-      "e": 4.319
+      "s": 6.095,
+      "e": 6.827
      }
     ],
-    "dur": 5.16
+    "dur": 7.67
    }
   ],
   "caption": "Kit de trufas a R$ 35. Sobra R$ 5.\n\nNo kit com 6 trufas de Natal: chocolate e recheio R$ 9, caixinha e fita R$ 6 e 1 hora do seu trabalho a R$ 15 somam R$ 30. Vendendo 20 kits, são 20 horas pra lucrar R$ 100. Com 25% de lucro, o kit seria R$ 40.\n\nQuanto você cobra no kit de trufas? Comenta o valor 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #trufas #docesdenatal #precificacao #confeitariacaseira"
@@ -4313,7 +5018,7 @@
     "top": "Seu janeiro é *fraco*?",
     "keyword": "Comenta SIM ou NÃO",
     "bottom": "e segue pra mais contas",
-    "say": "Seu janeiro é fraco? Comenta sim ou não, e segue pra mais contas.",
+    "say": "Seu janeiro é fraco? Comenta sim ou não. Curte, compartilha com quem precisa, e segue pra mais contas.",
     "voice": "voz/t22-06.mp3",
     "words": [
      {
@@ -4324,65 +5029,90 @@
      {
       "w": "janeiro",
       "s": 0.232,
-      "e": 0.546
-     },
-     {
-      "w": "é",
-      "s": 0.569,
       "e": 0.592
      },
      {
+      "w": "é",
+      "s": 0.627,
+      "e": 0.65
+     },
+     {
       "w": "fraco?",
-      "s": 0.662,
-      "e": 1.231
+      "s": 0.731,
+      "e": 1.37
      },
      {
       "w": "Comenta",
-      "s": 1.614,
-      "e": 2.055
+      "s": 1.544,
+      "e": 1.962
      },
      {
       "w": "sim",
-      "s": 2.101,
-      "e": 2.287
+      "s": 1.997,
+      "e": 2.171
      },
      {
       "w": "ou",
-      "s": 2.357,
-      "e": 2.403
+      "s": 2.194,
+      "e": 2.241
      },
      {
-      "w": "não,",
-      "s": 2.473,
-      "e": 2.833
+      "w": "não.",
+      "s": 2.299,
+      "e": 2.577
+     },
+     {
+      "w": "Curte,",
+      "s": 2.961,
+      "e": 3.518
+     },
+     {
+      "w": "compartilha",
+      "s": 3.541,
+      "e": 4.029
+     },
+     {
+      "w": "com",
+      "s": 4.063,
+      "e": 4.18
+     },
+     {
+      "w": "quem",
+      "s": 4.238,
+      "e": 4.365
+     },
+     {
+      "w": "precisa,",
+      "s": 4.4,
+      "e": 5.039
      },
      {
       "w": "e",
-      "s": 2.926,
-      "e": 3.042
+      "s": 5.074,
+      "e": 5.201
      },
      {
       "w": "segue",
-      "s": 3.111,
-      "e": 3.32
+      "s": 5.271,
+      "e": 5.515
      },
      {
       "w": "pra",
-      "s": 3.355,
-      "e": 3.471
+      "s": 5.561,
+      "e": 5.677
      },
      {
       "w": "mais",
-      "s": 3.506,
-      "e": 3.692
+      "s": 5.724,
+      "e": 5.898
      },
      {
       "w": "contas.",
-      "s": 3.75,
-      "e": 4.551
+      "s": 5.956,
+      "e": 6.734
      }
     ],
-    "dur": 5.4
+    "dur": 7.57
    }
   ],
   "caption": "Dezembro lotado. Janeiro no vermelho.\n\nEm dezembro, 160 atendimentos de R$ 50 faturam R$ 8.000: tirando R$ 2.500 de contas e R$ 1.600 de material, sobram R$ 3.900. Em janeiro vem metade dos clientes, o aluguel chega igual e sobram só R$ 700. Separando R$ 1.000 de dezembro, janeiro fecha com R$ 1.700.\n\nSeu janeiro é fraco? Comenta SIM ou NÃO 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#salaodebeleza #barbearia #precificacao #gestaofinanceira #mei"

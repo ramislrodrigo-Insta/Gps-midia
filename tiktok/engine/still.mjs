@@ -7,7 +7,7 @@ const [week, id, times, out] = process.argv.slice(2);
 const v = JSON.parse(fs.readFileSync(path.join(path.resolve(week), 'videos.json'), 'utf8')).find((x) => x.id === id);
 const browserExecutable = process.env.CHROME_PATH || null;
 const serveUrl = await bundle({entryPoint: path.join(here, 'src/index.jsx'), publicDir: path.join(here, 'public')});
-const inputProps = {scenes: v.scenes, series: v.series, music: v.music, handle: v.handle};
+const inputProps = {scenes: v.scenes, series: v.series, music: v.music, handle: v.handle, estilo: v.estilo, nicho: v.nicho_selo, bg: v.bg, aviso: v.aviso};
 const composition = await selectComposition({serveUrl, id: 'Tiktok', inputProps, browserExecutable});
 fs.mkdirSync(out, {recursive: true});
 for (const t of times.split(',')) {

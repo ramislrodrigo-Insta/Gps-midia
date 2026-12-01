@@ -57,8 +57,11 @@ Os pilares (dor, educativo, ferramenta, série) se distribuem dentro dos nichos.
 3. **Corpo (7-18 s)** — no máximo 3 telas, 1 ideia por tela, números animados.
    Uma "re-fisgada" no meio ("Parece pouco, né?", "Mas o pior...", "E quanto mais vende, mais perde").
 4. **Virada / payoff** — o número que dói ou a regra em uma frase ("Desconto sai do lucro, não do preço").
-5. **CTA (últimos 3 s)** — UMA ação, com motivo. Preferir pergunta com palavra-chave para comentário
-   (comentário pesa mais que curtida; nunca pedir curtida). Séries: "Segue pra não perder o nº X".
+5. **CTA (fim do vídeo, Rodrigo 01/12/2026)** — pergunta com palavra-chave para comentário + chamada para
+   **curtir, compartilhar e seguir** em TODO vídeo (TikTok, Reels e YouTube). Falado: "<pergunta>? Comenta ... Curte,
+   compartilha com quem precisa, e segue pra mais contas." (YouTube: "...e se inscreve"). Na tela, a cena `cta` já mostra
+   a fileira Curte · Compartilha · Segue (`"follow": "Se inscreve"` no YouTube; `"actions": false` só desliga se o Rodrigo pedir).
+   Séries: "...e segue pro nº X".
 
 ## Legenda
 - TODO vídeo pede para seguir: no CTA da tela ("…e segue pra mais contas") e na legenda ("Segue o perfil pra mais contas de preço."). Nunca escrever @metodo.tabelagps na legenda: o Buffer corta no ponto e marca o perfil errado (@metodo).
@@ -98,6 +101,9 @@ TikTok bloqueia leitura direta de vídeos; não inventar números de outros perf
 - Conferir toda conta antes de publicar. Margem: preço = custo ÷ (1 - margem).
 
 ## Aprendizados
+- 2026-12-01 (Rodrigo): todo vídeo sai narrado e termina pedindo comentário + curtir + compartilhar + seguir/se inscrever (TikTok, Instagram, YouTube). Conferido em 01/12: fila do TikTok t15-t22 e reels r3-r7 já narrados; t14 (cento) estava sem voz e foi narrado e trocado no Buffer antes de sair. CTAs de t14-t22 e r3-r7 regravados com a nova chamada. `narrate.py` aceita `NARRATE_SCENES=last` para regravar só o CTA.
+- 2026-12-01 (Rodrigo): animações mais dinâmicas, com figuras e personagens, não só texto e tabela. Ele vai mandar um vídeo de referência; usar HyperFrames (pacote npm `hyperframes`, HTML→MP4, roda local) ou melhorar o motor Remotion para chegar nesse estilo. Analisar os vídeos toda semana: separar os melhores ganchos e corpos (views, retenção média) e repetir a estrutura.
+- 2026-12-01 (Buffer, retenção): TikTok, os animados seguem com 1,5-2 s de retenção média; exceções: "Agenda cheia. Conta vazia." 5,3 s e os vídeos antigos com o Rodrigo (2-5 s). Melhor em views: "Vendeu 40 panetones. Sobrou quanto?" (656, 3x a média de ~220): tema de Natal + pergunta de dinheiro no gancho. Reels do Instagram têm poucas views (3-20), mas retenção bem maior (5-17 s). YouTube: Shorts com 5-61 views; Ana ep1 48.
 - 2026-11-24: primeira leva (t01-t10, 25 a 29/11) programada. Sem dados ainda.
 
 - 2026-11-24: Rodrigo definiu confeitaria como foco nº 1 ("produto da bola da vez"), com vídeos específicos também de barbearia.

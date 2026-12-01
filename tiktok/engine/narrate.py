@@ -4,6 +4,7 @@
 Uso: ELEVEN_API_KEY=... python3 narrate.py ../semana-AAAA-MM-DD [id ...]
 - voz padrão: Rr (voz clonada do Rodrigo). Um vídeo pode trocar com "voz": "<voice_id>"; uma cena com "voz" também.
 - em qualquer objeto da cena (camada, price, gap...), "cue": "palavra" vira "at" = início da 1ª palavra falada que começa assim.
+- NARRATE_SCENES=last: regrava só a última cena (CTA), mantendo as outras vozes.
 - dur da cena = duração do áudio + 0,35 s (última cena + 0,8 s).
 A chave nunca vai para o repositório.
 """
@@ -63,6 +64,7 @@ def main():
         says = [s.get('say') for s in v['scenes']]
         for i, s in enumerate(v['scenes']):
             if not s.get('say'): continue
+            if os.environ.get('NARRATE_SCENES') == 'last' and i != len(v['scenes']) - 1: continue
             voice = s.get('voz') or v.get('voz') or RR
             prev = ' '.join(x for x in says[:i] if x)[-300:] or None
             nxt = ' '.join(x for x in says[i + 1:] if x)[:300] or None

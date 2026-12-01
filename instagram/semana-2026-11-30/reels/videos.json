@@ -1301,69 +1301,94 @@
     "top": "Vai vender *cesta de Natal*?",
     "keyword": "Comenta CESTA",
     "bottom": "e segue pra mais contas de Natal",
-    "dur": 4.74,
-    "say": "Vai vender cesta esse Natal? Comenta cesta, e segue pra mais contas.",
-    "voice": "voz/ig1130-r3-05.mp3",
+    "dur": 6.78,
+    "say": "Vai vender cesta esse Natal? Comenta cesta. Curte, compartilha com quem precisa, e segue pra mais contas.",
+    "voice": "voz/r3-05.mp3",
     "words": [
      {
       "w": "Vai",
       "s": 0.0,
-      "e": 0.128
+      "e": 0.163
      },
      {
       "w": "vender",
-      "s": 0.151,
-      "e": 0.395
+      "s": 0.197,
+      "e": 0.453
      },
      {
       "w": "cesta",
-      "s": 0.418,
-      "e": 0.685
+      "s": 0.488,
+      "e": 0.789
      },
      {
       "w": "esse",
-      "s": 0.708,
-      "e": 0.836
+      "s": 0.824,
+      "e": 0.975
      },
      {
       "w": "Natal?",
-      "s": 0.871,
-      "e": 1.3
+      "s": 1.022,
+      "e": 1.382
      },
      {
       "w": "Comenta",
       "s": 1.416,
-      "e": 1.834
+      "e": 1.753
      },
      {
-      "w": "cesta,",
-      "s": 1.881,
-      "e": 2.299
+      "w": "cesta.",
+      "s": 1.811,
+      "e": 2.218
+     },
+     {
+      "w": "Curte,",
+      "s": 2.241,
+      "e": 2.67
+     },
+     {
+      "w": "compartilha",
+      "s": 2.694,
+      "e": 3.216
+     },
+     {
+      "w": "com",
+      "s": 3.251,
+      "e": 3.355
+     },
+     {
+      "w": "quem",
+      "s": 3.39,
+      "e": 3.518
+     },
+     {
+      "w": "precisa,",
+      "s": 3.564,
+      "e": 4.156
      },
      {
       "w": "e",
-      "s": 2.322,
-      "e": 2.38
+      "s": 4.203,
+      "e": 4.261
      },
      {
       "w": "segue",
-      "s": 2.426,
-      "e": 2.694
+      "s": 4.319,
+      "e": 4.586
      },
      {
       "w": "pra",
-      "s": 2.74,
-      "e": 2.856
+      "s": 4.621,
+      "e": 4.748
      },
      {
       "w": "mais",
-      "s": 2.891,
-      "e": 3.053
+      "s": 4.795,
+      "e": 5.004
      },
      {
       "w": "contas.",
-      "s": 3.135,
-      "e": 3.901
+      "s": 5.074,
+      "e": 5.944
      }
     ]
    }
@@ -1751,9 +1776,9 @@
     "top": "Quanto você cobra no *pé e mão*?",
     "keyword": "Comenta o seu preço",
     "bottom": "e segue pra mais contas de salão",
-    "dur": 4.74,
-    "say": "Quanto você cobra no pé e mão? Comenta aí, e segue pra mais contas.",
-    "voice": "voz/ig1130-r4-05.mp3",
+    "dur": 8.04,
+    "say": "Quanto você cobra no pé e mão? Comenta aí. Curte, compartilha com quem precisa, e segue pra mais contas.",
+    "voice": "voz/r4-05.mp3",
     "words": [
      {
       "w": "Quanto",
@@ -1763,67 +1788,92 @@
      {
       "w": "você",
       "s": 0.267,
-      "e": 0.441
+      "e": 0.453
      },
      {
       "w": "cobra",
-      "s": 0.499,
-      "e": 0.72
+      "s": 0.511,
+      "e": 0.697
      },
      {
       "w": "no",
-      "s": 0.755,
+      "s": 0.743,
       "e": 0.824
      },
      {
       "w": "pé",
-      "s": 0.871,
-      "e": 1.01
+      "s": 0.882,
+      "e": 1.045
      },
      {
       "w": "e",
-      "s": 1.045,
-      "e": 1.08
+      "s": 1.068,
+      "e": 1.091
      },
      {
       "w": "mão?",
-      "s": 1.126,
-      "e": 1.393
+      "s": 1.138,
+      "e": 1.463
      },
      {
       "w": "Comenta",
-      "s": 1.602,
-      "e": 2.078
+      "s": 1.672,
+      "e": 2.101
      },
      {
-      "w": "aí,",
-      "s": 2.101,
-      "e": 2.368
+      "w": "aí.",
+      "s": 2.125,
+      "e": 2.531
+     },
+     {
+      "w": "Curte,",
+      "s": 2.81,
+      "e": 3.355
+     },
+     {
+      "w": "compartilha",
+      "s": 3.634,
+      "e": 4.145
+     },
+     {
+      "w": "com",
+      "s": 4.18,
+      "e": 4.296
+     },
+     {
+      "w": "quem",
+      "s": 4.342,
+      "e": 4.481
+     },
+     {
+      "w": "precisa,",
+      "s": 4.516,
+      "e": 5.236
      },
      {
       "w": "e",
-      "s": 2.403,
-      "e": 2.485
+      "s": 5.352,
+      "e": 5.503
      },
      {
       "w": "segue",
-      "s": 2.543,
-      "e": 2.786
+      "s": 5.573,
+      "e": 5.886
      },
      {
       "w": "pra",
-      "s": 2.833,
-      "e": 2.949
+      "s": 5.933,
+      "e": 6.049
      },
      {
       "w": "mais",
-      "s": 2.984,
-      "e": 3.123
+      "s": 6.095,
+      "e": 6.293
      },
      {
       "w": "contas.",
-      "s": 3.193,
-      "e": 3.901
+      "s": 6.362,
+      "e": 7.198
      }
     ]
    }
@@ -2193,84 +2243,109 @@
     "top": "Você põe o *gás* no preço?",
     "keyword": "Comenta SIM ou NÃO",
     "bottom": "e segue pra mais contas de confeitaria",
-    "dur": 5.01,
-    "say": "Você põe o gás no preço? Comenta sim ou não, e segue pra mais contas.",
-    "voice": "voz/ig1130-r5-05.mp3",
+    "dur": 7.15,
+    "say": "Você põe o gás no preço? Comenta sim ou não. Curte, compartilha com quem precisa, e segue pra mais contas.",
+    "voice": "voz/r5-05.mp3",
     "words": [
      {
       "w": "Você",
       "s": 0.0,
-      "e": 0.244
+      "e": 0.221
      },
      {
       "w": "põe",
-      "s": 0.302,
-      "e": 0.464
+      "s": 0.267,
+      "e": 0.441
      },
      {
       "w": "o",
-      "s": 0.488,
-      "e": 0.511
+      "s": 0.464,
+      "e": 0.488
      },
      {
       "w": "gás",
-      "s": 0.557,
-      "e": 0.743
+      "s": 0.534,
+      "e": 0.685
      },
      {
       "w": "no",
-      "s": 0.789,
-      "e": 0.859
+      "s": 0.731,
+      "e": 0.789
      },
      {
       "w": "preço?",
-      "s": 0.906,
-      "e": 1.44
+      "s": 0.836,
+      "e": 1.393
      },
      {
       "w": "Comenta",
-      "s": 1.509,
-      "e": 2.032
+      "s": 1.474,
+      "e": 1.788
      },
      {
       "w": "sim",
-      "s": 2.09,
-      "e": 2.299
+      "s": 1.846,
+      "e": 2.043
      },
      {
       "w": "ou",
-      "s": 2.38,
-      "e": 2.438
+      "s": 2.113,
+      "e": 2.171
      },
      {
-      "w": "não,",
-      "s": 2.508,
-      "e": 2.763
+      "w": "não.",
+      "s": 2.241,
+      "e": 2.496
+     },
+     {
+      "w": "Curte,",
+      "s": 2.554,
+      "e": 3.03
+     },
+     {
+      "w": "compartilha",
+      "s": 3.065,
+      "e": 3.564
+     },
+     {
+      "w": "com",
+      "s": 3.599,
+      "e": 3.704
+     },
+     {
+      "w": "quem",
+      "s": 3.75,
+      "e": 3.889
+     },
+     {
+      "w": "precisa,",
+      "s": 3.936,
+      "e": 4.609
      },
      {
       "w": "e",
-      "s": 2.81,
-      "e": 2.833
+      "s": 4.644,
+      "e": 4.76
      },
      {
       "w": "segue",
-      "s": 2.891,
-      "e": 3.146
+      "s": 4.853,
+      "e": 5.178
      },
      {
       "w": "pra",
-      "s": 3.193,
-      "e": 3.274
+      "s": 5.224,
+      "e": 5.352
      },
      {
       "w": "mais",
-      "s": 3.309,
-      "e": 3.448
+      "s": 5.399,
+      "e": 5.573
      },
      {
       "w": "contas.",
-      "s": 3.518,
-      "e": 4.18
+      "s": 5.631,
+      "e": 6.316
      }
     ]
    }
@@ -2627,84 +2702,109 @@
     "top": "Você já se paga *13º*?",
     "keyword": "Comenta SIM ou NÃO",
     "bottom": "e segue pra mais contas de preço",
-    "dur": 5.29,
-    "say": "Você já se paga décimo terceiro? Comenta sim ou não, e segue pra mais contas.",
-    "voice": "voz/ig1130-r6-05.mp3",
+    "dur": 7.49,
+    "say": "Você já se paga décimo terceiro? Comenta sim ou não. Curte, compartilha com quem precisa, e segue pra mais contas.",
+    "voice": "voz/r6-05.mp3",
     "words": [
      {
       "w": "Você",
       "s": 0.0,
-      "e": 0.244
+      "e": 0.267
      },
      {
       "w": "já",
-      "s": 0.313,
-      "e": 0.383
+      "s": 0.337,
+      "e": 0.395
      },
      {
       "w": "se",
-      "s": 0.43,
+      "s": 0.441,
       "e": 0.522
      },
      {
       "w": "paga",
       "s": 0.58,
-      "e": 0.836
+      "e": 0.813
      },
      {
       "w": "décimo",
-      "s": 0.882,
-      "e": 1.207
+      "s": 0.871,
+      "e": 1.219
      },
      {
       "w": "terceiro?",
-      "s": 1.231,
-      "e": 1.73
+      "s": 1.254,
+      "e": 1.625
      },
      {
       "w": "Comenta",
-      "s": 1.753,
-      "e": 2.194
+      "s": 1.649,
+      "e": 1.974
      },
      {
       "w": "sim",
-      "s": 2.252,
-      "e": 2.38
+      "s": 2.02,
+      "e": 2.159
      },
      {
       "w": "ou",
-      "s": 2.473,
-      "e": 2.519
+      "s": 2.218,
+      "e": 2.276
      },
      {
-      "w": "não,",
-      "s": 2.577,
-      "e": 2.821
+      "w": "não.",
+      "s": 2.345,
+      "e": 2.589
+     },
+     {
+      "w": "Curte,",
+      "s": 2.914,
+      "e": 3.506
+     },
+     {
+      "w": "compartilha",
+      "s": 3.529,
+      "e": 4.04
+     },
+     {
+      "w": "com",
+      "s": 4.075,
+      "e": 4.168
+     },
+     {
+      "w": "quem",
+      "s": 4.214,
+      "e": 4.342
+     },
+     {
+      "w": "precisa,",
+      "s": 4.389,
+      "e": 5.05
      },
      {
       "w": "e",
-      "s": 2.844,
-      "e": 2.902
+      "s": 5.097,
+      "e": 5.166
      },
      {
       "w": "segue",
-      "s": 2.949,
-      "e": 3.216
+      "s": 5.236,
+      "e": 5.492
      },
      {
       "w": "pra",
-      "s": 3.251,
-      "e": 3.379
+      "s": 5.538,
+      "e": 5.654
      },
      {
       "w": "mais",
-      "s": 3.425,
-      "e": 3.587
+      "s": 5.7,
+      "e": 5.863
      },
      {
       "w": "contas.",
-      "s": 3.657,
-      "e": 4.458
+      "s": 5.944,
+      "e": 6.641
      }
     ]
    }
@@ -3135,74 +3235,99 @@
     "top": "Vai vender *kit de amigo secreto*?",
     "keyword": "Comenta KIT",
     "bottom": "e segue pra mais contas de confeitaria",
-    "dur": 4.82,
-    "say": "Vai vender kit de amigo secreto? Comenta kit, e segue pra mais contas.",
-    "voice": "voz/ig1130-r7-05.mp3",
+    "dur": 8.27,
+    "say": "Vai vender kit de amigo secreto? Comenta kit. Curte, compartilha com quem precisa, e segue pra mais contas.",
+    "voice": "voz/r7-05.mp3",
     "words": [
      {
       "w": "Vai",
       "s": 0.0,
-      "e": 0.104
+      "e": 0.174
      },
      {
       "w": "vender",
-      "s": 0.139,
-      "e": 0.43
+      "s": 0.197,
+      "e": 0.476
      },
      {
       "w": "kit",
-      "s": 0.476,
-      "e": 0.639
+      "s": 0.522,
+      "e": 0.778
      },
      {
       "w": "de",
-      "s": 0.755,
-      "e": 0.813
+      "s": 0.813,
+      "e": 0.859
      },
      {
       "w": "amigo",
-      "s": 0.848,
-      "e": 1.08
+      "s": 0.882,
+      "e": 1.115
      },
      {
       "w": "secreto?",
-      "s": 1.126,
-      "e": 1.637
+      "s": 1.149,
+      "e": 1.741
      },
      {
       "w": "Comenta",
-      "s": 1.753,
-      "e": 2.136
+      "s": 1.95,
+      "e": 2.345
      },
      {
-      "w": "kit,",
-      "s": 2.194,
-      "e": 2.508
+      "w": "kit.",
+      "s": 2.392,
+      "e": 2.844
+     },
+     {
+      "w": "Curte,",
+      "s": 3.228,
+      "e": 3.843
+     },
+     {
+      "w": "compartilha",
+      "s": 3.878,
+      "e": 4.412
+     },
+     {
+      "w": "com",
+      "s": 4.447,
+      "e": 4.563
+     },
+     {
+      "w": "quem",
+      "s": 4.609,
+      "e": 4.737
+     },
+     {
+      "w": "precisa,",
+      "s": 4.795,
+      "e": 5.55
      },
      {
       "w": "e",
-      "s": 2.554,
-      "e": 2.635
+      "s": 5.793,
+      "e": 5.909
      },
      {
       "w": "segue",
-      "s": 2.705,
-      "e": 2.949
+      "s": 5.991,
+      "e": 6.246
      },
      {
       "w": "pra",
-      "s": 2.984,
-      "e": 3.111
+      "s": 6.281,
+      "e": 6.397
      },
      {
       "w": "mais",
-      "s": 3.158,
-      "e": 3.32
+      "s": 6.432,
+      "e": 6.606
      },
      {
       "w": "contas.",
-      "s": 3.379,
-      "e": 3.994
+      "s": 6.676,
+      "e": 7.43
      }
     ]
    }

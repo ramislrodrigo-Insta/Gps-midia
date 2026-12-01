@@ -19,3 +19,7 @@ O Rodrigo pode mandar um arquivo por episódio (`audio/ep02.mp3` …), gerado a 
 - Episódios narrados com voz sintética: publicar com `metadata.youtube.isAiGenerated: true`.
 - ana-ep01-narrado publicado em 24/11 (substitui o ep01 sem narração; o Rodrigo apaga o antigo no YouTube Studio).
 - Buffer exige `metadata.youtube.type: "short"` nos Shorts.
+
+## Chamada final (Rodrigo, 01/12/2026)
+- A última fala de todo episódio pede comentário + curtir + compartilhar + se inscrever. As falas finais dos eps. 4-9 foram regravadas no ElevenLabs (voz Jenifer, `GOkMqfyKMLVUcYfO2WbB`) com o texto novo, já em `roteiros-dez.json` e `audio/`.
+- Na cena `cta`, use `"follow": "Se inscreve"` (a fileira Curte · Compartilha · Se inscreve aparece sozinha).
