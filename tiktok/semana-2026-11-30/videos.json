@@ -5116,5 +5116,1270 @@
    }
   ],
   "caption": "Dezembro lotado. Janeiro no vermelho.\n\nEm dezembro, 160 atendimentos de R$ 50 faturam R$ 8.000: tirando R$ 2.500 de contas e R$ 1.600 de material, sobram R$ 3.900. Em janeiro vem metade dos clientes, o aluguel chega igual e sobram só R$ 700. Separando R$ 1.000 de dezembro, janeiro fecha com R$ 1.700.\n\nSeu janeiro é fraco? Comenta SIM ou NÃO 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#salaodebeleza #barbearia #precificacao #gestaofinanceira #mei"
+ },
+ {
+  "id": "t23",
+  "dueAt": "2026-12-06T12:00:00-03:00",
+  "pilar": "educativo",
+  "nicho": "confeitaria",
+  "formato": "estilo claro: manchete + cupom + personagem + app (cesta de Natal)",
+  "narrado": true,
+  "estilo": "claro",
+  "bg": "rosa",
+  "nicho_selo": "CONFEITARIA",
+  "music": "trilha1.m4a",
+  "scenes": [
+   {
+    "type": "headline",
+    "lines": [
+     "Cesta de Natal",
+     "a *R$ 120*.",
+     "Sobra _quanto_?"
+    ],
+    "who": "ana",
+    "mood": "happy",
+    "moods": [
+     {
+      "mood": "shock",
+      "cue": "sobra",
+      "at": 1.684
+     }
+    ],
+    "charTop": 700,
+    "say": "Cesta de Natal a cento e vinte reais. Sobra quanto?",
+    "voice": "voz/t23-01.mp3",
+    "words": [
+     {
+      "w": "Cesta",
+      "s": 0.0,
+      "e": 0.325
+     },
+     {
+      "w": "de",
+      "s": 0.372,
+      "e": 0.441
+     },
+     {
+      "w": "Natal",
+      "s": 0.499,
+      "e": 0.824
+     },
+     {
+      "w": "a",
+      "s": 0.882,
+      "e": 0.917
+     },
+     {
+      "w": "cento",
+      "s": 0.964,
+      "e": 1.173
+     },
+     {
+      "w": "e",
+      "s": 1.196,
+      "e": 1.231
+     },
+     {
+      "w": "vinte",
+      "s": 1.265,
+      "e": 1.474
+     },
+     {
+      "w": "reais.",
+      "s": 1.533,
+      "e": 1.765
+     },
+     {
+      "w": "Sobra",
+      "s": 1.834,
+      "e": 2.078
+     },
+     {
+      "w": "quanto?",
+      "s": 2.125,
+      "e": 2.508
+     }
+    ],
+    "dur": 2.88
+   },
+   {
+    "type": "receipt",
+    "title": "Cesta de Natal",
+    "lines": [
+     {
+      "l": "Panetone caseiro",
+      "v": "R$ 20,00",
+      "cue": "panetone",
+      "at": 0
+     },
+     {
+      "l": "Trufas e biscoitos",
+      "v": "R$ 22,00",
+      "cue": "trufas",
+      "at": 1.487
+     },
+     {
+      "l": "Cesta, palha e laço",
+      "v": "R$ 25,00",
+      "cue": "cesta",
+      "at": 3.449
+     },
+     {
+      "l": "Cartão e embalagem",
+      "v": "R$ 5,00",
+      "cue": "cartao",
+      "at": 4.866
+     }
+    ],
+    "total": {
+     "l": "MATERIAL",
+     "v": "R$ 72,00",
+     "cue": "material",
+     "at": 6.108
+    },
+    "say": "Panetone, vinte. Trufas e biscoitos, vinte e dois. Cesta e laço, vinte e cinco. Cartão, cinco. Material: setenta e dois.",
+    "voice": "voz/t23-02.mp3",
+    "words": [
+     {
+      "w": "Panetone,",
+      "s": 0.0,
+      "e": 0.569
+     },
+     {
+      "w": "vinte.",
+      "s": 0.604,
+      "e": 1.033
+     },
+     {
+      "w": "Trufas",
+      "s": 1.637,
+      "e": 1.927
+     },
+     {
+      "w": "e",
+      "s": 1.962,
+      "e": 1.985
+     },
+     {
+      "w": "biscoitos,",
+      "s": 2.02,
+      "e": 2.589
+     },
+     {
+      "w": "vinte",
+      "s": 2.647,
+      "e": 2.902
+     },
+     {
+      "w": "e",
+      "s": 2.949,
+      "e": 2.995
+     },
+     {
+      "w": "dois.",
+      "s": 3.053,
+      "e": 3.425
+     },
+     {
+      "w": "Cesta",
+      "s": 3.599,
+      "e": 3.878
+     },
+     {
+      "w": "e",
+      "s": 3.924,
+      "e": 3.947
+     },
+     {
+      "w": "laço,",
+      "s": 3.994,
+      "e": 4.296
+     },
+     {
+      "w": "vinte",
+      "s": 4.319,
+      "e": 4.574
+     },
+     {
+      "w": "e",
+      "s": 4.609,
+      "e": 4.644
+     },
+     {
+      "w": "cinco.",
+      "s": 4.679,
+      "e": 4.981
+     },
+     {
+      "w": "Cartão,",
+      "s": 5.016,
+      "e": 5.41
+     },
+     {
+      "w": "cinco.",
+      "s": 5.433,
+      "e": 5.747
+     },
+     {
+      "w": "Material:",
+      "s": 6.258,
+      "e": 6.711
+     },
+     {
+      "w": "setenta",
+      "s": 6.92,
+      "e": 7.314
+     },
+     {
+      "w": "e",
+      "s": 7.338,
+      "e": 7.361
+     },
+     {
+      "w": "dois.",
+      "s": 7.407,
+      "e": 7.802
+     }
+    ],
+    "dur": 8.19
+   },
+   {
+    "type": "char",
+    "who": "ana",
+    "mood": "happy",
+    "moods": [
+     {
+      "mood": "tired",
+      "cue": "mas",
+      "at": 1.487
+     }
+    ],
+    "cards": [
+     {
+      "big": {
+       "label": "Parece que sobra",
+       "value": "+R$ 48",
+       "tone": "good"
+      },
+      "w": 460,
+      "at": 0,
+      "until": 1.61
+     },
+     {
+      "big": {
+       "label": "montando tudo",
+       "value": "3 horas",
+       "tone": "bad"
+      },
+      "w": 460,
+      "cue": "montar",
+      "at": 1.661
+     }
+    ],
+    "charTop": 620,
+    "cardsTop": 270,
+    "stickers": [
+     {
+      "text": "Parece bom, né?",
+      "cue": "parece",
+      "top": 505,
+      "rot": -5,
+      "color": "y",
+      "at": 0
+     }
+    ],
+    "say": "Parece que sobram quarenta e oito. Mas montar tudo leva três horas.",
+    "voice": "voz/t23-03.mp3",
+    "words": [
+     {
+      "w": "Parece",
+      "s": 0.0,
+      "e": 0.313
+     },
+     {
+      "w": "que",
+      "s": 0.337,
+      "e": 0.406
+     },
+     {
+      "w": "sobram",
+      "s": 0.464,
+      "e": 0.731
+     },
+     {
+      "w": "quarenta",
+      "s": 0.778,
+      "e": 1.103
+     },
+     {
+      "w": "e",
+      "s": 1.126,
+      "e": 1.149
+     },
+     {
+      "w": "oito.",
+      "s": 1.196,
+      "e": 1.463
+     },
+     {
+      "w": "Mas",
+      "s": 1.637,
+      "e": 1.765
+     },
+     {
+      "w": "montar",
+      "s": 1.811,
+      "e": 2.09
+     },
+     {
+      "w": "tudo",
+      "s": 2.136,
+      "e": 2.345
+     },
+     {
+      "w": "leva",
+      "s": 2.403,
+      "e": 2.589
+     },
+     {
+      "w": "três",
+      "s": 2.624,
+      "e": 2.868
+     },
+     {
+      "w": "horas.",
+      "s": 2.914,
+      "e": 3.855
+     }
+    ],
+    "dur": 4.24
+   },
+   {
+    "type": "receipt",
+    "title": "Cesta a R$ 120",
+    "kicker": "A CONTA DE VERDADE",
+    "lines": [
+     {
+      "l": "Preço da cesta",
+      "v": "R$ 120",
+      "at": 0
+     },
+     {
+      "l": "Material",
+      "v": "− R$ 72",
+      "at": 0
+     },
+     {
+      "l": "Sua hora",
+      "v": "− R$ 45",
+      "tone": "bad",
+      "note": "3 horas × R$ 15, a que ninguém conta",
+      "cue": "quinze",
+      "at": 0.616
+     }
+    ],
+    "total": {
+     "l": "SOBRA",
+     "v": "R$ 3",
+     "tone": "bad",
+     "cue": "sobram",
+     "at": 1.65
+    },
+    "stickers": [
+     {
+      "text": "Quase de graça",
+      "cue": "tres",
+      "color": "red",
+      "top": 900,
+      "rot": -7,
+      "at": 2.021
+     }
+    ],
+    "say": "Com a sua hora a quinze reais, sobram três reais por cesta.",
+    "voice": "voz/t23-04.mp3",
+    "words": [
+     {
+      "w": "Com",
+      "s": 0.0,
+      "e": 0.163
+     },
+     {
+      "w": "a",
+      "s": 0.186,
+      "e": 0.209
+     },
+     {
+      "w": "sua",
+      "s": 0.244,
+      "e": 0.395
+     },
+     {
+      "w": "hora",
+      "s": 0.464,
+      "e": 0.639
+     },
+     {
+      "w": "a",
+      "s": 0.662,
+      "e": 0.697
+     },
+     {
+      "w": "quinze",
+      "s": 0.766,
+      "e": 1.08
+     },
+     {
+      "w": "reais,",
+      "s": 1.138,
+      "e": 1.683
+     },
+     {
+      "w": "sobram",
+      "s": 1.8,
+      "e": 2.136
+     },
+     {
+      "w": "três",
+      "s": 2.171,
+      "e": 2.392
+     },
+     {
+      "w": "reais",
+      "s": 2.461,
+      "e": 2.717
+     },
+     {
+      "w": "por",
+      "s": 2.763,
+      "e": 2.879
+     },
+     {
+      "w": "cesta.",
+      "s": 2.926,
+      "e": 3.39
+     }
+    ],
+    "dur": 3.77
+   },
+   {
+    "type": "app",
+    "sub": "em 2 min",
+    "timer": 6,
+    "kicker": "EXEMPLO · CESTA DE NATAL",
+    "cards": [
+     {
+      "label": "1 · Custo + seu trabalho",
+      "value": "R$ 117,00",
+      "sub": "material e as suas 3 horas",
+      "cue": "custo",
+      "at": 0
+     },
+     {
+      "label": "2 · Preço com 25% de lucro",
+      "value": "R$ 156,00",
+      "sub": "R$ 117 ÷ 0,75",
+      "tone": "good",
+      "color": "good",
+      "cue": "vinte",
+      "at": 2.961
+     }
+    ],
+    "say": "Custo com o seu trabalho, cento e dezessete. Com vinte e cinco por cento de lucro, a cesta sai a cento e cinquenta e seis.",
+    "voice": "voz/t23-05.mp3",
+    "words": [
+     {
+      "w": "Custo",
+      "s": 0.0,
+      "e": 0.43
+     },
+     {
+      "w": "com",
+      "s": 0.476,
+      "e": 0.604
+     },
+     {
+      "w": "o",
+      "s": 0.639,
+      "e": 0.662
+     },
+     {
+      "w": "seu",
+      "s": 0.697,
+      "e": 0.801
+     },
+     {
+      "w": "trabalho,",
+      "s": 0.859,
+      "e": 1.37
+     },
+     {
+      "w": "cento",
+      "s": 1.393,
+      "e": 1.672
+     },
+     {
+      "w": "e",
+      "s": 1.695,
+      "e": 1.718
+     },
+     {
+      "w": "dezessete.",
+      "s": 1.776,
+      "e": 2.473
+     },
+     {
+      "w": "Com",
+      "s": 2.856,
+      "e": 3.053
+     },
+     {
+      "w": "vinte",
+      "s": 3.111,
+      "e": 3.379
+     },
+     {
+      "w": "e",
+      "s": 3.402,
+      "e": 3.425
+     },
+     {
+      "w": "cinco",
+      "s": 3.448,
+      "e": 3.692
+     },
+     {
+      "w": "por",
+      "s": 3.738,
+      "e": 3.855
+     },
+     {
+      "w": "cento",
+      "s": 3.901,
+      "e": 4.145
+     },
+     {
+      "w": "de",
+      "s": 4.191,
+      "e": 4.261
+     },
+     {
+      "w": "lucro,",
+      "s": 4.307,
+      "e": 4.725
+     },
+     {
+      "w": "a",
+      "s": 4.783,
+      "e": 4.853
+     },
+     {
+      "w": "cesta",
+      "s": 4.911,
+      "e": 5.224
+     },
+     {
+      "w": "sai",
+      "s": 5.271,
+      "e": 5.445
+     },
+     {
+      "w": "a",
+      "s": 5.503,
+      "e": 5.526
+     },
+     {
+      "w": "cento",
+      "s": 5.561,
+      "e": 5.793
+     },
+     {
+      "w": "e",
+      "s": 5.817,
+      "e": 5.84
+     },
+     {
+      "w": "cinquenta",
+      "s": 5.863,
+      "e": 6.269
+     },
+     {
+      "w": "e",
+      "s": 6.293,
+      "e": 6.316
+     },
+     {
+      "w": "seis.",
+      "s": 6.374,
+      "e": 7.152
+     }
+    ],
+    "dur": 7.53
+   },
+   {
+    "type": "end",
+    "question": "Quanto você cobra na *cesta*? Comenta!",
+    "say": "Quanto você cobra na cesta de Natal? Comenta o seu preço. Curte, compartilha com quem precisa, e segue pra mais contas.",
+    "voice": "voz/t23-06.mp3",
+    "words": [
+     {
+      "w": "Quanto",
+      "s": 0.0,
+      "e": 0.255
+     },
+     {
+      "w": "você",
+      "s": 0.29,
+      "e": 0.476
+     },
+     {
+      "w": "cobra",
+      "s": 0.534,
+      "e": 0.813
+     },
+     {
+      "w": "na",
+      "s": 0.836,
+      "e": 0.906
+     },
+     {
+      "w": "cesta",
+      "s": 0.94,
+      "e": 1.173
+     },
+     {
+      "w": "de",
+      "s": 1.219,
+      "e": 1.277
+     },
+     {
+      "w": "Natal?",
+      "s": 1.335,
+      "e": 1.788
+     },
+     {
+      "w": "Comenta",
+      "s": 1.823,
+      "e": 2.218
+     },
+     {
+      "w": "o",
+      "s": 2.241,
+      "e": 2.264
+     },
+     {
+      "w": "seu",
+      "s": 2.31,
+      "e": 2.45
+     },
+     {
+      "w": "preço.",
+      "s": 2.508,
+      "e": 2.914
+     },
+     {
+      "w": "Curte,",
+      "s": 3.042,
+      "e": 3.634
+     },
+     {
+      "w": "compartilha",
+      "s": 3.704,
+      "e": 4.284
+     },
+     {
+      "w": "com",
+      "s": 4.319,
+      "e": 4.435
+     },
+     {
+      "w": "quem",
+      "s": 4.47,
+      "e": 4.586
+     },
+     {
+      "w": "precisa,",
+      "s": 4.621,
+      "e": 5.236
+     },
+     {
+      "w": "e",
+      "s": 5.259,
+      "e": 5.352
+     },
+     {
+      "w": "segue",
+      "s": 5.422,
+      "e": 5.677
+     },
+     {
+      "w": "pra",
+      "s": 5.724,
+      "e": 5.84
+     },
+     {
+      "w": "mais",
+      "s": 5.875,
+      "e": 6.037
+     },
+     {
+      "w": "contas.",
+      "s": 6.095,
+      "e": 6.827
+     }
+    ],
+    "dur": 7.67
+   }
+  ],
+  "caption": "Cesta de Natal a R$ 120. Sobra quanto?\n\nPanetone, trufas, cesta e cartão somam R$ 72. Parece que sobram R$ 48, mas montar tudo leva 3 horas: com a sua hora a R$ 15, o custo de verdade é R$ 117 e sobram só R$ 3. Com 25% de lucro, a cesta seria R$ 156.\n\nQuanto você cobra na cesta de Natal? Comenta o valor 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #cestadenatal #natal #precificacao #confeitariacaseira"
+ },
+ {
+  "id": "t24",
+  "dueAt": "2026-12-06T20:00:00-03:00",
+  "pilar": "dor",
+  "nicho": "MEI / pequenos negócios",
+  "formato": "estilo claro: dor emocional curta (estilo t08) + cupom + personagem + app",
+  "narrado": true,
+  "estilo": "claro",
+  "bg": "creme",
+  "nicho_selo": "MEI",
+  "music": "trilha0.m4a",
+  "scenes": [
+   {
+    "type": "headline",
+    "lines": [
+     "Faturou *R$ 5 mil*.",
+     "Cadê o _dinheiro_?"
+    ],
+    "who": "beto",
+    "mood": "happy",
+    "moods": [
+     {
+      "mood": "shock",
+      "cue": "cade",
+      "at": 1.557
+     }
+    ],
+    "charTop": 640,
+    "say": "Faturou cinco mil no mês. Cadê o dinheiro?",
+    "voice": "voz/t24-01.mp3",
+    "words": [
+     {
+      "w": "Faturou",
+      "s": 0.0,
+      "e": 0.476
+     },
+     {
+      "w": "cinco",
+      "s": 0.522,
+      "e": 0.801
+     },
+     {
+      "w": "mil",
+      "s": 0.848,
+      "e": 0.987
+     },
+     {
+      "w": "no",
+      "s": 1.033,
+      "e": 1.115
+     },
+     {
+      "w": "mês.",
+      "s": 1.161,
+      "e": 1.579
+     },
+     {
+      "w": "Cadê",
+      "s": 1.707,
+      "e": 1.904
+     },
+     {
+      "w": "o",
+      "s": 1.927,
+      "e": 1.962
+     },
+     {
+      "w": "dinheiro?",
+      "s": 2.009,
+      "e": 2.461
+     }
+    ],
+    "dur": 2.86,
+    "size": 74
+   },
+   {
+    "type": "receipt",
+    "title": "Mês de R$ 5.000",
+    "lines": [
+     {
+      "l": "Mercadoria",
+      "v": "R$ 1.800",
+      "cue": "mercadoria",
+      "at": 0
+     },
+     {
+      "l": "Aluguel e contas",
+      "v": "R$ 900",
+      "cue": "aluguel",
+      "at": 1.406
+     },
+     {
+      "l": "Maquininha (3%)",
+      "v": "R$ 150",
+      "cue": "maquininha",
+      "at": 3.449
+     },
+     {
+      "l": "Imposto do MEI",
+      "v": "R$ 80",
+      "cue": "imposto",
+      "at": 5.133
+     }
+    ],
+    "total": {
+     "l": "SOBRA",
+     "v": "R$ 2.070",
+     "tone": "good",
+     "cue": "sobram",
+     "at": 6.804
+    },
+    "say": "Mercadoria, mil e oitocentos. Aluguel e contas, novecentos. Maquininha, cento e cinquenta. Imposto, oitenta. Sobram dois mil e setenta.",
+    "voice": "voz/t24-02.mp3",
+    "words": [
+     {
+      "w": "Mercadoria,",
+      "s": 0.0,
+      "e": 0.673
+     },
+     {
+      "w": "mil",
+      "s": 0.697,
+      "e": 0.824
+     },
+     {
+      "w": "e",
+      "s": 0.871,
+      "e": 0.906
+     },
+     {
+      "w": "oitocentos.",
+      "s": 0.94,
+      "e": 1.498
+     },
+     {
+      "w": "Aluguel",
+      "s": 1.556,
+      "e": 1.892
+     },
+     {
+      "w": "e",
+      "s": 1.962,
+      "e": 1.985
+     },
+     {
+      "w": "contas,",
+      "s": 2.032,
+      "e": 2.589
+     },
+     {
+      "w": "novecentos.",
+      "s": 2.705,
+      "e": 3.425
+     },
+     {
+      "w": "Maquininha,",
+      "s": 3.599,
+      "e": 4.203
+     },
+     {
+      "w": "cento",
+      "s": 4.272,
+      "e": 4.54
+     },
+     {
+      "w": "e",
+      "s": 4.563,
+      "e": 4.586
+     },
+     {
+      "w": "cinquenta.",
+      "s": 4.621,
+      "e": 5.166
+     },
+     {
+      "w": "Imposto,",
+      "s": 5.283,
+      "e": 5.944
+     },
+     {
+      "w": "oitenta.",
+      "s": 6.026,
+      "e": 6.629
+     },
+     {
+      "w": "Sobram",
+      "s": 6.954,
+      "e": 7.326
+     },
+     {
+      "w": "dois",
+      "s": 7.384,
+      "e": 7.616
+     },
+     {
+      "w": "mil",
+      "s": 7.686,
+      "e": 7.883
+     },
+     {
+      "w": "e",
+      "s": 7.976,
+      "e": 8.057
+     },
+     {
+      "w": "setenta.",
+      "s": 8.115,
+      "e": 8.916
+     }
+    ],
+    "dur": 9.31
+   },
+   {
+    "type": "char",
+    "who": "beto",
+    "mood": "neutral",
+    "moods": [
+     {
+      "mood": "sad",
+      "cue": "faltou",
+      "at": 2.567
+     }
+    ],
+    "cards": [
+     {
+      "big": {
+       "label": "Tirou pra casa",
+       "value": "R$ 2.500",
+       "tone": "bad"
+      },
+      "w": 560,
+      "cue": "tirou",
+      "at": 0.256,
+      "until": 2.52
+     },
+     {
+      "big": {
+       "label": "Faltou",
+       "value": "− R$ 430",
+       "tone": "bad"
+      },
+      "w": 560,
+      "cue": "faltou",
+      "at": 2.567
+     }
+    ],
+    "charTop": 620,
+    "cardsTop": 270,
+    "stickers": [
+     {
+      "text": "Sem anotar",
+      "cue": "sem",
+      "top": 505,
+      "rot": -5,
+      "color": "y",
+      "at": 1.928
+     }
+    ],
+    "say": "Mas você tirou dois mil e quinhentos pra casa, sem anotar. Faltou quatrocentos e trinta.",
+    "voice": "voz/t24-03.mp3",
+    "words": [
+     {
+      "w": "Mas",
+      "s": 0.0,
+      "e": 0.163
+     },
+     {
+      "w": "você",
+      "s": 0.197,
+      "e": 0.36
+     },
+     {
+      "w": "tirou",
+      "s": 0.406,
+      "e": 0.639
+     },
+     {
+      "w": "dois",
+      "s": 0.697,
+      "e": 0.848
+     },
+     {
+      "w": "mil",
+      "s": 0.894,
+      "e": 1.033
+     },
+     {
+      "w": "e",
+      "s": 1.068,
+      "e": 1.091
+     },
+     {
+      "w": "quinhentos",
+      "s": 1.138,
+      "e": 1.451
+     },
+     {
+      "w": "pra",
+      "s": 1.498,
+      "e": 1.591
+     },
+     {
+      "w": "casa,",
+      "s": 1.649,
+      "e": 2.043
+     },
+     {
+      "w": "sem",
+      "s": 2.078,
+      "e": 2.194
+     },
+     {
+      "w": "anotar.",
+      "s": 2.229,
+      "e": 2.682
+     },
+     {
+      "w": "Faltou",
+      "s": 2.717,
+      "e": 2.984
+     },
+     {
+      "w": "quatrocentos",
+      "s": 3.03,
+      "e": 3.599
+     },
+     {
+      "w": "e",
+      "s": 3.657,
+      "e": 3.68
+     },
+     {
+      "w": "trinta.",
+      "s": 3.727,
+      "e": 4.18
+     }
+    ],
+    "dur": 4.56
+   },
+   {
+    "type": "app",
+    "sub": "salário fixo",
+    "timer": 5,
+    "kicker": "EXEMPLO · MEI",
+    "cards": [
+     {
+      "label": "1 · Seu salário fixo",
+      "value": "R$ 2.000",
+      "sub": "todo mês, no mesmo dia",
+      "cue": "salario",
+      "at": 0.117
+     },
+     {
+      "label": "2 · Fica no caixa",
+      "value": "+ R$ 70",
+      "sub": "R$ 2.070 − R$ 2.000",
+      "tone": "good",
+      "color": "good",
+      "cue": "setenta",
+      "at": 2.799
+     }
+    ],
+    "say": "Com um salário fixo de dois mil, o negócio fecha o mês com setenta no caixa.",
+    "voice": "voz/t24-04.mp3",
+    "words": [
+     {
+      "w": "Com",
+      "s": 0.0,
+      "e": 0.151
+     },
+     {
+      "w": "um",
+      "s": 0.186,
+      "e": 0.232
+     },
+     {
+      "w": "salário",
+      "s": 0.267,
+      "e": 0.546
+     },
+     {
+      "w": "fixo",
+      "s": 0.58,
+      "e": 0.801
+     },
+     {
+      "w": "de",
+      "s": 0.848,
+      "e": 0.917
+     },
+     {
+      "w": "dois",
+      "s": 0.975,
+      "e": 1.219
+     },
+     {
+      "w": "mil,",
+      "s": 1.3,
+      "e": 1.649
+     },
+     {
+      "w": "o",
+      "s": 1.683,
+      "e": 1.707
+     },
+     {
+      "w": "negócio",
+      "s": 1.753,
+      "e": 2.078
+     },
+     {
+      "w": "fecha",
+      "s": 2.125,
+      "e": 2.368
+     },
+     {
+      "w": "o",
+      "s": 2.392,
+      "e": 2.415
+     },
+     {
+      "w": "mês",
+      "s": 2.485,
+      "e": 2.728
+     },
+     {
+      "w": "com",
+      "s": 2.775,
+      "e": 2.902
+     },
+     {
+      "w": "setenta",
+      "s": 2.949,
+      "e": 3.413
+     },
+     {
+      "w": "no",
+      "s": 3.448,
+      "e": 3.541
+     },
+     {
+      "w": "caixa.",
+      "s": 3.576,
+      "e": 4.226
+     }
+    ],
+    "dur": 4.61
+   },
+   {
+    "type": "end",
+    "question": "Você tem *salário fixo*? Comenta SIM ou NÃO!",
+    "say": "Você tem salário fixo? Comenta sim ou não. Curte, compartilha com quem precisa, e segue pra mais contas.",
+    "voice": "voz/t24-05.mp3",
+    "words": [
+     {
+      "w": "Você",
+      "s": 0.0,
+      "e": 0.244
+     },
+     {
+      "w": "tem",
+      "s": 0.302,
+      "e": 0.406
+     },
+     {
+      "w": "salário",
+      "s": 0.441,
+      "e": 0.731
+     },
+     {
+      "w": "fixo?",
+      "s": 0.766,
+      "e": 1.265
+     },
+     {
+      "w": "Comenta",
+      "s": 1.474,
+      "e": 1.869
+     },
+     {
+      "w": "sim",
+      "s": 1.916,
+      "e": 2.067
+     },
+     {
+      "w": "ou",
+      "s": 2.125,
+      "e": 2.171
+     },
+     {
+      "w": "não.",
+      "s": 2.229,
+      "e": 2.485
+     },
+     {
+      "w": "Curte,",
+      "s": 2.694,
+      "e": 3.1
+     },
+     {
+      "w": "compartilha",
+      "s": 3.123,
+      "e": 3.599
+     },
+     {
+      "w": "com",
+      "s": 3.634,
+      "e": 3.727
+     },
+     {
+      "w": "quem",
+      "s": 3.762,
+      "e": 3.889
+     },
+     {
+      "w": "precisa,",
+      "s": 3.924,
+      "e": 4.54
+     },
+     {
+      "w": "e",
+      "s": 4.586,
+      "e": 4.656
+     },
+     {
+      "w": "segue",
+      "s": 4.714,
+      "e": 4.957
+     },
+     {
+      "w": "pra",
+      "s": 5.004,
+      "e": 5.085
+     },
+     {
+      "w": "mais",
+      "s": 5.132,
+      "e": 5.283
+     },
+     {
+      "w": "contas.",
+      "s": 5.341,
+      "e": 6.13
+     }
+    ],
+    "dur": 6.96
+   }
+  ],
+  "caption": "Faturou R$ 5 mil. Cadê o dinheiro?\n\nMercadoria, aluguel, maquininha e imposto do MEI levam R$ 2.930 e sobram R$ 2.070. Tirando R$ 2.500 pra casa sem anotar, faltam R$ 430. Com um salário fixo de R$ 2.000, o mês fecha com R$ 70 no caixa.\n\nVocê tem salário fixo no seu negócio? Comenta SIM ou NÃO 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#mei #precificacao #gestaofinanceira #empreendedorismo #pequenosnegocios"
  }
 ]

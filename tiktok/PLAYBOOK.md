@@ -147,3 +147,4 @@ TikTok bloqueia leitura direta de vídeos; não inventar números de outros perf
 - t17 somou 50%, lucro não é 50% (revenda, educativo, markup x margem) · t18 bolo de R$ 50 no app, caiu R$ 37 (confeitaria, dor, delivery) — narrados em 29/11 (refeitos com a chave)
 - t19 comissão ou aluguel de cadeira? abaixo de 65 cortes a comissão ganha (barbearia, educativo) · t20 Erro nº3 esqueceu o gás (confeitaria, série) — narrados em 29/11
 - t21 kit de trufas a R$ 35, sobra R$ 5 (confeitaria, educativo, Natal, bolo + relógio) · t22 dezembro lotado, janeiro no vermelho (salão/barbearia, dor emocional, balança) — narrados em 30/11
+- t23 cesta de Natal a R$ 120, sobra R$ 3 (confeitaria, educativo, Natal) · t24 faturou R$ 5 mil, cadê o dinheiro? salário fixo (MEI, dor emocional) — estilo claro, narrados em 01/12
