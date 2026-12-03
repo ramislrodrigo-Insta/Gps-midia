@@ -1,0 +1,1217 @@
+[
+ {
+  "id": "t25",
+  "dueAt": "2026-12-07T12:00:00-03:00",
+  "pilar": "educativo",
+  "nicho": "confeitaria",
+  "formato": "estilo claro: manchete + cupom + personagem + app (bolo de andar de fim de ano)",
+  "narrado": true,
+  "estilo": "claro",
+  "bg": "blush",
+  "nicho_selo": "CONFEITARIA",
+  "music": "trilha2.m4a",
+  "scenes": [
+   {
+    "type": "headline",
+    "lines": [
+     "Bolo de andar",
+     "a *R$ 250*?",
+     "_Pagou_ pra trabalhar."
+    ],
+    "who": "ana",
+    "mood": "happy",
+    "moods": [
+     {
+      "mood": "shock",
+      "cue": "pagou",
+      "at": 2.636
+     }
+    ],
+    "charTop": 700,
+    "say": "Bolo de andar a duzentos e cinquenta reais? Você pagou pra trabalhar.",
+    "voice": "voz/t25-01.mp3",
+    "words": [
+     {
+      "w": "Bolo",
+      "s": 0.0,
+      "e": 0.348
+     },
+     {
+      "w": "de",
+      "s": 0.383,
+      "e": 0.453
+     },
+     {
+      "w": "andar",
+      "s": 0.488,
+      "e": 0.743
+     },
+     {
+      "w": "a",
+      "s": 0.801,
+      "e": 0.824
+     },
+     {
+      "w": "duzentos",
+      "s": 0.882,
+      "e": 1.3
+     },
+     {
+      "w": "e",
+      "s": 1.347,
+      "e": 1.37
+     },
+     {
+      "w": "cinquenta",
+      "s": 1.393,
+      "e": 1.788
+     },
+     {
+      "w": "reais?",
+      "s": 1.823,
+      "e": 2.438
+     },
+     {
+      "w": "Você",
+      "s": 2.554,
+      "e": 2.728
+     },
+     {
+      "w": "pagou",
+      "s": 2.786,
+      "e": 2.972
+     },
+     {
+      "w": "pra",
+      "s": 3.007,
+      "e": 3.088
+     },
+     {
+      "w": "trabalhar.",
+      "s": 3.123,
+      "e": 3.669
+     }
+    ],
+    "dur": 4.06
+   },
+   {
+    "type": "receipt",
+    "title": "Bolo de 2 andares",
+    "lines": [
+     {
+      "l": "Ingredientes",
+      "v": "R$ 70,00",
+      "cue": "ingredientes",
+      "at": 0
+     },
+     {
+      "l": "Decoração e topo",
+      "v": "R$ 40,00",
+      "cue": "decoracao",
+      "at": 1.127
+     },
+     {
+      "l": "Caixa e entrega",
+      "v": "R$ 40,00",
+      "cue": "caixa",
+      "at": 2.218
+     }
+    ],
+    "total": {
+     "l": "MATERIAL",
+     "v": "R$ 150,00",
+     "cue": "total",
+     "at": 3.646
+    },
+    "say": "Ingredientes, setenta. Decoração, quarenta. Caixa e entrega, quarenta. Total: cento e cinquenta.",
+    "voice": "voz/t25-02.mp3",
+    "words": [
+     {
+      "w": "Ingredientes,",
+      "s": 0.0,
+      "e": 0.58
+     },
+     {
+      "w": "setenta.",
+      "s": 0.755,
+      "e": 1.242
+     },
+     {
+      "w": "Decoração,",
+      "s": 1.277,
+      "e": 1.788
+     },
+     {
+      "w": "quarenta.",
+      "s": 1.811,
+      "e": 2.287
+     },
+     {
+      "w": "Caixa",
+      "s": 2.368,
+      "e": 2.752
+     },
+     {
+      "w": "e",
+      "s": 2.81,
+      "e": 2.833
+     },
+     {
+      "w": "entrega,",
+      "s": 2.856,
+      "e": 3.32
+     },
+     {
+      "w": "quarenta.",
+      "s": 3.344,
+      "e": 3.773
+     },
+     {
+      "w": "Total:",
+      "s": 3.796,
+      "e": 4.261
+     },
+     {
+      "w": "cento",
+      "s": 4.319,
+      "e": 4.725
+     },
+     {
+      "w": "e",
+      "s": 4.841,
+      "e": 4.934
+     },
+     {
+      "w": "cinquenta.",
+      "s": 4.969,
+      "e": 5.48
+     }
+    ],
+    "dur": 5.86
+   },
+   {
+    "type": "char",
+    "who": "ana",
+    "mood": "happy",
+    "moods": [
+     {
+      "mood": "tired",
+      "cue": "mas",
+      "at": 1.441
+     }
+    ],
+    "cards": [
+     {
+      "big": {
+       "label": "Parece que sobra",
+       "value": "+R$ 100",
+       "tone": "good"
+      },
+      "w": 460,
+      "at": 0,
+      "until": 1.82
+     },
+     {
+      "big": {
+       "label": "fazendo e decorando",
+       "value": "8 horas",
+       "tone": "bad"
+      },
+      "w": 460,
+      "cue": "oito",
+      "at": 1.87
+     }
+    ],
+    "charTop": 620,
+    "cardsTop": 270,
+    "stickers": [
+     {
+      "text": "Parece bom, né?",
+      "cue": "parece",
+      "top": 505,
+      "rot": -5,
+      "color": "y",
+      "at": 0
+     }
+    ],
+    "say": "Parece que sobram cem. Mas são oito horas de trabalho.",
+    "voice": "voz/t25-03.mp3",
+    "words": [
+     {
+      "w": "Parece",
+      "s": 0.0,
+      "e": 0.325
+     },
+     {
+      "w": "que",
+      "s": 0.348,
+      "e": 0.418
+     },
+     {
+      "w": "sobram",
+      "s": 0.476,
+      "e": 0.848
+     },
+     {
+      "w": "cem.",
+      "s": 0.906,
+      "e": 1.265
+     },
+     {
+      "w": "Mas",
+      "s": 1.591,
+      "e": 1.788
+     },
+     {
+      "w": "são",
+      "s": 1.811,
+      "e": 1.985
+     },
+     {
+      "w": "oito",
+      "s": 2.02,
+      "e": 2.287
+     },
+     {
+      "w": "horas",
+      "s": 2.334,
+      "e": 2.566
+     },
+     {
+      "w": "de",
+      "s": 2.601,
+      "e": 2.659
+     },
+     {
+      "w": "trabalho.",
+      "s": 2.705,
+      "e": 3.529
+     }
+    ],
+    "dur": 3.93
+   },
+   {
+    "type": "receipt",
+    "title": "Bolo a R$ 250",
+    "kicker": "A CONTA DE VERDADE",
+    "lines": [
+     {
+      "l": "Preço do bolo",
+      "v": "R$ 250",
+      "at": 0
+     },
+     {
+      "l": "Material",
+      "v": "− R$ 150",
+      "at": 0
+     },
+     {
+      "l": "Sua hora",
+      "v": "− R$ 120",
+      "tone": "bad",
+      "note": "8 horas × R$ 15, a que ninguém conta",
+      "cue": "quinze",
+      "at": 0.837
+     }
+    ],
+    "total": {
+     "l": "RESULTADO",
+     "v": "− R$ 20",
+     "tone": "bad",
+     "cue": "perde",
+     "at": 1.847
+    },
+    "stickers": [
+     {
+      "text": "Pagou pra trabalhar",
+      "cue": "vinte",
+      "color": "red",
+      "top": 900,
+      "rot": -7,
+      "at": 2.172
+     }
+    ],
+    "say": "Com a sua hora a quinze reais, você perde vinte reais no bolo.",
+    "voice": "voz/t25-04.mp3",
+    "words": [
+     {
+      "w": "Com",
+      "s": 0.0,
+      "e": 0.174
+     },
+     {
+      "w": "a",
+      "s": 0.221,
+      "e": 0.244
+     },
+     {
+      "w": "sua",
+      "s": 0.302,
+      "e": 0.476
+     },
+     {
+      "w": "hora",
+      "s": 0.534,
+      "e": 0.731
+     },
+     {
+      "w": "a",
+      "s": 0.848,
+      "e": 0.906
+     },
+     {
+      "w": "quinze",
+      "s": 0.987,
+      "e": 1.3
+     },
+     {
+      "w": "reais,",
+      "s": 1.347,
+      "e": 1.718
+     },
+     {
+      "w": "você",
+      "s": 1.741,
+      "e": 1.916
+     },
+     {
+      "w": "perde",
+      "s": 1.997,
+      "e": 2.264
+     },
+     {
+      "w": "vinte",
+      "s": 2.322,
+      "e": 2.577
+     },
+     {
+      "w": "reais",
+      "s": 2.635,
+      "e": 2.937
+     },
+     {
+      "w": "no",
+      "s": 2.995,
+      "e": 3.077
+     },
+     {
+      "w": "bolo.",
+      "s": 3.135,
+      "e": 3.483
+     }
+    ],
+    "dur": 3.88
+   },
+   {
+    "type": "app",
+    "sub": "em 2 min",
+    "timer": 6,
+    "kicker": "EXEMPLO · BOLO DE ANDAR",
+    "cards": [
+     {
+      "label": "1 · Custo + seu trabalho",
+      "value": "R$ 270,00",
+      "sub": "material e as suas 8 horas",
+      "cue": "custo",
+      "at": 0
+     },
+     {
+      "label": "2 · Preço com 25% de lucro",
+      "value": "R$ 360,00",
+      "sub": "R$ 270 ÷ 0,75",
+      "tone": "good",
+      "color": "good",
+      "cue": "vinte",
+      "at": 1.963
+     }
+    ],
+    "say": "Custo real, duzentos e setenta. Com vinte e cinco por cento de lucro, trezentos e sessenta.",
+    "voice": "voz/t25-05.mp3",
+    "words": [
+     {
+      "w": "Custo",
+      "s": 0.0,
+      "e": 0.313
+     },
+     {
+      "w": "real,",
+      "s": 0.36,
+      "e": 0.627
+     },
+     {
+      "w": "duzentos",
+      "s": 0.65,
+      "e": 1.033
+     },
+     {
+      "w": "e",
+      "s": 1.057,
+      "e": 1.08
+     },
+     {
+      "w": "setenta.",
+      "s": 1.126,
+      "e": 1.66
+     },
+     {
+      "w": "Com",
+      "s": 1.985,
+      "e": 2.078
+     },
+     {
+      "w": "vinte",
+      "s": 2.113,
+      "e": 2.299
+     },
+     {
+      "w": "e",
+      "s": 2.322,
+      "e": 2.345
+     },
+     {
+      "w": "cinco",
+      "s": 2.368,
+      "e": 2.624
+     },
+     {
+      "w": "por",
+      "s": 2.67,
+      "e": 2.786
+     },
+     {
+      "w": "cento",
+      "s": 2.821,
+      "e": 3.042
+     },
+     {
+      "w": "de",
+      "s": 3.088,
+      "e": 3.158
+     },
+     {
+      "w": "lucro,",
+      "s": 3.204,
+      "e": 3.587
+     },
+     {
+      "w": "trezentos",
+      "s": 3.634,
+      "e": 4.029
+     },
+     {
+      "w": "e",
+      "s": 4.087,
+      "e": 4.11
+     },
+     {
+      "w": "sessenta.",
+      "s": 4.156,
+      "e": 5.108
+     }
+    ],
+    "dur": 5.5
+   },
+   {
+    "type": "end",
+    "question": "Quanto você cobra no *bolo de andar*? Comenta!",
+    "say": "Quanto você cobra no bolo de andar? Comenta. Curte, compartilha com quem precisa, e segue pra mais contas.",
+    "voice": "voz/t25-06.mp3",
+    "words": [
+     {
+      "w": "Quanto",
+      "s": 0.0,
+      "e": 0.29
+     },
+     {
+      "w": "você",
+      "s": 0.325,
+      "e": 0.511
+     },
+     {
+      "w": "cobra",
+      "s": 0.569,
+      "e": 0.824
+     },
+     {
+      "w": "no",
+      "s": 0.859,
+      "e": 0.917
+     },
+     {
+      "w": "bolo",
+      "s": 0.964,
+      "e": 1.161
+     },
+     {
+      "w": "de",
+      "s": 1.196,
+      "e": 1.242
+     },
+     {
+      "w": "andar?",
+      "s": 1.265,
+      "e": 1.625
+     },
+     {
+      "w": "Comenta.",
+      "s": 1.95,
+      "e": 2.496
+     },
+     {
+      "w": "Curte,",
+      "s": 2.937,
+      "e": 3.529
+     },
+     {
+      "w": "compartilha",
+      "s": 3.564,
+      "e": 4.098
+     },
+     {
+      "w": "com",
+      "s": 4.133,
+      "e": 4.238
+     },
+     {
+      "w": "quem",
+      "s": 4.284,
+      "e": 4.4
+     },
+     {
+      "w": "precisa,",
+      "s": 4.447,
+      "e": 5.155
+     },
+     {
+      "w": "e",
+      "s": 5.224,
+      "e": 5.341
+     },
+     {
+      "w": "segue",
+      "s": 5.422,
+      "e": 5.747
+     },
+     {
+      "w": "pra",
+      "s": 5.793,
+      "e": 5.909
+     },
+     {
+      "w": "mais",
+      "s": 5.944,
+      "e": 6.107
+     },
+     {
+      "w": "contas.",
+      "s": 6.188,
+      "e": 7.012
+     }
+    ],
+    "dur": 7.85
+   }
+  ],
+  "caption": "Bolo de andar a R$ 250? Pagou pra trabalhar.\n\nIngredientes, decoração, base, caixa e entrega somam R$ 150. Parece que sobram R$ 100, mas são 8 horas de trabalho: com a sua hora a R$ 15, o custo de verdade é R$ 270 e você perde R$ 20. Com 25% de lucro, o bolo seria R$ 360.\n\nQuanto você cobra no bolo de andar? Comenta o valor 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #bolodeandar #bolodefesta #precificacao #confeitariacaseira"
+ },
+ {
+  "id": "t26",
+  "dueAt": "2026-12-07T20:00:00-03:00",
+  "pilar": "dor",
+  "nicho": "barbearia",
+  "formato": "estilo claro: dor emocional curta (estilo t08) + cupom + personagem + manchete + app (preço sem reajuste)",
+  "narrado": true,
+  "estilo": "claro",
+  "bg": "creme",
+  "nicho_selo": "BARBEARIA",
+  "music": "trilha0.m4a",
+  "scenes": [
+   {
+    "type": "headline",
+    "lines": [
+     "*2 anos* sem reajuste?",
+     "Você _ganha menos_."
+    ],
+    "who": "beto",
+    "mood": "neutral",
+    "moods": [
+     {
+      "mood": "sad",
+      "cue": "ganhando",
+      "at": 1.951
+     }
+    ],
+    "charTop": 640,
+    "size": 74,
+    "say": "Dois anos sem aumentar o corte? Você está ganhando menos.",
+    "voice": "voz/t26-01.mp3",
+    "words": [
+     {
+      "w": "Dois",
+      "s": 0.0,
+      "e": 0.244
+     },
+     {
+      "w": "anos",
+      "s": 0.313,
+      "e": 0.453
+     },
+     {
+      "w": "sem",
+      "s": 0.476,
+      "e": 0.557
+     },
+     {
+      "w": "aumentar",
+      "s": 0.58,
+      "e": 0.906
+     },
+     {
+      "w": "o",
+      "s": 0.929,
+      "e": 0.952
+     },
+     {
+      "w": "corte?",
+      "s": 1.022,
+      "e": 1.474
+     },
+     {
+      "w": "Você",
+      "s": 1.683,
+      "e": 1.869
+     },
+     {
+      "w": "está",
+      "s": 1.904,
+      "e": 2.055
+     },
+     {
+      "w": "ganhando",
+      "s": 2.101,
+      "e": 2.415
+     },
+     {
+      "w": "menos.",
+      "s": 2.473,
+      "e": 2.972
+     }
+    ],
+    "dur": 3.35
+   },
+   {
+    "type": "receipt",
+    "title": "Corte a R$ 40 · hoje",
+    "lines": [
+     {
+      "l": "Produto e lâmina",
+      "v": "R$ 5,00",
+      "cue": "produto",
+      "at": 0.848
+     },
+     {
+      "l": "Aluguel e luz",
+      "v": "R$ 12,00",
+      "cue": "aluguel",
+      "at": 2.578
+     },
+     {
+      "l": "Maquininha e taxas",
+      "v": "R$ 2,00",
+      "cue": "maquininha",
+      "at": 4.076
+     }
+    ],
+    "total": {
+     "l": "CUSTO POR CORTE",
+     "v": "R$ 19,00",
+     "cue": "custo",
+     "at": 5.643
+    },
+    "say": "Corte a quarenta. Produto e lâmina, cinco. Aluguel e luz, doze. Maquininha, dois. Custo hoje: dezenove.",
+    "voice": "voz/t26-02.mp3",
+    "words": [
+     {
+      "w": "Corte",
+      "s": 0.0,
+      "e": 0.313
+     },
+     {
+      "w": "a",
+      "s": 0.348,
+      "e": 0.372
+     },
+     {
+      "w": "quarenta.",
+      "s": 0.418,
+      "e": 0.964
+     },
+     {
+      "w": "Produto",
+      "s": 0.998,
+      "e": 1.405
+     },
+     {
+      "w": "e",
+      "s": 1.428,
+      "e": 1.451
+     },
+     {
+      "w": "lâmina,",
+      "s": 1.498,
+      "e": 1.997
+     },
+     {
+      "w": "cinco.",
+      "s": 2.032,
+      "e": 2.647
+     },
+     {
+      "w": "Aluguel",
+      "s": 2.728,
+      "e": 3.1
+     },
+     {
+      "w": "e",
+      "s": 3.158,
+      "e": 3.181
+     },
+     {
+      "w": "luz,",
+      "s": 3.216,
+      "e": 3.587
+     },
+     {
+      "w": "doze.",
+      "s": 3.611,
+      "e": 4.11
+     },
+     {
+      "w": "Maquininha,",
+      "s": 4.226,
+      "e": 4.865
+     },
+     {
+      "w": "dois.",
+      "s": 4.899,
+      "e": 5.55
+     },
+     {
+      "w": "Custo",
+      "s": 5.793,
+      "e": 6.177
+     },
+     {
+      "w": "hoje:",
+      "s": 6.246,
+      "e": 6.641
+     },
+     {
+      "w": "dezenove.",
+      "s": 6.792,
+      "e": 7.663
+     }
+    ],
+    "dur": 8.06
+   },
+   {
+    "type": "char",
+    "who": "beto",
+    "mood": "neutral",
+    "moods": [
+     {
+      "mood": "sad",
+      "cue": "hoje",
+      "at": 2.648
+     }
+    ],
+    "cards": [
+     {
+      "big": {
+       "label": "Sobrava em 2024",
+       "value": "R$ 24",
+       "tone": "good"
+      },
+      "w": 520,
+      "at": 0,
+      "until": 2.598
+     },
+     {
+      "big": {
+       "label": "Sobra hoje",
+       "value": "R$ 21",
+       "tone": "bad"
+      },
+      "w": 520,
+      "cue": "hoje",
+      "at": 2.648
+     }
+    ],
+    "charTop": 620,
+    "cardsTop": 270,
+    "stickers": [
+     {
+      "text": "Ninguém percebe",
+      "cue": "hoje",
+      "top": 505,
+      "rot": -5,
+      "color": "y",
+      "at": 2.648
+     }
+    ],
+    "say": "Há dois anos sobravam vinte e quatro por corte. Hoje sobram vinte e um.",
+    "voice": "voz/t26-03.mp3",
+    "words": [
+     {
+      "w": "Há",
+      "s": 0.0,
+      "e": 0.174
+     },
+     {
+      "w": "dois",
+      "s": 0.232,
+      "e": 0.522
+     },
+     {
+      "w": "anos",
+      "s": 0.639,
+      "e": 0.917
+     },
+     {
+      "w": "sobravam",
+      "s": 0.94,
+      "e": 1.37
+     },
+     {
+      "w": "vinte",
+      "s": 1.44,
+      "e": 1.718
+     },
+     {
+      "w": "e",
+      "s": 1.741,
+      "e": 1.765
+     },
+     {
+      "w": "quatro",
+      "s": 1.811,
+      "e": 2.078
+     },
+     {
+      "w": "por",
+      "s": 2.136,
+      "e": 2.287
+     },
+     {
+      "w": "corte.",
+      "s": 2.334,
+      "e": 2.775
+     },
+     {
+      "w": "Hoje",
+      "s": 2.798,
+      "e": 3.007
+     },
+     {
+      "w": "sobram",
+      "s": 3.065,
+      "e": 3.367
+     },
+     {
+      "w": "vinte",
+      "s": 3.413,
+      "e": 3.692
+     },
+     {
+      "w": "e",
+      "s": 3.715,
+      "e": 3.738
+     },
+     {
+      "w": "um.",
+      "s": 3.796,
+      "e": 4.551
+     }
+    ],
+    "dur": 4.95
+   },
+   {
+    "type": "headline",
+    "lines": [
+     "*R$ 600* a menos",
+     "_todo mês_."
+    ],
+    "who": "beto",
+    "mood": "shock",
+    "charTop": 700,
+    "stickers": [
+     {
+      "text": "Parece pouco?",
+      "cue": "parece",
+      "top": 560,
+      "rot": -6,
+      "color": "y",
+      "at": 0
+     }
+    ],
+    "say": "Parece pouco? Em duzentos cortes, são seiscentos reais a menos todo mês.",
+    "voice": "voz/t26-04.mp3",
+    "words": [
+     {
+      "w": "Parece",
+      "s": 0.0,
+      "e": 0.348
+     },
+     {
+      "w": "pouco?",
+      "s": 0.395,
+      "e": 0.685
+     },
+     {
+      "w": "Em",
+      "s": 0.743,
+      "e": 0.836
+     },
+     {
+      "w": "duzentos",
+      "s": 0.894,
+      "e": 1.219
+     },
+     {
+      "w": "cortes,",
+      "s": 1.3,
+      "e": 1.637
+     },
+     {
+      "w": "são",
+      "s": 1.707,
+      "e": 1.974
+     },
+     {
+      "w": "seiscentos",
+      "s": 2.02,
+      "e": 2.519
+     },
+     {
+      "w": "reais",
+      "s": 2.601,
+      "e": 2.798
+     },
+     {
+      "w": "a",
+      "s": 2.868,
+      "e": 2.891
+     },
+     {
+      "w": "menos",
+      "s": 2.949,
+      "e": 3.17
+     },
+     {
+      "w": "todo",
+      "s": 3.216,
+      "e": 3.367
+     },
+     {
+      "w": "mês.",
+      "s": 3.413,
+      "e": 3.994
+     }
+    ],
+    "dur": 4.37
+   },
+   {
+    "type": "app",
+    "sub": "reajuste",
+    "timer": 5,
+    "kicker": "EXEMPLO · BARBEARIA",
+    "cards": [
+     {
+      "label": "1 · Custo por corte hoje",
+      "value": "R$ 19,00",
+      "sub": "produto, aluguel, luz e taxas",
+      "at": 0
+     },
+     {
+      "label": "2 · Preço pra sobrar R$ 24",
+      "value": "R$ 43,00",
+      "sub": "R$ 19 + R$ 24",
+      "tone": "good",
+      "color": "good",
+      "cue": "quarenta",
+      "at": 0.732
+     }
+    ],
+    "say": "Com o corte a quarenta e três, volta a sobrar vinte e quatro.",
+    "voice": "voz/t26-05.mp3",
+    "words": [
+     {
+      "w": "Com",
+      "s": 0.0,
+      "e": 0.232
+     },
+     {
+      "w": "o",
+      "s": 0.29,
+      "e": 0.325
+     },
+     {
+      "w": "corte",
+      "s": 0.395,
+      "e": 0.789
+     },
+     {
+      "w": "a",
+      "s": 0.824,
+      "e": 0.848
+     },
+     {
+      "w": "quarenta",
+      "s": 0.882,
+      "e": 1.219
+     },
+     {
+      "w": "e",
+      "s": 1.242,
+      "e": 1.265
+     },
+     {
+      "w": "três,",
+      "s": 1.312,
+      "e": 1.927
+     },
+     {
+      "w": "volta",
+      "s": 2.055,
+      "e": 2.334
+     },
+     {
+      "w": "a",
+      "s": 2.357,
+      "e": 2.38
+     },
+     {
+      "w": "sobrar",
+      "s": 2.438,
+      "e": 2.775
+     },
+     {
+      "w": "vinte",
+      "s": 2.833,
+      "e": 3.042
+     },
+     {
+      "w": "e",
+      "s": 3.065,
+      "e": 3.088
+     },
+     {
+      "w": "quatro.",
+      "s": 3.135,
+      "e": 3.808
+     }
+    ],
+    "dur": 4.19
+   },
+   {
+    "type": "end",
+    "question": "Quando foi seu *último reajuste*? Comenta!",
+    "say": "Quando foi seu último reajuste? Comenta o ano. Curte, compartilha com quem precisa, e segue pra mais contas.",
+    "voice": "voz/t26-06.mp3",
+    "words": [
+     {
+      "w": "Quando",
+      "s": 0.0,
+      "e": 0.221
+     },
+     {
+      "w": "foi",
+      "s": 0.267,
+      "e": 0.36
+     },
+     {
+      "w": "seu",
+      "s": 0.395,
+      "e": 0.511
+     },
+     {
+      "w": "último",
+      "s": 0.557,
+      "e": 0.836
+     },
+     {
+      "w": "reajuste?",
+      "s": 0.882,
+      "e": 1.463
+     },
+     {
+      "w": "Comenta",
+      "s": 1.591,
+      "e": 1.962
+     },
+     {
+      "w": "o",
+      "s": 1.985,
+      "e": 2.02
+     },
+     {
+      "w": "ano.",
+      "s": 2.055,
+      "e": 2.206
+     },
+     {
+      "w": "Curte,",
+      "s": 2.299,
+      "e": 2.844
+     },
+     {
+      "w": "compartilha",
+      "s": 2.891,
+      "e": 3.425
+     },
+     {
+      "w": "com",
+      "s": 3.46,
+      "e": 3.564
+     },
+     {
+      "w": "quem",
+      "s": 3.599,
+      "e": 3.738
+     },
+     {
+      "w": "precisa,",
+      "s": 3.773,
+      "e": 4.47
+     },
+     {
+      "w": "e",
+      "s": 4.516,
+      "e": 4.598
+     },
+     {
+      "w": "segue",
+      "s": 4.667,
+      "e": 4.946
+     },
+     {
+      "w": "pra",
+      "s": 4.992,
+      "e": 5.097
+     },
+     {
+      "w": "mais",
+      "s": 5.143,
+      "e": 5.294
+     },
+     {
+      "w": "contas.",
+      "s": 5.364,
+      "e": 6.037
+     }
+    ],
+    "dur": 6.89
+   }
+  ],
+  "caption": "2 anos sem reajuste? Você ganha menos.\n\nCorte a R$ 40: há dois anos o custo por corte era R$ 16 e sobravam R$ 24. Hoje produto, aluguel, luz e maquininha somam R$ 19 e sobram R$ 21. Em 200 cortes no mês, são R$ 600 a menos. Com o corte a R$ 43, volta a sobrar R$ 24.\n\nQuando foi seu último reajuste? Comenta o ano 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#barbearia #barbeiro #precificacao #reajuste #mei"
+ }
+]
