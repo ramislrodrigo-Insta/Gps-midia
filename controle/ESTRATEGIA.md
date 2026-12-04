@@ -83,6 +83,12 @@ Trocar de estilo: o Rodrigo pede no painel ou aqui; a próxima produção semana
 Vídeos feitos pelo Rodrigo (ex.: em outro projeto do Claude Code) entram por `producao/entrada/` (ver o LEIA.md de lá): têm prioridade sobre os vídeos novos,
 ocupam um dos 14 horários da semana (no horário pedido no .txt ou no próximo livre), vão para as 3 redes e depois são movidos para `producao/entrada/agendados/`.
 
+## Sem oferta nas redes (Rodrigo, 04/12/2026)
+Nenhuma publicação orgânica leva oferta ("R$ 97", "Comprar agora", "link aqui embaixo", "clique no botão"). Vídeos prontos que chegam com oferta:
+cortar antes da oferta numa pausa da fala (ffmpeg silencedetect) e emendar um final do motor (cena `end`: pergunta + Curte · Compartilha · Segue;
+modelo em `producao/entrada/fins/`). Artes com faixa "Comprar agora": `python3 motor/estatico/trocar_faixa_oferta.py <arquivos>` (troca pela faixa
+"Salva e segue pra mais contas de preço" + "Segue o perfil", mantém o logo). Sempre conferir os quadros do corte.
+
 ## Minissérie "Vendeu tudo, sobrou nada" (Doces da Bia) — Rodrigo, 04/12/2026
 Vídeos especiais feitos pelo Rodrigo. Cada episódio sai num horário próprio, fora da grade (ep. 1: domingo 06/12 às 18:00, nas 3 redes),
 com legenda pedindo para comentar 1, 2 ou 3 (o público escolhe o caminho) e "segue pra ver o próximo episódio". Não usar personagens
