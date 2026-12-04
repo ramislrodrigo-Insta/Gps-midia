@@ -1,0 +1,107 @@
+[
+ {
+  "id": "f1",
+  "estilo": "claro",
+  "bg": "blush",
+  "nicho_selo": "CONFEITARIA",
+  "music": "trilha1.m4a",
+  "narrado": false,
+  "scenes": [
+   {
+    "type": "end",
+    "question": "Você sabe o *preço mínimo* do seu bolo? Comenta!",
+    "dur": 4.0
+   }
+  ]
+ },
+ {
+  "id": "f2",
+  "estilo": "claro",
+  "bg": "rosa",
+  "nicho_selo": "CONFEITARIA",
+  "music": "trilha1.m4a",
+  "narrado": false,
+  "scenes": [
+   {
+    "type": "end",
+    "question": "Já trabalhou *de graça*? Comenta SIM ou NÃO!",
+    "dur": 4.0
+   }
+  ]
+ },
+ {
+  "id": "f3",
+  "estilo": "claro",
+  "bg": "creme",
+  "nicho_selo": "CONFEITARIA",
+  "music": "trilha1.m4a",
+  "narrado": false,
+  "scenes": [
+   {
+    "type": "end",
+    "question": "Quanto você cobra no *brownie*? Comenta!",
+    "dur": 4.0
+   }
+  ]
+ },
+ {
+  "id": "f4",
+  "estilo": "claro",
+  "bg": "creme",
+  "nicho_selo": "CONFEITARIA",
+  "music": "trilha1.m4a",
+  "narrado": false,
+  "scenes": [
+   {
+    "type": "end",
+    "question": "O que você responde pra *cliente*? Comenta!",
+    "dur": 4.0
+   }
+  ]
+ },
+ {
+  "id": "f5",
+  "estilo": "claro",
+  "bg": "rosa",
+  "nicho_selo": "CONFEITARIA",
+  "music": "trilha1.m4a",
+  "narrado": false,
+  "scenes": [
+   {
+    "type": "end",
+    "question": "Qual você escolheu? Comenta *A, B ou C*!",
+    "dur": 4.0
+   }
+  ]
+ },
+ {
+  "id": "f6",
+  "estilo": "claro",
+  "bg": "blush",
+  "nicho_selo": "CONFEITARIA",
+  "music": "trilha1.m4a",
+  "narrado": false,
+  "scenes": [
+   {
+    "type": "end",
+    "question": "Quanto você cobra no *bolo de pote*? Comenta!",
+    "dur": 4.0
+   }
+  ]
+ },
+ {
+  "id": "f7",
+  "estilo": "claro",
+  "bg": "creme",
+  "nicho_selo": "CONFEITARIA",
+  "music": "trilha1.m4a",
+  "narrado": false,
+  "scenes": [
+   {
+    "type": "end",
+    "question": "Você sabe quanto *sobra por bolo*? Comenta!",
+    "dur": 4.0
+   }
+  ]
+ }
+]
