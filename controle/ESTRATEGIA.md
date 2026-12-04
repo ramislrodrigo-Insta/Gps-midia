@@ -83,6 +83,11 @@ Trocar de estilo: o Rodrigo pede no painel ou aqui; a próxima produção semana
 Vídeos feitos pelo Rodrigo (ex.: em outro projeto do Claude Code) entram por `producao/entrada/` (ver o LEIA.md de lá): têm prioridade sobre os vídeos novos,
 ocupam um dos 14 horários da semana (no horário pedido no .txt ou no próximo livre), vão para as 3 redes e depois são movidos para `producao/entrada/agendados/`.
 
+## Minissérie "Vendeu tudo, sobrou nada" (Doces da Bia) — Rodrigo, 04/12/2026
+Vídeos especiais feitos pelo Rodrigo. Cada episódio sai num horário próprio, fora da grade (ep. 1: domingo 06/12 às 18:00, nas 3 redes),
+com legenda pedindo para comentar 1, 2 ou 3 (o público escolhe o caminho) e "segue pra ver o próximo episódio". Não usar personagens
+nem temas da minissérie nos vídeos automáticos. Os próximos episódios entram por `producao/entrada/` (com `quando:` no .txt).
+
 ## Painel
 `controle/painel/` — escala de 7 dias atrás a 7 dias à frente nas 3 redes, com os vídeos tocando, números por rede e o botão para o Claude reavaliar. Regerar: ver `controle/painel/LEIA.md`.
 
