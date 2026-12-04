@@ -9,7 +9,8 @@ Nunca inventar números; dados do Buffer (`list_posts` com `includeMetrics`).
 - Um vídeo vai para as 3 redes (TikTok, Reels, Shorts) no mesmo horário: 12:00 e 20:00.
 - Mix de vídeos: confeitaria 5, barbearia 3, loja/revenda 3, educativos (margem, markup, valor percebido) 3 por semana.
 - Antes de produzir cada semana: avaliar os números e focar no formato, tipo de vídeo e desenho que estiverem funcionando melhor.
-- ElevenLabs: a chave usada até 03/12 foi recusada (401). Vídeos t27-t28 sem narração; falas em `fala_pendente`.
+- ElevenLabs: chave nova em 04/12 (a anterior foi recusada). O Rodrigo achou as narrações ruins: a partir de agora, vozes Roberta / Victor Power / Viviane Mayra conforme o vídeo (motor/voz.json) e a fala do vídeo inteiro gerada de uma vez (sem picotar por cena). t27 (Roberta) e t28 (Victor) refeitos assim e trocados no Buffer. Comparar nos números: voz nova x voz clonada antiga.
+- Pesquisa de concorrentes: o Rodrigo autorizou o Claude a observar perfis do nicho no navegador do computador dele (tarefa de sábado; só observar).
 
 ## Histórico TikTok / YouTube Shorts (até 04/12)
 - 2026-12-03: ElevenLabs respondeu 401 ("Invalid API key") com a chave das instruções. t27-t28 saíram sem narração (`narrado: false`, falas em `fala_pendente`, timings fixos). Com chave nova: renomear `fala_pendente` → `say`, trocar `at` por `cue`, rodar narrate.py, renderizar e trocar no Buffer.
