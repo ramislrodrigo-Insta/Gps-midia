@@ -152,7 +152,7 @@ def midia():
     novos = []
     for g in d['itens']:
         for i, m in enumerate(g['media']):
-            if m in man or (g['kind'] != 'video' and i > 0 and g['kind'] == 'post' and i > 9):
+            if m in man or (g['kind'] == 'post' and i >= 4) or any(x['src'] == m for x in novos):
                 continue
             h = hashlib.md5(m.encode()).hexdigest()[:12]
             src = os.path.join(ROOT, m)

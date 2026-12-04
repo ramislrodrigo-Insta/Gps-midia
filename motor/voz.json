@@ -1,0 +1,13 @@
+{
+ "regra": "Rodrigo, 04/12/2026: usar SEMPRE uma destas 3 vozes, escolhendo pelo vídeo. Padrão por pilar abaixo; quem roteiriza pode forçar com \"voz\": \"<voice_id>\" no vídeo.",
+ "vozes": {
+  "roberta": {"voice_id": "RGymW84CSmfVugnA5tvA", "nome": "Roberta - Smooth and Confident (feminina)", "uso": "educativos, contas explicadas, confeitaria e salão"},
+  "victor": {"voice_id": "YNOujSUmHtgN6anjqXPf", "nome": "Victor Power - Wise, Dramatic and Deep (masculina)", "uso": "dor, drama, alerta, barbearia"},
+  "viviane": {"voice_id": "RPK3rjRcGgrmLKag7pHZ", "nome": "Viviane Mayra - Ads (feminina)", "uso": "ferramenta GPS do Preço, ofertas de época, loja/revenda, série numerada"}
+ },
+ "por_pilar": {"educativo": "roberta", "dor": "victor", "ferramenta": "viviane", "serie": "viviane"},
+ "padrao": "roberta",
+ "model_id": "eleven_multilingual_v2",
+ "voice_settings": {"stability": 0.4, "similarity_boost": 0.8, "style": 0.35, "use_speaker_boost": true, "speed": 1.05},
+ "modo": "video_inteiro"
+}

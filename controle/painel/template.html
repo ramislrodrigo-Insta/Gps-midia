@@ -1,0 +1,251 @@
+<title>Controle GPS do Preço</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: painel de operação de conteúdo, denso e claro
+   IDEA a grade de programação de uma emissora: dias em colunas, horários em faixas, cada peça com o selo de cada rede
+   PICTURE a escala de 15 dias com o vídeo de cada horário em miniatura, tocando ao clicar
+   COLOUR branco, tinta ameixa #1d1222, rosa GPS #e0457b, verde dinheiro #1f9d55, azul agendado #2f6fe4
+   TYPE Archivo 900 nos títulos e números + Inter no texto
+   LAYOUT topo com título e números da semana; escala rolando de lado com hoje à vista; abaixo controle e estratégia em duas colunas (empilha no celular) */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#130c16);--ink:light-dark(#1d1222,#f4eef6);--mute:light-dark(#6d6274,#ab9fb2);--line:light-dark(#ece6ee,#2d2232);--soft:light-dark(#fbf5f8,#1c1320);--pink:light-dark(#e0457b,#ff6b9c);--green:light-dark(#1f9d55,#3ccf7f);--blue:light-dark(#2f6fe4,#6d9dff);--amber:light-dark(#c47a00,#ffb84d)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(4vw,16px,env(safe-area-inset-left,0px));padding-right:max(4vw,16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:Archivo,Inter,sans-serif;letter-spacing:-.02em;line-height:1.05;margin:0}
+h1{font-size:clamp(30px,4vw,46px);font-weight:900}
+h2{font-size:24px;font-weight:900;margin-bottom:12px}
+.top{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;border-bottom:1px solid var(--line)}
+.sub{color:var(--mute);margin-top:6px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.kpi{background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:10px 12px}
+.kpi b{display:block;font:900 26px/1.1 Archivo,sans-serif;white-space:nowrap}
+.kpi span{font-size:13px;color:var(--mute)}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:12px}
+.chip{border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:999px;padding:7px 13px;font:600 13px Inter,sans-serif;cursor:pointer;min-height:36px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.legend{margin-left:auto;display:flex;gap:12px;font-size:13px;color:var(--mute);flex-wrap:wrap}
+.dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:5px;vertical-align:1px}
+.grade{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x proximity;padding-bottom:10px}
+.dia{flex:0 0 232px;scroll-snap-align:start;background:var(--soft);border:1px solid var(--line);border-radius:14px;padding:10px;display:flex;flex-direction:column;gap:8px}
+.dia.hoje{border-color:var(--pink);box-shadow:inset 0 3px 0 var(--pink)}
+.dia.passado{opacity:.92}
+.dh{display:flex;justify-content:space-between;align-items:baseline;font-weight:700}
+.dh small{color:var(--mute);font-weight:500}
+.tag{font:700 11px Inter;color:#fff;background:var(--pink);border-radius:6px;padding:2px 6px}
+.card{display:grid;grid-template-columns:58px minmax(0,1fr);gap:9px;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:7px;cursor:pointer;text-align:left;color:inherit;font:inherit;width:100%}
+.card:hover,.card:focus-visible{border-color:var(--pink);outline:none}
+.th{width:58px;height:84px;border-radius:7px;background:var(--line) center/cover no-repeat;position:relative;overflow:hidden}
+.th.post{height:72px}
+.th i{position:absolute;right:3px;bottom:3px;background:rgba(0,0,0,.6);color:#fff;font:700 10px Inter;font-style:normal;border-radius:4px;padding:1px 4px}
+.hr{font:900 15px Archivo,sans-serif}
+.tt{font-size:13px;line-height:1.3;margin:2px 0 5px;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+.nets{display:flex;gap:4px;flex-wrap:wrap}
+.net{font:700 11px Inter;border-radius:5px;padding:2px 5px;color:#fff;white-space:nowrap}
+.s-sent{background:var(--green)}.s-scheduled,.s-sending{background:var(--blue)}.s-error{background:#d23}.s-falta{background:transparent;color:var(--mute);border:1px dashed var(--mute)}.s-parcial{background:var(--amber)}
+.vazio{color:var(--mute);font-size:13px;padding:6px 2px}
+.cols{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:28px;align-items:start}
+.panel{border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--soft)}
+textarea{width:100%;min-height:96px;font:16px/1.45 Inter,sans-serif;border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--bg);color:var(--ink)}
+.btns{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+button.go{border:0;border-radius:10px;padding:11px 16px;font:700 15px Inter;cursor:pointer;min-height:44px;background:var(--pink);color:#fff}
+button.go.alt{background:var(--ink);color:var(--bg)}
+button.go:disabled{opacity:.5;cursor:default}
+.msg{margin-top:10px;font-size:14px;min-height:1.4em}
+.tasks{margin:14px 0 0;padding:0;list-style:none;display:grid;gap:8px}
+.tasks li{font-size:14px}.tasks b{display:block}
+.md{font-size:14.5px}
+.md h2{font-size:19px;margin:18px 0 8px}.md h3{font-size:16px;margin:14px 0 6px}
+.md table{border-collapse:collapse;width:100%;font-size:13.5px;margin:6px 0 10px}
+.md td,.md th{border-bottom:1px solid var(--line);padding:5px 6px;text-align:left;vertical-align:top}
+.md code{font-size:12.5px;background:var(--line);border-radius:4px;padding:0 4px;overflow-wrap:anywhere}
+.md ul{padding-left:20px;margin:6px 0}
+.scroll{overflow-x:auto}
+details summary{cursor:pointer;font-weight:700;margin:10px 0}
+dialog{border:0;border-radius:16px;padding:0;width:min(920px,96vw);max-height:92vh;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgba(20,8,24,.6)}
+.dg{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:20px;padding:18px}
+.dg video,.dg img{width:100%;border-radius:12px;background:#000;display:block}
+.gal{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory}
+.gal img{flex:0 0 100%;scroll-snap-align:start}
+.x{position:sticky;top:0;float:right;margin:10px;border:0;background:var(--ink);color:var(--bg);border-radius:50%;width:36px;height:36px;font-size:18px;cursor:pointer}
+.mt{width:100%;border-collapse:collapse;font-size:13.5px;margin:10px 0}
+.mt td,.mt th{padding:6px;border-bottom:1px solid var(--line);text-align:right;white-space:nowrap}
+.mt td:first-child,.mt th:first-child{text-align:left}
+.cap{white-space:pre-wrap;font-size:13.5px;background:var(--soft);border-radius:10px;padding:10px;max-height:220px;overflow:auto}
+.meta{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+.meta span{font-size:12px;border:1px solid var(--line);border-radius:6px;padding:2px 7px}
+@media(max-width:860px){.top{grid-template-columns:1fr}.cols{grid-template-columns:1fr}.dg{grid-template-columns:1fr}.dg video{max-height:60vh;width:auto;margin:auto}}
+@media(max-width:600px){.dia{flex-basis:78vw}.legend{margin-left:0}}
+</style>
+
+<header class="band top">
+  <div>
+    <h1>Controle GPS do Preço</h1>
+    <div class="sub" id="sub">TikTok, Instagram e YouTube · tudo pelo Buffer</div>
+  </div>
+  <div class="kpis" id="kpis"></div>
+</header>
+
+<section class="band" style="padding-bottom:8px">
+  <h2>Escala: 7 dias atrás até 7 dias à frente</h2>
+  <div class="bar" id="filtros">
+    <button class="chip" data-f="todos" aria-pressed="true">Tudo</button>
+    <button class="chip" data-f="video" aria-pressed="false">Vídeos</button>
+    <button class="chip" data-f="post" aria-pressed="false">Posts</button>
+    <button class="chip" data-f="story" aria-pressed="false">Stories</button>
+    <div class="legend"><span><i class="dot" style="background:var(--green)"></i>publicado</span><span><i class="dot" style="background:var(--blue)"></i>agendado</span><span><i class="dot" style="border:1px dashed var(--mute)"></i>falta nessa rede</span></div>
+  </div>
+  <div class="grade" id="grade" aria-label="Escala por dia"></div>
+</section>
+
+<section class="band cols">
+  <div>
+    <div class="panel">
+      <h2>Pedir ao Claude</h2>
+      <p style="margin:0 0 8px;color:var(--mute)">Escreva o que quer mudar (estilo de vídeo, frequência, nichos, um vídeo de referência) e aperte o botão. O Claude analisa os números, pesquisa o nicho, ajusta a estratégia, refaz e agenda a próxima semana e atualiza este painel.</p>
+      <label for="pedido" style="font-weight:600">O que mudar?</label>
+      <textarea id="pedido" placeholder="Ex.: quero mais vídeos de barbearia e testar um estilo com personagem falando"></textarea>
+      <div class="btns">
+        <button class="go" id="b-reav">Reavaliar e melhorar agora</button>
+        <button class="go alt" id="b-atu">Só atualizar o painel</button>
+      </div>
+      <div class="msg" id="msg" role="status"></div>
+      <ul class="tasks" id="tasks"></ul>
+      <p style="font-size:14px;margin:12px 0 0">Links: <a id="l-buf" href="#">Buffer</a> · <a id="l-gh" href="#">repositório</a></p>
+    </div>
+    <div class="panel md" style="margin-top:16px" id="aprend"></div>
+  </div>
+  <div class="panel md" id="estr"></div>
+</section>
+
+<dialog id="dlg"><button class="x" id="fechar" aria-label="Fechar">×</button><div class="dg" id="dg"></div></dialog>
+
+<script>
+{
+const B = __DADOS__;
+const NET = {tiktok:'TikTok', instagram:'Insta', youtube:'YouTube'};
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt = n => n == null ? '–' : (n >= 1000 ? (n/1000).toFixed(1).replace('.', ',') + ' mil' : String(Math.round(n * 10) / 10).replace('.', ','));
+const itens = B.dados.itens;
+const M = B.midia || {};
+const hoje = new Date(); const pad = n => String(n).padStart(2, '0');
+const dkey = d => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+const hojeK = dkey(hoje);
+const brt = iso => { const d = new Date(iso); const b = new Date(d.getTime() - 3 * 3600e3); return {k: b.toISOString().slice(0, 10), h: b.toISOString().slice(11, 16)}; };
+itens.forEach(g => { const t = brt(g.when); g.dia = t.k; g.hora = t.h; g.views = Object.values(g.redes).reduce((a, r) => a + (r.metrics.views || 0), 0); });
+const dias = []; for (let i = -7; i <= 7; i++) { const d = new Date(hoje); d.setDate(d.getDate() + i); dias.push(d); }
+const SEM = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'];
+const ana = g => String((g.meta && g.meta.id) || '').startsWith('ana');
+const esperado = g => g.kind !== 'video' ? ['instagram'] : ana(g) ? ['youtube'] : g.dia >= '2026-12-07' ? ['tiktok', 'instagram', 'youtube'] : Object.keys(g.redes);
+let filtro = 'todos';
+
+function nets(g) {
+  return esperado(g).concat(Object.keys(g.redes).filter(k => !esperado(g).includes(k))).map(k => {
+    const r = g.redes[k];
+    const st = r ? r.status : 'falta';
+    const v = r && r.metrics.views != null ? ' ' + fmt(r.metrics.views) : '';
+    return `<span class="net s-${esc(st)}" title="${esc(NET[k] || k)}: ${esc(st)}">${esc(NET[k] || k)}${esc(v)}</span>`;
+  }).join('');
+}
+function thumb(g) {
+  const m = M[g.media[0]] || {};
+  const url = g.kind === 'video' ? m.poster : m.url;
+  const badge = g.kind === 'video' ? '▶' : g.media.length > 1 ? g.media.length + ' fotos' : '';
+  return `<div class="th ${g.kind === 'video' ? '' : 'post'}" style="${url && url.startsWith('/') || (url || '').startsWith('https://') ? `background-image:url('${esc(url)}')` : ''}">${badge ? `<i>${esc(badge)}</i>` : ''}</div>`;
+}
+function grade() {
+  const el = document.getElementById('grade');
+  el.innerHTML = dias.map(d => {
+    const k = dkey(d);
+    const lista = itens.filter(g => g.dia === k && (filtro === 'todos' || g.kind === filtro)).sort((a, b) => a.hora < b.hora ? -1 : 1);
+    return `<div class="dia ${k === hojeK ? 'hoje' : k < hojeK ? 'passado' : ''}" id="d-${k}">
+      <div class="dh"><span>${SEM[d.getDay()]} ${pad(d.getDate())}/${pad(d.getMonth() + 1)}</span>${k === hojeK ? '<span class="tag">HOJE</span>' : `<small>${lista.length} peças</small>`}</div>
+      ${lista.length ? lista.map(g => `<button class="card" data-id="${esc(g.id)}">${thumb(g)}<div><div class="hr">${esc(g.hora)}</div><div class="tt">${esc(g.title)}</div><div class="nets">${nets(g)}</div></div></button>`).join('') : '<div class="vazio">Nada agendado</div>'}
+    </div>`;
+  }).join('');
+  const h = document.getElementById('d-' + hojeK);
+  if (h) el.scrollLeft = Math.max(0, h.offsetLeft - el.offsetLeft - 20);
+}
+function kpis() {
+  const ag = {tiktok: 0, instagram: 0, youtube: 0}, vw = {tiktok: 0, instagram: 0, youtube: 0};
+  let ultimo = null;
+  const semAtras = new Date(hoje); semAtras.setDate(semAtras.getDate() - 7);
+  itens.forEach(g => Object.entries(g.redes).forEach(([k, r]) => {
+    if (r.status === 'scheduled' && k in ag) { ag[k] += r.n; if (!ultimo || g.dia > ultimo) ultimo = g.dia; }
+    if (r.status === 'sent' && g.dia >= dkey(semAtras) && k in vw) vw[k] += r.metrics.views || 0;
+  }));
+  const melhor = itens.filter(g => g.kind === 'video' && g.dia >= dkey(semAtras) && g.dia <= hojeK).sort((a, b) => b.views - a.views)[0];
+  const ate = ultimo ? ultimo.slice(8, 10) + '/' + ultimo.slice(5, 7) : '–';
+  document.getElementById('kpis').innerHTML = [
+    [ag.tiktok + ag.instagram + ag.youtube, 'na fila até ' + ate],
+    [fmt(vw.tiktok), 'views TikTok · 7 dias'],
+    [fmt(vw.instagram), 'views Insta · 7 dias'],
+    [fmt(vw.youtube), 'views YouTube · 7 dias'],
+    [melhor ? fmt(melhor.views) : '–', melhor ? 'melhor: ' + melhor.title.slice(0, 34) : 'melhor vídeo']
+  ].map(([b, s]) => `<div class="kpi"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
+  const g = B.dados.gerado ? new Date(B.dados.gerado) : null;
+  document.getElementById('sub').textContent = 'TikTok, Instagram e YouTube · tudo pelo Buffer · números de ' + (g ? g.toLocaleString('pt-BR', {dateStyle: 'short', timeStyle: 'short'}) : '–');
+}
+const ROT = {views: 'Views', reach: 'Alcance', averageTimeWatched: 'Tempo médio (s)', reactions: 'Curtidas', comments: 'Comentários', shares: 'Compart.', saves: 'Salvos', follows: 'Seguidores'};
+function abrir(id) {
+  const g = itens.find(x => x.id === id); if (!g) return;
+  const m = g.media.map(p => M[p]).filter(Boolean);
+  let media;
+  if (g.kind === 'video') media = m[0] ? `<video controls playsinline preload="metadata" src="${esc(m[0].url)}" poster="${esc(m[0].poster || '')}"></video>` : '<p class="vazio">Vídeo ainda não carregado no painel.</p>';
+  else media = m.length ? `<div class="gal">${m.map(x => `<img src="${esc(x.url)}" alt="">`).join('')}</div>` : '<p class="vazio">Imagem ainda não carregada no painel.</p>';
+  const ks = Object.keys(ROT).filter(k => Object.values(g.redes).some(r => r.metrics[k] != null));
+  const tab = `<div class="scroll"><table class="mt"><tr><th>Rede</th><th>Status</th><th>Hora</th>${ks.map(k => `<th>${esc(ROT[k])}</th>`).join('')}</tr>${Object.entries(g.redes).map(([k, r]) => `<tr><td>${esc(NET[k] || k)}</td><td>${esc({sent: 'publicado', scheduled: 'agendado'}[r.status] || r.status)}</td><td>${esc(r.hora)}</td>${ks.map(x => `<td>${esc(fmt(r.metrics[x]))}</td>`).join('')}</tr>`).join('')}</table></div>`;
+  const mt = g.meta || {};
+  const meta = ['id', 'nicho', 'pilar', 'estilo'].filter(k => mt[k]).map(k => `<span>${esc(k)}: ${esc(mt[k])}</span>`).join('') + (mt.narrado != null ? `<span>${mt.narrado ? 'narrado' : 'sem narração'}</span>` : '');
+  const d = new Date(g.dia + 'T12:00:00');
+  document.getElementById('dg').innerHTML = `<div>${media}</div><div><h2>${esc(g.title)}</h2><div class="sub">${SEM[d.getDay()]} ${esc(g.dia.slice(8, 10) + '/' + g.dia.slice(5, 7))} · ${esc(g.hora)} · ${esc({video: 'vídeo', post: 'post de feed', story: 'stories'}[g.kind])}</div><div class="meta">${meta}</div>${tab}<div class="cap">${esc(g.text || '')}</div></div>`;
+  document.getElementById('dlg').showModal();
+}
+function md(t) {
+  const L = esc(t).split('\n'); let h = '', tb = null, ul = false;
+  const inl = s => s.replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/`([^`]+)`/g, '<code>$1</code>');
+  const fl = () => { if (tb) { h += '<div class="scroll"><table>' + tb.join('') + '</table></div>'; tb = null; } if (ul) { h += '</ul>'; ul = false; } };
+  for (const l of L) {
+    if (/^\|/.test(l)) { if (/^\|[\s:|-]+\|$/.test(l)) continue; tb = tb || []; tb.push('<tr>' + l.slice(1, -1).split('|').map(c => `<td>${inl(c.trim())}</td>`).join('') + '</tr>'); continue; }
+    if (/^\s*[-\d]+[.)]?\s/.test(l) && /^\s*(-|\d+\.)\s/.test(l)) { if (tb) fl(); if (!ul) { h += '<ul>'; ul = true; } h += '<li>' + inl(l.replace(/^\s*(-|\d+\.)\s/, '')) + '</li>'; continue; }
+    fl();
+    if (l.startsWith('### ')) h += '<h3>' + inl(l.slice(4)) + '</h3>';
+    else if (l.startsWith('## ')) h += '<h2>' + inl(l.slice(3)) + '</h2>';
+    else if (l.startsWith('# ')) h += '<h2>' + inl(l.slice(2)) + '</h2>';
+    else if (l.trim()) h += '<p style="margin:6px 0">' + inl(l) + '</p>';
+  }
+  fl(); return h;
+}
+function textos() {
+  document.getElementById('estr').innerHTML = '<details open><summary>Estratégia atual (controle/ESTRATEGIA.md)</summary>' + md(B.estado.estrategia) + '</details>';
+  document.getElementById('aprend').innerHTML = '<h2>Último aprendizado</h2>' + md(B.estado.ultimo_aprendizado.replace(/^## /, '### '));
+  document.getElementById('tasks').innerHTML = B.config.tarefas.map(t => `<li><b>${esc(t.nome)} · ${esc(t.quando)}</b>${esc(t.faz)}</li>`).join('');
+  const lk = (id, u) => { if (/^https:\/\//.test(u || '')) document.getElementById(id).href = u; };
+  lk('l-buf', B.config.buffer); lk('l-gh', B.config.github);
+}
+async function disparar(texto, btn) {
+  const msg = document.getElementById('msg');
+  const mcp = await claude.use('mcp');
+  if (!mcp) { msg.textContent = 'Este painel não conseguiu falar com o Claude aqui. Peça na conversa do Claude: "reavaliar o GPS".'; return; }
+  btn.disabled = true; msg.textContent = 'Enviando para o Claude…';
+  try {
+    await mcp.callTool('Claude Code Remote', 'fire_trigger', {trigger_id: B.config.trigger_reavaliar, text: texto});
+    msg.textContent = 'Pedido enviado. O Claude começou agora; o painel e o Buffer se atualizam quando ele terminar (você recebe uma notificação).';
+  } catch (e) {
+    const c = e && e.code;
+    msg.textContent = c === 'not_granted' || c === 'denied' ? 'Permissão negada para falar com o Claude. Libere em Permissões deste painel.' : c === 'blocked_by_policy' ? 'Sua organização não libera este botão. Peça na conversa do Claude.' : 'Não deu certo (' + (c || 'erro') + '). Tente de novo em instantes.';
+  } finally { btn.disabled = false; }
+}
+document.getElementById('filtros').addEventListener('click', e => { const b = e.target.closest('[data-f]'); if (!b) return; filtro = b.dataset.f; document.querySelectorAll('#filtros [data-f]').forEach(x => x.setAttribute('aria-pressed', x === b)); grade(); });
+document.getElementById('grade').addEventListener('click', e => { const c = e.target.closest('.card'); if (c) abrir(c.dataset.id); });
+document.getElementById('fechar').addEventListener('click', () => { document.querySelectorAll('#dg video').forEach(v => v.pause()); document.getElementById('dlg').close(); });
+document.getElementById('dlg').addEventListener('close', () => document.querySelectorAll('#dg video').forEach(v => v.pause()));
+document.getElementById('b-reav').addEventListener('click', e => { const p = document.getElementById('pedido').value.trim(); disparar('PEDIDO DO RODRIGO (botão do painel): ' + (p || 'reavaliar os números, pesquisar o nicho e melhorar os vídeos da próxima semana.'), e.currentTarget); });
+document.getElementById('b-atu').addEventListener('click', e => disparar('PEDIDO DO RODRIGO (botão do painel): atualizar painel', e.currentTarget));
+kpis(); grade(); textos();
+}
+</script>

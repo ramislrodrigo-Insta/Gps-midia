@@ -69,7 +69,12 @@ Trocar de estilo: o Rodrigo pede no painel ou aqui; a próxima produção semana
 
 ## Produção (como fazer)
 - Pasta da semana: `producao/semana-AAAA-MM-DD/` (segunda-feira). Dentro: `videos.json` (14 vídeos: `id` v-AAAAMMDD-a/b ou sequência tNN, `dueAt`, `nicho`, `pilar`, `estilo`, `formato`, `gancho_tipo`, `narrado`, `scenes`, `caption`), `videos/<id>.mp4`, `estaticos.json`, `stories/`, `posts/`, e `publicacoes.json` (o que foi agendado: rede, horário, id do post no Buffer).
-- Narração: `cd motor && ELEVEN_API_KEY=... python3 narrate.py ../producao/semana-AAAA-MM-DD <ids>` (voz clonada "Rr"). Sem chave ou erro: guardar a fala em `fala_pendente`, usar `at`/`dur` fixos, `"narrado": false`, e avisar o Rodrigo.
+- Narração: `cd motor && ELEVEN_API_KEY=... python3 narrate.py ../producao/semana-AAAA-MM-DD <ids>`. Gera a fala do vídeo inteiro numa chamada só (entonação contínua) e corta por cena.
+- **Vozes (Rodrigo, 04/12/2026): usar SEMPRE uma destas 3, conforme o vídeo** (config em `motor/voz.json`):
+  - Roberta `RGymW84CSmfVugnA5tvA` (feminina, segura): educativos, contas explicadas, confeitaria e salão — padrão.
+  - Victor Power `YNOujSUmHtgN6anjqXPf` (masculina, dramática): vídeos de dor/alerta, barbearia.
+  - Viviane Mayra `RPK3rjRcGgrmLKag7pHZ` (feminina, tom de anúncio): ferramenta GPS do Preço, datas comerciais, loja/revenda, série numerada.
+  - O narrate.py escolhe pelo `pilar`; para forçar, ponha `"voz": "roberta|victor|viviane"` no vídeo. Registre a voz usada (`voz_usada`) para comparar nos números. Sem chave ou erro: guardar a fala em `fala_pendente`, usar `at`/`dur` fixos, `"narrado": false`, e avisar o Rodrigo.
 - Render: `cd motor && npm install (se faltar) && CHROME_PATH=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell node render.mjs ../producao/semana-AAAA-MM-DD [ids]`. Prévia: `node still.mjs <pasta> <id> 5.0,9.5 <saida>`.
 - Conferir frames de todo vídeo (texto cortado/sobreposto) e, se narrado, a faixa de voz (ffprobe).
 - Toda conta conferida em Python. Margem: preço = custo ÷ (1 − margem). Markup ≠ margem.

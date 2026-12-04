@@ -1,0 +1,11 @@
+{
+ "trigger_reavaliar": "trig_01LcH2CFWAezVXFMmi6Hq2vQ",
+ "tarefas": [
+  {"nome": "Produção semanal (todas as redes)", "quando": "domingo 14h37", "faz": "lê os números e a pesquisa, ajusta a estratégia, produz e agenda a semana seguinte, atualiza este painel"},
+  {"nome": "Pesquisa de concorrentes (no seu computador)", "quando": "sábado 16h23", "faz": "olha os perfis do nicho no seu navegador e grava o que funciona"},
+  {"nome": "Vigia da fila", "quando": "todo dia 21h13", "faz": "confere as próximas 48 h e só avisa se faltar algo"},
+  {"nome": "Série Ana Confeiteira", "quando": "terça e sexta 17h41", "faz": "publica o episódio da semana no YouTube"}
+ ],
+ "buffer": "https://publish.buffer.com/calendar",
+ "github": "https://github.com/ramislrodrigo-Insta/gps-midia"
+}
