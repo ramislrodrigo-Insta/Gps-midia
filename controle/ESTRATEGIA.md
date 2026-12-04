@@ -79,6 +79,10 @@ Trocar de estilo: o Rodrigo pede no painel ou aqui; a próxima produção semana
 - Conferir frames de todo vídeo (texto cortado/sobreposto) e, se narrado, a faixa de voz (ffprobe).
 - Toda conta conferida em Python. Margem: preço = custo ÷ (1 − margem). Markup ≠ margem.
 
+## Vídeos prontos de fora (Rodrigo, 04/12/2026)
+Vídeos feitos pelo Rodrigo (ex.: em outro projeto do Claude Code) entram por `producao/entrada/` (ver o LEIA.md de lá): têm prioridade sobre os vídeos novos,
+ocupam um dos 14 horários da semana (no horário pedido no .txt ou no próximo livre), vão para as 3 redes e depois são movidos para `producao/entrada/agendados/`.
+
 ## Painel
 `controle/painel/` — escala de 7 dias atrás a 7 dias à frente nas 3 redes, com os vídeos tocando, números por rede e o botão para o Claude reavaliar. Regerar: ver `controle/painel/LEIA.md`.
 
