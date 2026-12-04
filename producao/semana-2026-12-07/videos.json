@@ -1220,7 +1220,7 @@
   "pilar": "educativo",
   "nicho": "confeitaria",
   "formato": "estilo claro: manchete + chat (empresa encomendando) + cupom + personagem + cupom + app (lembrancinha de Natal corporativa)",
-  "narrado": false,
+  "narrado": true,
   "estilo": "claro",
   "bg": "rosa",
   "nicho_selo": "CONFEITARIA",
@@ -1238,12 +1238,55 @@
     "moods": [
      {
       "mood": "shock",
-      "at": 1.2
+      "at": 1.68
      }
     ],
     "charTop": 700,
-    "dur": 3.0,
-    "fala_pendente": "Cinquenta lembrancinhas a cinco reais? Você perdeu cinquenta."
+    "dur": 4.2,
+    "say": "Cinquenta lembrancinhas a cinco reais? Você perdeu cinquenta.",
+    "voice": "voz/t27-01.mp3",
+    "words": [
+     {
+      "w": "Cinquenta",
+      "s": 0,
+      "e": 0.522
+     },
+     {
+      "w": "lembrancinhas",
+      "s": 0.569,
+      "e": 1.184
+     },
+     {
+      "w": "a",
+      "s": 1.254,
+      "e": 1.289
+     },
+     {
+      "w": "cinco",
+      "s": 1.347,
+      "e": 1.672
+     },
+     {
+      "w": "reais?",
+      "s": 1.73,
+      "e": 2.368
+     },
+     {
+      "w": "Você",
+      "s": 2.601,
+      "e": 2.81
+     },
+     {
+      "w": "perdeu",
+      "s": 2.868,
+      "e": 3.111
+     },
+     {
+      "w": "cinquenta.",
+      "s": 3.158,
+      "e": 3.913
+     }
+    ]
    },
    {
     "type": "chat",
@@ -1253,23 +1296,86 @@
     "msgs": [
      {
       "text": "Oi! Faz *50 lembrancinhas* de Natal pra equipe? 🎄",
-      "at": 0.2,
+      "at": 0.23,
       "time": "10:14"
      },
      {
       "text": "Pago *R$ 5* cada",
       "time": "10:14",
-      "at": 1.2
+      "at": 1.36
      },
      {
       "text": "Fechado! 😍",
       "me": true,
       "time": "10:15",
-      "at": 2.4
+      "at": 2.71
      }
     ],
-    "dur": 4.0,
-    "fala_pendente": "A empresa pediu cinquenta, a cinco reais cada. Você fechou na hora."
+    "dur": 4.52,
+    "say": "A empresa pediu cinquenta, a cinco reais cada. Você fechou na hora.",
+    "voice": "voz/t27-02.mp3",
+    "words": [
+     {
+      "w": "A",
+      "s": 0.134,
+      "e": 0.203
+     },
+     {
+      "w": "empresa",
+      "s": 0.261,
+      "e": 0.644
+     },
+     {
+      "w": "pediu",
+      "s": 0.691,
+      "e": 0.935
+     },
+     {
+      "w": "cinquenta,",
+      "s": 0.981,
+      "e": 1.562
+     },
+     {
+      "w": "a",
+      "s": 1.585,
+      "e": 1.631
+     },
+     {
+      "w": "cinco",
+      "s": 1.666,
+      "e": 1.933
+     },
+     {
+      "w": "reais",
+      "s": 1.991,
+      "e": 2.235
+     },
+     {
+      "w": "cada.",
+      "s": 2.293,
+      "e": 2.827
+     },
+     {
+      "w": "Você",
+      "s": 2.99,
+      "e": 3.164
+     },
+     {
+      "w": "fechou",
+      "s": 3.222,
+      "e": 3.466
+     },
+     {
+      "w": "na",
+      "s": 3.524,
+      "e": 3.605
+     },
+     {
+      "w": "hora.",
+      "s": 3.686,
+      "e": 4.162
+     }
+    ]
    },
    {
     "type": "receipt",
@@ -1278,21 +1384,94 @@
      {
       "l": "Brownie",
       "v": "R$ 135,00",
-      "at": 0.3
+      "at": 0.53
      },
      {
       "l": "Embalagem",
       "v": "R$ 90,00",
-      "at": 1.2
+      "at": 2.13
      }
     ],
     "total": {
      "l": "MATERIAL",
      "v": "R$ 225,00",
-     "at": 2.2
+     "at": 3.91
     },
-    "dur": 4.5,
-    "fala_pendente": "Brownie, cento e trinta e cinco. Embalagem, noventa. Total, duzentos e vinte e cinco."
+    "dur": 8.0,
+    "say": "Brownie, cento e trinta e cinco. Embalagem, noventa. Total, duzentos e vinte e cinco.",
+    "voice": "voz/t27-03.mp3",
+    "words": [
+     {
+      "w": "Brownie,",
+      "s": 0.209,
+      "e": 0.964
+     },
+     {
+      "w": "cento",
+      "s": 1.08,
+      "e": 1.44
+     },
+     {
+      "w": "e",
+      "s": 1.463,
+      "e": 1.486
+     },
+     {
+      "w": "trinta",
+      "s": 1.521,
+      "e": 1.835
+     },
+     {
+      "w": "e",
+      "s": 1.858,
+      "e": 1.893
+     },
+     {
+      "w": "cinco.",
+      "s": 1.939,
+      "e": 2.601
+     },
+     {
+      "w": "Embalagem,",
+      "s": 2.833,
+      "e": 3.75
+     },
+     {
+      "w": "noventa.",
+      "s": 3.866,
+      "e": 4.702
+     },
+     {
+      "w": "Total,",
+      "s": 4.969,
+      "e": 5.654
+     },
+     {
+      "w": "duzentos",
+      "s": 5.817,
+      "e": 6.409
+     },
+     {
+      "w": "e",
+      "s": 6.49,
+      "e": 6.513
+     },
+     {
+      "w": "vinte",
+      "s": 6.583,
+      "e": 6.931
+     },
+     {
+      "w": "e",
+      "s": 6.966,
+      "e": 6.989
+     },
+     {
+      "w": "cinco.",
+      "s": 7.047,
+      "e": 7.721
+     }
+    ]
    },
    {
     "type": "char",
@@ -1301,7 +1480,7 @@
     "moods": [
      {
       "mood": "tired",
-      "at": 1.9
+      "at": 2.25
      }
     ],
     "cards": [
@@ -1312,8 +1491,8 @@
        "tone": "good"
       },
       "w": 460,
-      "at": 0,
-      "until": 1.8
+      "at": 0.0,
+      "until": 2.13
      },
      {
       "big": {
@@ -1322,7 +1501,7 @@
        "tone": "bad"
       },
       "w": 460,
-      "at": 1.9
+      "at": 2.25
      }
     ],
     "charTop": 620,
@@ -1333,11 +1512,74 @@
       "top": 505,
       "rot": -5,
       "color": "y",
-      "at": 0.3
+      "at": 0.36
      }
     ],
-    "dur": 4.0,
-    "fala_pendente": "Parece que sobram vinte e cinco. Mas são cinco horas de trabalho."
+    "dur": 4.74,
+    "say": "Parece que sobram vinte e cinco. Mas são cinco horas de trabalho.",
+    "voice": "voz/t27-04.mp3",
+    "words": [
+     {
+      "w": "Parece",
+      "s": 0.133,
+      "e": 0.458
+     },
+     {
+      "w": "que",
+      "s": 0.493,
+      "e": 0.574
+     },
+     {
+      "w": "sobram",
+      "s": 0.62,
+      "e": 0.969
+     },
+     {
+      "w": "vinte",
+      "s": 1.015,
+      "e": 1.27
+     },
+     {
+      "w": "e",
+      "s": 1.305,
+      "e": 1.328
+     },
+     {
+      "w": "cinco.",
+      "s": 1.363,
+      "e": 1.921
+     },
+     {
+      "w": "Mas",
+      "s": 2.28,
+      "e": 2.489
+     },
+     {
+      "w": "são",
+      "s": 2.513,
+      "e": 2.78
+     },
+     {
+      "w": "cinco",
+      "s": 2.815,
+      "e": 3.174
+     },
+     {
+      "w": "horas",
+      "s": 3.198,
+      "e": 3.453
+     },
+     {
+      "w": "de",
+      "s": 3.488,
+      "e": 3.546
+     },
+     {
+      "w": "trabalho.",
+      "s": 3.604,
+      "e": 4.347
+     }
+    ]
    },
    {
     "type": "receipt",
@@ -1347,26 +1589,26 @@
      {
       "l": "Encomenda",
       "v": "R$ 250",
-      "at": 0
+      "at": 0.0
      },
      {
       "l": "Material",
       "v": "− R$ 225",
-      "at": 0
+      "at": 0.0
      },
      {
       "l": "Sua hora",
       "v": "− R$ 75",
       "tone": "bad",
       "note": "5 horas × R$ 15, a que ninguém conta",
-      "at": 0.8
+      "at": 0.73
      }
     ],
     "total": {
      "l": "RESULTADO",
      "v": "− R$ 50",
      "tone": "bad",
-     "at": 2.0
+     "at": 1.84
     },
     "stickers": [
      {
@@ -1374,11 +1616,79 @@
       "color": "red",
       "top": 900,
       "rot": -7,
-      "at": 2.6
+      "at": 2.39
      }
     ],
-    "dur": 5.0,
-    "fala_pendente": "Com a sua hora a quinze reais, você perde cinquenta reais na encomenda."
+    "dur": 4.59,
+    "say": "Com a sua hora a quinze reais, você perde cinquenta reais na encomenda.",
+    "voice": "voz/t27-05.mp3",
+    "words": [
+     {
+      "w": "Com",
+      "s": 0.244,
+      "e": 0.395
+     },
+     {
+      "w": "a",
+      "s": 0.441,
+      "e": 0.464
+     },
+     {
+      "w": "sua",
+      "s": 0.546,
+      "e": 0.72
+     },
+     {
+      "w": "hora",
+      "s": 0.766,
+      "e": 0.964
+     },
+     {
+      "w": "a",
+      "s": 0.987,
+      "e": 1.01
+     },
+     {
+      "w": "quinze",
+      "s": 1.08,
+      "e": 1.405
+     },
+     {
+      "w": "reais,",
+      "s": 1.451,
+      "e": 1.962
+     },
+     {
+      "w": "você",
+      "s": 2.02,
+      "e": 2.217
+     },
+     {
+      "w": "perde",
+      "s": 2.299,
+      "e": 2.554
+     },
+     {
+      "w": "cinquenta",
+      "s": 2.577,
+      "e": 3.053
+     },
+     {
+      "w": "reais",
+      "s": 3.111,
+      "e": 3.367
+     },
+     {
+      "w": "na",
+      "s": 3.413,
+      "e": 3.46
+     },
+     {
+      "w": "encomenda.",
+      "s": 3.483,
+      "e": 4.284
+     }
+    ]
    },
    {
     "type": "app",
@@ -1390,7 +1700,7 @@
       "label": "1 · Custo por unidade",
       "value": "R$ 6,00",
       "sub": "material + suas 5 horas ÷ 50",
-      "at": 0.3
+      "at": 0.35
      },
      {
       "label": "2 · Preço com 25% de lucro",
@@ -1398,20 +1708,182 @@
       "sub": "R$ 6 ÷ 0,75",
       "tone": "good",
       "color": "good",
-      "at": 2.0
+      "at": 2.35
      }
     ],
-    "dur": 5.0,
-    "fala_pendente": "Custo real, seis cada. Com vinte e cinco por cento de lucro, oito."
+    "dur": 5.87,
+    "say": "Custo real, seis cada. Com vinte e cinco por cento de lucro, oito.",
+    "voice": "voz/t27-06.mp3",
+    "words": [
+     {
+      "w": "Custo",
+      "s": 0.157,
+      "e": 0.517
+     },
+     {
+      "w": "real,",
+      "s": 0.587,
+      "e": 1.04
+     },
+     {
+      "w": "seis",
+      "s": 1.156,
+      "e": 1.469
+     },
+     {
+      "w": "cada.",
+      "s": 1.527,
+      "e": 2.085
+     },
+     {
+      "w": "Com",
+      "s": 2.665,
+      "e": 2.863
+     },
+     {
+      "w": "vinte",
+      "s": 2.932,
+      "e": 3.234
+     },
+     {
+      "w": "e",
+      "s": 3.257,
+      "e": 3.281
+     },
+     {
+      "w": "cinco",
+      "s": 3.315,
+      "e": 3.571
+     },
+     {
+      "w": "por",
+      "s": 3.617,
+      "e": 3.733
+     },
+     {
+      "w": "cento",
+      "s": 3.791,
+      "e": 4.047
+     },
+     {
+      "w": "de",
+      "s": 4.105,
+      "e": 4.174
+     },
+     {
+      "w": "lucro,",
+      "s": 4.244,
+      "e": 4.778
+     },
+     {
+      "w": "oito.",
+      "s": 4.825,
+      "e": 5.394
+     }
+    ]
    },
    {
     "type": "end",
     "question": "Quanto você cobra na *lembrancinha*? Comenta!",
-    "dur": 5.0,
-    "fala_pendente": "Quanto você cobra na lembrancinha? Comenta o valor. Curte, compartilha com quem precisa, e segue pra mais contas."
+    "dur": 8.49,
+    "say": "Quanto você cobra na lembrancinha? Comenta o valor. Curte, compartilha com quem precisa, e segue pra mais contas.",
+    "voice": "voz/t27-07.mp3",
+    "words": [
+     {
+      "w": "Quanto",
+      "s": 0.331,
+      "e": 0.61
+     },
+     {
+      "w": "você",
+      "s": 0.668,
+      "e": 0.865
+     },
+     {
+      "w": "cobra",
+      "s": 0.981,
+      "e": 1.272
+     },
+     {
+      "w": "na",
+      "s": 1.318,
+      "e": 1.376
+     },
+     {
+      "w": "lembrancinha?",
+      "s": 1.423,
+      "e": 2.282
+     },
+     {
+      "w": "Comenta",
+      "s": 2.421,
+      "e": 2.816
+     },
+     {
+      "w": "o",
+      "s": 2.839,
+      "e": 2.863
+     },
+     {
+      "w": "valor.",
+      "s": 2.897,
+      "e": 3.431
+     },
+     {
+      "w": "Curte,",
+      "s": 3.849,
+      "e": 4.476
+     },
+     {
+      "w": "compartilha",
+      "s": 4.592,
+      "e": 5.196
+     },
+     {
+      "w": "com",
+      "s": 5.231,
+      "e": 5.336
+     },
+     {
+      "w": "quem",
+      "s": 5.382,
+      "e": 5.498
+     },
+     {
+      "w": "precisa,",
+      "s": 5.533,
+      "e": 6.195
+     },
+     {
+      "w": "e",
+      "s": 6.218,
+      "e": 6.264
+     },
+     {
+      "w": "segue",
+      "s": 6.311,
+      "e": 6.543
+     },
+     {
+      "w": "pra",
+      "s": 6.578,
+      "e": 6.682
+     },
+     {
+      "w": "mais",
+      "s": 6.729,
+      "e": 6.856
+     },
+     {
+      "w": "contas.",
+      "s": 6.926,
+      "e": 7.658
+     }
+    ]
    }
   ],
-  "caption": "50 lembrancinhas a R$ 5? Perdeu R$ 50.\n\nA empresa pediu 50 lembrancinhas de Natal a R$ 5 cada. Brownie e embalagem somam R$ 225 e parece que sobram R$ 25, mas são 5 horas de trabalho: com a sua hora a R$ 15, o custo de verdade é R$ 300 e você perde R$ 50. Com 25% de lucro, cada uma seria R$ 8.\n\nQuanto você cobra na lembrancinha de Natal? Comenta o valor 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #lembrancinhasdenatal #natal #precificacao #confeitariacaseira"
+  "caption": "50 lembrancinhas a R$ 5? Perdeu R$ 50.\n\nA empresa pediu 50 lembrancinhas de Natal a R$ 5 cada. Brownie e embalagem somam R$ 225 e parece que sobram R$ 25, mas são 5 horas de trabalho: com a sua hora a R$ 15, o custo de verdade é R$ 300 e você perde R$ 50. Com 25% de lucro, cada uma seria R$ 8.\n\nQuanto você cobra na lembrancinha de Natal? Comenta o valor 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #lembrancinhasdenatal #natal #precificacao #confeitariacaseira",
+  "voz_usada": "RGymW84CSmfVugnA5tvA"
  },
  {
   "id": "t28",
@@ -1419,7 +1891,7 @@
   "pilar": "dor",
   "nicho": "salão",
   "formato": "estilo claro: dor emocional curta (estilo t08) + cupom + personagem + app (manicure com comissão do salão)",
-  "narrado": false,
+  "narrado": true,
   "estilo": "claro",
   "bg": "blush",
   "nicho_selo": "SALÃO",
@@ -1436,13 +1908,56 @@
     "moods": [
      {
       "mood": "sad",
-      "at": 1.2
+      "at": 1.55
      }
     ],
     "charTop": 640,
     "size": 74,
-    "dur": 3.0,
-    "fala_pendente": "Doze horas fazendo unha. Dez reais por hora."
+    "dur": 3.88,
+    "say": "Doze horas fazendo unha. Dez reais por hora.",
+    "voice": "voz/t28-01.mp3",
+    "words": [
+     {
+      "w": "Doze",
+      "s": 0,
+      "e": 0.372
+     },
+     {
+      "w": "horas",
+      "s": 0.441,
+      "e": 0.766
+     },
+     {
+      "w": "fazendo",
+      "s": 0.836,
+      "e": 1.242
+     },
+     {
+      "w": "unha.",
+      "s": 1.324,
+      "e": 1.788
+     },
+     {
+      "w": "Dez",
+      "s": 2.148,
+      "e": 2.45
+     },
+     {
+      "w": "reais",
+      "s": 2.519,
+      "e": 2.844
+     },
+     {
+      "w": "por",
+      "s": 2.914,
+      "e": 3.088
+     },
+     {
+      "w": "hora.",
+      "s": 3.146,
+      "e": 3.553
+     }
+    ]
    },
    {
     "type": "receipt",
@@ -1451,28 +1966,131 @@
      {
       "l": "8 × R$ 35",
       "v": "R$ 280",
-      "at": 0.3
+      "at": 0.42
      },
      {
       "l": "Salão (40%)",
       "v": "− R$ 112",
       "tone": "bad",
-      "at": 1.3
+      "at": 1.82
      },
      {
       "l": "Material",
       "v": "− R$ 48",
       "tone": "bad",
-      "at": 2.3
+      "at": 3.22
      }
     ],
     "total": {
      "l": "SOBROU",
      "v": "R$ 120",
-     "at": 3.4
+     "at": 4.77
     },
-    "dur": 6.0,
-    "fala_pendente": "Oito clientes a trinta e cinco. O salão leva quarenta por cento, o material é seu. Sobram cento e vinte."
+    "dur": 8.41,
+    "say": "Oito clientes a trinta e cinco. O salão leva quarenta por cento, o material é seu. Sobram cento e vinte.",
+    "voice": "voz/t28-02.mp3",
+    "words": [
+     {
+      "w": "Oito",
+      "s": 0.18,
+      "e": 0.516
+     },
+     {
+      "w": "clientes",
+      "s": 0.563,
+      "e": 1.12
+     },
+     {
+      "w": "a",
+      "s": 1.201,
+      "e": 1.224
+     },
+     {
+      "w": "trinta",
+      "s": 1.294,
+      "e": 1.596
+     },
+     {
+      "w": "e",
+      "s": 1.631,
+      "e": 1.654
+     },
+     {
+      "w": "cinco.",
+      "s": 1.712,
+      "e": 2.304
+     },
+     {
+      "w": "O",
+      "s": 2.722,
+      "e": 2.792
+     },
+     {
+      "w": "salão",
+      "s": 2.885,
+      "e": 3.198
+     },
+     {
+      "w": "leva",
+      "s": 3.256,
+      "e": 3.535
+     },
+     {
+      "w": "quarenta",
+      "s": 3.605,
+      "e": 3.988
+     },
+     {
+      "w": "por",
+      "s": 4.022,
+      "e": 4.173
+     },
+     {
+      "w": "cento,",
+      "s": 4.22,
+      "e": 4.789
+     },
+     {
+      "w": "o",
+      "s": 4.986,
+      "e": 5.044
+     },
+     {
+      "w": "material",
+      "s": 5.102,
+      "e": 5.648
+     },
+     {
+      "w": "é",
+      "s": 5.694,
+      "e": 5.729
+     },
+     {
+      "w": "seu.",
+      "s": 5.81,
+      "e": 6.217
+     },
+     {
+      "w": "Sobram",
+      "s": 6.577,
+      "e": 6.995
+     },
+     {
+      "w": "cento",
+      "s": 7.064,
+      "e": 7.366
+     },
+     {
+      "w": "e",
+      "s": 7.401,
+      "e": 7.424
+     },
+     {
+      "w": "vinte.",
+      "s": 7.482,
+      "e": 8.051
+     }
+    ]
    },
    {
     "type": "char",
@@ -1481,7 +2099,7 @@
     "moods": [
      {
       "mood": "sad",
-      "at": 1.7
+      "at": 1.51
      }
     ],
     "cards": [
@@ -1492,8 +2110,8 @@
        "tone": "good"
       },
       "w": 520,
-      "at": 0,
-      "until": 1.6
+      "at": 0.0,
+      "until": 1.42
      },
      {
       "big": {
@@ -1502,7 +2120,7 @@
        "tone": "bad"
       },
       "w": 520,
-      "at": 1.7
+      "at": 1.51
      }
     ],
     "charTop": 620,
@@ -1513,11 +2131,64 @@
       "top": 505,
       "rot": -5,
       "color": "y",
-      "at": 2.2
+      "at": 1.96
      }
     ],
-    "dur": 4.5,
-    "fala_pendente": "Em doze horas de cadeira, são dez reais por hora."
+    "dur": 4.0,
+    "say": "Em doze horas de cadeira, são dez reais por hora.",
+    "voice": "voz/t28-03.mp3",
+    "words": [
+     {
+      "w": "Em",
+      "s": 0.209,
+      "e": 0.372
+     },
+     {
+      "w": "doze",
+      "s": 0.441,
+      "e": 0.755
+     },
+     {
+      "w": "horas",
+      "s": 0.778,
+      "e": 1.057
+     },
+     {
+      "w": "de",
+      "s": 1.091,
+      "e": 1.149
+     },
+     {
+      "w": "cadeira,",
+      "s": 1.208,
+      "e": 1.823
+     },
+     {
+      "w": "são",
+      "s": 1.985,
+      "e": 2.252
+     },
+     {
+      "w": "dez",
+      "s": 2.322,
+      "e": 2.578
+     },
+     {
+      "w": "reais",
+      "s": 2.659,
+      "e": 2.995
+     },
+     {
+      "w": "por",
+      "s": 3.054,
+      "e": 3.204
+     },
+     {
+      "w": "hora.",
+      "s": 3.251,
+      "e": 3.669
+     }
+    ]
    },
    {
     "type": "app",
@@ -1529,7 +2200,7 @@
       "label": "1 · Pra ganhar R$ 20 por hora",
       "value": "R$ 36,00",
       "sub": "1h30 × R$ 20 + R$ 6 de material",
-      "at": 0.3
+      "at": 0.45
      },
      {
       "label": "2 · Preço com 40% do salão",
@@ -1537,19 +2208,251 @@
       "sub": "R$ 36 ÷ 0,60",
       "tone": "good",
       "color": "good",
-      "at": 2.3
+      "at": 3.42
      }
     ],
-    "dur": 6.0,
-    "fala_pendente": "Pra ganhar vinte por hora, você precisa de trinta e seis por cliente. Com a parte do salão, o pé e mão sai a sessenta."
+    "dur": 8.92,
+    "say": "Pra ganhar vinte por hora, você precisa de trinta e seis por cliente. Com a parte do salão, o pé e mão sai a sessenta.",
+    "voice": "voz/t28-04.mp3",
+    "words": [
+     {
+      "w": "Pra",
+      "s": 0.18,
+      "e": 0.366
+     },
+     {
+      "w": "ganhar",
+      "s": 0.412,
+      "e": 0.714
+     },
+     {
+      "w": "vinte",
+      "s": 0.783,
+      "e": 1.097
+     },
+     {
+      "w": "por",
+      "s": 1.155,
+      "e": 1.318
+     },
+     {
+      "w": "hora,",
+      "s": 1.364,
+      "e": 1.852
+     },
+     {
+      "w": "você",
+      "s": 2.015,
+      "e": 2.258
+     },
+     {
+      "w": "precisa",
+      "s": 2.351,
+      "e": 2.804
+     },
+     {
+      "w": "de",
+      "s": 2.862,
+      "e": 2.943
+     },
+     {
+      "w": "trinta",
+      "s": 3.013,
+      "e": 3.35
+     },
+     {
+      "w": "e",
+      "s": 3.373,
+      "e": 3.396
+     },
+     {
+      "w": "seis",
+      "s": 3.466,
+      "e": 3.768
+     },
+     {
+      "w": "por",
+      "s": 3.837,
+      "e": 3.988
+     },
+     {
+      "w": "cliente.",
+      "s": 4.023,
+      "e": 4.708
+     },
+     {
+      "w": "Com",
+      "s": 5.022,
+      "e": 5.196
+     },
+     {
+      "w": "a",
+      "s": 5.254,
+      "e": 5.289
+     },
+     {
+      "w": "parte",
+      "s": 5.347,
+      "e": 5.66
+     },
+     {
+      "w": "do",
+      "s": 5.718,
+      "e": 5.799
+     },
+     {
+      "w": "salão,",
+      "s": 5.846,
+      "e": 6.426
+     },
+     {
+      "w": "o",
+      "s": 6.589,
+      "e": 6.705
+     },
+     {
+      "w": "pé",
+      "s": 6.798,
+      "e": 7.065
+     },
+     {
+      "w": "e",
+      "s": 7.088,
+      "e": 7.123
+     },
+     {
+      "w": "mão",
+      "s": 7.181,
+      "e": 7.39
+     },
+     {
+      "w": "sai",
+      "s": 7.46,
+      "e": 7.692
+     },
+     {
+      "w": "a",
+      "s": 7.738,
+      "e": 7.761
+     },
+     {
+      "w": "sessenta.",
+      "s": 7.82,
+      "e": 8.563
+     }
+    ]
    },
    {
     "type": "end",
     "question": "Quanto você cobra no *pé e mão*? Comenta!",
-    "dur": 5.0,
-    "fala_pendente": "Quanto você cobra no pé e mão? Comenta o valor. Curte, compartilha com quem precisa, e segue pra mais contas."
+    "dur": 9.44,
+    "say": "Quanto você cobra no pé e mão? Comenta o valor. Curte, compartilha com quem precisa, e segue pra mais contas.",
+    "voice": "voz/t28-05.mp3",
+    "words": [
+     {
+      "w": "Quanto",
+      "s": 0.209,
+      "e": 0.522
+     },
+     {
+      "w": "você",
+      "s": 0.568,
+      "e": 0.801
+     },
+     {
+      "w": "cobra",
+      "s": 0.894,
+      "e": 1.23
+     },
+     {
+      "w": "no",
+      "s": 1.277,
+      "e": 1.358
+     },
+     {
+      "w": "pé",
+      "s": 1.416,
+      "e": 1.578
+     },
+     {
+      "w": "e",
+      "s": 1.613,
+      "e": 1.637
+     },
+     {
+      "w": "mão?",
+      "s": 1.683,
+      "e": 2.055
+     },
+     {
+      "w": "Comenta",
+      "s": 2.716,
+      "e": 3.227
+     },
+     {
+      "w": "o",
+      "s": 3.262,
+      "e": 3.285
+     },
+     {
+      "w": "valor.",
+      "s": 3.332,
+      "e": 3.866
+     },
+     {
+      "w": "Curte,",
+      "s": 3.982,
+      "e": 4.632
+     },
+     {
+      "w": "compartilha",
+      "s": 4.794,
+      "e": 5.549
+     },
+     {
+      "w": "com",
+      "s": 5.607,
+      "e": 5.735
+     },
+     {
+      "w": "quem",
+      "s": 5.793,
+      "e": 5.921
+     },
+     {
+      "w": "precisa,",
+      "s": 5.967,
+      "e": 6.722
+     },
+     {
+      "w": "e",
+      "s": 6.838,
+      "e": 6.954
+     },
+     {
+      "w": "segue",
+      "s": 7.047,
+      "e": 7.383
+     },
+     {
+      "w": "pra",
+      "s": 7.43,
+      "e": 7.569
+     },
+     {
+      "w": "mais",
+      "s": 7.627,
+      "e": 7.79
+     },
+     {
+      "w": "contas.",
+      "s": 7.871,
+      "e": 8.591
+     }
+    ]
    }
   ],
-  "caption": "12 horas de unha. R$ 10 por hora.\n\nSábado com 8 pés e mãos a R$ 35: R$ 280. O salão fica com 40% (R$ 112) e o material de R$ 48 sai do seu bolso: sobram R$ 120 em 12 horas, R$ 10 por hora. Pra ganhar R$ 20 por hora, você precisa de R$ 36 por cliente; com os 40% do salão, o pé e mão sai a R$ 60.\n\nQuanto você cobra no pé e mão? Comenta o valor 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#salaodebeleza #manicure #unhas #precificacao #mei"
+  "caption": "12 horas de unha. R$ 10 por hora.\n\nSábado com 8 pés e mãos a R$ 35: R$ 280. O salão fica com 40% (R$ 112) e o material de R$ 48 sai do seu bolso: sobram R$ 120 em 12 horas, R$ 10 por hora. Pra ganhar R$ 20 por hora, você precisa de R$ 36 por cliente; com os 40% do salão, o pé e mão sai a R$ 60.\n\nQuanto você cobra no pé e mão? Comenta o valor 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#salaodebeleza #manicure #unhas #precificacao #mei",
+  "voz_usada": "YNOujSUmHtgN6anjqXPf"
  }
 ]
