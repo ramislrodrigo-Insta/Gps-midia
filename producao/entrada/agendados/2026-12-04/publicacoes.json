@@ -1,6 +1,10 @@
 [
  {
-  "quando": "2026-12-06 18:00",
+  "quando": {
+   "tiktok": "2026-12-06 09:00",
+   "instagram": "2026-12-09 18:00",
+   "youtube": "2026-12-11 18:00"
+  },
   "arquivo": "ep01-vendeu-tudo-sobrou-nada.mp4",
   "tema": "minissérie Vendeu tudo, sobrou nada · ep1 (especial)",
   "tipo": "video",

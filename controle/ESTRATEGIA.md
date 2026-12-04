@@ -90,8 +90,9 @@ modelo em `producao/entrada/fins/`). Artes com faixa "Comprar agora": `python3 m
 "Salva e segue pra mais contas de preço" + "Segue o perfil", mantém o logo). Sempre conferir os quadros do corte.
 
 ## Minissérie "Vendeu tudo, sobrou nada" (Doces da Bia) — Rodrigo, 04/12/2026
-Vídeos especiais feitos pelo Rodrigo. Cada episódio sai num horário próprio, fora da grade (ep. 1: domingo 06/12 às 18:00, nas 3 redes),
-com legenda pedindo para comentar 1, 2 ou 3 (o público escolhe o caminho) e "segue pra ver o próximo episódio". Não usar personagens
+Vídeos especiais feitos pelo Rodrigo. Cada episódio sai num horário próprio, fora da grade, **no horário mais nobre de cada rede** (Rodrigo, 04/12): TikTok domingo 9h · Instagram quarta 18h · YouTube sexta 18h
+(base: estudos do Buffer de 2026 sobre milhões de posts; revisar com os números da própria conta). Ep. 1: TikTok 06/12 9h, Instagram 09/12 18h,
+YouTube 11/12 18h. Legenda pedindo para comentar 1, 2 ou 3 (o público escolhe o caminho) e "segue pra ver o próximo episódio". Não usar personagens
 nem temas da minissérie nos vídeos automáticos. Os próximos episódios entram por `producao/entrada/` (com `quando:` no .txt).
 
 ## Painel
