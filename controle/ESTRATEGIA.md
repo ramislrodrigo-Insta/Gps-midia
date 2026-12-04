@@ -1,0 +1,85 @@
+# Estratégia GPS do Preço — fonte única da verdade
+
+Tudo o que as tarefas automáticas e o Claude precisam para produzir, publicar e melhorar o conteúdo.
+Mudou alguma regra? Muda **aqui** (o painel mostra este arquivo). Aprendizados: `controle/APRENDIZADOS.md`.
+Temas já usados: `controle/HISTORICO-TEMAS.md`. Atualizado: 04/12/2026 (reestruturação pedida pelo Rodrigo).
+
+## Contas e publicação (TUDO pelo Buffer)
+| Rede | Conta | Canal no Buffer |
+|---|---|---|
+| TikTok | @metodo.tabelagps | `6b0580eb8541f09ecb88e8bd` |
+| Instagram | @rodrigo_gpsdopreco | `6b07d8e38541f09ecbab7b13` |
+| YouTube | Rodrigo Ramis | `6b0589658541f09ecb8938ca` |
+Organização Buffer: `6b057ec86fac996102352894` (plano pago, sem limite de fila).
+- Publicar SEMPRE com `create_post`, `schedulingType: automatic`, `mode: customScheduled`, `dueAt` com `-03:00`. Nada de Windsor para publicar (Windsor fica só para leitura, se precisar).
+- Mídia: URL `https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/<sha>/<caminho>` (o jsDelivr às vezes falha no Buffer; se o raw falhar, tentar uma vez o jsDelivr `https://cdn.jsdelivr.net/gh/ramislrodrigo-Insta/gps-midia@<sha>/<caminho>`).
+- Antes de criar, conferir no Buffer (`list_posts` do canal, status scheduled) que o horário está livre: nunca duplicar.
+- TikTok: `assets [{video:{url}}]`. Nunca escrever o @ do perfil na legenda do TikTok (o Buffer corta e marca o perfil errado).
+- Instagram reel: `metadata.instagram {type:"reel", shouldShareToFeed:true}`, `video.metadata.thumbnailOffset: 1500`.
+- Instagram post: `{type:"post", shouldShareToFeed:true}`, 1-10 imagens na ordem. Story: um post por tela, `{type:"story", shouldShareToFeed:false}`, telas com 1 min de intervalo, texto vazio.
+- YouTube Short: `metadata.youtube {type:"short", title:"<gancho com palavra de busca> #shorts" (máx. 100), categoryId:"27", privacy:"public", madeForKids:false, notifySubscribers:true, isAiGenerated:true se narrado}`; descrição = legenda + "Mais contas de preço no canal. Valores de exemplo."; no fim pedir para se inscrever.
+
+## Cadência (horário de Brasília)
+| Horário | O quê | Onde |
+|---|---|---|
+| 09:00 | Story (3 telas) | Instagram |
+| 12:00 | **Vídeo A do dia** | TikTok + Instagram Reels + YouTube Shorts (o mesmo vídeo nas 3) |
+| 12:30 | Post de feed (carrossel, imagem ou texto) | Instagram |
+| 20:00 | **Vídeo B do dia** | TikTok + Instagram Reels + YouTube Shorts |
+| ter e sex ~18:00 | Episódio da série "Ana Confeiteira" | YouTube (tarefa própria, `serie-ana/`) |
+Por semana: 14 vídeos (= 42 publicações), 7 stories, 7 posts, 2 episódios da Ana.
+Mudar a frequência: só se a média de views das últimas 2 semanas se mantiver (para subir) ou o Rodrigo pedir.
+
+## Mix de nichos dos 14 vídeos da semana (Rodrigo, 04/12/2026)
+| Nicho | Vídeos/semana |
+|---|---|
+| Confeitaria (foco nº 1) | 5 |
+| Barbearia | 3 |
+| Loja de produtos / revenda | 3 |
+| Educativos de preço: margem, markup, valor percebido, desconto, preço x custo, ponto de equilíbrio | 3 |
+Salão e MEI entram de vez em quando dentro dos educativos ou como teste. Ajuste semanal pelos números: no máximo 2 vídeos de mudança por nicho por semana.
+
+## Pilares (dentro dos nichos)
+Dor (gancho de dor + virada) · Educativo (conta animada) · Série numerada ("Erro de preço nº X") · Ferramenta (GPS do Preço como prova dentro de uma conta, nunca lista seca).
+Dor às 20:00, educativo às 12:00 de preferência.
+
+## Estrutura de todo vídeo (25-35 s, narrado)
+1. **Gancho (0-3 s)**: texto visível no frame 0, até 8 palavras, falado nos 2 primeiros segundos. Mecânicas: R$ exato ("Perdeu R$ 50"), dor direta ("Agenda cheia. Conta vazia."), fala de cliente entre aspas, pergunta de dinheiro, série numerada.
+2. **Contexto**: a situação real (personagem, cliente no WhatsApp, agenda cheia).
+3. **Corpo**: 1 ideia por tela, a conta no cupom, re-fisgada no meio ("Parece bom, né?").
+4. **Virada**: o número que dói ou a regra em uma frase; o preço certo no app GPS do Preço.
+5. **CTA**: pergunta com palavra para comentar + "Curte, compartilha com quem precisa, e segue pra mais contas." Nunca oferta/preço do produto.
+Roteiro falado: ~60-80 palavras, números por extenso, a tela resume e a voz explica. No máximo 4 linhas por tabela/cupom.
+
+## Estilo visual atual: "claro" (Rodrigo, 01/12/2026)
+Referências em `referencias/estilo-2026-12/`. Motor: `motor/src/Claro.jsx`. No `videos.json`: `"estilo":"claro"`, `"bg":"rosa|creme|blush|branco"`, `"nicho_selo":"CONFEITARIA|BARBEARIA|SALÃO|MEI|LOJA"`.
+- Fundo claro com grade/pontinhos, selo GPS do Preço embaixo, legenda karaokê das `words` da narração.
+- Cenas: `headline` (manchete gigante `*rosa*`, `_vermelho_`, `+verde+`, personagem `who`: ana, bia, beto, cliente; `mood`), `char` (personagem + cards; `until` em segundos), `receipt` (cupom), `chat` (WhatsApp: `msgs`, `me`), `app` (GPS do Preço), `end` (pergunta + Curte · Compartilha · Segue). `stickers` em qualquer cena. Sincronizar com `"cue":"palavra"` (narrado) ou `"at"` em segundos.
+- Rótulos de cupom curtos (até ~18 caracteres) para não quebrar linha.
+- Outros estilos disponíveis no motor (`src/Anim.jsx`: bolo fatiado, balança, relógio, moedas, pote) podem voltar como teste se os números pedirem.
+Trocar de estilo: o Rodrigo pede no painel ou aqui; a próxima produção semanal aplica.
+
+## Legenda
+1ª linha = o gancho. 1-2 frases com a conta. Pergunta para comentar. "Segue o perfil pra mais contas de preço." "Valores de exemplo. Cada negócio tem sua conta." 3-5 hashtags (#precificacao + nicho). Instagram pode ter até 8 hashtags e "Segue @rodrigo_gpsdopreco". A mesma legenda vale para as 3 redes (no YouTube vira descrição).
+
+## Instagram: stories e posts
+- Story 09:00: 3 telas 1080x1920 — (1) pergunta/enquete em texto, (2) dica ou chamada para o vídeo do dia, (3) CTA "Segue" ou "Manda CONTA no direct".
+- Post 12:30: formato varia (base: 4 carrosséis, 2 imagens, 1 texto por semana; os números decidem). Carrossel: capa com promessa, conta passo a passo, slide final "Comenta CONTA", "salva", "segue". Sem frase genérica para vários nichos.
+- Gerador: `python3 motor/estatico/render_static.py producao/semana-AAAA-MM-DD/estaticos.json` (tipos cover, rows, quote, text, list, table, cta, story).
+
+## Produção (como fazer)
+- Pasta da semana: `producao/semana-AAAA-MM-DD/` (segunda-feira). Dentro: `videos.json` (14 vídeos: `id` v-AAAAMMDD-a/b ou sequência tNN, `dueAt`, `nicho`, `pilar`, `estilo`, `formato`, `gancho_tipo`, `narrado`, `scenes`, `caption`), `videos/<id>.mp4`, `estaticos.json`, `stories/`, `posts/`, e `publicacoes.json` (o que foi agendado: rede, horário, id do post no Buffer).
+- Narração: `cd motor && ELEVEN_API_KEY=... python3 narrate.py ../producao/semana-AAAA-MM-DD <ids>` (voz clonada "Rr"). Sem chave ou erro: guardar a fala em `fala_pendente`, usar `at`/`dur` fixos, `"narrado": false`, e avisar o Rodrigo.
+- Render: `cd motor && npm install (se faltar) && CHROME_PATH=/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell node render.mjs ../producao/semana-AAAA-MM-DD [ids]`. Prévia: `node still.mjs <pasta> <id> 5.0,9.5 <saida>`.
+- Conferir frames de todo vídeo (texto cortado/sobreposto) e, se narrado, a faixa de voz (ffprobe).
+- Toda conta conferida em Python. Margem: preço = custo ÷ (1 − margem). Markup ≠ margem.
+
+## Painel
+`controle/painel/` — escala de 7 dias atrás a 7 dias à frente nas 3 redes, com os vídeos tocando, números por rede e o botão para o Claude reavaliar. Regerar: ver `controle/painel/LEIA.md`.
+
+## Tarefas automáticas
+| Tarefa | Quando | Faz |
+|---|---|---|
+| GPS · Produção semanal (todas as redes) | domingo 14h | analisa a semana, ajusta esta estratégia, produz e agenda tudo da semana seguinte, atualiza o painel |
+| GPS · Reavaliar agora (botão do painel) | sob demanda | o mesmo ciclo quando o Rodrigo aperta o botão, com o pedido dele |
+| GPS · YouTube série de histórias | ter e sex 17h41 | episódio da Ana |

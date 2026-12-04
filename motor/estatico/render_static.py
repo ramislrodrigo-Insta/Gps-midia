@@ -1,19 +1,19 @@
 #!/usr/bin/env python3
 """Renderiza posts (1080x1350) e stories (1080x1920) do Instagram a partir de um JSON.
 
-Uso: python3 instagram/engine/render_static.py instagram/semana-AAAA-MM-DD/estaticos.json
+Uso: python3 motor/estatico/render_static.py producao/semana-AAAA-MM-DD/estaticos.json
 Spec: {"items": [{"out": "posts/p1", "kind": "post|story", "slides": [ {...}, ... ]}]}
  - 1 slide  -> <out>.jpg ; 2+ slides -> <out>_1.jpg, <out>_2.jpg ...
 Tipos de slide: cover, rows, quote, text, list, table, cta, story.
 Marcação no texto: *amarelo*, _vermelho_, +verde+.
 Identidade igual à semana-2026-11-23 (fundo azul-escuro pontilhado, amarelo #F7B731, Anton + Inter).
-Fontes locais de tiktok/engine/public (embutidas em base64; Google Fonts é bloqueado no ambiente).
+Fontes locais de motor/public (embutidas em base64; Google Fonts é bloqueado no ambiente).
 """
 import base64, html, json, os, re, sys
 from playwright.sync_api import sync_playwright
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-FONTS = os.path.join(ROOT, 'tiktok', 'engine', 'public')
+FONTS = os.path.join(ROOT, 'motor', 'public')
 HANDLE = '@rodrigo_gpsdopreco'
 
 def _font(name):
