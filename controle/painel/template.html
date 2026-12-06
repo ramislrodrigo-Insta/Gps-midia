@@ -97,6 +97,12 @@ dialog::backdrop{background:rgba(20,8,24,.6)}
     <button class="chip" data-f="video" aria-pressed="false">Vídeos</button>
     <button class="chip" data-f="post" aria-pressed="false">Posts</button>
     <button class="chip" data-f="story" aria-pressed="false">Stories</button>
+  </div>
+  <div class="bar" id="redes" aria-label="Filtrar por rede">
+    <button class="chip" data-r="todas" aria-pressed="true">Todas as redes</button>
+    <button class="chip" data-r="tiktok" aria-pressed="false">TikTok</button>
+    <button class="chip" data-r="instagram" aria-pressed="false">Instagram</button>
+    <button class="chip" data-r="youtube" aria-pressed="false">YouTube</button>
     <div class="legend"><span><i class="dot" style="background:var(--green)"></i>publicado</span><span><i class="dot" style="background:var(--blue)"></i>agendado</span><span><i class="dot" style="border:1px dashed var(--mute)"></i>falta nessa rede</span></div>
   </div>
   <div class="grade" id="grade" aria-label="Escala por dia"></div>
@@ -130,21 +136,23 @@ const B = __DADOS__;
 const NET = {tiktok:'TikTok', instagram:'Insta', youtube:'YouTube'};
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fmt = n => n == null ? '–' : (n >= 1000 ? (n/1000).toFixed(1).replace('.', ',') + ' mil' : String(Math.round(n * 10) / 10).replace('.', ','));
-const itens = B.dados.itens;
+let itens = B.dados.itens;
 const M = B.midia || {};
 const hoje = new Date(); const pad = n => String(n).padStart(2, '0');
 const dkey = d => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
 const hojeK = dkey(hoje);
 const brt = iso => { const d = new Date(iso); const b = new Date(d.getTime() - 3 * 3600e3); return {k: b.toISOString().slice(0, 10), h: b.toISOString().slice(11, 16)}; };
-itens.forEach(g => { const t = brt(g.when); g.dia = t.k; g.hora = t.h; g.views = Object.values(g.redes).reduce((a, r) => a + (r.metrics.views || 0), 0); });
+const prep = arr => arr.forEach(g => { const t = brt(g.when); g.dia = t.k; g.hora = t.h; g.views = Object.values(g.redes).reduce((a, r) => a + (r.metrics.views || 0), 0); });
+prep(itens);
 const dias = []; for (let i = -7; i <= 7; i++) { const d = new Date(hoje); d.setDate(d.getDate() + i); dias.push(d); }
 const SEM = ['dom', 'seg', 'ter', 'qua', 'qui', 'sex', 'sáb'];
 const ana = g => String((g.meta && g.meta.id) || '').startsWith('ana');
 const esperado = g => g.kind !== 'video' ? ['instagram'] : ana(g) ? ['youtube'] : g.dia >= '2026-12-07' ? ['tiktok', 'instagram', 'youtube'] : Object.keys(g.redes);
-let filtro = 'todos';
+let filtro = 'todos', rede = 'todas';
+const temRede = g => rede === 'todas' || g.redes[rede] || esperado(g).includes(rede);
 
 function nets(g) {
-  return esperado(g).concat(Object.keys(g.redes).filter(k => !esperado(g).includes(k))).map(k => {
+  return esperado(g).concat(Object.keys(g.redes).filter(k => !esperado(g).includes(k))).filter(k => rede === 'todas' || k === rede).map(k => {
     const r = g.redes[k];
     const st = r ? r.status : 'falta';
     const v = r && r.metrics.views != null ? ' ' + fmt(r.metrics.views) : '';
@@ -153,7 +161,7 @@ function nets(g) {
 }
 function thumb(g) {
   const m = M[g.media[0]] || {};
-  const url = g.kind === 'video' ? m.poster : m.url;
+  const url = (g.kind === 'video' ? m.poster : m.url) || g.thumb;
   const badge = g.kind === 'video' ? '▶' : g.media.length > 1 ? g.media.length + ' fotos' : '';
   return `<div class="th ${g.kind === 'video' ? '' : 'post'}" style="${url && url.startsWith('/') || (url || '').startsWith('https://') ? `background-image:url('${esc(url)}')` : ''}">${badge ? `<i>${esc(badge)}</i>` : ''}</div>`;
 }
@@ -161,14 +169,14 @@ function grade() {
   const el = document.getElementById('grade');
   el.innerHTML = dias.map(d => {
     const k = dkey(d);
-    const lista = itens.filter(g => g.dia === k && (filtro === 'todos' || g.kind === filtro)).sort((a, b) => a.hora < b.hora ? -1 : 1);
+    const lista = itens.filter(g => g.dia === k && (filtro === 'todos' || g.kind === filtro) && temRede(g)).sort((a, b) => a.hora < b.hora ? -1 : 1);
     return `<div class="dia ${k === hojeK ? 'hoje' : k < hojeK ? 'passado' : ''}" id="d-${k}">
       <div class="dh"><span>${SEM[d.getDay()]} ${pad(d.getDate())}/${pad(d.getMonth() + 1)}</span>${k === hojeK ? '<span class="tag">HOJE</span>' : `<small>${lista.length} peças</small>`}</div>
       ${lista.length ? lista.map(g => `<button class="card" data-id="${esc(g.id)}">${thumb(g)}<div><div class="hr">${esc(g.hora)}</div><div class="tt">${esc(g.title)}</div><div class="nets">${nets(g)}</div></div></button>`).join('') : '<div class="vazio">Nada agendado</div>'}
     </div>`;
   }).join('');
   const h = document.getElementById('d-' + hojeK);
-  if (h) el.scrollLeft = Math.max(0, h.offsetLeft - el.offsetLeft - 20);
+  if (h && !grade.feito && (grade.feito = true)) el.scrollLeft = Math.max(0, h.offsetLeft - el.offsetLeft - 20);
 }
 function kpis() {
   const ag = {tiktok: 0, instagram: 0, youtube: 0}, vw = {tiktok: 0, instagram: 0, youtube: 0};
@@ -188,17 +196,20 @@ function kpis() {
     [melhor ? fmt(melhor.views) : '–', melhor ? 'melhor: ' + melhor.title.slice(0, 34) : 'melhor vídeo']
   ].map(([b, s]) => `<div class="kpi"><b>${esc(b)}</b><span>${esc(s)}</span></div>`).join('');
   const g = B.dados.gerado ? new Date(B.dados.gerado) : null;
-  document.getElementById('sub').textContent = 'TikTok, Instagram e YouTube · tudo pelo Buffer · números de ' + (g ? g.toLocaleString('pt-BR', {dateStyle: 'short', timeStyle: 'short'}) : '–');
+  const quando = d => d.toLocaleString('pt-BR', {dateStyle: 'short', timeStyle: 'short'});
+  document.getElementById('sub').textContent = vivo.ok
+    ? 'TikTok, Instagram e YouTube · ao vivo do Buffer · atualizado ' + quando(new Date(vivo.quando))
+    : 'TikTok, Instagram e YouTube · números de ' + (g ? quando(g) : '–') + (vivo.aviso ? ' · ' + vivo.aviso : vivo.carregando ? ' · buscando o Buffer ao vivo…' : '');
 }
 const ROT = {views: 'Views', reach: 'Alcance', averageTimeWatched: 'Tempo médio (s)', reactions: 'Curtidas', comments: 'Comentários', shares: 'Compart.', saves: 'Salvos', follows: 'Seguidores'};
 function abrir(id) {
   const g = itens.find(x => x.id === id); if (!g) return;
   const m = g.media.map(p => M[p]).filter(Boolean);
   let media;
-  if (g.kind === 'video') media = m[0] ? `<video controls playsinline preload="metadata" src="${esc(m[0].url)}" poster="${esc(m[0].poster || '')}"></video>` : '<p class="vazio">Vídeo ainda não carregado no painel.</p>';
-  else media = m.length ? `<div class="gal">${m.map(x => `<img src="${esc(x.url)}" alt="">`).join('')}</div>` : '<p class="vazio">Imagem ainda não carregada no painel.</p>';
+  if (g.kind === 'video') media = m[0] ? `<video controls playsinline preload="metadata" src="${esc(m[0].url)}" poster="${esc(m[0].poster || '')}"></video>` : (g.thumb ? `<img src="${esc(g.thumb)}" alt="">` : '<p class="vazio">Vídeo ainda não carregado no painel.</p>');
+  else media = m.length ? `<div class="gal">${m.map(x => `<img src="${esc(x.url)}" alt="">`).join('')}</div>` : (g.thumb ? `<img src="${esc(g.thumb)}" alt="">` : '<p class="vazio">Imagem ainda não carregada no painel.</p>');
   const ks = Object.keys(ROT).filter(k => Object.values(g.redes).some(r => r.metrics[k] != null));
-  const tab = `<div class="scroll"><table class="mt"><tr><th>Rede</th><th>Status</th><th>Hora</th>${ks.map(k => `<th>${esc(ROT[k])}</th>`).join('')}</tr>${Object.entries(g.redes).map(([k, r]) => `<tr><td>${esc(NET[k] || k)}</td><td>${esc({sent: 'publicado', scheduled: 'agendado'}[r.status] || r.status)}</td><td>${esc(r.hora)}</td>${ks.map(x => `<td>${esc(fmt(r.metrics[x]))}</td>`).join('')}</tr>`).join('')}</table></div>`;
+  const tab = `<div class="scroll"><table class="mt"><tr><th>Rede</th><th>Status</th><th>Hora</th>${ks.map(k => `<th>${esc(ROT[k])}</th>`).join('')}</tr>${Object.entries(g.redes).map(([k, r]) => `<tr><td>${esc(NET[k] || k)}</td><td>${esc(r.status === 'error' ? 'erro: ' + (r.erro || '') : {sent: 'publicado', scheduled: 'agendado', parcial: 'parcial', sending: 'enviando'}[r.status] || r.status)}</td><td>${esc(r.hora)}</td>${ks.map(x => `<td>${esc(fmt(r.metrics[x]))}</td>`).join('')}</tr>`).join('')}</table></div>`;
   const mt = g.meta || {};
   const meta = ['id', 'nicho', 'pilar', 'estilo'].filter(k => mt[k]).map(k => `<span>${esc(k)}: ${esc(mt[k])}</span>`).join('') + (mt.narrado != null ? `<span>${mt.narrado ? 'narrado' : 'sem narração'}</span>` : '');
   const d = new Date(g.dia + 'T12:00:00');
@@ -241,11 +252,92 @@ async function disparar(texto, btn) {
   } finally { btn.disabled = false; }
 }
 document.getElementById('filtros').addEventListener('click', e => { const b = e.target.closest('[data-f]'); if (!b) return; filtro = b.dataset.f; document.querySelectorAll('#filtros [data-f]').forEach(x => x.setAttribute('aria-pressed', x === b)); grade(); });
+document.getElementById('redes').addEventListener('click', e => { const b = e.target.closest('[data-r]'); if (!b) return; rede = b.dataset.r; document.querySelectorAll('#redes [data-r]').forEach(x => x.setAttribute('aria-pressed', x === b)); grade(); });
 document.getElementById('grade').addEventListener('click', e => { const c = e.target.closest('.card'); if (c) abrir(c.dataset.id); });
 document.getElementById('fechar').addEventListener('click', () => { document.querySelectorAll('#dg video').forEach(v => v.pause()); document.getElementById('dlg').close(); });
 document.getElementById('dlg').addEventListener('close', () => document.querySelectorAll('#dg video').forEach(v => v.pause()));
 document.getElementById('b-reav').addEventListener('click', e => { const p = document.getElementById('pedido').value.trim(); disparar('PEDIDO DO RODRIGO (botão do painel): ' + (p || 'reavaliar os números, pesquisar o nicho e melhorar os vídeos da próxima semana.'), e.currentTarget); });
 document.getElementById('b-atu').addEventListener('click', e => disparar('PEDIDO DO RODRIGO (botão do painel): atualizar painel', e.currentTarget));
+
+// ---- ao vivo: lê o Buffer pelo conector do Rodrigo e refaz a escala ----
+const ORG = '6b057ec86fac996102352894';
+const vivo = {ok: false, carregando: true, quando: 0, aviso: ''};
+const nrm = t => String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]/g, '').slice(0, 28);
+const prim = t => String(t || '').split('\n').map(l => l.trim()).find(Boolean) || '';
+const base = B.dados.itens, porId = {}, porChave = {};
+base.forEach(g => { Object.values(g.redes).forEach(r => (r.ids || []).forEach(i => { porId[i] = g; })); porChave[nrm(g.title) + '|' + g.kind] = g; });
+function montar(posts) {
+  const grupos = new Map();
+  for (const p of posts) {
+    if (!p || !p.dueAt || !NET[p.channelService]) continue;
+    const a = Array.isArray(p.assets) ? p.assets : [];
+    const kind = a.some(x => x.type === 'video') ? 'video' : a.length && !String(p.text || '').trim() ? 'story' : 'post';
+    const t = brt(p.dueAt), fl = prim(p.text);
+    const b = porId[p.id] || (fl && porChave[nrm(fl) + '|' + kind]) || null;
+    const gid = kind === 'story' ? 'story-' + t.k : b ? b.id : 'n-' + (nrm(fl) || p.id) + '-' + kind;
+    let g = grupos.get(gid);
+    if (!g) { g = {id: gid, kind, media: b ? b.media.slice() : [], meta: b ? b.meta : {}, title: fl || (kind === 'story' ? 'Stories do dia' : 'Post'), text: '', when: p.dueAt, redes: {}, thumb: ''}; grupos.set(gid, g); }
+    if (kind === 'story' && b) b.media.forEach(m => { if (!g.media.includes(m)) g.media.push(m); });
+    if (!g.thumb) { const x = a.find(x => /^https:\/\//.test(x.thumbnail || '')); if (x) g.thumb = x.thumbnail; }
+    if (p.dueAt < g.when) g.when = p.dueAt;
+    if (String(p.text || '').length > g.text.length) g.text = String(p.text);
+    const ch = p.channelService;
+    const r = g.redes[ch] || (g.redes[ch] = {status: p.status, hora: t.h, metrics: {}, n: 0, ids: []});
+    r.n++; r.ids.push(p.id);
+    if (p.status === 'error') { r.status = 'error'; r.erro = (p.error && p.error.message) || 'erro'; }
+    else if (p.status !== 'sent' && r.status === 'sent') r.status = 'parcial';
+    if (p.status === 'sent') (Array.isArray(p.metrics) ? p.metrics : []).forEach(m => {
+      if (typeof m.value !== 'number') return;
+      r.metrics[m.type] = m.type === 'averageTimeWatched' || m.type === 'engagementRate' ? m.value : Math.round(((r.metrics[m.type] || 0) + m.value) * 100) / 100;
+    });
+  }
+  return [...grupos.values()].sort((a, b) => a.when < b.when ? -1 : 1);
+}
+const AVISO = {
+  needs_reauth: 'reconecte o Buffer em Configurações → Conectores para ver ao vivo',
+  server_not_connected: 'adicione o conector Buffer no claude.ai para ver ao vivo',
+  selection_required: 'escolha qual conta do Buffer usar para ver ao vivo',
+  not_in_manifest: 'libere o Buffer nas Permissões deste painel para ver ao vivo',
+  approval_required: 'libere o Buffer nas Permissões deste painel para ver ao vivo',
+  not_granted: 'libere o Buffer nas Permissões deste painel para ver ao vivo',
+  blocked_by_policy: 'sua organização não libera o Buffer aqui',
+  server_unavailable: 'o Buffer não respondeu agora; tento de novo em 5 min'
+};
+const NEGADO = ['needs_reauth', 'server_not_connected', 'selection_required', 'not_in_manifest', 'approval_required', 'not_granted', 'blocked_by_policy', 'capability_disabled', 'capability_removed'];
+function falhou(e) {
+  const c = (e && e.code) || 'upstream_error';
+  vivo.carregando = false;
+  if (NEGADO.includes(c) && vivo.ok) { vivo.ok = false; itens = base; }
+  if (!vivo.ok) vivo.aviso = AVISO[c] || 'não deu para ler o Buffer agora (' + c + ')';
+  kpis(); grade();
+}
+(async () => {
+  const mcp = await claude.use('mcp');
+  if (!mcp) { vivo.carregando = false; vivo.aviso = 'abra no claude.ai para ver ao vivo'; kpis(); return; }
+  const ini = new Date(hoje); ini.setDate(ini.getDate() - 7); ini.setHours(0, 0, 0, 0);
+  const fim = new Date(hoje); fim.setDate(fim.getDate() + 8); fim.setHours(0, 0, 0, 0);
+  const pedido = {organizationId: ORG, status: ['sent', 'scheduled', 'sending', 'error'], dueAt: {start: ini.toISOString(), end: fim.toISOString()}, includeMetrics: true, first: 100, sort: [{field: 'dueAt', direction: 'asc'}]};
+  let rodada = 0;
+  mcp.watchTool('Buffer', 'list_posts', pedido, async ev => {
+    if (ev.type === 'error') { falhou(ev.error); return; }
+    const minha = ++rodada;
+    const pl = ev.result && ev.result.payload;
+    if (!pl || !Array.isArray(pl.edges)) { falhou({code: 'resposta_inesperada'}); return; }
+    const posts = pl.edges.map(e => e.node);
+    let pi = pl.pageInfo, n = 0;
+    try {
+      while (pi && pi.hasNextPage && n++ < 6) {
+        const r = await mcp.callTool('Buffer', 'list_posts', Object.assign({}, pedido, {after: pi.endCursor}));
+        const p2 = r.payload || {};
+        (p2.edges || []).forEach(e => posts.push(e.node)); pi = p2.pageInfo;
+      }
+    } catch (e) { if (minha === rodada) falhou(e); return; }
+    if (minha !== rodada) return;
+    itens = montar(posts); prep(itens);
+    Object.assign(vivo, {ok: true, carregando: false, aviso: '', quando: ev.result.cache ? ev.result.cache.storedAt : Date.now()});
+    kpis(); grade();
+  }, {refetchInterval: 300000});
+})();
 kpis(); grade(); textos();
 }
 </script>

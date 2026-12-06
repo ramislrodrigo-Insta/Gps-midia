@@ -86,6 +86,12 @@ def dados():
     snap = J(os.path.join(P, 'buffer-snapshot.json'))
     vids, imgs, stories = catalogo()
     grupos, faltando = {}, []
+    # mesma 1ª linha em outra rede com arquivo do repo (ex.: TikTok enviado vira cópia do Buffer)
+    porchave = {}
+    for p in snap['posts']:
+        rep = [resolve(u) for u in p['media']]
+        if rep and all(rep):
+            porchave.setdefault((norm(p['first_line']), p['media_kind']), rep)
     for p in snap['posts']:
         due = datetime.fromisoformat(p['due'].replace('Z', '+00:00')).astimezone(BRT)
         dia = due.strftime('%Y-%m-%d')
@@ -94,6 +100,8 @@ def dados():
         rep = [resolve(u) for u in p['media']]
         if all(rep) and rep:
             local = rep
+        elif key:
+            local = porchave.get((key, kind), [])
         if kind == 'video':
             kind = 'video'
             hit = key if key in vids else next((k for k in vids if len(k) >= 15 and len(key) >= 15 and (key.startswith(k) or k.startswith(key))), None)

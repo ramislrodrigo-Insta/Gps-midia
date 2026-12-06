@@ -1,342 +1,13 @@
 {
- "generated_at": "2026-12-04T14:49:34+00:00",
- "channels": [
-  {
-   "id": "6b0580eb8541f09ecb88e8bd",
-   "service": "tiktok",
-   "name": "metodo.tabelagps"
-  },
-  {
-   "id": "6b07d8e38541f09ecbab7b13",
-   "service": "instagram",
-   "name": "rodrigo_gpsdopreco"
-  },
-  {
-   "id": "6b0589658541f09ecb8938ca",
-   "service": "youtube",
-   "name": "Rodrigo Ramis"
-  }
- ],
+ "generated_at": "2026-12-06T14:40:00+00:00",
  "posts": [
-  {
-   "id": "6b0a6de118ab185469984615",
-   "channel": "instagram",
-   "status": "sent",
-   "due": "2026-11-27T11:52:53.000Z",
-   "sent": "2026-11-27T11:52:53.000Z",
-   "type": null,
-   "first_line": "Tem gente vendendo mais e ganhando menos.",
-   "text": "Tem gente vendendo mais e ganhando menos.\n\nA diferença não está na agenda cheia. Está na conta.\n\nVocê sabe quanto sobra de cada venda? 👇\n\n#precificacao #gestaofinanceira #barbearia #salaodebeleza #confeitaria",
-   "media": [
-    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b07d8e38541f09ecbab7b13/6b0a6de118ab185469984615_thumbnail.jpg"
-   ],
-   "media_kind": "image",
-   "duration_ms": null,
-   "error": null,
-   "metrics": {
-    "reactions": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "views": 3,
-    "shares": 0,
-    "saves": 0,
-    "follows": 0,
-    "reach": 2
-   },
-   "metrics_updated": "2026-12-04T06:01:01.858Z"
-  },
-  {
-   "id": "6b0585fc819fb9542fcdc90c",
-   "channel": "tiktok",
-   "status": "sent",
-   "due": "2026-11-27T15:00:00.000Z",
-   "sent": "2026-11-27T15:06:37.917Z",
-   "type": null,
-   "first_line": "Erro de preço nº 1: esquecer o seu salário. O bolo de R$ 80 parece dar R$ 35 de lucro. Mas levou 4 horas. Com a sua hora",
-   "text": "Erro de preço nº 1: esquecer o seu salário. O bolo de R$ 80 parece dar R$ 35 de lucro. Mas levou 4 horas. Com a sua hora a R$ 15, o resultado é R$ 25 negativo. Você coloca as suas horas no preço? 👇 Valores de exemplo. Cada negócio tem sua conta. #confeitaria #precificacao #confeitariacaseira #mei #empreendedorismo",
-   "media": [
-    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b0580eb8541f09ecb88e8bd/6b0585fc819fb9542fcdc90c_video.mp4"
-   ],
-   "media_kind": "video",
-   "duration_ms": 22656,
-   "error": null,
-   "metrics": {
-    "reactions": 3,
-    "comments": 0,
-    "engagementRate": 1.44,
-    "views": 208,
-    "shares": 0,
-    "reach": 208,
-    "totalTimeWatched": 8.43,
-    "averageTimeWatched": 2.05
-   },
-   "metrics_updated": "2026-12-04T02:29:56.967Z"
-  },
-  {
-   "id": "6b099d7334d224b14a92fdd7",
-   "channel": "youtube",
-   "status": "sent",
-   "due": "2026-11-27T15:10:43.736Z",
-   "sent": "2026-11-27T15:10:45.089Z",
-   "type": null,
-   "first_line": "Erro de preço nº 1: esquecer o seu salário.",
-   "text": "Erro de preço nº 1: esquecer o seu salário.\n\nO bolo de R$ 80 parece dar R$ 35 de lucro. Mas levou 4 horas. Com a sua hora a R$ 15, o resultado é R$ 25 negativo.\n\nVocê coloca as suas horas no preço? 👇\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #precificacao #confeitariacaseira #mei #empreendedorismo\n\nMais contas de preço no canal. Valores de exemplo.",
-   "media": [
-    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b0580eb8541f09ecb88e8bd/6b0585fc819fb9542fcdc90c_video.mp4"
-   ],
-   "media_kind": "video",
-   "duration_ms": 22656,
-   "error": null,
-   "metrics": {
-    "reactions": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "views": 12
-   },
-   "metrics_updated": "2026-12-03T20:36:43.975Z"
-  },
-  {
-   "id": "6b0a6de118ab18546998460f",
-   "channel": "instagram",
-   "status": "sent",
-   "due": "2026-11-27T15:25:14.000Z",
-   "sent": "2026-11-27T15:25:14.000Z",
-   "type": null,
-   "first_line": "Barbeiro: quanto sobra de verdade de um corte de R$ 30?",
-   "text": "Barbeiro: quanto sobra de verdade de um corte de R$ 30?\n\nTira aluguel, luz, cadeira, lâmina, produto e maquininha. Arrasta pro lado e veja quantos cortes você precisa para tirar R$ 3.000 por mês.\n\nComenta CONTA que eu te mando a calculadora grátis do GPS do Preço.\n\nValores de exemplo. Cada barbearia tem sua conta.\n\n#barbearia #barbeiro #precificacao #barber #gestaodebarbearia #empreendedorismo #mei #comoprecificar",
-   "media": [
-    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b07d8e38541f09ecbab7b13/6b0a6de118ab18546998460f_thumbnail.jpg",
-    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b07d8e38541f09ecbab7b13/6b0a6de118ab18546998460f_1_thumbnail.jpg",
-    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b07d8e38541f09ecbab7b13/6b0a6de118ab18546998460f_2_thumbnail.jpg",
-    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b07d8e38541f09ecbab7b13/6b0a6de118ab18546998460f_3_thumbnail.jpg",
-    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b07d8e38541f09ecbab7b13/6b0a6de118ab18546998460f_4_thumbnail.jpg",
-    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b07d8e38541f09ecbab7b13/6b0a6de118ab18546998460f_5_thumbnail.jpg",
-    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b07d8e38541f09ecbab7b13/6b0a6de118ab18546998460f_6_thumbnail.jpg"
-   ],
-   "media_kind": "image",
-   "duration_ms": null,
-   "error": null,
-   "metrics": {
-    "reactions": 1,
-    "comments": 0,
-    "engagementRate": 50,
-    "views": 2,
-    "shares": 0,
-    "saves": 0,
-    "follows": 0,
-    "reach": 2
-   },
-   "metrics_updated": "2026-12-04T06:01:01.871Z"
-  },
-  {
-   "id": "6b09eb3971e8cc12a6cb8efb",
-   "channel": "youtube",
-   "status": "sent",
-   "due": "2026-11-27T20:42:33.237Z",
-   "sent": "2026-11-27T20:42:34.919Z",
-   "type": null,
-   "first_line": "Na Black Friday, a Ana deu 30% de desconto. E cada bolo vendido tirou dinheiro do bolso dela.",
-   "text": "Na Black Friday, a Ana deu 30% de desconto. E cada bolo vendido tirou dinheiro do bolso dela.\n\nO bolo custava R$ 113 e saiu por R$ 98,70: R$ 14,30 de prejuízo em cada um. Em 15 bolos, R$ 214,50 a menos. O desconto tem que caber no lucro: com R$ 28 de lucro num bolo de R$ 141, o limite é quase 20%.\n\nNa promoção seguinte, ela trocou o desconto por um brinde de R$ 2 e manteve R$ 26 de lucro por bolo.\n\nVocê dá desconto ou brinde? Comenta aqui. Se inscreve pro próximo episódio.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #precificacao #blackfriday #quantocobrar #shorts",
-   "media": [
-    "https://cdn.jsdelivr.net/gh/ramislrodrigo-Insta/gps-midia@1bad3ff42e3af79db71daf757514758520a73916/youtube/historias/videos/ana-ep02.mp4"
-   ],
-   "media_kind": "video",
-   "duration_ms": 77248,
-   "error": null,
-   "metrics": {
-    "reactions": 1,
-    "comments": 0,
-    "engagementRate": 5,
-    "views": 20
-   },
-   "metrics_updated": "2026-12-03T20:36:43.975Z"
-  },
-  {
-   "id": "6b0a6de118ab185469984626",
-   "channel": "instagram",
-   "status": "sent",
-   "due": "2026-11-27T21:48:50.000Z",
-   "sent": "2026-11-27T21:48:50.000Z",
-   "type": null,
-   "first_line": "Quanto sobra de um corte de R$ 30? (comenta CONTA)",
-   "text": "Quanto sobra de um corte de R$ 30? (comenta CONTA)\n\nNo exemplo, sobram R$ 17 por corte. Para tirar R$ 3.000 por mês, são 177 cortes. 8 por dia, todo dia útil.\n\nComenta CONTA que eu te mando a calculadora grátis do GPS do Preço.\n\nValores de exemplo. Cada barbearia tem sua conta.\n\n#barbearia #barbeiro #precificacao #barber #gestaodebarbearia #mei",
-   "media": [
-    "https://scontent-iad3-1.cdninstagram.com/o1/v/t2/f2/m367/AQOhagsOqxRtrjCyU8AgkS-V1D1xkUTwU5d0meTrDKiGCzzBEyxBqnPSA74-_hnq87kneWYLIGVLOLK04TTLJXWyXOXsKQIq6Dy7fqDSLVQeZxu3JjBIgNB3SCX9xVO_wpylwiFU_w3ARf4coLQFucHjrX0vXrWDdg.mp4?_nc_cat=102&_nc_sid=8bf8fe&_nc_ht=scontent-iad3-1.cdninstagram.com&_nc_ohc=fZxKjBdkHWgQ7kNvwEE-DVj&efg=eyJ2ZW5jb2RlX3RhZyI6Inhwdl9wcm9ncmVzc2l2ZS5JTlNUQUdSQU0uQ0xJUFMuQzMuNzIwLnByb2dyZXNzaXZlX2gyNjQtYmFzaWMtZ2VuMl83MjBwIiwieHB2X2Fzc2V0X2lkIjoxOTMzNTkxMzkxMzE3NDUwLCJhc3NldF9hZ2VfZGF5cyI6MCwidmlfdXNlY2FzZV9pZCI6MTAwOTksImR1cmF0aW9uX3MiOjQ0LCJ1cmxnZW5fc291cmNlIjoid3d3In0%3D&ccb=17-1&_nc_gid=LiptIInw5HujYtu9h2l98Q&edm=ANo9K5cEAAAA&_nc_map=urlgen_bucketless&_nc_zt=28&_nc_tpa=Q5bMBQLhMD-EXcQtXBKWFFcHDNG7iK2R4-QNiGST889Q7fn0eUaTtRl2B825dSoKzoSVtS8mBQISYKRr5g&_nc_enc=U6ASVliGmQLs4hRt_8yOWNZ5EjvyxM8O17ZqDb6a1aKhhiAJ4od_88csNLusbK2kTk_Z2nSGC4R7MOgYXxdVVEE4W7C0H0l-0uyJ_B2MRZ3eHI4WS2QKDc9_kIO1k9WT8JERSFY468dje6Aw&oh=00_AQWsWmc4RPZ3CpQ54MwMEpg1xKRbIBy8XQQt2wsnURHvSw&oe=6B104938"
-   ],
-   "media_kind": "video",
-   "duration_ms": 0,
-   "error": null,
-   "metrics": {
-    "reactions": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "views": 9,
-    "shares": 0,
-    "saves": 0,
-    "totalTimeWatched": 0.93,
-    "averageTimeWatched": 7.98,
-    "reach": 7
-   },
-   "metrics_updated": "2026-12-04T06:01:01.956Z"
-  },
-  {
-   "id": "6b0585fe95be43d3abf54536",
-   "channel": "tiktok",
-   "status": "sent",
-   "due": "2026-11-27T23:00:00.000Z",
-   "sent": "2026-11-27T23:04:17.741Z",
-   "type": null,
-   "first_line": "Black Friday: 30% de desconto pode te fazer pagar pra vender. Produto de R$ 100 com custo de R$ 75. Com 30% off, cada ve",
-   "text": "Black Friday: 30% de desconto pode te fazer pagar pra vender. Produto de R$ 100 com custo de R$ 75. Com 30% off, cada venda dá R$ 5 de prejuízo. Quanto mais vende, mais perde. Vai dar desconto hoje? Com quantos %? Comenta 👇 Segue o perfil pra mais contas de preço. Valores de exemplo. Cada negócio tem sua conta. #blackfriday #precificacao #empreendedorismo #mei #pequenosnegocios",
-   "media": [
-    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b0580eb8541f09ecb88e8bd/6b0585fe95be43d3abf54536_video.mp4"
-   ],
-   "media_kind": "video",
-   "duration_ms": 21952,
-   "error": null,
-   "metrics": {
-    "reactions": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "views": 223,
-    "shares": 0,
-    "reach": 216,
-    "totalTimeWatched": 7.73,
-    "averageTimeWatched": 1.93
-   },
-   "metrics_updated": "2026-12-04T02:29:56.967Z"
-  },
-  {
-   "id": "6b0a0dcc41454797ead03ca4",
-   "channel": "youtube",
-   "status": "sent",
-   "due": "2026-11-27T23:10:04.750Z",
-   "sent": "2026-11-27T23:10:06.184Z",
-   "type": null,
-   "first_line": "Black Friday: 30% de desconto pode te fazer pagar pra vender.",
-   "text": "Black Friday: 30% de desconto pode te fazer pagar pra vender.\n\nProduto de R$ 100 com custo de R$ 75. Com 30% off, cada venda dá R$ 5 de prejuízo. Quanto mais vende, mais perde.\n\nVai dar desconto hoje? Com quantos %? Comenta 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#blackfriday #precificacao #empreendedorismo #mei #pequenosnegocios\n\nMais contas de preço no canal. Valores de exemplo.",
-   "media": [
-    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b0580eb8541f09ecb88e8bd/6b0585fe95be43d3abf54536_video.mp4"
-   ],
-   "media_kind": "video",
-   "duration_ms": 21952,
-   "error": null,
-   "metrics": {
-    "reactions": 1,
-    "comments": 0,
-    "engagementRate": 20,
-    "views": 5
-   },
-   "metrics_updated": "2026-12-03T20:36:43.975Z"
-  },
-  {
-   "id": "6b0585ff5d9dbeade3ae289e",
-   "channel": "tiktok",
-   "status": "sent",
-   "due": "2026-11-28T15:00:00.000Z",
-   "sent": "2026-11-28T15:04:59.921Z",
-   "type": null,
-   "first_line": "Método Tabela GPS: o preço certo em 3 passos. 1. Some seus custos do mês + o seu salário 2. Divida pelas horas que você ",
-   "text": "Método Tabela GPS: o preço certo em 3 passos. 1. Some seus custos do mês + o seu salário 2. Divida pelas horas que você trabalha 3. Multiplique pelas horas do serviço e some o material No exemplo: R$ 4.000 ÷ 160h = R$ 25 a hora. Um serviço de 2h com R$ 15 de material custa R$ 65. Com 20% de lucro, R$ 81. Comenta TABELA e diz o que você vende 👇 Segue o perfil pra mais contas de preço. Valores de exemplo. Cada negócio tem sua conta. #precificacao #mei #salaodebeleza #confeitaria #barbearia",
-   "media": [
-    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b0580eb8541f09ecb88e8bd/6b0585ff5d9dbeade3ae289e_video.mp4"
-   ],
-   "media_kind": "video",
-   "duration_ms": 22251,
-   "error": null,
-   "metrics": {
-    "reactions": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "views": 202,
-    "shares": 0,
-    "reach": 199,
-    "totalTimeWatched": 5.12,
-    "averageTimeWatched": 1.46
-   },
-   "metrics_updated": "2026-12-04T02:29:56.967Z"
-  },
-  {
-   "id": "6b0aeebbb8ec87c6ced4f5ac",
-   "channel": "youtube",
-   "status": "sent",
-   "due": "2026-11-28T15:09:47.409Z",
-   "sent": "2026-11-28T15:09:48.801Z",
-   "type": null,
-   "first_line": "Método Tabela GPS: o preço certo em 3 passos.",
-   "text": "Método Tabela GPS: o preço certo em 3 passos.\n\n1. Some seus custos do mês + o seu salário\n2. Divida pelas horas que você trabalha\n3. Multiplique pelas horas do serviço e some o material\n\nNo exemplo: R$ 4.000 ÷ 160h = R$ 25 a hora. Um serviço de 2h com R$ 15 de material custa R$ 65. Com 20% de lucro, R$ 81.\n\nComenta TABELA e diz o que você vende 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#precificacao #mei #salaodebeleza #confeitaria #barbearia\n\nMais contas de preço no canal. Valores de exemplo.",
-   "media": [
-    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b0580eb8541f09ecb88e8bd/6b0585ff5d9dbeade3ae289e_video.mp4"
-   ],
-   "media_kind": "video",
-   "duration_ms": 22251,
-   "error": null,
-   "metrics": {
-    "reactions": 1,
-    "comments": 0,
-    "engagementRate": 2.56,
-    "views": 39
-   },
-   "metrics_updated": "2026-12-03T20:36:43.975Z"
-  },
-  {
-   "id": "6b05860195be43d3abf5461d",
-   "channel": "tiktok",
-   "status": "sent",
-   "due": "2026-11-28T23:00:00.000Z",
-   "sent": "2026-11-28T23:02:43.547Z",
-   "type": null,
-   "first_line": "Agenda cheia. Conta vazia. Aluguel, produto, luz, água, maquininha... Se o seu preço só cobre os custos, o seu salário f",
-   "text": "Agenda cheia. Conta vazia. Aluguel, produto, luz, água, maquininha... Se o seu preço só cobre os custos, o seu salário fica de fora. Mais cliente não resolve. O preço resolve. Já se sentiu assim? Comenta EU 👇 Segue o perfil pra mais contas de preço. Valores de exemplo. Cada negócio tem sua conta. #salaodebeleza #barbearia #precificacao #gestaofinanceira #mei",
-   "media": [
-    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b0580eb8541f09ecb88e8bd/6b05860195be43d3abf5461d_video.mp4"
-   ],
-   "media_kind": "video",
-   "duration_ms": 21653,
-   "error": null,
-   "metrics": {
-    "reactions": 2,
-    "comments": 0,
-    "engagementRate": 0.85,
-    "views": 234,
-    "shares": 0,
-    "reach": 234,
-    "totalTimeWatched": 23.45,
-    "averageTimeWatched": 5.29
-   },
-   "metrics_updated": "2026-12-04T02:29:56.967Z"
-  },
-  {
-   "id": "6b0b5f5c1a50ad405075a079",
-   "channel": "youtube",
-   "status": "sent",
-   "due": "2026-11-28T23:10:20.324Z",
-   "sent": "2026-11-28T23:10:21.495Z",
-   "type": null,
-   "first_line": "Agenda cheia. Conta vazia.",
-   "text": "Agenda cheia. Conta vazia.\n\nAluguel, produto, luz, água, maquininha... Se o seu preço só cobre os custos, o seu salário fica de fora. Mais cliente não resolve. O preço resolve.\n\nJá se sentiu assim? Comenta EU 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#salaodebeleza #barbearia #precificacao #gestaofinanceira #mei\n\nMais contas de preço no canal. Valores de exemplo.",
-   "media": [
-    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b0580eb8541f09ecb88e8bd/6b05860195be43d3abf5461d_video.mp4"
-   ],
-   "media_kind": "video",
-   "duration_ms": 21653,
-   "error": null,
-   "metrics": {
-    "reactions": 0,
-    "comments": 0,
-    "engagementRate": 0,
-    "views": 39
-   },
-   "metrics_updated": "2026-12-03T20:36:43.975Z"
-  },
   {
    "id": "6b058602682ecafb6529f5ec",
    "channel": "tiktok",
    "status": "sent",
    "due": "2026-11-29T15:00:00.000Z",
    "sent": "2026-11-29T15:05:41.191Z",
-   "type": null,
-   "first_line": "Quanto vale 1 hora do seu trabalho? Faz essa conta comigo. 1. Quanto você quer tirar + custos fixos do mês 2. Divide pel",
+   "first_line": "Quanto vale 1 hora do seu trabalho? Faz essa conta comigo. 1. Quanto você quer tirar + custos fixos do mês 2. Divide pelas horas que você realmente atende No exemplo: R$ 4.000 ÷ 132h = R$ 30,30 por hora. Abaixo disso, você paga para trabalhar. Quanto deu a sua hora? Comenta 👇 Segue o perfil pra mais contas de preço. Valores de exemplo. Cada negócio tem sua conta. #precificacao #mei #autonoma #gestaofinanceira #empreendedorismo",
    "text": "Quanto vale 1 hora do seu trabalho? Faz essa conta comigo. 1. Quanto você quer tirar + custos fixos do mês 2. Divide pelas horas que você realmente atende No exemplo: R$ 4.000 ÷ 132h = R$ 30,30 por hora. Abaixo disso, você paga para trabalhar. Quanto deu a sua hora? Comenta 👇 Segue o perfil pra mais contas de preço. Valores de exemplo. Cada negócio tem sua conta. #precificacao #mei #autonoma #gestaofinanceira #empreendedorismo",
    "media": [
     "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b0580eb8541f09ecb88e8bd/6b058602682ecafb6529f5ec_video.mp4"
@@ -354,7 +25,7 @@
     "totalTimeWatched": 7.62,
     "averageTimeWatched": 1.74
    },
-   "metrics_updated": "2026-12-04T02:29:56.967Z"
+   "metrics_updated": "2026-12-06T00:31:53.326Z"
   },
   {
    "id": "6b0c403ffdca5b4894db22b2",
@@ -362,7 +33,6 @@
    "status": "sent",
    "due": "2026-11-29T15:09:51.676Z",
    "sent": "2026-11-29T15:09:52.769Z",
-   "type": null,
    "first_line": "Quanto vale 1 hora do seu trabalho? Faz essa conta comigo.",
    "text": "Quanto vale 1 hora do seu trabalho? Faz essa conta comigo.\n\n1. Quanto você quer tirar + custos fixos do mês\n2. Divide pelas horas que você realmente atende\n\nNo exemplo: R$ 4.000 ÷ 132h = R$ 30,30 por hora. Abaixo disso, você paga para trabalhar.\n\nQuanto deu a sua hora? Comenta 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#precificacao #mei #autonoma #gestaofinanceira #empreendedorismo\n\nMais contas de preço no canal. Valores de exemplo.",
    "media": [
@@ -377,7 +47,7 @@
     "engagementRate": 4.35,
     "views": 23
    },
-   "metrics_updated": "2026-12-03T20:36:43.975Z"
+   "metrics_updated": "2026-12-05T23:23:29.145Z"
   },
   {
    "id": "6b0586216221d8e10b1b73eb",
@@ -385,8 +55,7 @@
    "status": "sent",
    "due": "2026-11-29T23:00:00.000Z",
    "sent": "2026-11-29T23:03:26.114Z",
-   "type": null,
-   "first_line": "Erro de preço nº 2: copiar o preço do vizinho. Dois salões cobram R$ 50 na escova. Um paga R$ 800 de aluguel, o outro R$",
+   "first_line": "Erro de preço nº 2: copiar o preço do vizinho. Dois salões cobram R$ 50 na escova. Um paga R$ 800 de aluguel, o outro R$ 2.500. Em 200 atendimentos, um carrega R$ 4 de aluguel por cliente, o outro R$ 12,50. Mesmo preço, sobra totalmente diferente. Você já copiou preço de alguém? 👇 Valores de exemplo. Cada negócio tem sua conta. #salaodebeleza #precificacao #gestaodesalao #barbearia #empreendedorismo",
    "text": "Erro de preço nº 2: copiar o preço do vizinho. Dois salões cobram R$ 50 na escova. Um paga R$ 800 de aluguel, o outro R$ 2.500. Em 200 atendimentos, um carrega R$ 4 de aluguel por cliente, o outro R$ 12,50. Mesmo preço, sobra totalmente diferente. Você já copiou preço de alguém? 👇 Valores de exemplo. Cada negócio tem sua conta. #salaodebeleza #precificacao #gestaodesalao #barbearia #empreendedorismo",
    "media": [
     "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b0580eb8541f09ecb88e8bd/6b0586216221d8e10b1b73eb_video.mp4"
@@ -404,7 +73,7 @@
     "totalTimeWatched": 6.37,
     "averageTimeWatched": 1.65
    },
-   "metrics_updated": "2026-12-04T02:29:56.967Z"
+   "metrics_updated": "2026-12-06T00:31:53.326Z"
   },
   {
    "id": "6b0cb0c029c771e720e75c9d",
@@ -412,7 +81,6 @@
    "status": "sent",
    "due": "2026-11-29T23:09:52.867Z",
    "sent": "2026-11-29T23:09:54.321Z",
-   "type": null,
    "first_line": "Erro de preço nº 2: copiar o preço do vizinho.",
    "text": "Erro de preço nº 2: copiar o preço do vizinho.\n\nDois salões cobram R$ 50 na escova. Um paga R$ 800 de aluguel, o outro R$ 2.500. Em 200 atendimentos, um carrega R$ 4 de aluguel por cliente, o outro R$ 12,50. Mesmo preço, sobra totalmente diferente.\n\nVocê já copiou preço de alguém? 👇\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#salaodebeleza #precificacao #gestaodesalao #barbearia #empreendedorismo\n\nMais contas de preço no canal. Valores de exemplo.",
    "media": [
@@ -427,7 +95,7 @@
     "engagementRate": 0,
     "views": 61
    },
-   "metrics_updated": "2026-12-03T20:36:43.975Z"
+   "metrics_updated": "2026-12-05T23:23:29.145Z"
   },
   {
    "id": "6b0d99aa65751fff4d073b92",
@@ -435,7 +103,6 @@
    "status": "sent",
    "due": "2026-11-30T11:53:18.000Z",
    "sent": "2026-11-30T11:53:18.000Z",
-   "type": null,
    "first_line": "",
    "text": "",
    "media": [
@@ -459,7 +126,6 @@
    "status": "sent",
    "due": "2026-11-30T11:53:39.000Z",
    "sent": "2026-11-30T11:53:39.000Z",
-   "type": null,
    "first_line": "",
    "text": "",
    "media": [
@@ -483,7 +149,6 @@
    "status": "sent",
    "due": "2026-11-30T11:53:59.000Z",
    "sent": "2026-11-30T11:53:59.000Z",
-   "type": null,
    "first_line": "",
    "text": "",
    "media": [
@@ -507,8 +172,7 @@
    "status": "sent",
    "due": "2026-11-30T15:00:00.000Z",
    "sent": "2026-11-30T15:08:06.992Z",
-   "type": null,
-   "first_line": "Bolo de pote a R$ 8 dá lucro? Ingredientes, pote e gás somam R$ 5. Parece que sobram R$ 3, mas 20 potes levam 3 horas: c",
+   "first_line": "Bolo de pote a R$ 8 dá lucro? Ingredientes, pote e gás somam R$ 5. Parece que sobram R$ 3, mas 20 potes levam 3 horas: com a sua hora a R$ 15, sobram só R$ 0,75 por pote. Com 30% de lucro, o preço seria R$ 10,36. Quanto você cobra no bolo de pote? Comenta 👇 Segue o perfil pra mais contas de preço. Valores de exemplo. Cada negócio tem sua conta. #confeitaria #bolodepote #precificacao #confeitariacaseira #mei",
    "text": "Bolo de pote a R$ 8 dá lucro? Ingredientes, pote e gás somam R$ 5. Parece que sobram R$ 3, mas 20 potes levam 3 horas: com a sua hora a R$ 15, sobram só R$ 0,75 por pote. Com 30% de lucro, o preço seria R$ 10,36. Quanto você cobra no bolo de pote? Comenta 👇 Segue o perfil pra mais contas de preço. Valores de exemplo. Cada negócio tem sua conta. #confeitaria #bolodepote #precificacao #confeitariacaseira #mei",
    "media": [
     "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b0580eb8541f09ecb88e8bd/6b077ae0b96dd8d351741246_video.mp4"
@@ -526,7 +190,7 @@
     "totalTimeWatched": 5.72,
     "averageTimeWatched": 1.49
    },
-   "metrics_updated": "2026-12-04T02:29:56.967Z"
+   "metrics_updated": "2026-12-06T00:31:53.326Z"
   },
   {
    "id": "6b0d92350b103a6c902dabc2",
@@ -534,7 +198,6 @@
    "status": "sent",
    "due": "2026-11-30T15:11:49.990Z",
    "sent": "2026-11-30T15:11:51.695Z",
-   "type": null,
    "first_line": "Bolo de pote a R$ 8 dá lucro?",
    "text": "Bolo de pote a R$ 8 dá lucro?\n\nIngredientes, pote e gás somam R$ 5. Parece que sobram R$ 3, mas 20 potes levam 3 horas: com a sua hora a R$ 15, sobram só R$ 0,75 por pote. Com 30% de lucro, o preço seria R$ 10,36.\n\nQuanto você cobra no bolo de pote? Comenta 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #bolodepote #precificacao #confeitariacaseira #mei\n\nMais contas de preço no canal. Valores de exemplo.",
    "media": [
@@ -546,10 +209,10 @@
    "metrics": {
     "reactions": 1,
     "comments": 0,
-    "engagementRate": 1.69,
-    "views": 59
+    "engagementRate": 1.61,
+    "views": 62
    },
-   "metrics_updated": "2026-12-03T20:36:43.975Z"
+   "metrics_updated": "2026-12-05T23:23:29.145Z"
   },
   {
    "id": "6b0e62801fc15415d99ef172",
@@ -557,7 +220,6 @@
    "status": "sent",
    "due": "2026-11-30T15:26:18.000Z",
    "sent": "2026-11-30T15:26:18.000Z",
-   "type": null,
    "first_line": "5 custos que somem do preço do bolo (salva pra conferir no próximo orçamento)",
    "text": "5 custos que somem do preço do bolo (salva pra conferir no próximo orçamento)\n\nGás do forno, embalagem completa, o seu tempo inteiro, a taxa da maquininha e as perdas. Arrasta pro lado e veja cada um.\n\nQual desses você esquecia? Comenta o número 👇 Ou comenta CONTA que eu te mando a calculadora grátis do GPS do Preço.\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #precodebolo #precificacao #confeitariacaseira #custos #docesparavender #mei",
    "media": [
@@ -583,7 +245,7 @@
     "follows": 0,
     "reach": 1
    },
-   "metrics_updated": "2026-12-04T06:01:01.939Z"
+   "metrics_updated": "2026-12-06T06:01:21.436Z"
   },
   {
    "id": "6b0e62801fc15415d99ef162",
@@ -591,7 +253,6 @@
    "status": "sent",
    "due": "2026-11-30T21:48:47.000Z",
    "sent": "2026-11-30T21:48:47.000Z",
-   "type": null,
    "first_line": "Bolo de 2 andares por R$ 150? Faz a conta comigo.",
    "text": "Bolo de 2 andares por R$ 150? Faz a conta comigo.\n\nIngredientes R$ 60, caixa, base, gás e luz R$ 25 e 5 horas do seu trabalho a R$ 15: custo de R$ 160. Vendendo a R$ 150, você perde R$ 10 e ainda dá a decoração de graça. Com 20% de lucro, o preço é R$ 200.\n\nQuanto você cobra no bolo de andar? Comenta 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #bolodeandar #precodebolo #precificacao #confeitariacaseira #bolodecorado",
    "media": [
@@ -611,7 +272,7 @@
     "averageTimeWatched": 5.34,
     "reach": 7
    },
-   "metrics_updated": "2026-12-04T06:01:01.905Z"
+   "metrics_updated": "2026-12-06T06:01:21.441Z"
   },
   {
    "id": "6b077ae3a791bea1b23b854f",
@@ -619,8 +280,7 @@
    "status": "sent",
    "due": "2026-11-30T23:00:00.000Z",
    "sent": "2026-11-30T23:04:17.682Z",
-   "type": null,
-   "first_line": "Vendeu 40 panetones. Sobrou quanto? Panetone de R$ 35 com R$ 22 de custo parece dar R$ 13. Mas cada um leva 45 minutos d",
+   "first_line": "Vendeu 40 panetones. Sobrou quanto? Panetone de R$ 35 com R$ 22 de custo parece dar R$ 13. Mas cada um leva 45 minutos do seu trabalho: com a sua hora a R$ 15, sobram R$ 1,75. São R$ 70 por 30 horas. Com 25% de lucro, o preço seria R$ 44,33. Quanto você vai cobrar no panetone esse Natal? Comenta 👇 Segue o perfil pra mais contas de preço. Valores de exemplo. Cada negócio tem sua conta. #confeitaria #panetone #natal #precificacao #confeitariacaseira",
    "text": "Vendeu 40 panetones. Sobrou quanto? Panetone de R$ 35 com R$ 22 de custo parece dar R$ 13. Mas cada um leva 45 minutos do seu trabalho: com a sua hora a R$ 15, sobram R$ 1,75. São R$ 70 por 30 horas. Com 25% de lucro, o preço seria R$ 44,33. Quanto você vai cobrar no panetone esse Natal? Comenta 👇 Segue o perfil pra mais contas de preço. Valores de exemplo. Cada negócio tem sua conta. #confeitaria #panetone #natal #precificacao #confeitariacaseira",
    "media": [
     "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b0580eb8541f09ecb88e8bd/6b077ae3a791bea1b23b854f_video.mp4"
@@ -634,11 +294,11 @@
     "engagementRate": 0.15,
     "views": 657,
     "shares": 0,
-    "reach": 629,
+    "reach": 630,
     "totalTimeWatched": 22.5,
     "averageTimeWatched": 1.97
    },
-   "metrics_updated": "2026-12-04T02:29:56.967Z"
+   "metrics_updated": "2026-12-06T00:31:53.326Z"
   },
   {
    "id": "6b0e023cd7825bcd3c6424a5",
@@ -646,7 +306,6 @@
    "status": "sent",
    "due": "2026-11-30T23:09:48.591Z",
    "sent": "2026-11-30T23:09:50.297Z",
-   "type": null,
    "first_line": "Vendeu 40 panetones. Sobrou quanto?",
    "text": "Vendeu 40 panetones. Sobrou quanto?\n\nPanetone de R$ 35 com R$ 22 de custo parece dar R$ 13. Mas cada um leva 45 minutos do seu trabalho: com a sua hora a R$ 15, sobram R$ 1,75. São R$ 70 por 30 horas. Com 25% de lucro, o preço seria R$ 44,33.\n\nQuanto você vai cobrar no panetone esse Natal? Comenta 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #panetone #natal #precificacao #confeitariacaseira\n\nMais contas de preço no canal. Valores de exemplo.",
    "media": [
@@ -661,7 +320,7 @@
     "engagementRate": 0,
     "views": 40
    },
-   "metrics_updated": "2026-12-03T20:36:43.975Z"
+   "metrics_updated": "2026-12-05T23:23:29.145Z"
   },
   {
    "id": "6b0eeb2a7fcb222f03a5b3b8",
@@ -669,7 +328,6 @@
    "status": "sent",
    "due": "2026-12-01T11:53:26.000Z",
    "sent": "2026-12-01T11:53:26.000Z",
-   "type": null,
    "first_line": "",
    "text": "",
    "media": [
@@ -693,7 +351,6 @@
    "status": "sent",
    "due": "2026-12-01T11:53:47.000Z",
    "sent": "2026-12-01T11:53:47.000Z",
-   "type": null,
    "first_line": "",
    "text": "",
    "media": [
@@ -717,7 +374,6 @@
    "status": "sent",
    "due": "2026-12-01T11:54:11.000Z",
    "sent": "2026-12-01T11:54:11.000Z",
-   "type": null,
    "first_line": "",
    "text": "",
    "media": [
@@ -741,9 +397,8 @@
    "status": "sent",
    "due": "2026-12-01T15:00:00.000Z",
    "sent": "2026-12-01T15:07:19.331Z",
-   "type": null,
-   "first_line": "Quantos cortes pra tirar R$ 3.000 no mês?",
-   "text": "Quantos cortes pra tirar R$ 3.000 no mês?\n\nCorte de R$ 40: tirando lâmina, produto e maquininha, sobram R$ 35,80. Com R$ 1.500 de custos fixos, você precisa de 126 cortes no mês. A R$ 50, bastam 99: são 27 cortes a menos.\n\nQuantos cortes você faz por mês? Comenta 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#barbearia #barbeiro #precificacao #mei #empreendedorismo",
+   "first_line": "Quantos cortes pra tirar R$ 3.000 no mês? Corte de R$ 40: tirando lâmina, produto e maquininha, sobram R$ 35,80. Com R$ 1.500 de custos fixos, você precisa de 126 cortes no mês. A R$ 50, bastam 99: são 27 cortes a menos. Quantos cortes você faz por mês? Comenta 👇 Segue o perfil pra mais contas de preço. Valores de exemplo. Cada negócio tem sua conta. #barbearia #barbeiro #precificacao #mei #empreendedorismo",
+   "text": "Quantos cortes pra tirar R$ 3.000 no mês? Corte de R$ 40: tirando lâmina, produto e maquininha, sobram R$ 35,80. Com R$ 1.500 de custos fixos, você precisa de 126 cortes no mês. A R$ 50, bastam 99: são 27 cortes a menos. Quantos cortes você faz por mês? Comenta 👇 Segue o perfil pra mais contas de preço. Valores de exemplo. Cada negócio tem sua conta. #barbearia #barbeiro #precificacao #mei #empreendedorismo",
    "media": [
     "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b0580eb8541f09ecb88e8bd/6b08ccbc9131f7416c5b9f03_video.mp4"
    ],
@@ -751,16 +406,16 @@
    "duration_ms": 23552,
    "error": null,
    "metrics": {
-    "reactions": 2,
+    "reactions": 29,
     "comments": 0,
-    "engagementRate": 0.26,
-    "views": 769,
+    "engagementRate": 2.42,
+    "views": 1200,
     "shares": 0,
-    "reach": 624,
-    "totalTimeWatched": 37.07,
-    "averageTimeWatched": 2.79
+    "reach": 889,
+    "totalTimeWatched": 51.32,
+    "averageTimeWatched": 2.52
    },
-   "metrics_updated": "2026-12-04T02:29:56.967Z"
+   "metrics_updated": "2026-12-06T00:31:53.326Z"
   },
   {
    "id": "6b0ee388cfd049ab0730f24c",
@@ -768,7 +423,6 @@
    "status": "sent",
    "due": "2026-12-01T15:11:04.756Z",
    "sent": "2026-12-01T15:11:07.578Z",
-   "type": null,
    "first_line": "Quantos cortes pra tirar R$ 3.000 no mês?",
    "text": "Quantos cortes pra tirar R$ 3.000 no mês?\n\nCorte de R$ 40: tirando lâmina, produto e maquininha, sobram R$ 35,80. Com R$ 1.500 de custos fixos, você precisa de 126 cortes no mês. A R$ 50, bastam 99: são 27 cortes a menos.\n\nQuantos cortes você faz por mês? Comenta 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#barbearia #barbeiro #precificacao #mei #empreendedorismo\n\nMais contas de preço no canal. Valores de exemplo.",
    "media": [
@@ -781,9 +435,9 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 18
+    "views": 19
    },
-   "metrics_updated": "2026-12-03T20:36:43.975Z"
+   "metrics_updated": "2026-12-05T23:23:29.145Z"
   },
   {
    "id": "6b0fb40acb842e8df21113f6",
@@ -791,7 +445,6 @@
    "status": "sent",
    "due": "2026-12-01T15:24:44.000Z",
    "sent": "2026-12-01T15:24:44.000Z",
-   "type": null,
    "first_line": "Tabela do preço com lucro: salva e usa no próximo orçamento.",
    "text": "Tabela do preço com lucro: salva e usa no próximo orçamento.\n\nPreço = custo ÷ (1 − lucro). Custo de R$ 30 com 30% de lucro: R$ 42,86. Com 40%: R$ 50.\n\nQual margem você usa hoje? Comenta 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#precificacao #margemdelucro #confeitaria #salaodebeleza #barbearia #mei",
    "media": [
@@ -810,7 +463,7 @@
     "follows": 0,
     "reach": 0
    },
-   "metrics_updated": "2026-12-04T06:01:01.852Z"
+   "metrics_updated": "2026-12-06T06:01:21.483Z"
   },
   {
    "id": "6b0fb40acb842e8df21113f0",
@@ -818,7 +471,6 @@
    "status": "sent",
    "due": "2026-12-01T15:25:07.000Z",
    "sent": "2026-12-01T15:25:07.000Z",
-   "type": null,
    "first_line": "Tabela do preço com lucro: salva e usa no próximo orçamento.",
    "text": "Tabela do preço com lucro: salva e usa no próximo orçamento.\n\nPreço = custo ÷ (1 − lucro). Custo de R$ 30 com 30% de lucro: R$ 42,86. Com 40%: R$ 50.\n\nQual margem você usa hoje? Comenta 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#precificacao #margemdelucro #confeitaria #salaodebeleza #barbearia #mei",
    "media": [
@@ -837,7 +489,7 @@
     "follows": 0,
     "reach": 0
    },
-   "metrics_updated": "2026-12-04T06:01:01.907Z"
+   "metrics_updated": "2026-12-06T06:01:21.517Z"
   },
   {
    "id": "6b0f32190b3f9a512efd90e6",
@@ -845,7 +497,6 @@
    "status": "sent",
    "due": "2026-12-01T20:46:17.127Z",
    "sent": "2026-12-01T20:46:18.739Z",
-   "type": null,
    "first_line": "A Ana começou a vender bento cake por R$ 35. Bolo pequeno, preço pequeno. Mas o trabalho não é pequeno.",
    "text": "A Ana começou a vender bento cake por R$ 35. Bolo pequeno, preço pequeno. Mas o trabalho não é pequeno.\n\nNa ponta do lápis: ingredientes R$ 9, caixinha com colher R$ 5, gás e luz R$ 4 e 1h30 de trabalho R$ 22,50. Custo real: R$ 40,50. Eram R$ 5,50 de prejuízo em cada bentinho, e R$ 165 a menos em 30 encomendas no mês.\n\nO preço certo, com 20% de lucro: R$ 40,50 ÷ 0,8 ≈ R$ 51. Ela vendeu 22 e sobrou mais dinheiro que com os 30 de antes, com 12 horas a menos de trabalho.\n\nVocê cobra pelo tamanho ou pelo trabalho? Comenta aqui. Se inscreve pro próximo episódio.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #bentocake #precificacao #quantocobrar #shorts",
    "media": [
@@ -857,10 +508,10 @@
    "metrics": {
     "reactions": 1,
     "comments": 0,
-    "engagementRate": 2.5,
-    "views": 40
+    "engagementRate": 2.44,
+    "views": 41
    },
-   "metrics_updated": "2026-12-03T20:36:43.975Z"
+   "metrics_updated": "2026-12-05T23:23:29.145Z"
   },
   {
    "id": "6b0fb40acb842e8df21113f2",
@@ -868,7 +519,6 @@
    "status": "sent",
    "due": "2026-12-01T21:49:27.000Z",
    "sent": "2026-12-01T21:49:27.000Z",
-   "type": null,
    "first_line": "Comissão de 50% ou aluguel de cadeira? Depende de quantos cortes você faz.",
    "text": "Comissão de 50% ou aluguel de cadeira? Depende de quantos cortes você faz.\n\nCorte a R$ 40, aluguel de R$ 1.200 e R$ 3 de produto por corte. Com 120 cortes: comissão deixa R$ 2.400, aluguel deixa R$ 3.240. Com 60 cortes: comissão R$ 1.200, aluguel R$ 1.020. O ponto de virada é 71 cortes por mês.\n\nVocê é comissão ou aluguel? Comenta 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\nValores de exemplo. Cada barbearia tem sua conta.\n\n#barbearia #barbeiro #comissao #precificacao #gestaodebarbearia #barber",
    "media": [
@@ -888,7 +538,7 @@
     "averageTimeWatched": 5.37,
     "reach": 3
    },
-   "metrics_updated": "2026-12-04T06:01:01.860Z"
+   "metrics_updated": "2026-12-06T06:01:21.520Z"
   },
   {
    "id": "6b08ccb69131f7416c5b9a20",
@@ -896,9 +546,8 @@
    "status": "sent",
    "due": "2026-12-01T23:00:00.000Z",
    "sent": "2026-12-01T23:05:16.605Z",
-   "type": null,
-   "first_line": "Cento de brigadeiro a R$ 100. Sobrou R$ 0.",
-   "text": "Cento de brigadeiro a R$ 100. Sobrou R$ 0.\n\nIngredientes, forminhas, caixa e gás somam R$ 55. Parece que sobram R$ 45, mas enrolar 100 leva 3 horas: com a sua hora a R$ 15, a sobra é zero. Com 30% de lucro, o cento seria R$ 142,86.\n\nQuanto você cobra no cento? Comenta 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #brigadeiro #docesgourmet #precificacao #confeitariacaseira",
+   "first_line": "Cento de brigadeiro a R$ 100. Sobrou R$ 0. Ingredientes, forminhas, caixa e gás somam R$ 55. Parece que sobram R$ 45, mas enrolar 100 leva 3 horas: com a sua hora a R$ 15, a sobra é zero. Com 30% de lucro, o cento seria R$ 142,86. Quanto você cobra no cento? Comenta 👇 Segue o perfil pra mais contas de preço. Valores de exemplo. Cada negócio tem sua conta. #confeitaria #brigadeiro #docesgourmet #precificacao #confeitariacaseira",
+   "text": "Cento de brigadeiro a R$ 100. Sobrou R$ 0. Ingredientes, forminhas, caixa e gás somam R$ 55. Parece que sobram R$ 45, mas enrolar 100 leva 3 horas: com a sua hora a R$ 15, a sobra é zero. Com 30% de lucro, o cento seria R$ 142,86. Quanto você cobra no cento? Comenta 👇 Segue o perfil pra mais contas de preço. Valores de exemplo. Cada negócio tem sua conta. #confeitaria #brigadeiro #docesgourmet #precificacao #confeitariacaseira",
    "media": [
     "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b0580eb8541f09ecb88e8bd/6b08ccb69131f7416c5b9a20_video.mp4"
    ],
@@ -912,10 +561,10 @@
     "views": 208,
     "shares": 0,
     "reach": 207,
-    "totalTimeWatched": 10.7,
-    "averageTimeWatched": 2.94
+    "totalTimeWatched": 10.73,
+    "averageTimeWatched": 2.93
    },
-   "metrics_updated": "2026-12-04T02:29:56.967Z"
+   "metrics_updated": "2026-12-06T00:31:53.326Z"
   },
   {
    "id": "6b0f53c14d8d8b8a7343a882",
@@ -923,7 +572,6 @@
    "status": "sent",
    "due": "2026-12-01T23:09:53.562Z",
    "sent": "2026-12-01T23:09:54.932Z",
-   "type": null,
    "first_line": "Cento de brigadeiro a R$ 100. Sobrou R$ 0.",
    "text": "Cento de brigadeiro a R$ 100. Sobrou R$ 0.\n\nIngredientes, forminhas, caixa e gás somam R$ 55. Parece que sobram R$ 45, mas enrolar 100 leva 3 horas: com a sua hora a R$ 15, a sobra é zero. Com 30% de lucro, o cento seria R$ 142,86.\n\nQuanto você cobra no cento? Comenta 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #brigadeiro #docesgourmet #precificacao #confeitariacaseira\n\nMais contas de preço no canal. Valores de exemplo.",
    "media": [
@@ -938,7 +586,7 @@
     "engagementRate": 0,
     "views": 42
    },
-   "metrics_updated": "2026-12-03T20:36:43.975Z"
+   "metrics_updated": "2026-12-05T23:23:29.145Z"
   },
   {
    "id": "6b103928c50ad967ec505dd3",
@@ -946,7 +594,6 @@
    "status": "sent",
    "due": "2026-12-02T11:53:32.000Z",
    "sent": "2026-12-02T11:53:32.000Z",
-   "type": null,
    "first_line": "",
    "text": "",
    "media": [
@@ -970,7 +617,6 @@
    "status": "sent",
    "due": "2026-12-02T11:53:48.000Z",
    "sent": "2026-12-02T11:53:48.000Z",
-   "type": null,
    "first_line": "",
    "text": "",
    "media": [
@@ -994,7 +640,6 @@
    "status": "sent",
    "due": "2026-12-02T11:54:05.000Z",
    "sent": "2026-12-02T11:54:05.000Z",
-   "type": null,
    "first_line": "",
    "text": "",
    "media": [
@@ -1018,9 +663,8 @@
    "status": "sent",
    "due": "2026-12-02T15:00:00.000Z",
    "sent": "2026-12-02T15:08:09.983Z",
-   "type": null,
-   "first_line": "Progressiva a R$ 120. Sobra quanto?",
-   "text": "Progressiva a R$ 120. Sobra quanto?\n\nProduto e material somam R$ 40. Parece que sobram R$ 80, mas são 3 horas de cadeira: com a sua hora a R$ 25, o custo de verdade é R$ 115 e sobram só R$ 5. Com 20% de lucro, o preço seria R$ 143,75.\n\nQuanto você cobra na progressiva? Comenta 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#salaodebeleza #progressiva #cabeleireira #precificacao #mei",
+   "first_line": "Progressiva a R$ 120. Sobra quanto? Produto e material somam R$ 40. Parece que sobram R$ 80, mas são 3 horas de cadeira: com a sua hora a R$ 25, o custo de verdade é R$ 115 e sobram só R$ 5. Com 20% de lucro, o preço seria R$ 143,75. Quanto você cobra na progressiva? Comenta 👇 Segue o perfil pra mais contas de preço. Valores de exemplo. Cada negócio tem sua conta. #salaodebeleza #progressiva #cabeleireira #precificacao #mei",
+   "text": "Progressiva a R$ 120. Sobra quanto? Produto e material somam R$ 40. Parece que sobram R$ 80, mas são 3 horas de cadeira: com a sua hora a R$ 25, o custo de verdade é R$ 115 e sobram só R$ 5. Com 20% de lucro, o preço seria R$ 143,75. Quanto você cobra na progressiva? Comenta 👇 Segue o perfil pra mais contas de preço. Valores de exemplo. Cada negócio tem sua conta. #salaodebeleza #progressiva #cabeleireira #precificacao #mei",
    "media": [
     "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b0580eb8541f09ecb88e8bd/6b0a1dd22a2e4f66cae5600c_video.mp4"
    ],
@@ -1037,7 +681,7 @@
     "totalTimeWatched": 13.02,
     "averageTimeWatched": 3.36
    },
-   "metrics_updated": "2026-12-04T02:29:56.967Z"
+   "metrics_updated": "2026-12-06T00:31:53.326Z"
   },
   {
    "id": "6b1034f94162fbf51d08ca0b",
@@ -1045,7 +689,6 @@
    "status": "sent",
    "due": "2026-12-02T15:10:49.357Z",
    "sent": "2026-12-02T15:10:51.084Z",
-   "type": null,
    "first_line": "Progressiva a R$ 120. Sobra quanto?",
    "text": "Progressiva a R$ 120. Sobra quanto?\n\nProduto e material somam R$ 40. Parece que sobram R$ 80, mas são 3 horas de cadeira: com a sua hora a R$ 25, o custo de verdade é R$ 115 e sobram só R$ 5. Com 20% de lucro, o preço seria R$ 143,75.\n\nQuanto você cobra na progressiva? Comenta 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#salaodebeleza #progressiva #cabeleireira #precificacao #mei\n\nMais contas de preço no canal. Valores de exemplo.",
    "media": [
@@ -1060,7 +703,7 @@
     "engagementRate": 18.18,
     "views": 11
    },
-   "metrics_updated": "2026-12-03T20:36:43.975Z"
+   "metrics_updated": "2026-12-05T23:23:29.145Z"
   },
   {
    "id": "6b110593dba93409899cb24d",
@@ -1068,7 +711,6 @@
    "status": "sent",
    "due": "2026-12-02T21:48:49.000Z",
    "sent": "2026-12-02T21:48:49.000Z",
-   "type": null,
    "first_line": "Cesta de Natal a R$ 120. Sobrou R$ 0.",
    "text": "Cesta de Natal a R$ 120. Sobrou R$ 0.\n\nItens R$ 72, cesta, papel e laço R$ 18 e 2 horas de montagem a R$ 15: custo de R$ 120. Vender 10 cestas assim é trabalhar 20 horas sem lucro. Com 20% de lucro, o preço é R$ 150.\n\nVai vender cesta esse Natal? Comenta CESTA 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#cestadenatal #natal #confeitaria #precificacao #encomendasdenatal #rendaextra",
    "media": [
@@ -1088,7 +730,7 @@
     "averageTimeWatched": 12.53,
     "reach": 3
    },
-   "metrics_updated": "2026-12-04T06:01:01.878Z"
+   "metrics_updated": "2026-12-06T06:01:21.461Z"
   },
   {
    "id": "6b0a1dd3eada83daa6ae6da2",
@@ -1096,9 +738,8 @@
    "status": "sent",
    "due": "2026-12-02T23:00:00.000Z",
    "sent": "2026-12-02T23:04:25.099Z",
-   "type": null,
-   "first_line": "Multiplicou por 3? Perdeu R$ 12.",
-   "text": "Multiplicou por 3? Perdeu R$ 12.\n\nNo bento cake, R$ 12 de ingredientes vezes 3 dá R$ 36. Mas com caixinha, gás e 2 horas do seu trabalho a R$ 15, o custo de verdade é R$ 48. Com 25% de lucro, o preço seria R$ 64.\n\nVocê usa a regra do vezes 3? Comenta SIM ou NÃO 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #bentocake #precificacao #confeitariacaseira #mei",
+   "first_line": "Multiplicou por 3? Perdeu R$ 12. No bento cake, R$ 12 de ingredientes vezes 3 dá R$ 36. Mas com caixinha, gás e 2 horas do seu trabalho a R$ 15, o custo de verdade é R$ 48. Com 25% de lucro, o preço seria R$ 64. Você usa a regra do vezes 3? Comenta SIM ou NÃO 👇 Segue o perfil pra mais contas de preço. Valores de exemplo. Cada negócio tem sua conta. #confeitaria #bentocake #precificacao #confeitariacaseira #mei",
+   "text": "Multiplicou por 3? Perdeu R$ 12. No bento cake, R$ 12 de ingredientes vezes 3 dá R$ 36. Mas com caixinha, gás e 2 horas do seu trabalho a R$ 15, o custo de verdade é R$ 48. Com 25% de lucro, o preço seria R$ 64. Você usa a regra do vezes 3? Comenta SIM ou NÃO 👇 Segue o perfil pra mais contas de preço. Valores de exemplo. Cada negócio tem sua conta. #confeitaria #bentocake #precificacao #confeitariacaseira #mei",
    "media": [
     "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b0580eb8541f09ecb88e8bd/6b0a1dd3eada83daa6ae6da2_video.mp4"
    ],
@@ -1111,11 +752,11 @@
     "engagementRate": 0.5,
     "views": 199,
     "shares": 0,
-    "reach": 73,
+    "reach": 198,
     "totalTimeWatched": 14.23,
     "averageTimeWatched": 3.92
    },
-   "metrics_updated": "2026-12-04T02:29:56.967Z"
+   "metrics_updated": "2026-12-06T00:31:53.326Z"
   },
   {
    "id": "6b10a5529016108ad101cba8",
@@ -1123,7 +764,6 @@
    "status": "sent",
    "due": "2026-12-02T23:10:10.666Z",
    "sent": "2026-12-02T23:10:12.539Z",
-   "type": null,
    "first_line": "Multiplicou por 3? Perdeu R$ 12.",
    "text": "Multiplicou por 3? Perdeu R$ 12.\n\nNo bento cake, R$ 12 de ingredientes vezes 3 dá R$ 36. Mas com caixinha, gás e 2 horas do seu trabalho a R$ 15, o custo de verdade é R$ 48. Com 25% de lucro, o preço seria R$ 64.\n\nVocê usa a regra do vezes 3? Comenta SIM ou NÃO 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #bentocake #precificacao #confeitariacaseira #mei\n\nMais contas de preço no canal. Valores de exemplo.",
    "media": [
@@ -1136,9 +776,9 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 39
+    "views": 43
    },
-   "metrics_updated": "2026-12-03T20:36:43.975Z"
+   "metrics_updated": "2026-12-05T23:23:29.145Z"
   },
   {
    "id": "6b1186d015b6eb09cd891d3e",
@@ -1146,7 +786,6 @@
    "status": "sent",
    "due": "2026-12-03T11:53:45.000Z",
    "sent": "2026-12-03T11:53:45.000Z",
-   "type": null,
    "first_line": "",
    "text": "",
    "media": [
@@ -1170,7 +809,6 @@
    "status": "sent",
    "due": "2026-12-03T11:53:58.000Z",
    "sent": "2026-12-03T11:53:58.000Z",
-   "type": null,
    "first_line": "",
    "text": "",
    "media": [
@@ -1194,7 +832,6 @@
    "status": "sent",
    "due": "2026-12-03T11:54:15.000Z",
    "sent": "2026-12-03T11:54:15.000Z",
-   "type": null,
    "first_line": "",
    "text": "",
    "media": [
@@ -1218,9 +855,8 @@
    "status": "sent",
    "due": "2026-12-03T15:00:00.000Z",
    "sent": "2026-12-03T15:12:11.040Z",
-   "type": null,
-   "first_line": "Somou 50% no preço? O lucro não é 50%.",
-   "text": "Somou 50% no preço? O lucro não é 50%.\n\nComprou por R$ 20, com embalagem o custo é R$ 21. Vendendo a R$ 30, sobram R$ 9: isso é 30% do preço, não 50%. Pra ter 50% de lucro de verdade, o preço seria R$ 42.\n\nVocê soma a porcentagem em cima do custo? Comenta SIM ou NÃO 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#revenda #precificacao #margemdelucro #mei #empreendedorismo",
+   "first_line": "Somou 50% no preço? O lucro não é 50%. Comprou por R$ 20, com embalagem o custo é R$ 21. Vendendo a R$ 30, sobram R$ 9: isso é 30% do preço, não 50%. Pra ter 50% de lucro de verdade, o preço seria R$ 42. Você soma a porcentagem em cima do custo? Comenta SIM ou NÃO 👇 Segue o perfil pra mais contas de preço. Valores de exemplo. Cada negócio tem sua conta. #revenda #precificacao #margemdelucro #mei #empreendedorismo",
+   "text": "Somou 50% no preço? O lucro não é 50%. Comprou por R$ 20, com embalagem o custo é R$ 21. Vendendo a R$ 30, sobram R$ 9: isso é 30% do preço, não 50%. Pra ter 50% de lucro de verdade, o preço seria R$ 42. Você soma a porcentagem em cima do custo? Comenta SIM ou NÃO 👇 Segue o perfil pra mais contas de preço. Valores de exemplo. Cada negócio tem sua conta. #revenda #precificacao #margemdelucro #mei #empreendedorismo",
    "media": [
     "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b0580eb8541f09ecb88e8bd/6b0b6f29c2c05b6cf4b30c00_video.mp4"
    ],
@@ -1233,11 +869,11 @@
     "engagementRate": 0.47,
     "views": 213,
     "shares": 0,
-    "reach": 0,
+    "reach": 200,
     "totalTimeWatched": 13.72,
     "averageTimeWatched": 3.68
    },
-   "metrics_updated": "2026-12-04T02:29:56.967Z"
+   "metrics_updated": "2026-12-06T00:31:53.326Z"
   },
   {
    "id": "6b11867fb513ce20872c2c5c",
@@ -1245,7 +881,6 @@
    "status": "sent",
    "due": "2026-12-03T15:10:55.721Z",
    "sent": "2026-12-03T15:11:00.781Z",
-   "type": null,
    "first_line": "Somou 50% no preço? O lucro não é 50%.",
    "text": "Somou 50% no preço? O lucro não é 50%.\n\nComprou por R$ 20, com embalagem o custo é R$ 21. Vendendo a R$ 30, sobram R$ 9: isso é 30% do preço, não 50%. Pra ter 50% de lucro de verdade, o preço seria R$ 42.\n\nVocê soma a porcentagem em cima do custo? Comenta SIM ou NÃO 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#revenda #precificacao #margemdelucro #mei #empreendedorismo\n\nMais contas de preço no canal. Valores de exemplo.",
    "media": [
@@ -1258,9 +893,9 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 47
+    "views": 60
    },
-   "metrics_updated": "2026-12-03T20:36:43.974Z"
+   "metrics_updated": "2026-12-05T23:23:29.145Z"
   },
   {
    "id": "6b12571df10a2c45bd1079ba",
@@ -1268,7 +903,6 @@
    "status": "sent",
    "due": "2026-12-03T15:24:23.000Z",
    "sent": "2026-12-03T15:24:23.000Z",
-   "type": null,
    "first_line": "Preço baixo não fideliza cliente. Fideliza o desconto.",
    "text": "Preço baixo não fideliza cliente. Fideliza o desconto.\n\nQuem chega pelo preço vai embora pelo próximo mais barato. Quem chega pelo seu trabalho volta.\n\nVocê já perdeu cliente pra quem cobrava menos? Conta aqui 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\n#precificacao #confeitaria #empreendedorismo #pequenosnegocios #vendas",
    "media": [
@@ -1287,7 +921,7 @@
     "follows": 0,
     "reach": 0
    },
-   "metrics_updated": "2026-12-04T06:01:01.893Z"
+   "metrics_updated": "2026-12-06T06:01:21.525Z"
   },
   {
    "id": "6b12571df10a2c45bd1079c1",
@@ -1295,7 +929,6 @@
    "status": "sent",
    "due": "2026-12-03T15:24:44.000Z",
    "sent": "2026-12-03T15:24:44.000Z",
-   "type": null,
    "first_line": "Preço baixo não fideliza cliente. Fideliza o desconto.",
    "text": "Preço baixo não fideliza cliente. Fideliza o desconto.\n\nQuem chega pelo preço vai embora pelo próximo mais barato. Quem chega pelo seu trabalho volta.\n\nVocê já perdeu cliente pra quem cobrava menos? Conta aqui 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\n#precificacao #confeitaria #empreendedorismo #pequenosnegocios #vendas",
    "media": [
@@ -1314,7 +947,7 @@
     "follows": 0,
     "reach": 0
    },
-   "metrics_updated": "2026-12-04T06:01:01.903Z"
+   "metrics_updated": "2026-12-06T06:01:21.515Z"
   },
   {
    "id": "6b12571df10a2c45bd1079b8",
@@ -1322,7 +955,6 @@
    "status": "sent",
    "due": "2026-12-03T21:49:20.000Z",
    "sent": "2026-12-03T21:49:20.000Z",
-   "type": null,
    "first_line": "Pé e mão a R$ 50. Sobram R$ 2.",
    "text": "Pé e mão a R$ 50. Sobram R$ 2.\n\nMaterial e descartáveis R$ 10, 1h30 do seu trabalho a R$ 20 e R$ 8 de aluguel e luz: custo de R$ 48. Sobram R$ 2, só 4% de lucro. Com 20% de lucro, o preço é R$ 60.\n\nQuanto você cobra no pé e mão? Comenta 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\nValores de exemplo. Cada salão tem sua conta.\n\n#manicure #nailartist #salaodebeleza #precificacao #manicureepedicure #mei",
    "media": [
@@ -1335,14 +967,14 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 0,
+    "views": 1,
     "shares": 0,
     "saves": 0,
-    "totalTimeWatched": 0,
-    "averageTimeWatched": 0,
-    "reach": 0
+    "totalTimeWatched": 0.14,
+    "averageTimeWatched": 4.32,
+    "reach": 1
    },
-   "metrics_updated": "2026-12-04T06:01:01.891Z"
+   "metrics_updated": "2026-12-06T06:01:21.465Z"
   },
   {
    "id": "6b0b6f2bc2c05b6cf4b30d4a",
@@ -1350,9 +982,8 @@
    "status": "sent",
    "due": "2026-12-03T23:00:00.000Z",
    "sent": "2026-12-03T23:05:42.973Z",
-   "type": null,
-   "first_line": "Bolo de R$ 50 no app. Caiu R$ 37.",
-   "text": "Bolo de R$ 50 no app. Caiu R$ 37.\n\nCom 26% de comissão, o app fica com R$ 13. Ingredientes, embalagem, gás e 1 hora do seu trabalho a R$ 15 somam R$ 39: você perde R$ 2 por bolo. Pra cobrir o app e ter 20% de lucro, o preço no app seria R$ 72,22.\n\nVocê cobra mais caro no app? Comenta SIM ou NÃO 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #delivery #ifood #precificacao #confeitariacaseira",
+   "first_line": "Bolo de R$ 50 no app. Caiu R$ 37. Com 26% de comissão, o app fica com R$ 13. Ingredientes, embalagem, gás e 1 hora do seu trabalho a R$ 15 somam R$ 39: você perde R$ 2 por bolo. Pra cobrir o app e ter 20% de lucro, o preço no app seria R$ 72,22. Você cobra mais caro no app? Comenta SIM ou NÃO 👇 Segue o perfil pra mais contas de preço. Valores de exemplo. Cada negócio tem sua conta. #confeitaria #delivery #ifood #precificacao #confeitariacaseira",
+   "text": "Bolo de R$ 50 no app. Caiu R$ 37. Com 26% de comissão, o app fica com R$ 13. Ingredientes, embalagem, gás e 1 hora do seu trabalho a R$ 15 somam R$ 39: você perde R$ 2 por bolo. Pra cobrir o app e ter 20% de lucro, o preço no app seria R$ 72,22. Você cobra mais caro no app? Comenta SIM ou NÃO 👇 Segue o perfil pra mais contas de preço. Valores de exemplo. Cada negócio tem sua conta. #confeitaria #delivery #ifood #precificacao #confeitariacaseira",
    "media": [
     "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b0580eb8541f09ecb88e8bd/6b0b6f2bc2c05b6cf4b30d4a_video.mp4"
    ],
@@ -1363,13 +994,13 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 202,
+    "views": 226,
     "shares": 0,
-    "reach": 0,
-    "totalTimeWatched": 10.6,
-    "averageTimeWatched": 3.15
+    "reach": 208,
+    "totalTimeWatched": 12.27,
+    "averageTimeWatched": 3.2
    },
-   "metrics_updated": "2026-12-04T02:29:56.967Z"
+   "metrics_updated": "2026-12-06T00:31:53.326Z"
   },
   {
    "id": "6b11f6c985b86586cc2bca28",
@@ -1377,7 +1008,6 @@
    "status": "sent",
    "due": "2026-12-03T23:10:02.067Z",
    "sent": "2026-12-03T23:10:03.791Z",
-   "type": null,
    "first_line": "Bolo de R$ 50 no app. Caiu R$ 37.",
    "text": "Bolo de R$ 50 no app. Caiu R$ 37.\n\nCom 26% de comissão, o app fica com R$ 13. Ingredientes, embalagem, gás e 1 hora do seu trabalho a R$ 15 somam R$ 39: você perde R$ 2 por bolo. Pra cobrir o app e ter 20% de lucro, o preço no app seria R$ 72,22.\n\nVocê cobra mais caro no app? Comenta SIM ou NÃO 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #delivery #ifood #precificacao #confeitariacaseira\n\nMais contas de preço no canal. Valores de exemplo.",
    "media": [
@@ -1387,24 +1017,92 @@
    "duration_ms": 29995,
    "error": null,
    "metrics": {
-    "reactions": 0,
+    "reactions": 1,
+    "comments": 0,
+    "engagementRate": 3.7,
+    "views": 27
+   },
+   "metrics_updated": "2026-12-05T23:23:29.145Z"
+  },
+  {
+   "id": "6b12dfa87e7ca3374b9c3241",
+   "channel": "instagram",
+   "status": "sent",
+   "due": "2026-12-04T11:53:35.000Z",
+   "sent": "2026-12-04T11:53:35.000Z",
+   "first_line": "",
+   "text": "",
+   "media": [
+    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b07d8e38541f09ecbab7b13/6b12dfa87e7ca3374b9c3241_thumbnail.jpg"
+   ],
+   "media_kind": "image",
+   "duration_ms": null,
+   "error": null,
+   "metrics": {
+    "views": 0,
+    "reach": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 0
+    "reactions": 0
    },
-   "metrics_updated": "2026-12-03T23:11:32.533Z"
+   "metrics_updated": "2026-12-05T11:43:35.963Z"
+  },
+  {
+   "id": "6b12dfa87e7ca3374b9c323d",
+   "channel": "instagram",
+   "status": "sent",
+   "due": "2026-12-04T11:53:50.000Z",
+   "sent": "2026-12-04T11:53:50.000Z",
+   "first_line": "",
+   "text": "",
+   "media": [
+    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b07d8e38541f09ecbab7b13/6b12dfa87e7ca3374b9c323d_thumbnail.jpg"
+   ],
+   "media_kind": "image",
+   "duration_ms": null,
+   "error": null,
+   "metrics": {
+    "views": 0,
+    "reach": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "reactions": 0
+   },
+   "metrics_updated": "2026-12-05T11:43:50.884Z"
+  },
+  {
+   "id": "6b12dfa87e7ca3374b9c323f",
+   "channel": "instagram",
+   "status": "sent",
+   "due": "2026-12-04T11:54:07.000Z",
+   "sent": "2026-12-04T11:54:07.000Z",
+   "first_line": "",
+   "text": "",
+   "media": [
+    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b07d8e38541f09ecbab7b13/6b12dfa87e7ca3374b9c323f_thumbnail.jpg"
+   ],
+   "media_kind": "image",
+   "duration_ms": null,
+   "error": null,
+   "metrics": {
+    "views": 0,
+    "reach": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "reactions": 0
+   },
+   "metrics_updated": "2026-12-05T11:44:08.558Z"
   },
   {
    "id": "6b0cc14d3e3c740122fd50f9",
    "channel": "tiktok",
-   "status": "scheduled",
+   "status": "sent",
    "due": "2026-12-04T15:00:00.000Z",
-   "sent": null,
-   "type": null,
-   "first_line": "Comissão ou aluguel de cadeira: qual sobra mais?",
-   "text": "Comissão ou aluguel de cadeira: qual sobra mais?\n\n120 cortes de R$ 45 no mês. Na comissão de 50%, você leva R$ 2.700. No aluguel, tirando R$ 1.200 da cadeira e R$ 480 de produto, lâmina e maquininha, sobram R$ 3.720. Mas abaixo de 65 cortes no mês, a comissão sobra mais.\n\nE você, comissão ou aluguel? Comenta 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#barbearia #barbeiro #precificacao #mei #empreendedorismo",
+   "sent": "2026-12-04T15:09:37.879Z",
+   "first_line": "Comissão ou aluguel de cadeira: qual sobra mais? 120 cortes de R$ 45 no mês. Na comissão de 50%, você leva R$ 2.700. No aluguel, tirando R$ 1.200 da cadeira e R$ 480 de produto, lâmina e maquininha, sobram R$ 3.720. Mas abaixo de 65 cortes no mês, a comissão sobra mais. E você, comissão ou aluguel? Comenta 👇 Segue o perfil pra mais contas de preço. Valores de exemplo. Cada negócio tem sua conta. #barbearia #barbeiro #precificacao #mei #empreendedorismo",
+   "text": "Comissão ou aluguel de cadeira: qual sobra mais? 120 cortes de R$ 45 no mês. Na comissão de 50%, você leva R$ 2.700. No aluguel, tirando R$ 1.200 da cadeira e R$ 480 de produto, lâmina e maquininha, sobram R$ 3.720. Mas abaixo de 65 cortes no mês, a comissão sobra mais. E você, comissão ou aluguel? Comenta 👇 Segue o perfil pra mais contas de preço. Valores de exemplo. Cada negócio tem sua conta. #barbearia #barbeiro #precificacao #mei #empreendedorismo",
    "media": [
-    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/48ee55a22703610a4c2f6ec3b2d7772c005fb7fd/tiktok/semana-2026-11-30/videos/t19.mp4"
+    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b0580eb8541f09ecb88e8bd/6b0cc14d3e3c740122fd50f9_video.mp4"
    ],
    "media_kind": "video",
    "duration_ms": 28651,
@@ -1413,21 +1111,42 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 0,
+    "views": 235,
     "shares": 0,
-    "reach": 0,
-    "totalTimeWatched": 0,
-    "averageTimeWatched": 0
+    "reach": 213,
+    "totalTimeWatched": 15.1,
+    "averageTimeWatched": 3.74
    },
-   "metrics_updated": "2026-11-30T00:20:29.850Z"
+   "metrics_updated": "2026-12-06T00:31:53.326Z"
+  },
+  {
+   "id": "6b12d7f027b613328e9d4679",
+   "channel": "youtube",
+   "status": "sent",
+   "due": "2026-12-04T15:10:40.232Z",
+   "sent": "2026-12-04T15:10:42.213Z",
+   "first_line": "Comissão ou aluguel de cadeira: qual sobra mais?",
+   "text": "Comissão ou aluguel de cadeira: qual sobra mais?\n\n120 cortes de R$ 45 no mês. Na comissão de 50%, você leva R$ 2.700. No aluguel, tirando R$ 1.200 da cadeira e R$ 480 de produto, lâmina e maquininha, sobram R$ 3.720. Mas abaixo de 65 cortes no mês, a comissão sobra mais.\n\nE você, comissão ou aluguel? Comenta 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#barbearia #barbeiro #precificacao #mei #empreendedorismo\n\nMais contas de preço no canal. Valores de exemplo.",
+   "media": [
+    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b0580eb8541f09ecb88e8bd/6b0cc14d3e3c740122fd50f9_video.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 28651,
+   "error": null,
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 18
+   },
+   "metrics_updated": "2026-12-05T23:23:29.145Z"
   },
   {
    "id": "6b12d23897aa6e49f0774335",
    "channel": "instagram",
-   "status": "scheduled",
+   "status": "error",
    "due": "2026-12-04T15:30:00.000Z",
    "sent": null,
-   "type": null,
    "first_line": "4 regras antes de aceitar encomenda de Natal (salva pra montar sua lista)",
    "text": "4 regras antes de aceitar encomenda de Natal (salva pra montar sua lista)\n\nData limite de pedido, sinal de 50%, cardápio curto e limite de produção. E a principal: preço com lucro antes do primeiro pedido.\n\nQual regra você já usa? Comenta CONTA que eu te mando a calculadora grátis do GPS do Preço.\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#encomendasdenatal #natal #confeitaria #precificacao #confeitariacaseira #docesdenatal #rendaextra",
    "media": [
@@ -1441,17 +1160,48 @@
    ],
    "media_kind": "image",
    "duration_ms": null,
-   "error": null,
+   "error": "Instagram flagged this post as potential spam. Please edit the content and try again.",
    "metrics": {},
    "metrics_updated": "2026-12-04T14:46:16.142Z"
   },
   {
+   "id": "6b13a8a7d94d7636125749d0",
+   "channel": "instagram",
+   "status": "sent",
+   "due": "2026-12-04T15:32:03.000Z",
+   "sent": "2026-12-04T15:32:03.000Z",
+   "first_line": "4 regras antes de aceitar encomenda de Natal (salva pra montar sua lista)",
+   "text": "4 regras antes de aceitar encomenda de Natal (salva pra montar sua lista)\n\nData limite de pedido, sinal de 50%, cardápio curto e limite de produção. E a principal: preço com lucro antes do primeiro pedido.\n\nQual regra você já usa? Comenta CONTA que eu te mando a calculadora grátis do GPS do Preço.\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#encomendasdenatal #natal #confeitaria #precificacao #confeitariacaseira #docesdenatal #rendaextra",
+   "media": [
+    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b07d8e38541f09ecbab7b13/6b13a8a7d94d7636125749d0_thumbnail.jpg",
+    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b07d8e38541f09ecbab7b13/6b13a8a7d94d7636125749d0_1_thumbnail.jpg",
+    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b07d8e38541f09ecbab7b13/6b13a8a7d94d7636125749d0_2_thumbnail.jpg",
+    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b07d8e38541f09ecbab7b13/6b13a8a7d94d7636125749d0_3_thumbnail.jpg",
+    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b07d8e38541f09ecbab7b13/6b13a8a7d94d7636125749d0_4_thumbnail.jpg",
+    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b07d8e38541f09ecbab7b13/6b13a8a7d94d7636125749d0_5_thumbnail.jpg",
+    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b07d8e38541f09ecbab7b13/6b13a8a7d94d7636125749d0_6_thumbnail.jpg"
+   ],
+   "media_kind": "image",
+   "duration_ms": null,
+   "error": null,
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0,
+    "reach": 0
+   },
+   "metrics_updated": "2026-12-06T06:01:21.454Z"
+  },
+  {
    "id": "6b12d2588f3a29af16b7af5e",
    "channel": "instagram",
-   "status": "scheduled",
+   "status": "sent",
    "due": "2026-12-04T22:00:00.000Z",
-   "sent": null,
-   "type": null,
+   "sent": "2026-12-04T22:02:56.822Z",
    "first_line": "Seu forno come R$ 203 por mês. E não está no preço do bolo.",
    "text": "Seu forno come R$ 203 por mês. E não está no preço do bolo.\n\nBotijão de 13 kg a R$ 120: R$ 9,23 o quilo. Uma hora de forno (uns 0,25 kg) custa R$ 2,31. Com 4 bolos por dia em 22 dias, são 88 bolos e R$ 203 de gás no mês.\n\nVocê coloca o gás no preço? Comenta SIM ou NÃO 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\nValores de exemplo. O consumo muda com o forno.\n\n#confeitaria #confeitariacaseira #precificacao #precodebolo #custos #mei",
    "media": [
@@ -1460,20 +1210,55 @@
    "media_kind": "video",
    "duration_ms": 26219,
    "error": null,
-   "metrics": {},
-   "metrics_updated": "2026-12-04T14:46:48.581Z"
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 3,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 0.28,
+    "averageTimeWatched": 5.69,
+    "reach": 3
+   },
+   "metrics_updated": "2026-12-06T06:01:21.495Z"
   },
   {
    "id": "6b0cc14f3e3c740122fd515f",
    "channel": "tiktok",
-   "status": "scheduled",
+   "status": "sent",
    "due": "2026-12-04T23:00:00.000Z",
-   "sent": null,
-   "type": null,
-   "first_line": "Erro de preço nº 3: esqueceu o gás.",
-   "text": "Erro de preço nº 3: esqueceu o gás.\n\nBolo de R$ 80: ingredientes, embalagem e 2 horas do seu trabalho a R$ 15 somam R$ 65. Parece que sobram R$ 15, mas o forno ligado 1h30 gasta uns R$ 5 de gás e luz: sobram R$ 10. Em 30 bolos no mês, são R$ 150 saindo do seu bolso. Com o gás na conta e 20% de lucro, o preço seria R$ 87,50.\n\nVocê põe o gás no preço? Comenta SIM ou NÃO 👇\n\nSegue o perfil pra não perder o erro nº 4.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #confeitariacaseira #precificacao #bolocaseiro #mei",
+   "sent": "2026-12-04T23:04:53.963Z",
+   "first_line": "Erro de preço nº 3: esqueceu o gás. Bolo de R$ 80: ingredientes, embalagem e 2 horas do seu trabalho a R$ 15 somam R$ 65. Parece que sobram R$ 15, mas o forno ligado 1h30 gasta uns R$ 5 de gás e luz: sobram R$ 10. Em 30 bolos no mês, são R$ 150 saindo do seu bolso. Com o gás na conta e 20% de lucro, o preço seria R$ 87,50. Você põe o gás no preço? Comenta SIM ou NÃO 👇 Segue o perfil pra não perder o erro nº 4. Valores de exemplo. Cada negócio tem sua conta. #confeitaria #confeitariacaseira #precificacao #bolocaseiro #mei",
+   "text": "Erro de preço nº 3: esqueceu o gás. Bolo de R$ 80: ingredientes, embalagem e 2 horas do seu trabalho a R$ 15 somam R$ 65. Parece que sobram R$ 15, mas o forno ligado 1h30 gasta uns R$ 5 de gás e luz: sobram R$ 10. Em 30 bolos no mês, são R$ 150 saindo do seu bolso. Com o gás na conta e 20% de lucro, o preço seria R$ 87,50. Você põe o gás no preço? Comenta SIM ou NÃO 👇 Segue o perfil pra não perder o erro nº 4. Valores de exemplo. Cada negócio tem sua conta. #confeitaria #confeitariacaseira #precificacao #bolocaseiro #mei",
    "media": [
-    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/48ee55a22703610a4c2f6ec3b2d7772c005fb7fd/tiktok/semana-2026-11-30/videos/t20.mp4"
+    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b0580eb8541f09ecb88e8bd/6b0cc14f3e3c740122fd515f_video.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 29184,
+   "error": null,
+   "metrics": {
+    "reactions": 3,
+    "comments": 0,
+    "engagementRate": 1.21,
+    "views": 248,
+    "shares": 0,
+    "reach": 74,
+    "totalTimeWatched": 14.9,
+    "averageTimeWatched": 3.34
+   },
+   "metrics_updated": "2026-12-06T00:31:53.326Z"
+  },
+  {
+   "id": "6b13484f791eaf0af22eb954",
+   "channel": "youtube",
+   "status": "sent",
+   "due": "2026-12-04T23:10:07.639Z",
+   "sent": "2026-12-04T23:10:09.616Z",
+   "first_line": "Erro de preço nº 3: esqueceu o gás.",
+   "text": "Erro de preço nº 3: esqueceu o gás.\n\nBolo de R$ 80: ingredientes, embalagem e 2 horas do seu trabalho a R$ 15 somam R$ 65. Parece que sobram R$ 15, mas o forno ligado 1h30 gasta uns R$ 5 de gás e luz: sobram R$ 10. Em 30 bolos no mês, são R$ 150 saindo do seu bolso. Com o gás na conta e 20% de lucro, o preço seria R$ 87,50.\n\nVocê põe o gás no preço? Comenta SIM ou NÃO 👇\n\nSegue o perfil pra não perder o erro nº 4.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #confeitariacaseira #precificacao #bolocaseiro #mei\n\nMais contas de preço no canal. Valores de exemplo.",
+   "media": [
+    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b0580eb8541f09ecb88e8bd/6b0cc14f3e3c740122fd515f_video.mp4"
    ],
    "media_kind": "video",
    "duration_ms": 29184,
@@ -1482,21 +1267,16 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 0,
-    "shares": 0,
-    "reach": 0,
-    "totalTimeWatched": 0,
-    "averageTimeWatched": 0
+    "views": 98
    },
-   "metrics_updated": "2026-11-30T00:20:31.789Z"
+   "metrics_updated": "2026-12-05T23:23:29.145Z"
   },
   {
    "id": "6b12d26204d3ea9ea6367ebd",
    "channel": "instagram",
-   "status": "scheduled",
+   "status": "sent",
    "due": "2026-12-05T12:00:00.000Z",
-   "sent": null,
-   "type": null,
+   "sent": "2026-12-05T12:02:26.011Z",
    "first_line": "",
    "text": "",
    "media": [
@@ -1505,16 +1285,21 @@
    "media_kind": "image",
    "duration_ms": null,
    "error": null,
-   "metrics": {},
-   "metrics_updated": "2026-12-04T14:46:58.180Z"
+   "metrics": {
+    "views": 0,
+    "reach": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "reactions": 0
+   },
+   "metrics_updated": "2026-12-06T11:52:22.895Z"
   },
   {
    "id": "6b12d26ee4daf1cde2d5ed92",
    "channel": "instagram",
-   "status": "scheduled",
+   "status": "sent",
    "due": "2026-12-05T12:01:00.000Z",
-   "sent": null,
-   "type": null,
+   "sent": "2026-12-05T12:05:26.775Z",
    "first_line": "",
    "text": "",
    "media": [
@@ -1523,16 +1308,21 @@
    "media_kind": "image",
    "duration_ms": null,
    "error": null,
-   "metrics": {},
-   "metrics_updated": "2026-12-04T14:47:10.587Z"
+   "metrics": {
+    "views": 0,
+    "reach": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "reactions": 0
+   },
+   "metrics_updated": "2026-12-06T11:55:23.598Z"
   },
   {
    "id": "6b12d26f04d3ea9ea6368565",
    "channel": "instagram",
-   "status": "scheduled",
+   "status": "sent",
    "due": "2026-12-05T12:02:00.000Z",
-   "sent": null,
-   "type": null,
+   "sent": "2026-12-05T12:06:20.086Z",
    "first_line": "",
    "text": "",
    "media": [
@@ -1541,20 +1331,51 @@
    "media_kind": "image",
    "duration_ms": null,
    "error": null,
-   "metrics": {},
-   "metrics_updated": "2026-12-04T14:47:11.132Z"
+   "metrics": {
+    "views": 0,
+    "reach": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "reactions": 0
+   },
+   "metrics_updated": "2026-12-06T11:56:17.716Z"
   },
   {
    "id": "6b0e124ccc1c975dc36f6b9d",
    "channel": "tiktok",
-   "status": "scheduled",
+   "status": "sent",
    "due": "2026-12-05T15:00:00.000Z",
-   "sent": null,
-   "type": null,
+   "sent": "2026-12-05T15:06:43.739Z",
    "first_line": "Kit de trufas a R$ 35. Sobra R$ 5.",
    "text": "Kit de trufas a R$ 35. Sobra R$ 5.\n\nNo kit com 6 trufas de Natal: chocolate e recheio R$ 9, caixinha e fita R$ 6 e 1 hora do seu trabalho a R$ 15 somam R$ 30. Vendendo 20 kits, são 20 horas pra lucrar R$ 100. Com 25% de lucro, o kit seria R$ 40.\n\nQuanto você cobra no kit de trufas? Comenta o valor 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #trufas #docesdenatal #precificacao #confeitariacaseira",
    "media": [
-    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/48ee55a22703610a4c2f6ec3b2d7772c005fb7fd/tiktok/semana-2026-11-30/videos/t21.mp4"
+    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b0580eb8541f09ecb88e8bd/6b0e124ccc1c975dc36f6b9d_video.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 26283,
+   "error": null,
+   "metrics": {
+    "reactions": 2,
+    "comments": 0,
+    "engagementRate": 0.84,
+    "views": 238,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 11.97,
+    "averageTimeWatched": 2.78
+   },
+   "metrics_updated": "2026-12-06T00:31:53.326Z"
+  },
+  {
+   "id": "6b142940d6128a66acb60c7f",
+   "channel": "youtube",
+   "status": "sent",
+   "due": "2026-12-05T15:09:52.722Z",
+   "sent": "2026-12-05T15:09:53.928Z",
+   "first_line": "Kit de trufas a R$ 35. Sobra R$ 5.",
+   "text": "Kit de trufas a R$ 35. Sobra R$ 5.\n\nNo kit com 6 trufas de Natal: chocolate e recheio R$ 9, caixinha e fita R$ 6 e 1 hora do seu trabalho a R$ 15 somam R$ 30. Vendendo 20 kits, são 20 horas pra lucrar R$ 100. Com 25% de lucro, o kit seria R$ 40.\n\nQuanto você cobra no kit de trufas? Comenta o valor 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #trufas #docesdenatal #precificacao #confeitariacaseira\n\nMais contas de preço no canal. Valores de exemplo.",
+   "media": [
+    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b0580eb8541f09ecb88e8bd/6b0e124ccc1c975dc36f6b9d_video.mp4"
    ],
    "media_kind": "video",
    "duration_ms": 26283,
@@ -1563,21 +1384,16 @@
     "reactions": 0,
     "comments": 0,
     "engagementRate": 0,
-    "views": 0,
-    "shares": 0,
-    "reach": 0,
-    "totalTimeWatched": 0,
-    "averageTimeWatched": 0
+    "views": 29
    },
-   "metrics_updated": "2026-12-01T00:18:20.836Z"
+   "metrics_updated": "2026-12-05T23:23:29.145Z"
   },
   {
    "id": "6b12d25997aa6e49f07752b6",
    "channel": "instagram",
-   "status": "scheduled",
+   "status": "error",
    "due": "2026-12-05T15:30:00.000Z",
    "sent": null,
-   "type": null,
    "first_line": "\"Faz mais barato que eu indico pras amigas.\"",
    "text": "\"Faz mais barato que eu indico pras amigas.\"\n\nIndicação de quem pede desconto traz mais gente pedindo desconto. O seu preço é a sua indicação.\n\nJá ouviu essa? Comenta o que você respondeu 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\n#precificacao #salaodebeleza #confeitaria #barbearia #empreendedorismo",
    "media": [
@@ -1585,17 +1401,42 @@
    ],
    "media_kind": "image",
    "duration_ms": null,
-   "error": null,
+   "error": "Instagram flagged this post as potential spam. Please edit the content and try again.",
    "metrics": {},
    "metrics_updated": "2026-12-04T14:46:49.126Z"
   },
   {
+   "id": "6b14fa3168d6efb8bb1fc467",
+   "channel": "instagram",
+   "status": "sent",
+   "due": "2026-12-05T15:31:20.000Z",
+   "sent": "2026-12-05T15:31:20.000Z",
+   "first_line": "\"Faz mais barato que eu indico pras amigas.\"",
+   "text": "\"Faz mais barato que eu indico pras amigas.\"\n\nIndicação de quem pede desconto traz mais gente pedindo desconto. O seu preço é a sua indicação.\n\nJá ouviu essa? Comenta o que você respondeu 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\n#precificacao #salaodebeleza #confeitaria #barbearia #empreendedorismo",
+   "media": [
+    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b07d8e38541f09ecbab7b13/6b14fa3168d6efb8bb1fc467_thumbnail.jpg"
+   ],
+   "media_kind": "image",
+   "duration_ms": null,
+   "error": null,
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "saves": 0,
+    "follows": 0,
+    "reach": 0
+   },
+   "metrics_updated": "2026-12-06T06:01:21.445Z"
+  },
+  {
    "id": "6b12d25922b30324791b5055",
    "channel": "instagram",
-   "status": "scheduled",
+   "status": "sent",
    "due": "2026-12-05T22:00:00.000Z",
-   "sent": null,
-   "type": null,
+   "sent": "2026-12-05T22:01:59.803Z",
    "first_line": "Dezembro chegou. Quem paga o seu 13º?",
    "text": "Dezembro chegou. Quem paga o seu 13º?\n\nSe você se paga R$ 2.500 por mês, o 13º (R$ 2.500) e as férias com 1/3 (R$ 3.333) somam R$ 5.833 por ano: R$ 486 por mês. Com 100 atendimentos no mês, são R$ 4,86 a mais em cada um.\n\nVocê já se paga 13º? Comenta SIM ou NÃO 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#mei #autonomo #decimoterceiro #precificacao #empreendedorismo #pequenosnegocios",
    "media": [
@@ -1604,23 +1445,80 @@
    "media_kind": "video",
    "duration_ms": 24491,
    "error": null,
-   "metrics": {},
-   "metrics_updated": "2026-12-04T14:46:49.960Z"
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 2,
+    "shares": 0,
+    "saves": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0,
+    "reach": 0
+   },
+   "metrics_updated": "2026-12-06T06:01:21.493Z"
   },
   {
    "id": "6b0e124fcc1c975dc36f71f7",
    "channel": "tiktok",
-   "status": "scheduled",
+   "status": "sent",
    "due": "2026-12-05T23:00:00.000Z",
-   "sent": null,
-   "type": null,
+   "sent": "2026-12-05T23:03:29.882Z",
    "first_line": "Dezembro lotado. Janeiro no vermelho.",
    "text": "Dezembro lotado. Janeiro no vermelho.\n\nEm dezembro, 160 atendimentos de R$ 50 faturam R$ 8.000: tirando R$ 2.500 de contas e R$ 1.600 de material, sobram R$ 3.900. Em janeiro vem metade dos clientes, o aluguel chega igual e sobram só R$ 700. Separando R$ 1.000 de dezembro, janeiro fecha com R$ 1.700.\n\nSeu janeiro é fraco? Comenta SIM ou NÃO 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#salaodebeleza #barbearia #precificacao #gestaofinanceira #mei",
    "media": [
-    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/48ee55a22703610a4c2f6ec3b2d7772c005fb7fd/tiktok/semana-2026-11-30/videos/t22.mp4"
+    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b0580eb8541f09ecb88e8bd/6b0e124fcc1c975dc36f71f7_video.mp4"
    ],
    "media_kind": "video",
    "duration_ms": 33195,
+   "error": null,
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 91,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 5.23,
+    "averageTimeWatched": 3.41
+   },
+   "metrics_updated": "2026-12-06T00:31:53.326Z"
+  },
+  {
+   "id": "6b1499bc6f7991d6c5efc896",
+   "channel": "youtube",
+   "status": "sent",
+   "due": "2026-12-05T23:09:48.072Z",
+   "sent": "2026-12-05T23:09:49.335Z",
+   "first_line": "Dezembro lotado. Janeiro no vermelho.",
+   "text": "Dezembro lotado. Janeiro no vermelho.\n\nEm dezembro, 160 atendimentos de R$ 50 faturam R$ 8.000: tirando R$ 2.500 de contas e R$ 1.600 de material, sobram R$ 3.900. Em janeiro vem metade dos clientes, o aluguel chega igual e sobram só R$ 700. Separando R$ 1.000 de dezembro, janeiro fecha com R$ 1.700.\n\nSeu janeiro é fraco? Comenta SIM ou NÃO 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#salaodebeleza #barbearia #precificacao #gestaofinanceira #mei\n\nMais contas de preço no canal. Valores de exemplo.",
+   "media": [
+    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b0580eb8541f09ecb88e8bd/6b0e124fcc1c975dc36f71f7_video.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 33195,
+   "error": null,
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 1
+   },
+   "metrics_updated": "2026-12-05T23:23:29.145Z"
+  },
+  {
+   "id": "6b12f0b404744c7a5f258003",
+   "channel": "tiktok",
+   "status": "sent",
+   "due": "2026-12-06T12:00:00.000Z",
+   "sent": "2026-12-06T12:04:34.626Z",
+   "first_line": "Vendeu tudo. Sobrou nada. Ep. 1",
+   "text": "Vendeu tudo. Sobrou nada. Ep. 1\n\nSexta-feira, a Bia vende tudo: R$ 416 no caixa. Paga o mercado e sobram R$ 37. Aí chega a mensagem da Dona Neide pedindo desconto num bolo de 3 kg.\n\nO que a Bia faz? Comenta 1, 2 ou 3 👇\n1 · Dá o desconto\n2 · Cobra o preço cheio\n3 · Chama a Dani\n\nSegue o perfil pra ver o episódio 2.\n\nPersonagens e história ilustrativos. Valores de exemplo.\n\n#confeitaria #minisserie #precificacao #confeitariacaseira #docesdabia",
+   "media": [
+    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b0580eb8541f09ecb88e8bd/6b12f0b404744c7a5f258003_video.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 51967,
    "error": null,
    "metrics": {
     "reactions": 0,
@@ -1632,15 +1530,14 @@
     "totalTimeWatched": 0,
     "averageTimeWatched": 0
    },
-   "metrics_updated": "2026-12-01T00:18:23.837Z"
+   "metrics_updated": "2026-12-04T16:56:20.176Z"
   },
   {
    "id": "6b12d26f27b613328e996366",
    "channel": "instagram",
-   "status": "scheduled",
+   "status": "sent",
    "due": "2026-12-06T12:00:00.000Z",
-   "sent": null,
-   "type": null,
+   "sent": "2026-12-06T12:04:35.255Z",
    "first_line": "",
    "text": "",
    "media": [
@@ -1649,16 +1546,21 @@
    "media_kind": "image",
    "duration_ms": null,
    "error": null,
-   "metrics": {},
-   "metrics_updated": "2026-12-04T14:47:11.732Z"
+   "metrics": {
+    "views": 0,
+    "reach": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "reactions": 0
+   },
+   "metrics_updated": "2026-12-06T12:52:24.468Z"
   },
   {
    "id": "6b12d27097aa6e49f0775cee",
    "channel": "instagram",
-   "status": "scheduled",
+   "status": "sent",
    "due": "2026-12-06T12:01:00.000Z",
-   "sent": null,
-   "type": null,
+   "sent": "2026-12-06T12:06:16.384Z",
    "first_line": "",
    "text": "",
    "media": [
@@ -1667,16 +1569,21 @@
    "media_kind": "image",
    "duration_ms": null,
    "error": null,
-   "metrics": {},
-   "metrics_updated": "2026-12-04T14:47:12.243Z"
+   "metrics": {
+    "views": 0,
+    "reach": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "reactions": 0
+   },
+   "metrics_updated": "2026-12-06T12:52:24.470Z"
   },
   {
    "id": "6b12d270e4daf1cde2d5ee0d",
    "channel": "instagram",
-   "status": "scheduled",
+   "status": "sent",
    "due": "2026-12-06T12:02:00.000Z",
-   "sent": null,
-   "type": null,
+   "sent": "2026-12-06T12:05:05.046Z",
    "first_line": "",
    "text": "",
    "media": [
@@ -1685,8 +1592,14 @@
    "media_kind": "image",
    "duration_ms": null,
    "error": null,
-   "metrics": {},
-   "metrics_updated": "2026-12-04T14:47:12.786Z"
+   "metrics": {
+    "views": 0,
+    "reach": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "reactions": 0
+   },
+   "metrics_updated": "2026-12-06T12:52:24.466Z"
   },
   {
    "id": "6b0f6463c64318af52516b9b",
@@ -1694,7 +1607,6 @@
    "status": "scheduled",
    "due": "2026-12-06T15:00:00.000Z",
    "sent": null,
-   "type": null,
    "first_line": "Cesta de Natal a R$ 120. Sobra quanto?",
    "text": "Cesta de Natal a R$ 120. Sobra quanto?\n\nPanetone, trufas, cesta e cartão somam R$ 72. Parece que sobram R$ 48, mas montar tudo leva 3 horas: com a sua hora a R$ 15, o custo de verdade é R$ 117 e sobram só R$ 3. Com 25% de lucro, a cesta seria R$ 156.\n\nQuanto você cobra na cesta de Natal? Comenta o valor 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #cestadenatal #natal #precificacao #confeitariacaseira",
    "media": [
@@ -1721,7 +1633,6 @@
    "status": "scheduled",
    "due": "2026-12-06T15:30:00.000Z",
    "sent": null,
-   "type": null,
    "first_line": "Kit de Natal a R$ 40: quanto sobra de verdade?",
    "text": "Kit de Natal a R$ 40: quanto sobra de verdade?\n\nProdutos R$ 25, caixa, papel e laço R$ 6, frete rateado R$ 2 e cartão R$ 2: sobram R$ 5. Contando 20 minutos de montagem a R$ 15 a hora, sobra R$ 0. Com 25% de lucro, o kit sai por R$ 54,29.\n\nVai vender kit de Natal? Comenta KIT 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#revenda #kitdenatal #natal #precificacao #mei #empreendedorismo",
    "media": [
@@ -1744,7 +1655,6 @@
    "status": "scheduled",
    "due": "2026-12-06T22:00:00.000Z",
    "sent": null,
-   "type": null,
    "first_line": "Caixa com 6 brownies a R$ 35 pro amigo secreto. Dá lucro?",
    "text": "Caixa com 6 brownies a R$ 35 pro amigo secreto. Dá lucro?\n\nBrownies R$ 13,20, caixa, laço, gás e luz R$ 6,80 e 40 minutos do seu trabalho a R$ 15 (R$ 10): custo de R$ 30. Sobram R$ 5. Com 30% de lucro, o preço é R$ 42,86.\n\nVai vender kit de amigo secreto? Comenta KIT 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#brownie #amigosecreto #confeitaria #precificacao #docesdenatal #confeitariacaseira",
    "media": [
@@ -1762,7 +1672,6 @@
    "status": "scheduled",
    "due": "2026-12-06T23:00:00.000Z",
    "sent": null,
-   "type": null,
    "first_line": "Faturou R$ 5 mil. Cadê o dinheiro?",
    "text": "Faturou R$ 5 mil. Cadê o dinheiro?\n\nMercadoria, aluguel, maquininha e imposto do MEI levam R$ 2.930 e sobram R$ 2.070. Tirando R$ 2.500 pra casa sem anotar, faltam R$ 430. Com um salário fixo de R$ 2.000, o mês fecha com R$ 70 no caixa.\n\nVocê tem salário fixo no seu negócio? Comenta SIM ou NÃO 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#mei #precificacao #gestaofinanceira #empreendedorismo #pequenosnegocios",
    "media": [
@@ -1784,12 +1693,28 @@
    "metrics_updated": "2026-12-02T00:20:52.631Z"
   },
   {
+   "id": "6b12f15404744c7a5f25d697",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-07T12:00:00.000Z",
+   "sent": null,
+   "first_line": "",
+   "text": "",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/0001f1fae83ec12a1c0dbcad37707c74a5bad7a3/producao/entrada/agendados/2026-12-04/sem-oferta/d-chute-x-conta-9x16.jpg"
+   ],
+   "media_kind": "image",
+   "duration_ms": null,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-04T16:59:00.485Z"
+  },
+  {
    "id": "6b10b621af0d118e2dc3c137",
    "channel": "tiktok",
    "status": "scheduled",
    "due": "2026-12-07T15:00:00.000Z",
    "sent": null,
-   "type": null,
    "first_line": "Bolo de andar a R$ 250? Pagou pra trabalhar.",
    "text": "Bolo de andar a R$ 250? Pagou pra trabalhar.\n\nIngredientes, decoração, base, caixa e entrega somam R$ 150. Parece que sobram R$ 100, mas são 8 horas de trabalho: com a sua hora a R$ 15, o custo de verdade é R$ 270 e você perde R$ 20. Com 25% de lucro, o bolo seria R$ 360.\n\nQuanto você cobra no bolo de andar? Comenta o valor 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #bolodeandar #bolodefesta #precificacao #confeitariacaseira",
    "media": [
@@ -1811,12 +1736,28 @@
    "metrics_updated": "2026-12-03T00:21:53.465Z"
   },
   {
+   "id": "6b12f13c2676ba864e89fe2e",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-07T15:30:00.000Z",
+   "sent": null,
+   "first_line": "Você cobra R$ 60 e paga pra trabalhar.",
+   "text": "Você cobra R$ 60 e paga pra trabalhar.\n\nBolo de 2 kg: custo de R$ 58 e taxa do cartão de R$ 2,10. No chute, sobra −R$ 0,10. Com o preço certo (piso + 20%), R$ 72, sobram R$ 11,48. Em 10 bolos por mês, são R$ 115,80 a mais no seu bolso.\n\nQuanto você cobra no bolo de 2 kg? Comenta o valor 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #precificacao #bolocaseiro #confeitariacaseira #encomendas",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/0001f1fae83ec12a1c0dbcad37707c74a5bad7a3/producao/entrada/agendados/2026-12-04/sem-oferta/d-chute-x-conta.jpg"
+   ],
+   "media_kind": "image",
+   "duration_ms": null,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-04T16:58:36.166Z"
+  },
+  {
    "id": "6b10b62531ce307e367042c8",
    "channel": "tiktok",
    "status": "scheduled",
    "due": "2026-12-07T23:00:00.000Z",
    "sent": null,
-   "type": null,
    "first_line": "2 anos sem reajuste? Você ganha menos.",
    "text": "2 anos sem reajuste? Você ganha menos.\n\nCorte a R$ 40: há dois anos o custo por corte era R$ 16 e sobravam R$ 24. Hoje produto, aluguel, luz e maquininha somam R$ 19 e sobram R$ 21. Em 200 cortes no mês, são R$ 600 a menos. Com o corte a R$ 43, volta a sobrar R$ 24.\n\nQuando foi seu último reajuste? Comenta o ano 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#barbearia #barbeiro #precificacao #reajuste #mei",
    "media": [
@@ -1838,19 +1779,35 @@
    "metrics_updated": "2026-12-03T00:21:57.095Z"
   },
   {
+   "id": "6b12f1552676ba864e8a0b80",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-08T12:00:00.000Z",
+   "sent": null,
+   "first_line": "",
+   "text": "",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/0001f1fae83ec12a1c0dbcad37707c74a5bad7a3/producao/entrada/agendados/2026-12-04/sem-oferta/e-checklist-9x16.jpg"
+   ],
+   "media_kind": "image",
+   "duration_ms": null,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-04T16:59:01.281Z"
+  },
+  {
    "id": "6b12077cbc85def9b18fa45c",
    "channel": "tiktok",
    "status": "scheduled",
    "due": "2026-12-08T15:00:00.000Z",
    "sent": null,
-   "type": null,
    "first_line": "50 lembrancinhas a R$ 5? Perdeu R$ 50.",
    "text": "50 lembrancinhas a R$ 5? Perdeu R$ 50.\n\nA empresa pediu 50 lembrancinhas de Natal a R$ 5 cada. Brownie e embalagem somam R$ 225 e parece que sobram R$ 25, mas são 5 horas de trabalho: com a sua hora a R$ 15, o custo de verdade é R$ 300 e você perde R$ 50. Com 25% de lucro, cada uma seria R$ 8.\n\nQuanto você cobra na lembrancinha de Natal? Comenta o valor 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #lembrancinhasdenatal #natal #precificacao #confeitariacaseira",
    "media": [
-    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/3ccd67a807a8cd4d6ccd2f43d91302b54f9ab67d/tiktok/semana-2026-12-07/videos/t27.mp4"
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/4586f67724210de909bd8c71d4a7f256ade2b803/producao/semana-2026-12-07/videos/t27.mp4"
    ],
    "media_kind": "video",
-   "duration_ms": 30549,
+   "duration_ms": 40491,
    "error": null,
    "metrics": {
     "reactions": 0,
@@ -1865,19 +1822,37 @@
    "metrics_updated": "2026-12-04T00:21:16.524Z"
   },
   {
+   "id": "6b12f13c2676ba864e89fe56",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-08T15:30:00.000Z",
+   "sent": null,
+   "first_line": "Você cobraria quanto por esse bolo de pote? (arrasta)",
+   "text": "Você cobraria quanto por esse bolo de pote? (arrasta)\n\nR$ 10, R$ 12 ou R$ 15? Vendendo a R$ 12 no app, depois de ingredientes, pote, gás, a sua hora e as taxas do app (23%) e do cartão (3,2%), sobram R$ 0,76. O preço mínimo é R$ 10,98 e, com 20% de lucro, R$ 13,20: lucro de R$ 1,64.\n\nQual você escolheu? Comenta 10, 12 ou 15 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#bolodepote #confeitaria #precificacao #ifood #confeitariacaseira",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/ceb35a8bb5c51ee20d5ae8125d003a3909af0343/producao/entrada/agendados/2026-12-04/k-carrossel-1.jpg",
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/ceb35a8bb5c51ee20d5ae8125d003a3909af0343/producao/entrada/agendados/2026-12-04/k-carrossel-2.jpg",
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/0001f1fae83ec12a1c0dbcad37707c74a5bad7a3/producao/entrada/agendados/2026-12-04/sem-oferta/k-carrossel-3.jpg"
+   ],
+   "media_kind": "image",
+   "duration_ms": null,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-04T16:58:36.766Z"
+  },
+  {
    "id": "6b120777bc85def9b18fa2c5",
    "channel": "tiktok",
    "status": "scheduled",
    "due": "2026-12-08T23:00:00.000Z",
    "sent": null,
-   "type": null,
    "first_line": "12 horas de unha. R$ 10 por hora.",
    "text": "12 horas de unha. R$ 10 por hora.\n\nSábado com 8 pés e mãos a R$ 35: R$ 280. O salão fica com 40% (R$ 112) e o material de R$ 48 sai do seu bolso: sobram R$ 120 em 12 horas, R$ 10 por hora. Pra ganhar R$ 20 por hora, você precisa de R$ 36 por cliente; com os 40% do salão, o pé e mão sai a R$ 60.\n\nQuanto você cobra no pé e mão? Comenta o valor 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#salaodebeleza #manicure #unhas #precificacao #mei",
    "media": [
-    "https://cdn.jsdelivr.net/gh/ramislrodrigo-Insta/gps-midia@3ccd67a807a8cd4d6ccd2f43d91302b54f9ab67d/tiktok/semana-2026-12-07/videos/t28.mp4"
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/4586f67724210de909bd8c71d4a7f256ade2b803/producao/semana-2026-12-07/videos/t28.mp4"
    ],
    "media_kind": "video",
-   "duration_ms": 24555,
+   "duration_ms": 34688,
    "error": null,
    "metrics": {
     "reactions": 0,
@@ -1890,6 +1865,653 @@
     "averageTimeWatched": 0
    },
    "metrics_updated": "2026-12-04T00:21:11.298Z"
+  },
+  {
+   "id": "6b12f15604744c7a5f25d755",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-09T12:00:00.000Z",
+   "sent": null,
+   "first_line": "",
+   "text": "",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/0001f1fae83ec12a1c0dbcad37707c74a5bad7a3/producao/entrada/agendados/2026-12-04/sem-oferta/f-alerta-brigadeiro-9x16.jpg"
+   ],
+   "media_kind": "image",
+   "duration_ms": null,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-04T16:59:02.013Z"
+  },
+  {
+   "id": "6b12f0d054549588972dbfd7",
+   "channel": "youtube",
+   "status": "scheduled",
+   "due": "2026-12-09T15:00:00.000Z",
+   "sent": null,
+   "first_line": "Será que você está cobrando certo no seu bolo?",
+   "text": "Será que você está cobrando certo no seu bolo?\n\nA conta que parece dar lucro esquece o gás e o tempo do seu trabalho. Neste vídeo: o custo da receita, o preço mínimo (abaixo dele é prejuízo) e o preço sugerido, no exemplo de um bolo de pote.\n\nVocê sabe o preço mínimo do seu bolo? Comenta SIM ou NÃO 👇\n\nSe inscreve pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #precificacao #bolodepote",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/0001f1fae83ec12a1c0dbcad37707c74a5bad7a3/producao/entrada/agendados/2026-12-04/sem-oferta/v1-cobrando-certo.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 127053,
+   "error": null,
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "metrics_updated": "2026-12-04T16:56:48.282Z"
+  },
+  {
+   "id": "6b12f0cf54549588972dbf62",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-09T15:00:00.000Z",
+   "sent": null,
+   "first_line": "Será que você está cobrando certo no seu bolo?",
+   "text": "Será que você está cobrando certo no seu bolo?\n\nA conta que parece dar lucro esquece o gás e o tempo do seu trabalho. Neste vídeo: o custo da receita, o preço mínimo (abaixo dele é prejuízo) e o preço sugerido, no exemplo de um bolo de pote.\n\nVocê sabe o preço mínimo do seu bolo? Comenta SIM ou NÃO 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #precificacao #bolodepote #confeitariacaseira #docescaseiros",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/0001f1fae83ec12a1c0dbcad37707c74a5bad7a3/producao/entrada/agendados/2026-12-04/sem-oferta/v1-cobrando-certo.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 127053,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-04T16:56:47.570Z"
+  },
+  {
+   "id": "6b12f0ce3eb6846da2f6f623",
+   "channel": "tiktok",
+   "status": "scheduled",
+   "due": "2026-12-09T15:00:00.000Z",
+   "sent": null,
+   "first_line": "Será que você está cobrando certo no seu bolo?",
+   "text": "Será que você está cobrando certo no seu bolo?\n\nA conta que parece dar lucro esquece o gás e o tempo do seu trabalho. Neste vídeo: o custo da receita, o preço mínimo (abaixo dele é prejuízo) e o preço sugerido, no exemplo de um bolo de pote.\n\nVocê sabe o preço mínimo do seu bolo? Comenta SIM ou NÃO 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #precificacao #bolodepote #confeitariacaseira #docescaseiros",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/0001f1fae83ec12a1c0dbcad37707c74a5bad7a3/producao/entrada/agendados/2026-12-04/sem-oferta/v1-cobrando-certo.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 127053,
+   "error": null,
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "metrics_updated": "2026-12-04T16:56:46.871Z"
+  },
+  {
+   "id": "6b12f13d2676ba864e89fea4",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-09T15:30:00.000Z",
+   "sent": null,
+   "first_line": "Teste rápido: marcou 2? Seu preço está errado.",
+   "text": "Teste rápido: marcou 2? Seu preço está errado.\n\n☐ Calculo só o ingrediente\n☐ Copio o preço da concorrente\n☐ Não sei quanto vale minha hora\n☐ Esqueço gás, luz e embalagem\n☐ No fim do mês, não sobra nada\n\nQuantos você marcou? Comenta o número 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\n#confeitaria #precificacao #confeitariacaseira #docesparavender #empreendedorismo",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/0001f1fae83ec12a1c0dbcad37707c74a5bad7a3/producao/entrada/agendados/2026-12-04/sem-oferta/e-checklist.jpg"
+   ],
+   "media_kind": "image",
+   "duration_ms": null,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-04T16:58:37.304Z"
+  },
+  {
+   "id": "6b12f0b554549588972dab50",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-09T21:00:00.000Z",
+   "sent": null,
+   "first_line": "Vendeu tudo. Sobrou nada. Ep. 1",
+   "text": "Vendeu tudo. Sobrou nada. Ep. 1\n\nSexta-feira, a Bia vende tudo: R$ 416 no caixa. Paga o mercado e sobram R$ 37. Aí chega a mensagem da Dona Neide pedindo desconto num bolo de 3 kg.\n\nO que a Bia faz? Comenta 1, 2 ou 3 👇\n1 · Dá o desconto\n2 · Cobra o preço cheio\n3 · Chama a Dani\n\nSegue @rodrigo_gpsdopreco pra ver o episódio 2.\n\nPersonagens e história ilustrativos. Valores de exemplo.\n\n#confeitaria #minisserie #precificacao #confeitariacaseira #docesdabia",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/ceb35a8bb5c51ee20d5ae8125d003a3909af0343/producao/entrada/agendados/2026-12-04/ep01-vendeu-tudo-sobrou-nada.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 51967,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-04T16:56:21.036Z"
+  },
+  {
+   "id": "6b12f0d22676ba864e89be2a",
+   "channel": "youtube",
+   "status": "scheduled",
+   "due": "2026-12-09T23:00:00.000Z",
+   "sent": null,
+   "first_line": "Trabalhei 3 meses de graça e não sabia.",
+   "text": "Trabalhei 3 meses de graça e não sabia.\n\nAgenda cheia e, no fim do mês, sobrava R$ 0. O bolo vendido por R$ 60 custava R$ 58. Com o preço certo, R$ 80, sobram R$ 22.\n\nJá aconteceu com você? Comenta SIM ou NÃO 👇\n\nSe inscreve pra mais contas de preço.\n\nPersonagem e história ilustrativos. Valores de exemplo.\n\n#confeitaria #precificacao #confeitariacaseira",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/0001f1fae83ec12a1c0dbcad37707c74a5bad7a3/producao/entrada/agendados/2026-12-04/sem-oferta/v2-tres-meses-de-graca.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 24520,
+   "error": null,
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "metrics_updated": "2026-12-04T16:56:50.163Z"
+  },
+  {
+   "id": "6b12f0d1485b034801b04798",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-09T23:00:00.000Z",
+   "sent": null,
+   "first_line": "Trabalhei 3 meses de graça e não sabia.",
+   "text": "Trabalhei 3 meses de graça e não sabia.\n\nAgenda cheia e, no fim do mês, sobrava R$ 0. O bolo vendido por R$ 60 custava R$ 58. Com o preço certo, R$ 80, sobram R$ 22.\n\nJá aconteceu com você? Comenta SIM ou NÃO 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\nPersonagem e história ilustrativos. Valores de exemplo.\n\n#confeitaria #precificacao #confeitariacaseira #bolocaseiro #empreendedorismo",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/0001f1fae83ec12a1c0dbcad37707c74a5bad7a3/producao/entrada/agendados/2026-12-04/sem-oferta/v2-tres-meses-de-graca.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 24520,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-04T16:56:49.578Z"
+  },
+  {
+   "id": "6b12f0d104744c7a5f259044",
+   "channel": "tiktok",
+   "status": "scheduled",
+   "due": "2026-12-09T23:00:00.000Z",
+   "sent": null,
+   "first_line": "Trabalhei 3 meses de graça e não sabia.",
+   "text": "Trabalhei 3 meses de graça e não sabia.\n\nAgenda cheia e, no fim do mês, sobrava R$ 0. O bolo vendido por R$ 60 custava R$ 58. Com o preço certo, R$ 80, sobram R$ 22.\n\nJá aconteceu com você? Comenta SIM ou NÃO 👇\n\nSegue o perfil pra mais contas de preço.\n\nPersonagem e história ilustrativos. Valores de exemplo.\n\n#confeitaria #precificacao #confeitariacaseira #bolocaseiro #empreendedorismo",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/0001f1fae83ec12a1c0dbcad37707c74a5bad7a3/producao/entrada/agendados/2026-12-04/sem-oferta/v2-tres-meses-de-graca.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 24520,
+   "error": null,
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "metrics_updated": "2026-12-04T16:56:49.019Z"
+  },
+  {
+   "id": "6b12f1562676ba864e8a0c0d",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-10T12:00:00.000Z",
+   "sent": null,
+   "first_line": "",
+   "text": "",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/0001f1fae83ec12a1c0dbcad37707c74a5bad7a3/producao/entrada/agendados/2026-12-04/sem-oferta/raio-x-a-bolo-de-pote-9x16.jpg"
+   ],
+   "media_kind": "image",
+   "duration_ms": null,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-04T16:59:02.868Z"
+  },
+  {
+   "id": "6b12f0eb3eb6846da2f7061c",
+   "channel": "youtube",
+   "status": "scheduled",
+   "due": "2026-12-10T15:00:00.000Z",
+   "sent": null,
+   "first_line": "Você vende doce e não sabe o lucro por unidade?",
+   "text": "Você vende doce e não sabe o lucro por unidade?\n\nA maioria calcula só o ingrediente. No exemplo, 20 brownies recheados: o preço mínimo é R$ 6,50 cada. Quem cobra R$ 5 perde dinheiro em cada brownie.\n\nQuanto você cobra no brownie? Comenta o valor 👇\n\nSe inscreve pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #brownie #precificacao",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/0001f1fae83ec12a1c0dbcad37707c74a5bad7a3/producao/entrada/agendados/2026-12-04/sem-oferta/v3-lucro-por-unidade.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 26353,
+   "error": null,
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "metrics_updated": "2026-12-04T16:57:15.780Z"
+  },
+  {
+   "id": "6b12f0ea1481c5040f3c1e0c",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-10T15:00:00.000Z",
+   "sent": null,
+   "first_line": "Você vende doce e não sabe o lucro por unidade?",
+   "text": "Você vende doce e não sabe o lucro por unidade?\n\nA maioria calcula só o ingrediente. No exemplo, 20 brownies recheados: o preço mínimo é R$ 6,50 cada. Quem cobra R$ 5 perde dinheiro em cada brownie.\n\nQuanto você cobra no brownie? Comenta o valor 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #brownie #precificacao #docesparavender #confeitariacaseira",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/0001f1fae83ec12a1c0dbcad37707c74a5bad7a3/producao/entrada/agendados/2026-12-04/sem-oferta/v3-lucro-por-unidade.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 26353,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-04T16:57:14.987Z"
+  },
+  {
+   "id": "6b12f0e93eb6846da2f70397",
+   "channel": "tiktok",
+   "status": "scheduled",
+   "due": "2026-12-10T15:00:00.000Z",
+   "sent": null,
+   "first_line": "Você vende doce e não sabe o lucro por unidade?",
+   "text": "Você vende doce e não sabe o lucro por unidade?\n\nA maioria calcula só o ingrediente. No exemplo, 20 brownies recheados: o preço mínimo é R$ 6,50 cada. Quem cobra R$ 5 perde dinheiro em cada brownie.\n\nQuanto você cobra no brownie? Comenta o valor 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #brownie #precificacao #docesparavender #confeitariacaseira",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/0001f1fae83ec12a1c0dbcad37707c74a5bad7a3/producao/entrada/agendados/2026-12-04/sem-oferta/v3-lucro-por-unidade.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 26353,
+   "error": null,
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "metrics_updated": "2026-12-04T16:57:13.960Z"
+  },
+  {
+   "id": "6b12f13d04744c7a5f25cd16",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-10T15:30:00.000Z",
+   "sent": null,
+   "first_line": "Alerta de prejuízo: pare de vender brigadeiro a R$ 1,50.",
+   "text": "Alerta de prejuízo: pare de vender brigadeiro a R$ 1,50.\n\nIngrediente R$ 0,70, forminha R$ 0,15, gás e luz R$ 0,05 e a sua hora R$ 0,85: custo de R$ 1,75. A cada brigadeiro, você perde R$ 0,25. No cento, R$ 25.\n\nQuanto você cobra no brigadeiro? Comenta o valor 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#brigadeiro #docinhos #confeitaria #precificacao #brigadeirogourmet",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/0001f1fae83ec12a1c0dbcad37707c74a5bad7a3/producao/entrada/agendados/2026-12-04/sem-oferta/f-alerta-brigadeiro.jpg"
+   ],
+   "media_kind": "image",
+   "duration_ms": null,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-04T16:58:37.835Z"
+  },
+  {
+   "id": "6b12f0ee485b034801b0594e",
+   "channel": "youtube",
+   "status": "scheduled",
+   "due": "2026-12-10T23:00:00.000Z",
+   "sent": null,
+   "first_line": "\"Faz por R$ 80 o bolo de 2 kg?\"",
+   "text": "\"Faz por R$ 80 o bolo de 2 kg?\"\n\nNo chute, você aceita. Com a conta, o custo da receita é R$ 88,90 e o preço mínimo é R$ 95. Abaixo disso, é prejuízo. Com o número na mão, dá pra responder sem medo de perder a cliente.\n\nO que você responde? Comenta 👇\n\nSe inscreve pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #precificacao #encomendas",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/0001f1fae83ec12a1c0dbcad37707c74a5bad7a3/producao/entrada/agendados/2026-12-04/sem-oferta/v4-faz-por-80.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 22420,
+   "error": null,
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "metrics_updated": "2026-12-04T16:57:18.294Z"
+  },
+  {
+   "id": "6b12f0ed04744c7a5f259c72",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-10T23:00:00.000Z",
+   "sent": null,
+   "first_line": "\"Faz por R$ 80 o bolo de 2 kg?\"",
+   "text": "\"Faz por R$ 80 o bolo de 2 kg?\"\n\nNo chute, você aceita. Com a conta, o custo da receita é R$ 88,90 e o preço mínimo é R$ 95. Abaixo disso, é prejuízo. Com o número na mão, dá pra responder sem medo de perder a cliente.\n\nO que você responde? Comenta 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #bolodeaniversario #precificacao #confeitariacaseira #encomendas",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/0001f1fae83ec12a1c0dbcad37707c74a5bad7a3/producao/entrada/agendados/2026-12-04/sem-oferta/v4-faz-por-80.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 22420,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-04T16:57:17.349Z"
+  },
+  {
+   "id": "6b12f0ec3eb6846da2f70676",
+   "channel": "tiktok",
+   "status": "scheduled",
+   "due": "2026-12-10T23:00:00.000Z",
+   "sent": null,
+   "first_line": "\"Faz por R$ 80 o bolo de 2 kg?\"",
+   "text": "\"Faz por R$ 80 o bolo de 2 kg?\"\n\nNo chute, você aceita. Com a conta, o custo da receita é R$ 88,90 e o preço mínimo é R$ 95. Abaixo disso, é prejuízo. Com o número na mão, dá pra responder sem medo de perder a cliente.\n\nO que você responde? Comenta 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #bolodeaniversario #precificacao #confeitariacaseira #encomendas",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/0001f1fae83ec12a1c0dbcad37707c74a5bad7a3/producao/entrada/agendados/2026-12-04/sem-oferta/v4-faz-por-80.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 22420,
+   "error": null,
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "metrics_updated": "2026-12-04T16:57:16.758Z"
+  },
+  {
+   "id": "6b12f157485b034801b09995",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-11T12:00:00.000Z",
+   "sent": null,
+   "first_line": "",
+   "text": "",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/0001f1fae83ec12a1c0dbcad37707c74a5bad7a3/producao/entrada/agendados/2026-12-04/sem-oferta/raio-x-b-bolo-2kg-9x16.jpg"
+   ],
+   "media_kind": "image",
+   "duration_ms": null,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-04T16:59:03.565Z"
+  },
+  {
+   "id": "6b12f11504744c7a5f25b5cf",
+   "channel": "youtube",
+   "status": "scheduled",
+   "due": "2026-12-11T15:00:00.000Z",
+   "sent": null,
+   "first_line": "Quiz: quanto você cobra num brigadeiro?",
+   "text": "Quiz: quanto você cobra num brigadeiro?\n\nR$ 1,50, R$ 2,00 ou R$ 2,50? No exemplo, R$ 1,50 é a resposta errada: ingrediente, forminha, gás e a sua hora já passam disso.\n\nQual você escolheu? Comenta A, B ou C 👇\n\nSe inscreve pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#brigadeiro #precificacao #confeitaria",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/0001f1fae83ec12a1c0dbcad37707c74a5bad7a3/producao/entrada/agendados/2026-12-04/sem-oferta/v5-quiz-brigadeiro.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 26220,
+   "error": null,
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "metrics_updated": "2026-12-04T16:57:57.102Z"
+  },
+  {
+   "id": "6b12f1141481c5040f3c3d7f",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-11T15:00:00.000Z",
+   "sent": null,
+   "first_line": "Quiz: quanto você cobra num brigadeiro?",
+   "text": "Quiz: quanto você cobra num brigadeiro?\n\nR$ 1,50, R$ 2,00 ou R$ 2,50? No exemplo, R$ 1,50 é a resposta errada: ingrediente, forminha, gás e a sua hora já passam disso.\n\nQual você escolheu? Comenta A, B ou C 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#brigadeiro #docinhos #precificacao #confeitaria #brigadeirogourmet",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/0001f1fae83ec12a1c0dbcad37707c74a5bad7a3/producao/entrada/agendados/2026-12-04/sem-oferta/v5-quiz-brigadeiro.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 26220,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-04T16:57:56.419Z"
+  },
+  {
+   "id": "6b12f1123eb6846da2f7225f",
+   "channel": "tiktok",
+   "status": "scheduled",
+   "due": "2026-12-11T15:00:00.000Z",
+   "sent": null,
+   "first_line": "Quiz: quanto você cobra num brigadeiro?",
+   "text": "Quiz: quanto você cobra num brigadeiro?\n\nR$ 1,50, R$ 2,00 ou R$ 2,50? No exemplo, R$ 1,50 é a resposta errada: ingrediente, forminha, gás e a sua hora já passam disso.\n\nQual você escolheu? Comenta A, B ou C 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#brigadeiro #docinhos #precificacao #confeitaria #brigadeirogourmet",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/0001f1fae83ec12a1c0dbcad37707c74a5bad7a3/producao/entrada/agendados/2026-12-04/sem-oferta/v5-quiz-brigadeiro.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 26220,
+   "error": null,
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "metrics_updated": "2026-12-04T16:57:54.964Z"
+  },
+  {
+   "id": "6b12f13e04744c7a5f25cd54",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-11T15:30:00.000Z",
+   "sent": null,
+   "first_line": "Multiplicou por 3? Sobram R$ 0,28.",
+   "text": "Multiplicou por 3? Sobram R$ 0,28.\n\nIngrediente do brigadeiro: R$ 0,70 × 3 = R$ 2,10. Parece que sobra R$ 1,40, mas com forminha, gás e luz, a sua hora e a taxa do cartão, sobram R$ 0,28.\n\nVocê usa a regra do ×3? Comenta SIM ou NÃO 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#brigadeiro #confeitaria #precificacao #docinhos #confeitariacaseira",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/0001f1fae83ec12a1c0dbcad37707c74a5bad7a3/producao/entrada/agendados/2026-12-04/sem-oferta/h-multiplicou-por-3.jpg"
+   ],
+   "media_kind": "image",
+   "duration_ms": null,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-04T16:58:38.456Z"
+  },
+  {
+   "id": "6b12f0b604744c7a5f25809f",
+   "channel": "youtube",
+   "status": "scheduled",
+   "due": "2026-12-11T21:00:00.000Z",
+   "sent": null,
+   "first_line": "Vendeu tudo. Sobrou nada. Ep. 1",
+   "text": "Vendeu tudo. Sobrou nada. Ep. 1\n\nSexta-feira, a Bia vende tudo: R$ 416 no caixa. Paga o mercado e sobram R$ 37. Aí chega a mensagem da Dona Neide pedindo desconto num bolo de 3 kg.\n\nO que a Bia faz? Comenta 1, 2 ou 3 👇\n1 · Dá o desconto\n2 · Cobra o preço cheio\n3 · Chama a Dani\n\nSe inscreve pra ver o episódio 2.\n\nPersonagens e história ilustrativos. Valores de exemplo.\n\n#confeitaria #minisserie #precificacao",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/ceb35a8bb5c51ee20d5ae8125d003a3909af0343/producao/entrada/agendados/2026-12-04/ep01-vendeu-tudo-sobrou-nada.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 51967,
+   "error": null,
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "metrics_updated": "2026-12-04T16:56:22.011Z"
+  },
+  {
+   "id": "6b12f11704744c7a5f25b6f4",
+   "channel": "youtube",
+   "status": "scheduled",
+   "due": "2026-12-11T23:00:00.000Z",
+   "sent": null,
+   "first_line": "Você perdeu R$ 4 nesse bolo de pote.",
+   "text": "Você perdeu R$ 4 nesse bolo de pote.\n\nCobrou R$ 12, mas ingredientes (R$ 5,80), pote e colher (R$ 1,40), gás e luz (R$ 0,90) e a sua hora (R$ 7,90) somam R$ 16. Com o piso de R$ 16,90 e 20% de lucro, o preço sugerido é R$ 20,30.\n\nQuanto você cobra no bolo de pote? Comenta o valor 👇\n\nSe inscreve pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#bolodepote #confeitaria #precificacao",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/0001f1fae83ec12a1c0dbcad37707c74a5bad7a3/producao/entrada/agendados/2026-12-04/sem-oferta/v6-perdeu-4-bolo-de-pote.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 24753,
+   "error": null,
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "metrics_updated": "2026-12-04T16:57:59.315Z"
+  },
+  {
+   "id": "6b12f1162676ba864e89e3de",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-11T23:00:00.000Z",
+   "sent": null,
+   "first_line": "Você perdeu R$ 4 nesse bolo de pote.",
+   "text": "Você perdeu R$ 4 nesse bolo de pote.\n\nCobrou R$ 12, mas ingredientes (R$ 5,80), pote e colher (R$ 1,40), gás e luz (R$ 0,90) e a sua hora (R$ 7,90) somam R$ 16. Com o piso de R$ 16,90 e 20% de lucro, o preço sugerido é R$ 20,30.\n\nQuanto você cobra no bolo de pote? Comenta o valor 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#bolodepote #confeitaria #precificacao #confeitariacaseira #docesparavender",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/0001f1fae83ec12a1c0dbcad37707c74a5bad7a3/producao/entrada/agendados/2026-12-04/sem-oferta/v6-perdeu-4-bolo-de-pote.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 24753,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-04T16:57:58.601Z"
+  },
+  {
+   "id": "6b12f1161481c5040f3c3e73",
+   "channel": "tiktok",
+   "status": "scheduled",
+   "due": "2026-12-11T23:00:00.000Z",
+   "sent": null,
+   "first_line": "Você perdeu R$ 4 nesse bolo de pote.",
+   "text": "Você perdeu R$ 4 nesse bolo de pote.\n\nCobrou R$ 12, mas ingredientes (R$ 5,80), pote e colher (R$ 1,40), gás e luz (R$ 0,90) e a sua hora (R$ 7,90) somam R$ 16. Com o piso de R$ 16,90 e 20% de lucro, o preço sugerido é R$ 20,30.\n\nQuanto você cobra no bolo de pote? Comenta o valor 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#bolodepote #confeitaria #precificacao #confeitariacaseira #docesparavender",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/0001f1fae83ec12a1c0dbcad37707c74a5bad7a3/producao/entrada/agendados/2026-12-04/sem-oferta/v6-perdeu-4-bolo-de-pote.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 24753,
+   "error": null,
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "metrics_updated": "2026-12-04T16:57:58.028Z"
+  },
+  {
+   "id": "6b12f1581481c5040f3c5f9c",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-12T12:00:00.000Z",
+   "sent": null,
+   "first_line": "",
+   "text": "",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/0001f1fae83ec12a1c0dbcad37707c74a5bad7a3/producao/entrada/agendados/2026-12-04/sem-oferta/raio-x-c-cento-brigadeiro-9x16.jpg"
+   ],
+   "media_kind": "image",
+   "duration_ms": null,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-04T16:59:04.590Z"
+  },
+  {
+   "id": "6b12f11a04744c7a5f25b89a",
+   "channel": "youtube",
+   "status": "scheduled",
+   "due": "2026-12-12T15:00:00.000Z",
+   "sent": null,
+   "first_line": "Atenção, confeiteira: você pode estar trabalhando de graça.",
+   "text": "Atenção, confeiteira: você pode estar trabalhando de graça.\n\nSe no fim do mês não sobra nada, o problema quase nunca é a agenda. É o preço. Faça a conta do custo real antes de aceitar a próxima encomenda.\n\nVocê sabe quanto sobra por bolo? Comenta SIM ou NÃO 👇\n\nSe inscreve pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #confeiteira #precificacao",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/0001f1fae83ec12a1c0dbcad37707c74a5bad7a3/producao/entrada/agendados/2026-12-04/sem-oferta/v7-atencao-confeiteira.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 21520,
+   "error": null,
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "metrics_updated": "2026-12-04T16:58:02.481Z"
+  },
+  {
+   "id": "6b12f1191481c5040f3c40b0",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-12T15:00:00.000Z",
+   "sent": null,
+   "first_line": "Atenção, confeiteira: você pode estar trabalhando de graça.",
+   "text": "Atenção, confeiteira: você pode estar trabalhando de graça.\n\nSe no fim do mês não sobra nada, o problema quase nunca é a agenda. É o preço. Faça a conta do custo real antes de aceitar a próxima encomenda.\n\nVocê sabe quanto sobra por bolo? Comenta SIM ou NÃO 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #confeiteira #precificacao #confeitariacaseira #empreendedorismo",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/0001f1fae83ec12a1c0dbcad37707c74a5bad7a3/producao/entrada/agendados/2026-12-04/sem-oferta/v7-atencao-confeiteira.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 21520,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-04T16:58:01.684Z"
+  },
+  {
+   "id": "6b12f1171481c5040f3c3fc4",
+   "channel": "tiktok",
+   "status": "scheduled",
+   "due": "2026-12-12T15:00:00.000Z",
+   "sent": null,
+   "first_line": "Atenção, confeiteira: você pode estar trabalhando de graça.",
+   "text": "Atenção, confeiteira: você pode estar trabalhando de graça.\n\nSe no fim do mês não sobra nada, o problema quase nunca é a agenda. É o preço. Faça a conta do custo real antes de aceitar a próxima encomenda.\n\nVocê sabe quanto sobra por bolo? Comenta SIM ou NÃO 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #confeiteira #precificacao #confeitariacaseira #empreendedorismo",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/0001f1fae83ec12a1c0dbcad37707c74a5bad7a3/producao/entrada/agendados/2026-12-04/sem-oferta/v7-atencao-confeiteira.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 21520,
+   "error": null,
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "metrics_updated": "2026-12-04T16:57:59.998Z"
+  },
+  {
+   "id": "6b12f13f4fcf717f6d20c68f",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-12T15:30:00.000Z",
+   "sent": null,
+   "first_line": "O leite condensado subiu. Seu brigadeiro subiu junto?",
+   "text": "O leite condensado subiu. Seu brigadeiro subiu junto?\n\nNo exemplo, a lata foi de R$ 6,99 para R$ 8,89 (+27%). Com o brigadeiro no mesmo preço de R$ 2,00, o lucro caiu de R$ 0,33 para R$ 0,18: 45% a menos sem você perceber.\n\nQuando você reajustou o preço pela última vez? Comenta 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#brigadeiro #confeitaria #precificacao #leitecondensado #confeitariacaseira",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/0001f1fae83ec12a1c0dbcad37707c74a5bad7a3/producao/entrada/agendados/2026-12-04/sem-oferta/i-leite-condensado-subiu.jpg"
+   ],
+   "media_kind": "image",
+   "duration_ms": null,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-04T16:58:39.007Z"
+  },
+  {
+   "id": "6b12f13f04744c7a5f25cdc5",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-13T15:30:00.000Z",
+   "sent": null,
+   "first_line": "Quer a conta do seu bolo de pote? Comenta PREÇO.",
+   "text": "Quer a conta do seu bolo de pote? Comenta PREÇO.\n\nCusto real, preço mínimo e preço certo: comenta PREÇO que eu te mando no direct.\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\n#bolodepote #confeitaria #precificacao #confeitariacaseira #docesparavender",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/0001f1fae83ec12a1c0dbcad37707c74a5bad7a3/producao/entrada/agendados/2026-12-04/sem-oferta/j-comenta-preco.jpg"
+   ],
+   "media_kind": "image",
+   "duration_ms": null,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-04T16:58:39.562Z"
   }
  ]
 }

@@ -2,6 +2,12 @@
 
 **Link:** https://claude.ai/artifact/RJT3w31r2GXXwcJBHVap8e (artifact "Controle GPS do Preço"; atualizar SEMPRE este mesmo link, nunca criar outro).
 
+**Ao vivo (06/12/2026):** ao abrir, o painel lê o Buffer pelo conector "Buffer" do Rodrigo (`list_posts`, mesma janela de 15 dias, paginando)
+e refaz a escala com status, horários, erros e números de agora; repete a cada 5 min enquanto está aberto. Capacidades publicadas:
+`assets` + `mcp` (Claude Code Remote `fire_trigger`, Buffer `list_posts`); ao republicar, NÃO passe `capabilities` (mantém as duas).
+Os dados embutidos (passos abaixo) servem só para os vídeos/imagens tocarem no painel e de reserva se o conector falhar; post novo
+sem mídia embutida aparece com a miniatura do Buffer. Filtros: tipo (vídeo/post/story) e rede (TikTok/Instagram/YouTube).
+
 O painel mostra a escala de 7 dias atrás até 7 dias à frente (TikTok, Instagram, YouTube), com os vídeos tocando, os números por rede,
 a estratégia atual, o último aprendizado e o botão "Reavaliar e melhorar agora" (dispara a tarefa `trig_01LcH2CFWAezVXFMmi6Hq2vQ`
 com o pedido escrito pelo Rodrigo).
