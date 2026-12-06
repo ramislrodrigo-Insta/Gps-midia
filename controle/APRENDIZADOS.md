@@ -4,6 +4,12 @@ A produção semanal acrescenta uma entrada datada no TOPO a cada domingo (ou qu
 números da semana por rede, por nicho, por formato/estilo, melhores e piores ganchos, e a decisão MANTER / TESTAR / MUDAR / PARAR.
 Nunca inventar números; dados do Buffer (`list_posts` com `includeMetrics`).
 
+## 2026-12-06 12h40 — reavaliação pelo botão do painel (pedido: "reavaliar os números, pesquisar o nicho e melhorar os vídeos da próxima semana")
+- Rodou 1 hora depois da produção semanal. Números do Buffer iguais (as métricas atualizam 1x por dia), nenhum vídeo novo em `producao/entrada/`, nenhum arquivo em `referencias/pesquisa/` e lista de perfis em `referencias/concorrentes.md` vazia.
+- A semana 07-13/12 já está completa e foi montada com essas mesmas conclusões (entrada de hoje, logo abaixo). Não troquei vídeos já agendados: sem dado novo, refazer seria trocar uma aposta por outra.
+- Pesquisa: os resultados de busca do nicho são guias de "quanto cobrar" (bolo de pote, hora da confeiteira); é a expressão que o público pesquisa. Regra nova para a próxima produção (semana de 14/12): título do Short e 1ª linha da legenda com "quanto cobrar" + produto quando couber, e a voz falando "quanto cobrar" nos 2 primeiros segundos.
+- Para ter pesquisa de verdade no próximo ciclo: preencher `referencias/concorrentes.md` com @ de perfis do nicho (a tarefa de sábado só observa o que estiver lá ou busca sozinha).
+
 ## 2026-12-06 — análise semanal (Buffer, métricas de 05-06/12; posts de 22/11 a 06/12)
 Fonte: `list_posts` sent com `includeMetrics`. Médias da conta: TikTok 283 views/vídeo (mediana 223, n=23), YouTube Shorts 34 (mediana 29, n=25), Reels 6,9 (n=11), imagens/carrosséis/stories do Instagram 1,4 (n=36).
 - **3 melhores** (mesmo vídeo somando as redes):

@@ -17,7 +17,7 @@ Organização Buffer: `6b057ec86fac996102352894` (plano pago, sem limite de fila
 - TikTok: `assets [{video:{url}}]`. Nunca escrever o @ do perfil na legenda do TikTok (o Buffer corta e marca o perfil errado).
 - Instagram reel: `metadata.instagram {type:"reel", shouldShareToFeed:true}`, `video.metadata.thumbnailOffset: 1500`.
 - Instagram post: `{type:"post", shouldShareToFeed:true}`, 1-10 imagens na ordem. Story: um post por tela, `{type:"story", shouldShareToFeed:false}`, telas com 1 min de intervalo, texto vazio.
-- YouTube Short: `metadata.youtube {type:"short", title:"<gancho com palavra de busca> #shorts" (máx. 100), categoryId:"27", privacy:"public", madeForKids:false, notifySubscribers:true, isAiGenerated:true se narrado}`; descrição = legenda + "Mais contas de preço no canal. Valores de exemplo."; no fim pedir para se inscrever.
+- YouTube Short: `metadata.youtube {type:"short", title:"<gancho com palavra de busca, de preferência \"quanto cobrar\" + produto (06/12)> #shorts" (máx. 100), categoryId:"27", privacy:"public", madeForKids:false, notifySubscribers:true, isAiGenerated:true se narrado}`; descrição = legenda + "Mais contas de preço no canal. Valores de exemplo."; no fim pedir para se inscrever.
 
 ## Cadência (horário de Brasília)
 | Horário | O quê | Onde |
