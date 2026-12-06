@@ -14,6 +14,7 @@ Organização Buffer: `6b057ec86fac996102352894` (plano pago, sem limite de fila
 - Publicar SEMPRE com `create_post`, `schedulingType: automatic`, `mode: customScheduled`, `dueAt` com `-03:00`. Nada de Windsor para publicar (Windsor fica só para leitura, se precisar).
 - Mídia: URL `https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/<sha>/<caminho>` (o jsDelivr às vezes falha no Buffer; se o raw falhar, tentar uma vez o jsDelivr `https://cdn.jsdelivr.net/gh/ramislrodrigo-Insta/gps-midia@<sha>/<caminho>`).
 - Antes de criar, conferir no Buffer (`list_posts` do canal, status scheduled) que o horário está livre: nunca duplicar.
+- **Erro "flagged this post as potential spam" no Instagram (06/12)**: pode ser alarme falso; em 04, 05 e 06/12 o post saiu mesmo assim 1-2 min depois. Antes de reenviar, conferir se está no ar (Buffer `via: network` ou leitura pelo Windsor `instagram`: media_caption, media_permalink, timestamp). Se estiver, não reenviar.
 - TikTok: `assets [{video:{url}}]`. Nunca escrever o @ do perfil na legenda do TikTok (o Buffer corta e marca o perfil errado).
 - Instagram reel: `metadata.instagram {type:"reel", shouldShareToFeed:true}`, `video.metadata.thumbnailOffset: 1500`.
 - Instagram post: `{type:"post", shouldShareToFeed:true}`, 1-10 imagens na ordem. Story: um post por tela, `{type:"story", shouldShareToFeed:false}`, telas com 1 min de intervalo, texto vazio.
@@ -60,7 +61,7 @@ Referências em `referencias/estilo-2026-12/`. Motor: `motor/src/Claro.jsx`. No 
 Trocar de estilo: o Rodrigo pede no painel ou aqui; a próxima produção semanal aplica.
 
 ## Legenda
-1ª linha = o gancho. 1-2 frases com a conta. Pergunta para comentar. "Segue o perfil pra mais contas de preço." "Valores de exemplo. Cada negócio tem sua conta." 3-5 hashtags (#precificacao + nicho). Instagram pode ter até 8 hashtags e "Segue @rodrigo_gpsdopreco". A mesma legenda vale para as 3 redes (no YouTube vira descrição).
+1ª linha = o gancho. 1-2 frases com a conta. Pergunta para comentar. "Segue o perfil pra mais contas de preço." "Valores de exemplo. Cada negócio tem sua conta." 3-5 hashtags (#precificacao + nicho). Instagram pode ter até 8 hashtags, variando de um post para outro, e "Segue o perfil" sem o @ do próprio perfil (a partir de 14/12; menção e hashtags repetidas podem acionar o filtro de spam). A mesma legenda vale para as 3 redes (no YouTube vira descrição).
 
 ## Instagram: stories e posts
 - Story 09:00: 3 telas 1080x1920 (se a arte do Rodrigo ocupar a tela 1, a produção faz só as telas 2 e 3, às 09:01 e 09:02) — (1) pergunta/enquete em texto, (2) dica ou chamada para o vídeo do dia, (3) CTA "Segue" ou "Manda CONTA no direct".

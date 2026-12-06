@@ -4,6 +4,15 @@ A produção semanal acrescenta uma entrada datada no TOPO a cada domingo (ou qu
 números da semana por rede, por nicho, por formato/estilo, melhores e piores ganchos, e a decisão MANTER / TESTAR / MUDAR / PARAR.
 Nunca inventar números; dados do Buffer (`list_posts` com `includeMetrics`).
 
+## 2026-12-06 14h40 — ciclo semanal de domingo (a semana 07-13/12 já estava pronta desde as 12h30)
+- **Agenda conferida no Buffer**: 07-13/12 completa nas 3 redes (14 vídeos em cada uma, 7 stories de 3 telas, 7 posts, minissérie ep. 1 no Instagram 09/12 e no YouTube 11/12). Nenhum horário livre e nenhum vídeo novo na entrada: nada a produzir nem a duplicar.
+- **Números**: iguais aos das entradas de hoje mais cedo (o Buffer atualizou as métricas pela última vez entre 05/12 20h e 06/12 3h; minissérie ep. 1 e t23 ainda sem dados).
+  - 3 melhores: "Quantos cortes pra tirar R$ 3.000?" (TikTok 1.200 · YouTube 19) · "Vendeu 40 panetones" (657 · 40) · "Erro nº 3: esqueceu o gás" (248 · 98).
+  - 3 piores: "Método em 3 passos" (TikTok 202, 1,46 s, 0 curtidas) · "Maquininha" (195 · 15) · "Bolo de pote a R$ 8" (211 e 1,49 s no TikTok, mas 62 no YouTube). "Dezembro lotado" (91 · 1) tinha menos de 2 h de métricas: não julgar ainda.
+- **Alarme falso do Buffer no Instagram**: os posts de feed de 04, 05 e 06/12 (12:30) aparecem como erro "Instagram flagged this post as potential spam", mas os três **foram publicados** (conferido no Instagram via Windsor: 04/12 12:32, 05/12 12:31, 06/12 12:32). NÃO reenviar: duplicaria. Reels e stories saíram sem erro.
+- **Pesquisa**: `referencias/pesquisa/` continua vazia (a tarefa de sábado 05/12 rodou só 17 s e não gravou arquivo). Virlo (amostra de 29 mil vídeos de negócios, 06/10 a 16/11/2026, maioria TikTok; global, não é do Brasil, e é material de marketing da própria Virlo): vídeos que bateram 2x a média do perfil — gancho de afirmação forte 26,4%, pergunta 23,4%, alerta 22,6%, sem gancho 17,9%; 1º quadro com movimento 40,7% (só 1% dos vídeos) x texto na tela 24%; história 24,1%, lista 26,8%, explicação 21,5%. É correlação, não prova. Fonte: virlo.ai/tiktok-ideas/business.
+- **MANTER**: pergunta de dinheiro com número; foco confeitaria 6 + barbearia 4 na semana de 14/12. **TESTAR**: as mesmas 2 variáveis já agendadas (t29 em 12/12 e t30 em 13/12); não abrir uma terceira. Na fila para depois delas: personagem/objeto já em movimento no frame 0, junto do texto. **MUDAR** (semana de 14/12): legenda do Instagram sem o @ do próprio perfil em toda publicação (o Buffer cita menções e hashtags repetidas como gatilho do filtro de spam) e hashtags variando entre posts. **PARAR**: educativo genérico; "Método em N passos".
+
 ## 2026-12-06 — reavaliação por nicho pelo botão (pedido: "reavalie os números e nichos e aprenda o que mais está tirando para focarmos")
 Fonte: Buffer `list_posts` sent com `includeMetrics` (posts de 22/11 a 05/12 15h; vídeos mais novos ainda sem métrica madura). Nicho de cada vídeo pela 1ª linha e hashtags. Amostra pequena: tratar como tendência, não como prova.
 | Nicho (vídeos) | TikTok views: média · mediana · melhor | YouTube Shorts: média · mediana · melhor |
