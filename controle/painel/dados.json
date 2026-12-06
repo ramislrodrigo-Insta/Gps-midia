@@ -1,5 +1,5 @@
 {
- "gerado": "2026-12-06T14:40:00+00:00",
+ "gerado": "2026-12-06T15:34:09.846692+00:00",
  "itens": [
   {
    "id": "e5957db97a",
@@ -1479,16 +1479,39 @@
     "gancho_tipo": null
    },
    "title": "Cesta de Natal a R$ 120. Sobra quanto?",
-   "text": "Cesta de Natal a R$ 120. Sobra quanto?\n\nPanetone, trufas, cesta e cartão somam R$ 72. Parece que sobram R$ 48, mas montar tudo leva 3 horas: com a sua hora a R$ 15, o custo de verdade é R$ 117 e sobram só R$ 3. Com 25% de lucro, a cesta seria R$ 156.\n\nQuanto você cobra na cesta de Natal? Comenta o valor 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #cestadenatal #natal #precificacao #confeitariacaseira",
+   "text": "Cesta de Natal a R$ 120. Sobra quanto?\n\nPanetone, trufas, cesta e cartão somam R$ 72. Parece que sobram R$ 48, mas montar tudo leva 3 horas: com a sua hora a R$ 15, o custo de verdade é R$ 117 e sobram só R$ 3. Com 25% de lucro, a cesta seria R$ 156.\n\nQuanto você cobra na cesta de Natal? Comenta o valor 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #cestadenatal #natal #precificacao #confeitariacaseira\n\nMais contas de preço no canal. Valores de exemplo.",
    "when": "2026-12-06T12:00:00-03:00",
    "redes": {
     "tiktok": {
-     "status": "scheduled",
+     "status": "sent",
      "hora": "12:00",
-     "metrics": {},
+     "metrics": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0,
+      "shares": 0,
+      "reach": 0,
+      "totalTimeWatched": 0,
+      "averageTimeWatched": 0
+     },
      "n": 1,
      "ids": [
       "6b0f6463c64318af52516b9b"
+     ]
+    },
+    "youtube": {
+     "status": "sent",
+     "hora": "12:09",
+     "metrics": {
+      "reactions": 0,
+      "comments": 0,
+      "engagementRate": 0,
+      "views": 0
+     },
+     "n": 1,
+     "ids": [
+      "6b157aba4fccdeeaa88ab51b"
      ]
     }
    }
@@ -1510,7 +1533,7 @@
    "when": "2026-12-06T12:30:00-03:00",
    "redes": {
     "instagram": {
-     "status": "scheduled",
+     "status": "error",
      "hora": "12:30",
      "metrics": {},
      "n": 1,
@@ -1584,7 +1607,9 @@
    "id": "f774ff4bab",
    "kind": "story",
    "media": [
-    "producao/entrada/agendados/2026-12-04/sem-oferta/d-chute-x-conta-9x16.jpg"
+    "producao/entrada/agendados/2026-12-04/sem-oferta/d-chute-x-conta-9x16.jpg",
+    "producao/semana-2026-12-07/stories/s07_1.jpg",
+    "producao/semana-2026-12-07/stories/s07_2.jpg"
    ],
    "meta": {},
    "title": "Stories do dia",
@@ -1595,9 +1620,11 @@
      "status": "scheduled",
      "hora": "09:00",
      "metrics": {},
-     "n": 1,
+     "n": 3,
      "ids": [
-      "6b12f15404744c7a5f25d697"
+      "6b12f15404744c7a5f25d697",
+      "6b1580010b3f568c37b2bc6b",
+      "6b158012288c645b13319e2d"
      ]
     }
    }
@@ -1618,9 +1645,27 @@
     "gancho_tipo": null
    },
    "title": "Bolo de andar a R$ 250? Pagou pra trabalhar.",
-   "text": "Bolo de andar a R$ 250? Pagou pra trabalhar.\n\nIngredientes, decoração, base, caixa e entrega somam R$ 150. Parece que sobram R$ 100, mas são 8 horas de trabalho: com a sua hora a R$ 15, o custo de verdade é R$ 270 e você perde R$ 20. Com 25% de lucro, o bolo seria R$ 360.\n\nQuanto você cobra no bolo de andar? Comenta o valor 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #bolodeandar #bolodefesta #precificacao #confeitariacaseira",
+   "text": "Bolo de andar a R$ 250? Pagou pra trabalhar.\n\nIngredientes, decoração, base, caixa e entrega somam R$ 150. Parece que sobram R$ 100, mas são 8 horas de trabalho: com a sua hora a R$ 15, o custo de verdade é R$ 270 e você perde R$ 20. Com 25% de lucro, o bolo seria R$ 360.\n\nQuanto você cobra no bolo de andar? Comenta o valor 👇\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #bolodeandar #bolodefesta #precificacao #confeitariacaseira\n\nMais contas de preço no canal. Valores de exemplo. Se inscreve pra não perder a próxima conta.",
    "when": "2026-12-07T12:00:00-03:00",
    "redes": {
+    "youtube": {
+     "status": "scheduled",
+     "hora": "12:00",
+     "metrics": {},
+     "n": 1,
+     "ids": [
+      "6b157f8c288c645b1331274a"
+     ]
+    },
+    "instagram": {
+     "status": "scheduled",
+     "hora": "12:00",
+     "metrics": {},
+     "n": 1,
+     "ids": [
+      "6b157f83fdf3e78978fb0874"
+     ]
+    },
     "tiktok": {
      "status": "scheduled",
      "hora": "12:00",
@@ -1670,9 +1715,27 @@
     "gancho_tipo": null
    },
    "title": "2 anos sem reajuste? Você ganha menos.",
-   "text": "2 anos sem reajuste? Você ganha menos.\n\nCorte a R$ 40: há dois anos o custo por corte era R$ 16 e sobravam R$ 24. Hoje produto, aluguel, luz e maquininha somam R$ 19 e sobram R$ 21. Em 200 cortes no mês, são R$ 600 a menos. Com o corte a R$ 43, volta a sobrar R$ 24.\n\nQuando foi seu último reajuste? Comenta o ano 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#barbearia #barbeiro #precificacao #reajuste #mei",
+   "text": "2 anos sem reajuste? Você ganha menos.\n\nCorte a R$ 40: há dois anos o custo por corte era R$ 16 e sobravam R$ 24. Hoje produto, aluguel, luz e maquininha somam R$ 19 e sobram R$ 21. Em 200 cortes no mês, são R$ 600 a menos. Com o corte a R$ 43, volta a sobrar R$ 24.\n\nQuando foi seu último reajuste? Comenta o ano 👇\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#barbearia #barbeiro #precificacao #reajuste #mei\n\nMais contas de preço no canal. Valores de exemplo. Se inscreve pra não perder a próxima conta.",
    "when": "2026-12-07T20:00:00-03:00",
    "redes": {
+    "youtube": {
+     "status": "scheduled",
+     "hora": "20:00",
+     "metrics": {},
+     "n": 1,
+     "ids": [
+      "6b157fa9288c645b13314eaa"
+     ]
+    },
+    "instagram": {
+     "status": "scheduled",
+     "hora": "20:00",
+     "metrics": {},
+     "n": 1,
+     "ids": [
+      "6b157fa8fdf3e78978fb3481"
+     ]
+    },
     "tiktok": {
      "status": "scheduled",
      "hora": "20:00",
@@ -1688,7 +1751,9 @@
    "id": "27099f904c",
    "kind": "story",
    "media": [
-    "producao/entrada/agendados/2026-12-04/sem-oferta/e-checklist-9x16.jpg"
+    "producao/entrada/agendados/2026-12-04/sem-oferta/e-checklist-9x16.jpg",
+    "producao/semana-2026-12-07/stories/s08_1.jpg",
+    "producao/semana-2026-12-07/stories/s08_2.jpg"
    ],
    "meta": {},
    "title": "Stories do dia",
@@ -1699,9 +1764,11 @@
      "status": "scheduled",
      "hora": "09:00",
      "metrics": {},
-     "n": 1,
+     "n": 3,
      "ids": [
-      "6b12f1552676ba864e8a0b80"
+      "6b12f1552676ba864e8a0b80",
+      "6b158013b623788d98b0f297",
+      "6b158013bad4bd5911ee2f06"
      ]
     }
    }
@@ -1722,9 +1789,27 @@
     "gancho_tipo": null
    },
    "title": "50 lembrancinhas a R$ 5? Perdeu R$ 50.",
-   "text": "50 lembrancinhas a R$ 5? Perdeu R$ 50.\n\nA empresa pediu 50 lembrancinhas de Natal a R$ 5 cada. Brownie e embalagem somam R$ 225 e parece que sobram R$ 25, mas são 5 horas de trabalho: com a sua hora a R$ 15, o custo de verdade é R$ 300 e você perde R$ 50. Com 25% de lucro, cada uma seria R$ 8.\n\nQuanto você cobra na lembrancinha de Natal? Comenta o valor 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #lembrancinhasdenatal #natal #precificacao #confeitariacaseira",
+   "text": "50 lembrancinhas a R$ 5? Perdeu R$ 50.\n\nA empresa pediu 50 lembrancinhas de Natal a R$ 5 cada. Brownie e embalagem somam R$ 225 e parece que sobram R$ 25, mas são 5 horas de trabalho: com a sua hora a R$ 15, o custo de verdade é R$ 300 e você perde R$ 50. Com 25% de lucro, cada uma seria R$ 8.\n\nQuanto você cobra na lembrancinha de Natal? Comenta o valor 👇\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #lembrancinhasdenatal #natal #precificacao #confeitariacaseira\n\nMais contas de preço no canal. Valores de exemplo. Se inscreve pra não perder a próxima conta.",
    "when": "2026-12-08T12:00:00-03:00",
    "redes": {
+    "instagram": {
+     "status": "scheduled",
+     "hora": "12:00",
+     "metrics": {},
+     "n": 1,
+     "ids": [
+      "6b157faaa2e8d4ad120d764f"
+     ]
+    },
+    "youtube": {
+     "status": "scheduled",
+     "hora": "12:00",
+     "metrics": {},
+     "n": 1,
+     "ids": [
+      "6b157faa636de0a9a94623c0"
+     ]
+    },
     "tiktok": {
      "status": "scheduled",
      "hora": "12:00",
@@ -1776,9 +1861,27 @@
     "gancho_tipo": null
    },
    "title": "12 horas de unha. R$ 10 por hora.",
-   "text": "12 horas de unha. R$ 10 por hora.\n\nSábado com 8 pés e mãos a R$ 35: R$ 280. O salão fica com 40% (R$ 112) e o material de R$ 48 sai do seu bolso: sobram R$ 120 em 12 horas, R$ 10 por hora. Pra ganhar R$ 20 por hora, você precisa de R$ 36 por cliente; com os 40% do salão, o pé e mão sai a R$ 60.\n\nQuanto você cobra no pé e mão? Comenta o valor 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#salaodebeleza #manicure #unhas #precificacao #mei",
+   "text": "12 horas de unha. R$ 10 por hora.\n\nSábado com 8 pés e mãos a R$ 35: R$ 280. O salão fica com 40% (R$ 112) e o material de R$ 48 sai do seu bolso: sobram R$ 120 em 12 horas, R$ 10 por hora. Pra ganhar R$ 20 por hora, você precisa de R$ 36 por cliente; com os 40% do salão, o pé e mão sai a R$ 60.\n\nQuanto você cobra no pé e mão? Comenta o valor 👇\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#salaodebeleza #manicure #unhas #precificacao #mei\n\nMais contas de preço no canal. Valores de exemplo. Se inscreve pra não perder a próxima conta.",
    "when": "2026-12-08T20:00:00-03:00",
    "redes": {
+    "youtube": {
+     "status": "scheduled",
+     "hora": "20:00",
+     "metrics": {},
+     "n": 1,
+     "ids": [
+      "6b157fac288c645b1331501e"
+     ]
+    },
+    "instagram": {
+     "status": "scheduled",
+     "hora": "20:00",
+     "metrics": {},
+     "n": 1,
+     "ids": [
+      "6b157fab636de0a9a9462498"
+     ]
+    },
     "tiktok": {
      "status": "scheduled",
      "hora": "20:00",
@@ -1794,7 +1897,9 @@
    "id": "eda1f6d4ce",
    "kind": "story",
    "media": [
-    "producao/entrada/agendados/2026-12-04/sem-oferta/f-alerta-brigadeiro-9x16.jpg"
+    "producao/entrada/agendados/2026-12-04/sem-oferta/f-alerta-brigadeiro-9x16.jpg",
+    "producao/semana-2026-12-07/stories/s09_1.jpg",
+    "producao/semana-2026-12-07/stories/s09_2.jpg"
    ],
    "meta": {},
    "title": "Stories do dia",
@@ -1805,9 +1910,11 @@
      "status": "scheduled",
      "hora": "09:00",
      "metrics": {},
-     "n": 1,
+     "n": 3,
      "ids": [
-      "6b12f15604744c7a5f25d755"
+      "6b12f15604744c7a5f25d755",
+      "6b1580140b3f568c37b2c863",
+      "6b158015bad4bd5911ee2f81"
      ]
     }
    }
@@ -1918,7 +2025,9 @@
    "id": "cce21ca7ce",
    "kind": "story",
    "media": [
-    "producao/entrada/agendados/2026-12-04/sem-oferta/raio-x-a-bolo-de-pote-9x16.jpg"
+    "producao/entrada/agendados/2026-12-04/sem-oferta/raio-x-a-bolo-de-pote-9x16.jpg",
+    "producao/semana-2026-12-07/stories/s10_1.jpg",
+    "producao/semana-2026-12-07/stories/s10_2.jpg"
    ],
    "meta": {},
    "title": "Stories do dia",
@@ -1929,9 +2038,11 @@
      "status": "scheduled",
      "hora": "09:00",
      "metrics": {},
-     "n": 1,
+     "n": 3,
      "ids": [
-      "6b12f1562676ba864e8a0c0d"
+      "6b12f1562676ba864e8a0c0d",
+      "6b158015bad4bd5911ee2fc8",
+      "6b158015288c645b13319f88"
      ]
     }
    }
@@ -2042,7 +2153,9 @@
    "id": "24c10954c1",
    "kind": "story",
    "media": [
-    "producao/entrada/agendados/2026-12-04/sem-oferta/raio-x-b-bolo-2kg-9x16.jpg"
+    "producao/entrada/agendados/2026-12-04/sem-oferta/raio-x-b-bolo-2kg-9x16.jpg",
+    "producao/semana-2026-12-07/stories/s11_1.jpg",
+    "producao/semana-2026-12-07/stories/s11_2.jpg"
    ],
    "meta": {},
    "title": "Stories do dia",
@@ -2053,9 +2166,11 @@
      "status": "scheduled",
      "hora": "09:00",
      "metrics": {},
-     "n": 1,
+     "n": 3,
      "ids": [
-      "6b12f157485b034801b09995"
+      "6b12f157485b034801b09995",
+      "6b158027b623788d98b0ff93",
+      "6b15802753f3e69d92c46a39"
      ]
     }
    }
@@ -2166,7 +2281,9 @@
    "id": "b3fa75c96b",
    "kind": "story",
    "media": [
-    "producao/entrada/agendados/2026-12-04/sem-oferta/raio-x-c-cento-brigadeiro-9x16.jpg"
+    "producao/entrada/agendados/2026-12-04/sem-oferta/raio-x-c-cento-brigadeiro-9x16.jpg",
+    "producao/semana-2026-12-07/stories/s12_1.jpg",
+    "producao/semana-2026-12-07/stories/s12_2.jpg"
    ],
    "meta": {},
    "title": "Stories do dia",
@@ -2177,9 +2294,11 @@
      "status": "scheduled",
      "hora": "09:00",
      "metrics": {},
-     "n": 1,
+     "n": 3,
      "ids": [
-      "6b12f1581481c5040f3c5f9c"
+      "6b12f1581481c5040f3c5f9c",
+      "6b15802853f3e69d92c46a5d",
+      "6b158028b623788d98b0ffe5"
      ]
     }
    }
@@ -2247,6 +2366,128 @@
    }
   },
   {
+   "id": "7abf876f6d",
+   "kind": "video",
+   "media": [
+    "producao/semana-2026-12-07/videos/t29.mp4"
+   ],
+   "meta": {
+    "id": "t29",
+    "nicho": "loja/revenda",
+    "pilar": "educativo",
+    "estilo": "claro",
+    "formato": "estilo claro: gancho de meta 'Quantas X pra tirar R$ 3.000' (molde do t13) + cupom + meta + manchete + app",
+    "narrado": true,
+    "gancho_tipo": "pergunta de dinheiro com meta (teste: molde do t13 em outro nicho)"
+   },
+   "title": "Quantas peças pra tirar R$ 3.000 no mês?",
+   "text": "Quantas peças pra tirar R$ 3.000 no mês?\n\nPeça a R$ 60: tirando custo da peça, sacola e maquininha, sobram R$ 25,60. Pra tirar R$ 3.000 de salário e pagar R$ 600 de contas, são 141 peças no mês. A R$ 70, sobram R$ 35,20 e bastam 103: 38 peças a menos.\n\nQuantas peças você vende por mês? Comenta o número 👇\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#revenda #lojaderoupas #precificacao #mei #empreendedorismo\n\nMais contas de preço no canal. Valores de exemplo. Se inscreve pra não perder a próxima conta.",
+   "when": "2026-12-12T20:00:00-03:00",
+   "redes": {
+    "youtube": {
+     "status": "scheduled",
+     "hora": "20:00",
+     "metrics": {},
+     "n": 1,
+     "ids": [
+      "6b157ff3bad4bd5911ee1852"
+     ]
+    },
+    "instagram": {
+     "status": "scheduled",
+     "hora": "20:00",
+     "metrics": {},
+     "n": 1,
+     "ids": [
+      "6b157fd8bad4bd5911ee09e5"
+     ]
+    },
+    "tiktok": {
+     "status": "scheduled",
+     "hora": "20:00",
+     "metrics": {},
+     "n": 1,
+     "ids": [
+      "6b157fd6288c645b13317029"
+     ]
+    }
+   }
+  },
+  {
+   "id": "f9ea34f97f",
+   "kind": "story",
+   "media": [
+    "producao/semana-2026-12-07/stories/s13_1.jpg",
+    "producao/semana-2026-12-07/stories/s13_2.jpg",
+    "producao/semana-2026-12-07/stories/s13_3.jpg"
+   ],
+   "meta": {},
+   "title": "Stories do dia",
+   "text": "",
+   "when": "2026-12-13T09:00:00-03:00",
+   "redes": {
+    "instagram": {
+     "status": "scheduled",
+     "hora": "09:00",
+     "metrics": {},
+     "n": 3,
+     "ids": [
+      "6b1580290b3f568c37b2d3e7",
+      "6b158029636de0a9a946769a",
+      "6b15802ab623788d98b100cd"
+     ]
+    }
+   }
+  },
+  {
+   "id": "72128460d4",
+   "kind": "video",
+   "media": [
+    "producao/semana-2026-12-07/videos/t30.mp4"
+   ],
+   "meta": {
+    "id": "t30",
+    "nicho": "educativo (ponto de equilíbrio, MEI)",
+    "pilar": "educativo",
+    "estilo": "claro",
+    "formato": "estilo claro: manchete de dor + cupom + contas do mês + manchete da conta + cards de lucro",
+    "narrado": true,
+    "gancho_tipo": "dor direta com data ('até o dia 25')"
+   },
+   "title": "Até o dia 25, você só paga conta.",
+   "text": "Até o dia 25, você só paga conta.\n\nDe cada R$ 100 vendidos, sobram R$ 40 depois de mercadoria, taxa e embalagem. Com R$ 4.000 de contas no mês (aluguel, luz, internet, DAS e o seu salário), você precisa vender R$ 10.000 só pra empatar: é o ponto de equilíbrio. Vendendo R$ 12.000, você só passa dele no dia 25 e o lucro do mês é R$ 800.\n\nVocê sabe em que dia do mês começa a lucrar? Comenta o dia 👇\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#precificacao #pontodeequilibrio #mei #empreendedorismo #pequenosnegocios\n\nMais contas de preço no canal. Valores de exemplo. Se inscreve pra não perder a próxima conta.",
+   "when": "2026-12-13T12:00:00-03:00",
+   "redes": {
+    "youtube": {
+     "status": "scheduled",
+     "hora": "12:00",
+     "metrics": {},
+     "n": 1,
+     "ids": [
+      "6b157ff7288c645b13318b10"
+     ]
+    },
+    "instagram": {
+     "status": "scheduled",
+     "hora": "12:00",
+     "metrics": {},
+     "n": 1,
+     "ids": [
+      "6b157ff6536c28d427808d2e"
+     ]
+    },
+    "tiktok": {
+     "status": "scheduled",
+     "hora": "12:00",
+     "metrics": {},
+     "n": 1,
+     "ids": [
+      "6b157ff4288c645b13318a1b"
+     ]
+    }
+   }
+  },
+  {
    "id": "a554f0af3f",
    "kind": "post",
    "media": [
@@ -2264,6 +2505,54 @@
      "n": 1,
      "ids": [
       "6b12f13f04744c7a5f25cdc5"
+     ]
+    }
+   }
+  },
+  {
+   "id": "0c7aca1493",
+   "kind": "video",
+   "media": [
+    "producao/semana-2026-12-07/videos/t31.mp4"
+   ],
+   "meta": {
+    "id": "t31",
+    "nicho": "barbearia",
+    "pilar": "dor",
+    "estilo": "claro",
+    "formato": "estilo claro: manchete + cupom da perda + personagem com cards + app com o combo certo",
+    "narrado": true,
+    "gancho_tipo": "pergunta de dor sazonal (brinde de Natal)"
+   },
+   "title": "Barba de brinde no Natal? Quem paga é você.",
+   "text": "Barba de brinde no Natal? Quem paga é você.\n\nCada barba de brinde: R$ 30 que não entram, R$ 3 de produto e 15 minutos de cadeira. Com 25 clientes no combo, são R$ 825 a menos no mês e mais de 6 horas de trabalho de graça. Combo corte + barba a R$ 60: o cliente ganha R$ 10 de desconto e você ainda fica com R$ 17 em cada barba.\n\nVocê dá brinde no fim de ano? Comenta sim ou não 👇\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#barbearia #barbeiro #precificacao #natal #mei\n\nMais contas de preço no canal. Valores de exemplo. Se inscreve pra não perder a próxima conta.",
+   "when": "2026-12-13T20:00:00-03:00",
+   "redes": {
+    "youtube": {
+     "status": "scheduled",
+     "hora": "20:00",
+     "metrics": {},
+     "n": 1,
+     "ids": [
+      "6b157ff9288c645b13318c0d"
+     ]
+    },
+    "instagram": {
+     "status": "scheduled",
+     "hora": "20:00",
+     "metrics": {},
+     "n": 1,
+     "ids": [
+      "6b157ff8bad4bd5911ee1c19"
+     ]
+    },
+    "tiktok": {
+     "status": "scheduled",
+     "hora": "20:00",
+     "metrics": {},
+     "n": 1,
+     "ids": [
+      "6b157ff7536c28d427808e1d"
      ]
     }
    }

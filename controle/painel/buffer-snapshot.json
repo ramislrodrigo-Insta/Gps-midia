@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T14:40:00+00:00",
+ "generated_at": "2026-12-06T15:34:09.846692+00:00",
  "posts": [
   {
    "id": "6b058602682ecafb6529f5ec",
@@ -1604,13 +1604,13 @@
   {
    "id": "6b0f6463c64318af52516b9b",
    "channel": "tiktok",
-   "status": "scheduled",
+   "status": "sent",
    "due": "2026-12-06T15:00:00.000Z",
-   "sent": null,
+   "sent": "2026-12-06T15:07:07.564Z",
    "first_line": "Cesta de Natal a R$ 120. Sobra quanto?",
    "text": "Cesta de Natal a R$ 120. Sobra quanto?\n\nPanetone, trufas, cesta e cartão somam R$ 72. Parece que sobram R$ 48, mas montar tudo leva 3 horas: com a sua hora a R$ 15, o custo de verdade é R$ 117 e sobram só R$ 3. Com 25% de lucro, a cesta seria R$ 156.\n\nQuanto você cobra na cesta de Natal? Comenta o valor 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #cestadenatal #natal #precificacao #confeitariacaseira",
    "media": [
-    "https://cdn.jsdelivr.net/gh/ramislrodrigo-Insta/gps-midia@effc52e016a4fd08753402286ff17344c1d8eee9/tiktok/semana-2026-11-30/videos/t23.mp4"
+    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b0580eb8541f09ecb88e8bd/6b0f6463c64318af52516b9b_video.mp4"
    ],
    "media_kind": "video",
    "duration_ms": 34325,
@@ -1628,9 +1628,31 @@
    "metrics_updated": "2026-12-02T00:20:51.071Z"
   },
   {
+   "id": "6b157aba4fccdeeaa88ab51b",
+   "channel": "youtube",
+   "status": "sent",
+   "due": "2026-12-06T15:09:46.099Z",
+   "sent": "2026-12-06T15:09:47.736Z",
+   "first_line": "Cesta de Natal a R$ 120. Sobra quanto?",
+   "text": "Cesta de Natal a R$ 120. Sobra quanto?\n\nPanetone, trufas, cesta e cartão somam R$ 72. Parece que sobram R$ 48, mas montar tudo leva 3 horas: com a sua hora a R$ 15, o custo de verdade é R$ 117 e sobram só R$ 3. Com 25% de lucro, a cesta seria R$ 156.\n\nQuanto você cobra na cesta de Natal? Comenta o valor 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #cestadenatal #natal #precificacao #confeitariacaseira\n\nMais contas de preço no canal. Valores de exemplo.",
+   "media": [
+    "https://buffer-updates-media-backfill-bucket.s3.amazonaws.com/6b057ec86fac996102352894/6b0580eb8541f09ecb88e8bd/6b0f6463c64318af52516b9b_video.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 34325,
+   "error": null,
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "metrics_updated": "2026-12-06T15:11:16.073Z"
+  },
+  {
    "id": "6b12d25a22b30324791b50a1",
    "channel": "instagram",
-   "status": "scheduled",
+   "status": "error",
    "due": "2026-12-06T15:30:00.000Z",
    "sent": null,
    "first_line": "Kit de Natal a R$ 40: quanto sobra de verdade?",
@@ -1645,7 +1667,7 @@
    ],
    "media_kind": "image",
    "duration_ms": null,
-   "error": null,
+   "error": "Instagram flagged this post as potential spam. Please edit the content and try again.",
    "metrics": {},
    "metrics_updated": "2026-12-04T14:46:50.547Z"
   },
@@ -1710,6 +1732,79 @@
    "metrics_updated": "2026-12-04T16:59:00.485Z"
   },
   {
+   "id": "6b1580010b3f568c37b2bc6b",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-07T12:01:00.000Z",
+   "sent": null,
+   "first_line": "",
+   "text": "",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/31adb65cc2103e1f4edf0e56310696dcb884fd32/producao/semana-2026-12-07/stories/s07_1.jpg"
+   ],
+   "media_kind": "image",
+   "duration_ms": null,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-06T15:32:17.419Z"
+  },
+  {
+   "id": "6b158012288c645b13319e2d",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-07T12:02:00.000Z",
+   "sent": null,
+   "first_line": "",
+   "text": "",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/31adb65cc2103e1f4edf0e56310696dcb884fd32/producao/semana-2026-12-07/stories/s07_2.jpg"
+   ],
+   "media_kind": "image",
+   "duration_ms": null,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-06T15:32:34.781Z"
+  },
+  {
+   "id": "6b157f8c288c645b1331274a",
+   "channel": "youtube",
+   "status": "scheduled",
+   "due": "2026-12-07T15:00:00.000Z",
+   "sent": null,
+   "first_line": "Bolo de andar a R$ 250? Pagou pra trabalhar.",
+   "text": "Bolo de andar a R$ 250? Pagou pra trabalhar.\n\nIngredientes, decoração, base, caixa e entrega somam R$ 150. Parece que sobram R$ 100, mas são 8 horas de trabalho: com a sua hora a R$ 15, o custo de verdade é R$ 270 e você perde R$ 20. Com 25% de lucro, o bolo seria R$ 360.\n\nQuanto você cobra no bolo de andar? Comenta o valor 👇\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #bolodeandar #bolodefesta #precificacao #confeitariacaseira\n\nMais contas de preço no canal. Valores de exemplo. Se inscreve pra não perder a próxima conta.",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/31adb65cc2103e1f4edf0e56310696dcb884fd32/producao/semana-2026-12-07/videos/t25.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 31147,
+   "error": null,
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "metrics_updated": "2026-12-06T15:30:20.383Z"
+  },
+  {
+   "id": "6b157f83fdf3e78978fb0874",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-07T15:00:00.000Z",
+   "sent": null,
+   "first_line": "Bolo de andar a R$ 250? Pagou pra trabalhar.",
+   "text": "Bolo de andar a R$ 250? Pagou pra trabalhar.\n\nIngredientes, decoração, base, caixa e entrega somam R$ 150. Parece que sobram R$ 100, mas são 8 horas de trabalho: com a sua hora a R$ 15, o custo de verdade é R$ 270 e você perde R$ 20. Com 25% de lucro, o bolo seria R$ 360.\n\nQuanto você cobra no bolo de andar? Comenta o valor 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #bolodeandar #bolodefesta #precificacao #confeitariacaseira",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/31adb65cc2103e1f4edf0e56310696dcb884fd32/producao/semana-2026-12-07/videos/t25.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 31147,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-06T15:30:11.020Z"
+  },
+  {
    "id": "6b10b621af0d118e2dc3c137",
    "channel": "tiktok",
    "status": "scheduled",
@@ -1753,6 +1848,45 @@
    "metrics_updated": "2026-12-04T16:58:36.166Z"
   },
   {
+   "id": "6b157fa9288c645b13314eaa",
+   "channel": "youtube",
+   "status": "scheduled",
+   "due": "2026-12-07T23:00:00.000Z",
+   "sent": null,
+   "first_line": "2 anos sem reajuste? Você ganha menos.",
+   "text": "2 anos sem reajuste? Você ganha menos.\n\nCorte a R$ 40: há dois anos o custo por corte era R$ 16 e sobravam R$ 24. Hoje produto, aluguel, luz e maquininha somam R$ 19 e sobram R$ 21. Em 200 cortes no mês, são R$ 600 a menos. Com o corte a R$ 43, volta a sobrar R$ 24.\n\nQuando foi seu último reajuste? Comenta o ano 👇\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#barbearia #barbeiro #precificacao #reajuste #mei\n\nMais contas de preço no canal. Valores de exemplo. Se inscreve pra não perder a próxima conta.",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/31adb65cc2103e1f4edf0e56310696dcb884fd32/producao/semana-2026-12-07/videos/t26.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 31915,
+   "error": null,
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "metrics_updated": "2026-12-06T15:30:49.451Z"
+  },
+  {
+   "id": "6b157fa8fdf3e78978fb3481",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-07T23:00:00.000Z",
+   "sent": null,
+   "first_line": "2 anos sem reajuste? Você ganha menos.",
+   "text": "2 anos sem reajuste? Você ganha menos.\n\nCorte a R$ 40: há dois anos o custo por corte era R$ 16 e sobravam R$ 24. Hoje produto, aluguel, luz e maquininha somam R$ 19 e sobram R$ 21. Em 200 cortes no mês, são R$ 600 a menos. Com o corte a R$ 43, volta a sobrar R$ 24.\n\nQuando foi seu último reajuste? Comenta o ano 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#barbearia #barbeiro #precificacao #reajuste #mei",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/31adb65cc2103e1f4edf0e56310696dcb884fd32/producao/semana-2026-12-07/videos/t26.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 31915,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-06T15:30:48.813Z"
+  },
+  {
    "id": "6b10b62531ce307e367042c8",
    "channel": "tiktok",
    "status": "scheduled",
@@ -1794,6 +1928,79 @@
    "error": null,
    "metrics": {},
    "metrics_updated": "2026-12-04T16:59:01.281Z"
+  },
+  {
+   "id": "6b158013b623788d98b0f297",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-08T12:01:00.000Z",
+   "sent": null,
+   "first_line": "",
+   "text": "",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/31adb65cc2103e1f4edf0e56310696dcb884fd32/producao/semana-2026-12-07/stories/s08_1.jpg"
+   ],
+   "media_kind": "image",
+   "duration_ms": null,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-06T15:32:35.358Z"
+  },
+  {
+   "id": "6b158013bad4bd5911ee2f06",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-08T12:02:00.000Z",
+   "sent": null,
+   "first_line": "",
+   "text": "",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/31adb65cc2103e1f4edf0e56310696dcb884fd32/producao/semana-2026-12-07/stories/s08_2.jpg"
+   ],
+   "media_kind": "image",
+   "duration_ms": null,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-06T15:32:35.896Z"
+  },
+  {
+   "id": "6b157faaa2e8d4ad120d764f",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-08T15:00:00.000Z",
+   "sent": null,
+   "first_line": "50 lembrancinhas a R$ 5? Perdeu R$ 50.",
+   "text": "50 lembrancinhas a R$ 5? Perdeu R$ 50.\n\nA empresa pediu 50 lembrancinhas de Natal a R$ 5 cada. Brownie e embalagem somam R$ 225 e parece que sobram R$ 25, mas são 5 horas de trabalho: com a sua hora a R$ 15, o custo de verdade é R$ 300 e você perde R$ 50. Com 25% de lucro, cada uma seria R$ 8.\n\nQuanto você cobra na lembrancinha de Natal? Comenta o valor 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #lembrancinhasdenatal #natal #precificacao #confeitariacaseira",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/31adb65cc2103e1f4edf0e56310696dcb884fd32/producao/semana-2026-12-07/videos/t27.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 40491,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-06T15:30:50.177Z"
+  },
+  {
+   "id": "6b157faa636de0a9a94623c0",
+   "channel": "youtube",
+   "status": "scheduled",
+   "due": "2026-12-08T15:00:00.000Z",
+   "sent": null,
+   "first_line": "50 lembrancinhas a R$ 5? Perdeu R$ 50.",
+   "text": "50 lembrancinhas a R$ 5? Perdeu R$ 50.\n\nA empresa pediu 50 lembrancinhas de Natal a R$ 5 cada. Brownie e embalagem somam R$ 225 e parece que sobram R$ 25, mas são 5 horas de trabalho: com a sua hora a R$ 15, o custo de verdade é R$ 300 e você perde R$ 50. Com 25% de lucro, cada uma seria R$ 8.\n\nQuanto você cobra na lembrancinha de Natal? Comenta o valor 👇\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #lembrancinhasdenatal #natal #precificacao #confeitariacaseira\n\nMais contas de preço no canal. Valores de exemplo. Se inscreve pra não perder a próxima conta.",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/31adb65cc2103e1f4edf0e56310696dcb884fd32/producao/semana-2026-12-07/videos/t27.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 40491,
+   "error": null,
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "metrics_updated": "2026-12-06T15:30:50.743Z"
   },
   {
    "id": "6b12077cbc85def9b18fa45c",
@@ -1841,6 +2048,45 @@
    "metrics_updated": "2026-12-04T16:58:36.766Z"
   },
   {
+   "id": "6b157fac288c645b1331501e",
+   "channel": "youtube",
+   "status": "scheduled",
+   "due": "2026-12-08T23:00:00.000Z",
+   "sent": null,
+   "first_line": "12 horas de unha. R$ 10 por hora.",
+   "text": "12 horas de unha. R$ 10 por hora.\n\nSábado com 8 pés e mãos a R$ 35: R$ 280. O salão fica com 40% (R$ 112) e o material de R$ 48 sai do seu bolso: sobram R$ 120 em 12 horas, R$ 10 por hora. Pra ganhar R$ 20 por hora, você precisa de R$ 36 por cliente; com os 40% do salão, o pé e mão sai a R$ 60.\n\nQuanto você cobra no pé e mão? Comenta o valor 👇\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#salaodebeleza #manicure #unhas #precificacao #mei\n\nMais contas de preço no canal. Valores de exemplo. Se inscreve pra não perder a próxima conta.",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/31adb65cc2103e1f4edf0e56310696dcb884fd32/producao/semana-2026-12-07/videos/t28.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 34688,
+   "error": null,
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "metrics_updated": "2026-12-06T15:30:52.501Z"
+  },
+  {
+   "id": "6b157fab636de0a9a9462498",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-08T23:00:00.000Z",
+   "sent": null,
+   "first_line": "12 horas de unha. R$ 10 por hora.",
+   "text": "12 horas de unha. R$ 10 por hora.\n\nSábado com 8 pés e mãos a R$ 35: R$ 280. O salão fica com 40% (R$ 112) e o material de R$ 48 sai do seu bolso: sobram R$ 120 em 12 horas, R$ 10 por hora. Pra ganhar R$ 20 por hora, você precisa de R$ 36 por cliente; com os 40% do salão, o pé e mão sai a R$ 60.\n\nQuanto você cobra no pé e mão? Comenta o valor 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#salaodebeleza #manicure #unhas #precificacao #mei",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/31adb65cc2103e1f4edf0e56310696dcb884fd32/producao/semana-2026-12-07/videos/t28.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 34688,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-06T15:30:51.761Z"
+  },
+  {
    "id": "6b120777bc85def9b18fa2c5",
    "channel": "tiktok",
    "status": "scheduled",
@@ -1882,6 +2128,40 @@
    "error": null,
    "metrics": {},
    "metrics_updated": "2026-12-04T16:59:02.013Z"
+  },
+  {
+   "id": "6b1580140b3f568c37b2c863",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-09T12:01:00.000Z",
+   "sent": null,
+   "first_line": "",
+   "text": "",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/31adb65cc2103e1f4edf0e56310696dcb884fd32/producao/semana-2026-12-07/stories/s09_1.jpg"
+   ],
+   "media_kind": "image",
+   "duration_ms": null,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-06T15:32:36.518Z"
+  },
+  {
+   "id": "6b158015bad4bd5911ee2f81",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-09T12:02:00.000Z",
+   "sent": null,
+   "first_line": "",
+   "text": "",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/31adb65cc2103e1f4edf0e56310696dcb884fd32/producao/semana-2026-12-07/stories/s09_2.jpg"
+   ],
+   "media_kind": "image",
+   "duration_ms": null,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-06T15:32:37.053Z"
   },
   {
    "id": "6b12f0d054549588972dbfd7",
@@ -2065,6 +2345,40 @@
    "metrics_updated": "2026-12-04T16:59:02.868Z"
   },
   {
+   "id": "6b158015bad4bd5911ee2fc8",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-10T12:01:00.000Z",
+   "sent": null,
+   "first_line": "",
+   "text": "",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/31adb65cc2103e1f4edf0e56310696dcb884fd32/producao/semana-2026-12-07/stories/s10_1.jpg"
+   ],
+   "media_kind": "image",
+   "duration_ms": null,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-06T15:32:37.518Z"
+  },
+  {
+   "id": "6b158015288c645b13319f88",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-10T12:02:00.000Z",
+   "sent": null,
+   "first_line": "",
+   "text": "",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/31adb65cc2103e1f4edf0e56310696dcb884fd32/producao/semana-2026-12-07/stories/s10_2.jpg"
+   ],
+   "media_kind": "image",
+   "duration_ms": null,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-06T15:32:37.973Z"
+  },
+  {
    "id": "6b12f0eb3eb6846da2f7061c",
    "channel": "youtube",
    "status": "scheduled",
@@ -2227,6 +2541,40 @@
    "error": null,
    "metrics": {},
    "metrics_updated": "2026-12-04T16:59:03.565Z"
+  },
+  {
+   "id": "6b158027b623788d98b0ff93",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-11T12:01:00.000Z",
+   "sent": null,
+   "first_line": "",
+   "text": "",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/31adb65cc2103e1f4edf0e56310696dcb884fd32/producao/semana-2026-12-07/stories/s11_1.jpg"
+   ],
+   "media_kind": "image",
+   "duration_ms": null,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-06T15:32:55.092Z"
+  },
+  {
+   "id": "6b15802753f3e69d92c46a39",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-11T12:02:00.000Z",
+   "sent": null,
+   "first_line": "",
+   "text": "",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/31adb65cc2103e1f4edf0e56310696dcb884fd32/producao/semana-2026-12-07/stories/s11_2.jpg"
+   ],
+   "media_kind": "image",
+   "duration_ms": null,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-06T15:32:55.632Z"
   },
   {
    "id": "6b12f11504744c7a5f25b5cf",
@@ -2415,6 +2763,40 @@
    "metrics_updated": "2026-12-04T16:59:04.590Z"
   },
   {
+   "id": "6b15802853f3e69d92c46a5d",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-12T12:01:00.000Z",
+   "sent": null,
+   "first_line": "",
+   "text": "",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/31adb65cc2103e1f4edf0e56310696dcb884fd32/producao/semana-2026-12-07/stories/s12_1.jpg"
+   ],
+   "media_kind": "image",
+   "duration_ms": null,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-06T15:32:56.120Z"
+  },
+  {
+   "id": "6b158028b623788d98b0ffe5",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-12T12:02:00.000Z",
+   "sent": null,
+   "first_line": "",
+   "text": "",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/31adb65cc2103e1f4edf0e56310696dcb884fd32/producao/semana-2026-12-07/stories/s12_2.jpg"
+   ],
+   "media_kind": "image",
+   "duration_ms": null,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-06T15:32:56.564Z"
+  },
+  {
    "id": "6b12f11a04744c7a5f25b89a",
    "channel": "youtube",
    "status": "scheduled",
@@ -2497,6 +2879,187 @@
    "metrics_updated": "2026-12-04T16:58:39.007Z"
   },
   {
+   "id": "6b157ff3bad4bd5911ee1852",
+   "channel": "youtube",
+   "status": "scheduled",
+   "due": "2026-12-12T23:00:00.000Z",
+   "sent": null,
+   "first_line": "Quantas peças pra tirar R$ 3.000 no mês?",
+   "text": "Quantas peças pra tirar R$ 3.000 no mês?\n\nPeça a R$ 60: tirando custo da peça, sacola e maquininha, sobram R$ 25,60. Pra tirar R$ 3.000 de salário e pagar R$ 600 de contas, são 141 peças no mês. A R$ 70, sobram R$ 35,20 e bastam 103: 38 peças a menos.\n\nQuantas peças você vende por mês? Comenta o número 👇\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#revenda #lojaderoupas #precificacao #mei #empreendedorismo\n\nMais contas de preço no canal. Valores de exemplo. Se inscreve pra não perder a próxima conta.",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/31adb65cc2103e1f4edf0e56310696dcb884fd32/producao/semana-2026-12-07/videos/t29.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 39595,
+   "error": null,
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "metrics_updated": "2026-12-06T15:32:03.782Z"
+  },
+  {
+   "id": "6b157fd8bad4bd5911ee09e5",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-12T23:00:00.000Z",
+   "sent": null,
+   "first_line": "Quantas peças pra tirar R$ 3.000 no mês?",
+   "text": "Quantas peças pra tirar R$ 3.000 no mês?\n\nPeça a R$ 60: tirando custo da peça, sacola e maquininha, sobram R$ 25,60. Pra tirar R$ 3.000 de salário e pagar R$ 600 de contas, são 141 peças no mês. A R$ 70, sobram R$ 35,20 e bastam 103: 38 peças a menos.\n\nQuantas peças você vende por mês? Comenta o número 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#revenda #lojaderoupas #precificacao #mei #empreendedorismo #lojavirtual",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/31adb65cc2103e1f4edf0e56310696dcb884fd32/producao/semana-2026-12-07/videos/t29.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 39595,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-06T15:31:36.726Z"
+  },
+  {
+   "id": "6b157fd6288c645b13317029",
+   "channel": "tiktok",
+   "status": "scheduled",
+   "due": "2026-12-12T23:00:00.000Z",
+   "sent": null,
+   "first_line": "Quantas peças pra tirar R$ 3.000 no mês?",
+   "text": "Quantas peças pra tirar R$ 3.000 no mês?\n\nPeça a R$ 60: tirando custo da peça, sacola e maquininha, sobram R$ 25,60. Pra tirar R$ 3.000 de salário e pagar R$ 600 de contas, são 141 peças no mês. A R$ 70, sobram R$ 35,20 e bastam 103: 38 peças a menos.\n\nQuantas peças você vende por mês? Comenta o número 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#revenda #lojaderoupas #precificacao #mei #empreendedorismo",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/31adb65cc2103e1f4edf0e56310696dcb884fd32/producao/semana-2026-12-07/videos/t29.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 39595,
+   "error": null,
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "metrics_updated": "2026-12-06T15:31:34.392Z"
+  },
+  {
+   "id": "6b1580290b3f568c37b2d3e7",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-13T12:00:00.000Z",
+   "sent": null,
+   "first_line": "",
+   "text": "",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/31adb65cc2103e1f4edf0e56310696dcb884fd32/producao/semana-2026-12-07/stories/s13_1.jpg"
+   ],
+   "media_kind": "image",
+   "duration_ms": null,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-06T15:32:57.156Z"
+  },
+  {
+   "id": "6b158029636de0a9a946769a",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-13T12:01:00.000Z",
+   "sent": null,
+   "first_line": "",
+   "text": "",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/31adb65cc2103e1f4edf0e56310696dcb884fd32/producao/semana-2026-12-07/stories/s13_2.jpg"
+   ],
+   "media_kind": "image",
+   "duration_ms": null,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-06T15:32:57.604Z"
+  },
+  {
+   "id": "6b15802ab623788d98b100cd",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-13T12:02:00.000Z",
+   "sent": null,
+   "first_line": "",
+   "text": "",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/31adb65cc2103e1f4edf0e56310696dcb884fd32/producao/semana-2026-12-07/stories/s13_3.jpg"
+   ],
+   "media_kind": "image",
+   "duration_ms": null,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-06T15:32:58.040Z"
+  },
+  {
+   "id": "6b157ff7288c645b13318b10",
+   "channel": "youtube",
+   "status": "scheduled",
+   "due": "2026-12-13T15:00:00.000Z",
+   "sent": null,
+   "first_line": "Até o dia 25, você só paga conta.",
+   "text": "Até o dia 25, você só paga conta.\n\nDe cada R$ 100 vendidos, sobram R$ 40 depois de mercadoria, taxa e embalagem. Com R$ 4.000 de contas no mês (aluguel, luz, internet, DAS e o seu salário), você precisa vender R$ 10.000 só pra empatar: é o ponto de equilíbrio. Vendendo R$ 12.000, você só passa dele no dia 25 e o lucro do mês é R$ 800.\n\nVocê sabe em que dia do mês começa a lucrar? Comenta o dia 👇\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#precificacao #pontodeequilibrio #mei #empreendedorismo #pequenosnegocios\n\nMais contas de preço no canal. Valores de exemplo. Se inscreve pra não perder a próxima conta.",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/31adb65cc2103e1f4edf0e56310696dcb884fd32/producao/semana-2026-12-07/videos/t30.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 38485,
+   "error": null,
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "metrics_updated": "2026-12-06T15:32:07.067Z"
+  },
+  {
+   "id": "6b157ff6536c28d427808d2e",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-13T15:00:00.000Z",
+   "sent": null,
+   "first_line": "Até o dia 25, você só paga conta.",
+   "text": "Até o dia 25, você só paga conta.\n\nDe cada R$ 100 vendidos, sobram R$ 40 depois de mercadoria, taxa e embalagem. Com R$ 4.000 de contas no mês (aluguel, luz, internet, DAS e o seu salário), você precisa vender R$ 10.000 só pra empatar: é o ponto de equilíbrio. Vendendo R$ 12.000, você só passa dele no dia 25 e o lucro do mês é R$ 800.\n\nVocê sabe em que dia do mês começa a lucrar? Comenta o dia 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#precificacao #pontodeequilibrio #mei #empreendedorismo #pequenosnegocios #lucro",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/31adb65cc2103e1f4edf0e56310696dcb884fd32/producao/semana-2026-12-07/videos/t30.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 38485,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-06T15:32:06.280Z"
+  },
+  {
+   "id": "6b157ff4288c645b13318a1b",
+   "channel": "tiktok",
+   "status": "scheduled",
+   "due": "2026-12-13T15:00:00.000Z",
+   "sent": null,
+   "first_line": "Até o dia 25, você só paga conta.",
+   "text": "Até o dia 25, você só paga conta.\n\nDe cada R$ 100 vendidos, sobram R$ 40 depois de mercadoria, taxa e embalagem. Com R$ 4.000 de contas no mês (aluguel, luz, internet, DAS e o seu salário), você precisa vender R$ 10.000 só pra empatar: é o ponto de equilíbrio. Vendendo R$ 12.000, você só passa dele no dia 25 e o lucro do mês é R$ 800.\n\nVocê sabe em que dia do mês começa a lucrar? Comenta o dia 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#precificacao #pontodeequilibrio #mei #empreendedorismo #pequenosnegocios",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/31adb65cc2103e1f4edf0e56310696dcb884fd32/producao/semana-2026-12-07/videos/t30.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 38485,
+   "error": null,
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "metrics_updated": "2026-12-06T15:32:04.986Z"
+  },
+  {
    "id": "6b12f13f04744c7a5f25cdc5",
    "channel": "instagram",
    "status": "scheduled",
@@ -2512,6 +3075,71 @@
    "error": null,
    "metrics": {},
    "metrics_updated": "2026-12-04T16:58:39.562Z"
+  },
+  {
+   "id": "6b157ff9288c645b13318c0d",
+   "channel": "youtube",
+   "status": "scheduled",
+   "due": "2026-12-13T23:00:00.000Z",
+   "sent": null,
+   "first_line": "Barba de brinde no Natal? Quem paga é você.",
+   "text": "Barba de brinde no Natal? Quem paga é você.\n\nCada barba de brinde: R$ 30 que não entram, R$ 3 de produto e 15 minutos de cadeira. Com 25 clientes no combo, são R$ 825 a menos no mês e mais de 6 horas de trabalho de graça. Combo corte + barba a R$ 60: o cliente ganha R$ 10 de desconto e você ainda fica com R$ 17 em cada barba.\n\nVocê dá brinde no fim de ano? Comenta sim ou não 👇\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#barbearia #barbeiro #precificacao #natal #mei\n\nMais contas de preço no canal. Valores de exemplo. Se inscreve pra não perder a próxima conta.",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/31adb65cc2103e1f4edf0e56310696dcb884fd32/producao/semana-2026-12-07/videos/t31.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 39125,
+   "error": null,
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0
+   },
+   "metrics_updated": "2026-12-06T15:32:09.348Z"
+  },
+  {
+   "id": "6b157ff8bad4bd5911ee1c19",
+   "channel": "instagram",
+   "status": "scheduled",
+   "due": "2026-12-13T23:00:00.000Z",
+   "sent": null,
+   "first_line": "Barba de brinde no Natal? Quem paga é você.",
+   "text": "Barba de brinde no Natal? Quem paga é você.\n\nCada barba de brinde: R$ 30 que não entram, R$ 3 de produto e 15 minutos de cadeira. Com 25 clientes no combo, são R$ 825 a menos no mês e mais de 6 horas de trabalho de graça. Combo corte + barba a R$ 60: o cliente ganha R$ 10 de desconto e você ainda fica com R$ 17 em cada barba.\n\nVocê dá brinde no fim de ano? Comenta sim ou não 👇\n\nSegue @rodrigo_gpsdopreco pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#barbearia #barbeiro #precificacao #natal #mei #barbershop",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/31adb65cc2103e1f4edf0e56310696dcb884fd32/producao/semana-2026-12-07/videos/t31.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 39125,
+   "error": null,
+   "metrics": {},
+   "metrics_updated": "2026-12-06T15:32:08.529Z"
+  },
+  {
+   "id": "6b157ff7536c28d427808e1d",
+   "channel": "tiktok",
+   "status": "scheduled",
+   "due": "2026-12-13T23:00:00.000Z",
+   "sent": null,
+   "first_line": "Barba de brinde no Natal? Quem paga é você.",
+   "text": "Barba de brinde no Natal? Quem paga é você.\n\nCada barba de brinde: R$ 30 que não entram, R$ 3 de produto e 15 minutos de cadeira. Com 25 clientes no combo, são R$ 825 a menos no mês e mais de 6 horas de trabalho de graça. Combo corte + barba a R$ 60: o cliente ganha R$ 10 de desconto e você ainda fica com R$ 17 em cada barba.\n\nVocê dá brinde no fim de ano? Comenta sim ou não 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#barbearia #barbeiro #precificacao #natal #mei",
+   "media": [
+    "https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/31adb65cc2103e1f4edf0e56310696dcb884fd32/producao/semana-2026-12-07/videos/t31.mp4"
+   ],
+   "media_kind": "video",
+   "duration_ms": 39125,
+   "error": null,
+   "metrics": {
+    "reactions": 0,
+    "comments": 0,
+    "engagementRate": 0,
+    "views": 0,
+    "shares": 0,
+    "reach": 0,
+    "totalTimeWatched": 0,
+    "averageTimeWatched": 0
+   },
+   "metrics_updated": "2026-12-06T15:32:07.859Z"
   }
  ]
 }
