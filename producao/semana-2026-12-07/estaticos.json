@@ -1,0 +1,151 @@
+{
+ "items": [
+  {
+   "out": "stories/s07",
+   "kind": "story",
+   "slides": [
+    {
+     "t": "story",
+     "kicker": "hoje 12h no reel",
+     "title": "Bolo de andar a *R$ 250*",
+     "body": "dá lucro ou paga pra trabalhar?\n\nÀs 20h: 2 anos sem reajuste no corte?",
+     "size": 104
+    },
+    {
+     "t": "story",
+     "title": "Manda *CONTA* no direct",
+     "body": "Eu te mostro onde a conta\ncostuma vazar.",
+     "end": "@rodrigo_gpsdopreco",
+     "size": 116
+    }
+   ]
+  },
+  {
+   "out": "stories/s08",
+   "kind": "story",
+   "slides": [
+    {
+     "t": "story",
+     "kicker": "hoje 12h no reel",
+     "title": "50 lembrancinhas a *R$ 5*",
+     "body": "quanto sobra da encomenda?\n\nÀs 20h: 12 horas de unha. R$ 10 por hora?",
+     "size": 104
+    },
+    {
+     "t": "story",
+     "title": "Segue e ativa *o sininho*",
+     "body": "Toda semana tem conta de preço\npra confeitaria, barbearia e loja.",
+     "end": "@rodrigo_gpsdopreco",
+     "size": 116
+    }
+   ]
+  },
+  {
+   "out": "stories/s09",
+   "kind": "story",
+   "slides": [
+    {
+     "t": "story",
+     "kicker": "hoje 12h no reel",
+     "title": "Você cobra *certo* no seu bolo?",
+     "body": "faz o teste no vídeo de hoje.\n\nÀs 20h: Trabalhei 3 meses de graça.",
+     "size": 104
+    },
+    {
+     "t": "story",
+     "title": "Salva e *compartilha*",
+     "body": "Manda pra quem cobra no chute.",
+     "end": "@rodrigo_gpsdopreco",
+     "size": 116
+    }
+   ]
+  },
+  {
+   "out": "stories/s10",
+   "kind": "story",
+   "slides": [
+    {
+     "t": "story",
+     "kicker": "hoje 12h no reel",
+     "title": "Lucro por *unidade*",
+     "body": "você sabe quanto sobra em cada doce?\n\nÀs 20h: \"Faz por R$ 80 o bolo de 2 kg?\"",
+     "size": 104
+    },
+    {
+     "t": "story",
+     "title": "Manda *CONTA* no direct",
+     "body": "Eu te mostro onde a conta\ncostuma vazar.",
+     "end": "@rodrigo_gpsdopreco",
+     "size": 116
+    }
+   ]
+  },
+  {
+   "out": "stories/s11",
+   "kind": "story",
+   "slides": [
+    {
+     "t": "story",
+     "kicker": "hoje 12h no reel",
+     "title": "Quiz: quanto vale *1 brigadeiro*?",
+     "body": "responde antes de ver a conta.\n\nÀs 20h: Perdeu R$ 4 no bolo de pote.",
+     "size": 104
+    },
+    {
+     "t": "story",
+     "title": "Segue e ativa *o sininho*",
+     "body": "Toda semana tem conta de preço\npra confeitaria, barbearia e loja.",
+     "end": "@rodrigo_gpsdopreco",
+     "size": 116
+    }
+   ]
+  },
+  {
+   "out": "stories/s12",
+   "kind": "story",
+   "slides": [
+    {
+     "t": "story",
+     "kicker": "hoje 12h no reel",
+     "title": "Atenção, *confeiteira*",
+     "body": "você pode estar trabalhando de graça.\n\nÀs 20h: Quantas peças pra tirar R$ 3.000?",
+     "size": 104
+    },
+    {
+     "t": "story",
+     "title": "Salva e *compartilha*",
+     "body": "Manda pra quem cobra no chute.",
+     "end": "@rodrigo_gpsdopreco",
+     "size": 116
+    }
+   ]
+  },
+  {
+   "out": "stories/s13",
+   "kind": "story",
+   "slides": [
+    {
+     "t": "story",
+     "kicker": "pergunta do dia",
+     "title": "Em que *dia do mês* você começa a lucrar?",
+     "body": "Responde no direct 👇",
+     "size": 104
+    },
+    {
+     "t": "story",
+     "kicker": "hoje 12h e 20h no reel",
+     "title": "Até o *dia 25* você só paga conta",
+     "body": "e às 20h: barba de brinde no Natal,\nquem paga é você.",
+     "size": 104
+    },
+    {
+     "t": "story",
+     "title": "Segue e ativa *o sininho*",
+     "body": "Toda semana tem conta de preço\npra confeitaria, barbearia e loja.",
+     "end": "@rodrigo_gpsdopreco",
+     "size": 116
+    }
+   ]
+  }
+ ]
+}

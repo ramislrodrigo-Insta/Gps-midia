@@ -2454,5 +2454,2071 @@
   ],
   "caption": "12 horas de unha. R$ 10 por hora.\n\nSábado com 8 pés e mãos a R$ 35: R$ 280. O salão fica com 40% (R$ 112) e o material de R$ 48 sai do seu bolso: sobram R$ 120 em 12 horas, R$ 10 por hora. Pra ganhar R$ 20 por hora, você precisa de R$ 36 por cliente; com os 40% do salão, o pé e mão sai a R$ 60.\n\nQuanto você cobra no pé e mão? Comenta o valor 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#salaodebeleza #manicure #unhas #precificacao #mei",
   "voz_usada": "YNOujSUmHtgN6anjqXPf"
+ },
+ {
+  "id": "t29",
+  "dueAt": "2026-12-12T20:00:00-03:00",
+  "pilar": "educativo",
+  "nicho": "loja/revenda",
+  "voz": "viviane",
+  "formato": "estilo claro: gancho de meta 'Quantas X pra tirar R$ 3.000' (molde do t13) + cupom + meta + manchete + app",
+  "gancho_tipo": "pergunta de dinheiro com meta (teste: molde do t13 em outro nicho)",
+  "narrado": true,
+  "estilo": "claro",
+  "bg": "branco",
+  "nicho_selo": "LOJA",
+  "music": "trilha0.m4a",
+  "scenes": [
+   {
+    "type": "headline",
+    "lines": [
+     "Quantas peças",
+     "pra tirar *R$ 3.000*?"
+    ],
+    "who": "cliente",
+    "mood": "neutral",
+    "moods": [
+     {
+      "mood": "shock",
+      "cue": "três",
+      "at": 2.625
+     }
+    ],
+    "charTop": 640,
+    "size": 80,
+    "say": "Quantas peças você precisa vender pra tirar três mil reais no mês?",
+    "voice": "voz/t29-01.mp3",
+    "words": [
+     {
+      "w": "Quantas",
+      "s": 0,
+      "e": 0.453
+     },
+     {
+      "w": "peças",
+      "s": 0.534,
+      "e": 0.859
+     },
+     {
+      "w": "você",
+      "s": 0.894,
+      "e": 1.091
+     },
+     {
+      "w": "precisa",
+      "s": 1.173,
+      "e": 1.591
+     },
+     {
+      "w": "vender",
+      "s": 1.649,
+      "e": 2.055
+     },
+     {
+      "w": "pra",
+      "s": 2.125,
+      "e": 2.264
+     },
+     {
+      "w": "tirar",
+      "s": 2.31,
+      "e": 2.705
+     },
+     {
+      "w": "três",
+      "s": 2.775,
+      "e": 3.077
+     },
+     {
+      "w": "mil",
+      "s": 3.158,
+      "e": 3.286
+     },
+     {
+      "w": "reais",
+      "s": 3.332,
+      "e": 3.657
+     },
+     {
+      "w": "no",
+      "s": 3.715,
+      "e": 3.796
+     },
+     {
+      "w": "mês?",
+      "s": 3.855,
+      "e": 4.377
+     }
+    ],
+    "dur": 4.64
+   },
+   {
+    "type": "receipt",
+    "title": "1 peça a R$ 60",
+    "kicker": "EXEMPLO · REVENDA",
+    "lines": [
+     {
+      "l": "Custo da peça",
+      "v": "R$ 30,00",
+      "cue": "custo",
+      "at": 1.441
+     },
+     {
+      "l": "Sacola e etiqueta",
+      "v": "R$ 2,00",
+      "cue": "sacola",
+      "at": 2.741
+     },
+     {
+      "l": "Maquininha 4%",
+      "v": "R$ 2,40",
+      "cue": "maquininha",
+      "at": 4.053
+     }
+    ],
+    "total": {
+     "l": "SOBRA",
+     "v": "R$ 25,60",
+     "tone": "good",
+     "cue": "sobram",
+     "at": 6.201
+    },
+    "say": "Peça a sessenta. Custo, trinta. Sacola, dois. Maquininha, dois e quarenta. Sobram vinte e cinco e sessenta.",
+    "voice": "voz/t29-02.mp3",
+    "words": [
+     {
+      "w": "Peça",
+      "s": 0.116,
+      "e": 0.488
+     },
+     {
+      "w": "a",
+      "s": 0.511,
+      "e": 0.534
+     },
+     {
+      "w": "sessenta.",
+      "s": 0.592,
+      "e": 1.393
+     },
+     {
+      "w": "Custo,",
+      "s": 1.591,
+      "e": 2.067
+     },
+     {
+      "w": "trinta.",
+      "s": 2.113,
+      "e": 2.752
+     },
+     {
+      "w": "Sacola,",
+      "s": 2.891,
+      "e": 3.576
+     },
+     {
+      "w": "dois.",
+      "s": 3.611,
+      "e": 4.11
+     },
+     {
+      "w": "Maquininha,",
+      "s": 4.203,
+      "e": 4.992
+     },
+     {
+      "w": "dois",
+      "s": 5.039,
+      "e": 5.329
+     },
+     {
+      "w": "e",
+      "s": 5.375,
+      "e": 5.399
+     },
+     {
+      "w": "quarenta.",
+      "s": 5.445,
+      "e": 6.119
+     },
+     {
+      "w": "Sobram",
+      "s": 6.351,
+      "e": 6.757
+     },
+     {
+      "w": "vinte",
+      "s": 6.815,
+      "e": 7.105
+     },
+     {
+      "w": "e",
+      "s": 7.129,
+      "e": 7.152
+     },
+     {
+      "w": "cinco",
+      "s": 7.21,
+      "e": 7.57
+     },
+     {
+      "w": "e",
+      "s": 7.605,
+      "e": 7.628
+     },
+     {
+      "w": "sessenta.",
+      "s": 7.674,
+      "e": 8.406
+     }
+    ],
+    "dur": 8.67
+   },
+   {
+    "type": "char",
+    "who": "cliente",
+    "mood": "neutral",
+    "cards": [
+     {
+      "title": "A meta do mês",
+      "w": 640,
+      "at": 0,
+      "rows": [
+       {
+        "l": "Seu salário",
+        "v": "R$ 3.000",
+        "cue": "salário",
+        "at": 0.686
+       },
+       {
+        "l": "Internet, DAS, anúncio",
+        "v": "R$ 600",
+        "tone": "y",
+        "cue": "seiscentos",
+        "at": 1.51
+       },
+       {
+        "l": "Precisa sobrar",
+        "v": "R$ 3.600",
+        "total": true,
+        "cue": "precisa",
+        "at": 3.124
+       }
+      ]
+     }
+    ],
+    "charTop": 660,
+    "cardsTop": 290,
+    "say": "Três mil de salário mais seiscentos de contas: precisa sobrar três mil e seiscentos.",
+    "voice": "voz/t29-03.mp3",
+    "words": [
+     {
+      "w": "Três",
+      "s": 0.116,
+      "e": 0.441
+     },
+     {
+      "w": "mil",
+      "s": 0.511,
+      "e": 0.65
+     },
+     {
+      "w": "de",
+      "s": 0.708,
+      "e": 0.778
+     },
+     {
+      "w": "salário",
+      "s": 0.836,
+      "e": 1.347
+     },
+     {
+      "w": "mais",
+      "s": 1.405,
+      "e": 1.637
+     },
+     {
+      "w": "seiscentos",
+      "s": 1.66,
+      "e": 2.299
+     },
+     {
+      "w": "de",
+      "s": 2.345,
+      "e": 2.415
+     },
+     {
+      "w": "contas:",
+      "s": 2.484,
+      "e": 3.158
+     },
+     {
+      "w": "precisa",
+      "s": 3.274,
+      "e": 3.726
+     },
+     {
+      "w": "sobrar",
+      "s": 3.773,
+      "e": 4.133
+     },
+     {
+      "w": "três",
+      "s": 4.214,
+      "e": 4.504
+     },
+     {
+      "w": "mil",
+      "s": 4.574,
+      "e": 4.713
+     },
+     {
+      "w": "e",
+      "s": 4.748,
+      "e": 4.771
+     },
+     {
+      "w": "seiscentos.",
+      "s": 4.806,
+      "e": 5.63
+     }
+    ],
+    "dur": 5.88
+   },
+   {
+    "type": "headline",
+    "lines": [
+     "*141 peças*",
+     "no mês."
+    ],
+    "who": "cliente",
+    "mood": "shock",
+    "charTop": 640,
+    "size": 96,
+    "stickers": [
+     {
+      "text": "E se não vender?",
+      "cue": "loja",
+      "top": 540,
+      "rot": -6,
+      "color": "y",
+      "at": 3.908
+     }
+    ],
+    "say": "Dá cento e quarenta e uma peças. Mais de cinco por dia. E se a loja não vende tudo isso?",
+    "voice": "voz/t29-04.mp3",
+    "words": [
+     {
+      "w": "Dá",
+      "s": 0.099,
+      "e": 0.296
+     },
+     {
+      "w": "cento",
+      "s": 0.343,
+      "e": 0.598
+     },
+     {
+      "w": "e",
+      "s": 0.621,
+      "e": 0.645
+     },
+     {
+      "w": "quarenta",
+      "s": 0.703,
+      "e": 1.109
+     },
+     {
+      "w": "e",
+      "s": 1.155,
+      "e": 1.19
+     },
+     {
+      "w": "uma",
+      "s": 1.225,
+      "e": 1.364
+     },
+     {
+      "w": "peças.",
+      "s": 1.422,
+      "e": 1.968
+     },
+     {
+      "w": "Mais",
+      "s": 2.084,
+      "e": 2.386
+     },
+     {
+      "w": "de",
+      "s": 2.409,
+      "e": 2.479
+     },
+     {
+      "w": "cinco",
+      "s": 2.537,
+      "e": 2.827
+     },
+     {
+      "w": "por",
+      "s": 2.885,
+      "e": 3.036
+     },
+     {
+      "w": "dia.",
+      "s": 3.094,
+      "e": 3.501
+     },
+     {
+      "w": "E",
+      "s": 3.663,
+      "e": 3.744
+     },
+     {
+      "w": "se",
+      "s": 3.86,
+      "e": 3.93
+     },
+     {
+      "w": "a",
+      "s": 3.977,
+      "e": 4.0
+     },
+     {
+      "w": "loja",
+      "s": 4.058,
+      "e": 4.313
+     },
+     {
+      "w": "não",
+      "s": 4.348,
+      "e": 4.476
+     },
+     {
+      "w": "vende",
+      "s": 4.511,
+      "e": 4.743
+     },
+     {
+      "w": "tudo",
+      "s": 4.801,
+      "e": 5.033
+     },
+     {
+      "w": "isso?",
+      "s": 5.103,
+      "e": 5.451
+     }
+    ],
+    "dur": 5.68
+   },
+   {
+    "type": "app",
+    "sub": "meta",
+    "timer": 5,
+    "kicker": "EXEMPLO · REVENDA",
+    "cards": [
+     {
+      "label": "1 · Peça a R$ 70: sobra",
+      "value": "R$ 35,20",
+      "sub": "custo, sacola e 4% de taxa",
+      "at": 0
+     },
+     {
+      "label": "2 · Peças pra tirar R$ 3.000",
+      "value": "103 peças",
+      "sub": "38 peças a menos",
+      "tone": "good",
+      "color": "good",
+      "cue": "bastam",
+      "at": 3.252
+     }
+    ],
+    "say": "Com a peça a setenta, sobram trinta e cinco e vinte. Bastam cento e três peças: trinta e oito a menos.",
+    "voice": "voz/t29-05.mp3",
+    "words": [
+     {
+      "w": "Com",
+      "s": 0.082,
+      "e": 0.244
+     },
+     {
+      "w": "a",
+      "s": 0.314,
+      "e": 0.337
+     },
+     {
+      "w": "peça",
+      "s": 0.395,
+      "e": 0.674
+     },
+     {
+      "w": "a",
+      "s": 0.709,
+      "e": 0.743
+     },
+     {
+      "w": "setenta,",
+      "s": 0.801,
+      "e": 1.382
+     },
+     {
+      "w": "sobram",
+      "s": 1.405,
+      "e": 1.719
+     },
+     {
+      "w": "trinta",
+      "s": 1.777,
+      "e": 2.055
+     },
+     {
+      "w": "e",
+      "s": 2.09,
+      "e": 2.125
+     },
+     {
+      "w": "cinco",
+      "s": 2.148,
+      "e": 2.415
+     },
+     {
+      "w": "e",
+      "s": 2.45,
+      "e": 2.473
+     },
+     {
+      "w": "vinte.",
+      "s": 2.531,
+      "e": 3.042
+     },
+     {
+      "w": "Bastam",
+      "s": 3.402,
+      "e": 3.843
+     },
+     {
+      "w": "cento",
+      "s": 3.901,
+      "e": 4.168
+     },
+     {
+      "w": "e",
+      "s": 4.192,
+      "e": 4.215
+     },
+     {
+      "w": "três",
+      "s": 4.261,
+      "e": 4.493
+     },
+     {
+      "w": "peças:",
+      "s": 4.551,
+      "e": 5.051
+     },
+     {
+      "w": "trinta",
+      "s": 5.167,
+      "e": 5.561
+     },
+     {
+      "w": "e",
+      "s": 5.62,
+      "e": 5.666
+     },
+     {
+      "w": "oito",
+      "s": 5.712,
+      "e": 5.968
+     },
+     {
+      "w": "a",
+      "s": 6.014,
+      "e": 6.038
+     },
+     {
+      "w": "menos.",
+      "s": 6.084,
+      "e": 6.607
+     }
+    ],
+    "dur": 6.83
+   },
+   {
+    "type": "end",
+    "question": "Quantas *peças* você vende por mês? Comenta!",
+    "say": "Quantas peças você vende por mês? Comenta o número. Curte, compartilha com quem precisa, e segue pra mais contas.",
+    "voice": "voz/t29-06.mp3",
+    "words": [
+     {
+      "w": "Quantas",
+      "s": 0.069,
+      "e": 0.44
+     },
+     {
+      "w": "peças",
+      "s": 0.522,
+      "e": 0.835
+     },
+     {
+      "w": "você",
+      "s": 0.882,
+      "e": 1.091
+     },
+     {
+      "w": "vende",
+      "s": 1.183,
+      "e": 1.416
+     },
+     {
+      "w": "por",
+      "s": 1.462,
+      "e": 1.59
+     },
+     {
+      "w": "mês?",
+      "s": 1.648,
+      "e": 2.043
+     },
+     {
+      "w": "Comenta",
+      "s": 2.159,
+      "e": 2.611
+     },
+     {
+      "w": "o",
+      "s": 2.635,
+      "e": 2.658
+     },
+     {
+      "w": "número.",
+      "s": 2.704,
+      "e": 3.18
+     },
+     {
+      "w": "Curte,",
+      "s": 3.343,
+      "e": 3.796
+     },
+     {
+      "w": "compartilha",
+      "s": 3.819,
+      "e": 4.411
+     },
+     {
+      "w": "com",
+      "s": 4.457,
+      "e": 4.585
+     },
+     {
+      "w": "quem",
+      "s": 4.655,
+      "e": 4.794
+     },
+     {
+      "w": "precisa,",
+      "s": 4.841,
+      "e": 5.456
+     },
+     {
+      "w": "e",
+      "s": 5.491,
+      "e": 5.549
+     },
+     {
+      "w": "segue",
+      "s": 5.63,
+      "e": 5.897
+     },
+     {
+      "w": "pra",
+      "s": 5.944,
+      "e": 6.071
+     },
+     {
+      "w": "mais",
+      "s": 6.118,
+      "e": 6.28
+     },
+     {
+      "w": "contas.",
+      "s": 6.35,
+      "e": 7.035
+     }
+    ],
+    "dur": 7.88
+   }
+  ],
+  "caption": "Quantas peças pra tirar R$ 3.000 no mês?\n\nPeça a R$ 60: tirando custo da peça, sacola e maquininha, sobram R$ 25,60. Pra tirar R$ 3.000 de salário e pagar R$ 600 de contas, são 141 peças no mês. A R$ 70, sobram R$ 35,20 e bastam 103: 38 peças a menos.\n\nQuantas peças você vende por mês? Comenta o número 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#revenda #lojaderoupas #precificacao #mei #empreendedorismo",
+  "yt_title": "Quantas peças vender pra tirar R$ 3.000? Preço de revenda #shorts",
+  "voz_usada": "RPK3rjRcGgrmLKag7pHZ"
+ },
+ {
+  "id": "t30",
+  "dueAt": "2026-12-13T12:00:00-03:00",
+  "pilar": "educativo",
+  "nicho": "educativo (ponto de equilíbrio, MEI)",
+  "voz": "roberta",
+  "formato": "estilo claro: manchete de dor + cupom + contas do mês + manchete da conta + cards de lucro",
+  "gancho_tipo": "dor direta com data ('até o dia 25')",
+  "narrado": true,
+  "estilo": "claro",
+  "bg": "blush",
+  "nicho_selo": "MEI",
+  "music": "trilha1.m4a",
+  "scenes": [
+   {
+    "type": "headline",
+    "lines": [
+     "Até o *dia 25*",
+     "você _só paga conta_."
+    ],
+    "who": "cliente",
+    "mood": "sad",
+    "charTop": 660,
+    "size": 78,
+    "say": "Até o dia vinte e cinco, cada venda sua só paga conta.",
+    "voice": "voz/t30-01.mp3",
+    "words": [
+     {
+      "w": "Até",
+      "s": 0,
+      "e": 0.255
+     },
+     {
+      "w": "o",
+      "s": 0.313,
+      "e": 0.348
+     },
+     {
+      "w": "dia",
+      "s": 0.406,
+      "e": 0.569
+     },
+     {
+      "w": "vinte",
+      "s": 0.615,
+      "e": 0.882
+     },
+     {
+      "w": "e",
+      "s": 0.906,
+      "e": 0.929
+     },
+     {
+      "w": "cinco,",
+      "s": 0.975,
+      "e": 1.324
+     },
+     {
+      "w": "cada",
+      "s": 1.347,
+      "e": 1.602
+     },
+     {
+      "w": "venda",
+      "s": 1.66,
+      "e": 1.927
+     },
+     {
+      "w": "sua",
+      "s": 1.997,
+      "e": 2.183
+     },
+     {
+      "w": "só",
+      "s": 2.229,
+      "e": 2.345
+     },
+     {
+      "w": "paga",
+      "s": 2.403,
+      "e": 2.659
+     },
+     {
+      "w": "conta.",
+      "s": 2.717,
+      "e": 3.32
+     }
+    ],
+    "dur": 3.65
+   },
+   {
+    "type": "receipt",
+    "title": "De cada R$ 100 vendidos",
+    "kicker": "EXEMPLO · MEI",
+    "lines": [
+     {
+      "l": "Mercadoria",
+      "v": "R$ 50,00",
+      "cue": "cinquenta",
+      "at": 1.528
+     },
+     {
+      "l": "Taxa e embalagem",
+      "v": "R$ 10,00",
+      "cue": "dez",
+      "at": 3.188
+     }
+    ],
+    "total": {
+     "l": "SOBRA",
+     "v": "R$ 40,00",
+     "tone": "good",
+     "cue": "sobram",
+     "at": 4.512
+    },
+    "say": "De cada cem vendidos, cinquenta vão pra mercadoria e dez pra taxa. Sobram quarenta.",
+    "voice": "voz/t30-02.mp3",
+    "words": [
+     {
+      "w": "De",
+      "s": 0.18,
+      "e": 0.296
+     },
+     {
+      "w": "cada",
+      "s": 0.343,
+      "e": 0.61
+     },
+     {
+      "w": "cem",
+      "s": 0.656,
+      "e": 0.807
+     },
+     {
+      "w": "vendidos,",
+      "s": 0.877,
+      "e": 1.62
+     },
+     {
+      "w": "cinquenta",
+      "s": 1.678,
+      "e": 2.189
+     },
+     {
+      "w": "vão",
+      "s": 2.224,
+      "e": 2.351
+     },
+     {
+      "w": "pra",
+      "s": 2.386,
+      "e": 2.479
+     },
+     {
+      "w": "mercadoria",
+      "s": 2.514,
+      "e": 3.164
+     },
+     {
+      "w": "e",
+      "s": 3.222,
+      "e": 3.28
+     },
+     {
+      "w": "dez",
+      "s": 3.338,
+      "e": 3.536
+     },
+     {
+      "w": "pra",
+      "s": 3.594,
+      "e": 3.721
+     },
+     {
+      "w": "taxa.",
+      "s": 3.779,
+      "e": 4.302
+     },
+     {
+      "w": "Sobram",
+      "s": 4.662,
+      "e": 4.999
+     },
+     {
+      "w": "quarenta.",
+      "s": 5.045,
+      "e": 5.776
+     }
+    ],
+    "dur": 6.03
+   },
+   {
+    "type": "char",
+    "who": "cliente",
+    "mood": "neutral",
+    "cards": [
+     {
+      "title": "Contas do mês",
+      "w": 640,
+      "at": 0,
+      "rows": [
+       {
+        "l": "Aluguel e luz",
+        "v": "R$ 1.500",
+        "cue": "aluguel",
+        "at": 0
+       },
+       {
+        "l": "Internet e DAS",
+        "v": "R$ 500",
+        "cue": "internet",
+        "at": 2.456
+       },
+       {
+        "l": "Seu salário",
+        "v": "R$ 2.000",
+        "cue": "salário",
+        "at": 5.034
+       },
+       {
+        "l": "Total",
+        "v": "R$ 4.000",
+        "total": true,
+        "tone": "bad",
+        "cue": "total",
+        "at": 6.381
+       }
+      ]
+     }
+    ],
+    "charTop": 660,
+    "cardsTop": 280,
+    "say": "Aluguel e luz, mil e quinhentos. Internet e imposto, quinhentos. Seu salário, dois mil. Total: quatro mil.",
+    "voice": "voz/t30-03.mp3",
+    "words": [
+     {
+      "w": "Aluguel",
+      "s": 0.099,
+      "e": 0.552
+     },
+     {
+      "w": "e",
+      "s": 0.61,
+      "e": 0.633
+     },
+     {
+      "w": "luz,",
+      "s": 0.679,
+      "e": 1.109
+     },
+     {
+      "w": "mil",
+      "s": 1.225,
+      "e": 1.411
+     },
+     {
+      "w": "e",
+      "s": 1.492,
+      "e": 1.55
+     },
+     {
+      "w": "quinhentos.",
+      "s": 1.608,
+      "e": 2.339
+     },
+     {
+      "w": "Internet",
+      "s": 2.606,
+      "e": 3.141
+     },
+     {
+      "w": "e",
+      "s": 3.222,
+      "e": 3.245
+     },
+     {
+      "w": "imposto,",
+      "s": 3.303,
+      "e": 3.826
+     },
+     {
+      "w": "quinhentos.",
+      "s": 3.86,
+      "e": 4.708
+     },
+     {
+      "w": "Seu",
+      "s": 4.94,
+      "e": 5.149
+     },
+     {
+      "w": "salário,",
+      "s": 5.184,
+      "e": 5.648
+     },
+     {
+      "w": "dois",
+      "s": 5.672,
+      "e": 5.939
+     },
+     {
+      "w": "mil.",
+      "s": 6.008,
+      "e": 6.368
+     },
+     {
+      "w": "Total:",
+      "s": 6.531,
+      "e": 7.123
+     },
+     {
+      "w": "quatro",
+      "s": 7.285,
+      "e": 7.633
+     },
+     {
+      "w": "mil.",
+      "s": 7.68,
+      "e": 7.993
+     }
+    ],
+    "dur": 8.22
+   },
+   {
+    "type": "headline",
+    "lines": [
+     "R$ 4.000 ÷ 40%",
+     "= *R$ 10.000*"
+    ],
+    "who": "cliente",
+    "mood": "shock",
+    "charTop": 680,
+    "size": 84,
+    "stickers": [
+     {
+      "text": "Ponto de equilíbrio",
+      "cue": "ponto",
+      "top": 560,
+      "rot": -5,
+      "color": "y",
+      "at": 5.063
+     }
+    ],
+    "say": "Quatro mil dividido por quarenta por cento: precisa vender dez mil só pra empatar. É o ponto de equilíbrio.",
+    "voice": "voz/t30-04.mp3",
+    "words": [
+     {
+      "w": "Quatro",
+      "s": 0.081,
+      "e": 0.441
+     },
+     {
+      "w": "mil",
+      "s": 0.487,
+      "e": 0.615
+     },
+     {
+      "w": "dividido",
+      "s": 0.661,
+      "e": 1.033
+     },
+     {
+      "w": "por",
+      "s": 1.079,
+      "e": 1.184
+     },
+     {
+      "w": "quarenta",
+      "s": 1.23,
+      "e": 1.579
+     },
+     {
+      "w": "por",
+      "s": 1.625,
+      "e": 1.741
+     },
+     {
+      "w": "cento:",
+      "s": 1.788,
+      "e": 2.31
+     },
+     {
+      "w": "precisa",
+      "s": 2.542,
+      "e": 2.914
+     },
+     {
+      "w": "vender",
+      "s": 2.949,
+      "e": 3.239
+     },
+     {
+      "w": "dez",
+      "s": 3.309,
+      "e": 3.529
+     },
+     {
+      "w": "mil",
+      "s": 3.61,
+      "e": 3.726
+     },
+     {
+      "w": "só",
+      "s": 3.773,
+      "e": 3.877
+     },
+     {
+      "w": "pra",
+      "s": 3.924,
+      "e": 4.028
+     },
+     {
+      "w": "empatar.",
+      "s": 4.052,
+      "e": 4.713
+     },
+     {
+      "w": "É",
+      "s": 5.027,
+      "e": 5.096
+     },
+     {
+      "w": "o",
+      "s": 5.154,
+      "e": 5.178
+     },
+     {
+      "w": "ponto",
+      "s": 5.213,
+      "e": 5.456
+     },
+     {
+      "w": "de",
+      "s": 5.503,
+      "e": 5.561
+     },
+     {
+      "w": "equilíbrio.",
+      "s": 5.584,
+      "e": 6.257
+     }
+    ],
+    "dur": 6.48
+   },
+   {
+    "type": "char",
+    "who": "cliente",
+    "mood": "neutral",
+    "moods": [
+     {
+      "mood": "happy",
+      "cue": "lucro",
+      "at": 3.728
+     }
+    ],
+    "cards": [
+     {
+      "big": {
+       "label": "Vende no mês",
+       "value": "R$ 12.000",
+       "tone": "good"
+      },
+      "w": 560,
+      "at": 0,
+      "until_cue": "lucro",
+      "until": 3.728
+     },
+     {
+      "big": {
+       "label": "Lucro do mês",
+       "value": "R$ 800",
+       "tone": "bad"
+      },
+      "w": 560,
+      "cue": "lucro",
+      "at": 3.728
+     }
+    ],
+    "charTop": 640,
+    "cardsTop": 280,
+    "stickers": [
+     {
+      "text": "Só depois do dia 25",
+      "cue": "vinte",
+      "top": 545,
+      "rot": -5,
+      "color": "y",
+      "at": 2.532
+     }
+    ],
+    "say": "Vendendo doze mil, você só passa dos dez mil no dia vinte e cinco. O lucro do mês é oitocentos.",
+    "voice": "voz/t30-05.mp3",
+    "words": [
+     {
+      "w": "Vendendo",
+      "s": 0.07,
+      "e": 0.488
+     },
+     {
+      "w": "doze",
+      "s": 0.534,
+      "e": 0.813
+     },
+     {
+      "w": "mil,",
+      "s": 0.859,
+      "e": 0.999
+     },
+     {
+      "w": "você",
+      "s": 1.022,
+      "e": 1.184
+     },
+     {
+      "w": "só",
+      "s": 1.254,
+      "e": 1.37
+     },
+     {
+      "w": "passa",
+      "s": 1.428,
+      "e": 1.684
+     },
+     {
+      "w": "dos",
+      "s": 1.718,
+      "e": 1.869
+     },
+     {
+      "w": "dez",
+      "s": 1.951,
+      "e": 2.148
+     },
+     {
+      "w": "mil",
+      "s": 2.218,
+      "e": 2.345
+     },
+     {
+      "w": "no",
+      "s": 2.38,
+      "e": 2.45
+     },
+     {
+      "w": "dia",
+      "s": 2.508,
+      "e": 2.647
+     },
+     {
+      "w": "vinte",
+      "s": 2.682,
+      "e": 2.926
+     },
+     {
+      "w": "e",
+      "s": 2.949,
+      "e": 2.972
+     },
+     {
+      "w": "cinco.",
+      "s": 3.019,
+      "e": 3.564
+     },
+     {
+      "w": "O",
+      "s": 3.727,
+      "e": 3.797
+     },
+     {
+      "w": "lucro",
+      "s": 3.878,
+      "e": 4.122
+     },
+     {
+      "w": "do",
+      "s": 4.168,
+      "e": 4.226
+     },
+     {
+      "w": "mês",
+      "s": 4.284,
+      "e": 4.482
+     },
+     {
+      "w": "é",
+      "s": 4.54,
+      "e": 4.563
+     },
+     {
+      "w": "oitocentos.",
+      "s": 4.586,
+      "e": 5.492
+     }
+    ],
+    "dur": 5.78
+   },
+   {
+    "type": "end",
+    "question": "Em que *dia do mês* você começa a lucrar?",
+    "say": "Você sabe em que dia do mês começa a lucrar? Comenta o dia. Curte, compartilha com quem precisa, e segue pra mais contas.",
+    "voice": "voz/t30-06.mp3",
+    "words": [
+     {
+      "w": "Você",
+      "s": 0.134,
+      "e": 0.343
+     },
+     {
+      "w": "sabe",
+      "s": 0.412,
+      "e": 0.656
+     },
+     {
+      "w": "em",
+      "s": 0.68,
+      "e": 0.726
+     },
+     {
+      "w": "que",
+      "s": 0.772,
+      "e": 0.923
+     },
+     {
+      "w": "dia",
+      "s": 0.993,
+      "e": 1.26
+     },
+     {
+      "w": "do",
+      "s": 1.318,
+      "e": 1.399
+     },
+     {
+      "w": "mês",
+      "s": 1.469,
+      "e": 1.632
+     },
+     {
+      "w": "começa",
+      "s": 1.69,
+      "e": 2.003
+     },
+     {
+      "w": "a",
+      "s": 2.026,
+      "e": 2.049
+     },
+     {
+      "w": "lucrar?",
+      "s": 2.084,
+      "e": 2.56
+     },
+     {
+      "w": "Comenta",
+      "s": 2.63,
+      "e": 3.002
+     },
+     {
+      "w": "o",
+      "s": 3.025,
+      "e": 3.048
+     },
+     {
+      "w": "dia.",
+      "s": 3.118,
+      "e": 3.478
+     },
+     {
+      "w": "Curte,",
+      "s": 3.675,
+      "e": 4.244
+     },
+     {
+      "w": "compartilha",
+      "s": 4.267,
+      "e": 4.859
+     },
+     {
+      "w": "com",
+      "s": 4.894,
+      "e": 5.01
+     },
+     {
+      "w": "quem",
+      "s": 5.056,
+      "e": 5.196
+     },
+     {
+      "w": "precisa,",
+      "s": 5.231,
+      "e": 5.858
+     },
+     {
+      "w": "e",
+      "s": 5.881,
+      "e": 5.927
+     },
+     {
+      "w": "segue",
+      "s": 5.985,
+      "e": 6.241
+     },
+     {
+      "w": "pra",
+      "s": 6.276,
+      "e": 6.392
+     },
+     {
+      "w": "mais",
+      "s": 6.438,
+      "e": 6.601
+     },
+     {
+      "w": "contas.",
+      "s": 6.67,
+      "e": 7.425
+     }
+    ],
+    "dur": 8.26
+   }
+  ],
+  "caption": "Até o dia 25, você só paga conta.\n\nDe cada R$ 100 vendidos, sobram R$ 40 depois de mercadoria, taxa e embalagem. Com R$ 4.000 de contas no mês (aluguel, luz, internet, DAS e o seu salário), você precisa vender R$ 10.000 só pra empatar: é o ponto de equilíbrio. Vendendo R$ 12.000, você só passa dele no dia 25 e o lucro do mês é R$ 800.\n\nVocê sabe em que dia do mês começa a lucrar? Comenta o dia 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#precificacao #pontodeequilibrio #mei #empreendedorismo #pequenosnegocios",
+  "yt_title": "Ponto de equilíbrio: até o dia 25 você só paga conta #shorts",
+  "voz_usada": "RGymW84CSmfVugnA5tvA"
+ },
+ {
+  "id": "t31",
+  "dueAt": "2026-12-13T20:00:00-03:00",
+  "pilar": "dor",
+  "nicho": "barbearia",
+  "voz": "victor",
+  "formato": "estilo claro: manchete + cupom da perda + personagem com cards + app com o combo certo",
+  "gancho_tipo": "pergunta de dor sazonal (brinde de Natal)",
+  "narrado": true,
+  "estilo": "claro",
+  "bg": "creme",
+  "nicho_selo": "BARBEARIA",
+  "music": "trilha0.m4a",
+  "scenes": [
+   {
+    "type": "headline",
+    "lines": [
+     "Barba de *brinde*",
+     "no Natal?"
+    ],
+    "who": "beto",
+    "mood": "happy",
+    "moods": [
+     {
+      "mood": "sad",
+      "cue": "quem",
+      "at": 2.311
+     }
+    ],
+    "charTop": 640,
+    "size": 84,
+    "say": "Barba de brinde no combo de Natal? Quem paga é você.",
+    "voice": "voz/t31-01.mp3",
+    "words": [
+     {
+      "w": "Barba",
+      "s": 0,
+      "e": 0.488
+     },
+     {
+      "w": "de",
+      "s": 0.534,
+      "e": 0.615
+     },
+     {
+      "w": "brinde",
+      "s": 0.673,
+      "e": 1.01
+     },
+     {
+      "w": "no",
+      "s": 1.068,
+      "e": 1.149
+     },
+     {
+      "w": "combo",
+      "s": 1.219,
+      "e": 1.474
+     },
+     {
+      "w": "de",
+      "s": 1.509,
+      "e": 1.567
+     },
+     {
+      "w": "Natal?",
+      "s": 1.625,
+      "e": 2.148
+     },
+     {
+      "w": "Quem",
+      "s": 2.461,
+      "e": 2.659
+     },
+     {
+      "w": "paga",
+      "s": 2.752,
+      "e": 3.204
+     },
+     {
+      "w": "é",
+      "s": 3.32,
+      "e": 3.39
+     },
+     {
+      "w": "você.",
+      "s": 3.46,
+      "e": 4.04
+     }
+    ],
+    "dur": 4.43
+   },
+   {
+    "type": "receipt",
+    "title": "1 barba de brinde",
+    "kicker": "PERDA REAL · EXEMPLO",
+    "lines": [
+     {
+      "l": "Barba não cobrada",
+      "v": "R$ 30,00",
+      "cue": "trinta",
+      "at": 1.696
+     },
+     {
+      "l": "Produto e toalha",
+      "v": "R$ 3,00",
+      "cue": "três",
+      "at": 3.321
+     },
+     {
+      "l": "Cadeira ocupada",
+      "v": "15 min",
+      "cue": "quinze",
+      "at": 4.61
+     }
+    ],
+    "total": {
+     "l": "PERDA",
+     "v": "R$ 33,00",
+     "tone": "bad",
+     "cue": "perda",
+     "at": 6.328
+    },
+    "say": "Cada barba de brinde: trinta reais que não entram, três de produto e quinze minutos de cadeira. Perda: trinta e três.",
+    "voice": "voz/t31-02.mp3",
+    "words": [
+     {
+      "w": "Cada",
+      "s": 0.244,
+      "e": 0.604
+     },
+     {
+      "w": "barba",
+      "s": 0.662,
+      "e": 0.94
+     },
+     {
+      "w": "de",
+      "s": 0.975,
+      "e": 1.033
+     },
+     {
+      "w": "brinde:",
+      "s": 1.091,
+      "e": 1.614
+     },
+     {
+      "w": "trinta",
+      "s": 1.846,
+      "e": 2.218
+     },
+     {
+      "w": "reais",
+      "s": 2.264,
+      "e": 2.543
+     },
+     {
+      "w": "que",
+      "s": 2.601,
+      "e": 2.67
+     },
+     {
+      "w": "não",
+      "s": 2.717,
+      "e": 2.868
+     },
+     {
+      "w": "entram,",
+      "s": 2.926,
+      "e": 3.39
+     },
+     {
+      "w": "três",
+      "s": 3.471,
+      "e": 3.773
+     },
+     {
+      "w": "de",
+      "s": 3.808,
+      "e": 3.866
+     },
+     {
+      "w": "produto",
+      "s": 3.924,
+      "e": 4.47
+     },
+     {
+      "w": "e",
+      "s": 4.563,
+      "e": 4.679
+     },
+     {
+      "w": "quinze",
+      "s": 4.76,
+      "e": 5.062
+     },
+     {
+      "w": "minutos",
+      "s": 5.108,
+      "e": 5.515
+     },
+     {
+      "w": "de",
+      "s": 5.55,
+      "e": 5.608
+     },
+     {
+      "w": "cadeira.",
+      "s": 5.654,
+      "e": 6.281
+     },
+     {
+      "w": "Perda:",
+      "s": 6.478,
+      "e": 7.036
+     },
+     {
+      "w": "trinta",
+      "s": 7.198,
+      "e": 7.558
+     },
+     {
+      "w": "e",
+      "s": 7.593,
+      "e": 7.616
+     },
+     {
+      "w": "três.",
+      "s": 7.663,
+      "e": 8.197
+     }
+    ],
+    "dur": 8.5
+   },
+   {
+    "type": "char",
+    "who": "beto",
+    "mood": "neutral",
+    "moods": [
+     {
+      "mood": "shock",
+      "cue": "oitocentos",
+      "at": 2.875
+     }
+    ],
+    "cards": [
+     {
+      "big": {
+       "label": "Clientes no combo",
+       "value": "25",
+       "tone": "ink"
+      },
+      "w": 520,
+      "at": 0,
+      "until_cue": "oitocentos",
+      "until": 2.875
+     },
+     {
+      "big": {
+       "label": "No fim do mês",
+       "value": "−R$ 825",
+       "tone": "bad"
+      },
+      "w": 520,
+      "cue": "oitocentos",
+      "at": 2.875
+     }
+    ],
+    "charTop": 640,
+    "cardsTop": 280,
+    "stickers": [
+     {
+      "text": "6 horas de graça",
+      "cue": "seis",
+      "top": 545,
+      "rot": -5,
+      "color": "y",
+      "at": 6.044
+     }
+    ],
+    "say": "Vinte e cinco clientes pegaram o combo. São oitocentos e vinte e cinco reais a menos e seis horas de trabalho de graça.",
+    "voice": "voz/t31-03.mp3",
+    "words": [
+     {
+      "w": "Vinte",
+      "s": 0.157,
+      "e": 0.494
+     },
+     {
+      "w": "e",
+      "s": 0.517,
+      "e": 0.54
+     },
+     {
+      "w": "cinco",
+      "s": 0.587,
+      "e": 0.877
+     },
+     {
+      "w": "clientes",
+      "s": 0.923,
+      "e": 1.353
+     },
+     {
+      "w": "pegaram",
+      "s": 1.423,
+      "e": 1.841
+     },
+     {
+      "w": "o",
+      "s": 1.899,
+      "e": 1.922
+     },
+     {
+      "w": "combo.",
+      "s": 1.98,
+      "e": 2.491
+     },
+     {
+      "w": "São",
+      "s": 2.723,
+      "e": 2.978
+     },
+     {
+      "w": "oitocentos",
+      "s": 3.025,
+      "e": 3.791
+     },
+     {
+      "w": "e",
+      "s": 3.907,
+      "e": 4.023
+     },
+     {
+      "w": "vinte",
+      "s": 4.104,
+      "e": 4.383
+     },
+     {
+      "w": "e",
+      "s": 4.418,
+      "e": 4.441
+     },
+     {
+      "w": "cinco",
+      "s": 4.487,
+      "e": 4.813
+     },
+     {
+      "w": "reais",
+      "s": 4.871,
+      "e": 5.207
+     },
+     {
+      "w": "a",
+      "s": 5.289,
+      "e": 5.312
+     },
+     {
+      "w": "menos",
+      "s": 5.37,
+      "e": 5.834
+     },
+     {
+      "w": "e",
+      "s": 5.997,
+      "e": 6.113
+     },
+     {
+      "w": "seis",
+      "s": 6.194,
+      "e": 6.484
+     },
+     {
+      "w": "horas",
+      "s": 6.566,
+      "e": 6.902
+     },
+     {
+      "w": "de",
+      "s": 6.949,
+      "e": 7.007
+     },
+     {
+      "w": "trabalho",
+      "s": 7.065,
+      "e": 7.518
+     },
+     {
+      "w": "de",
+      "s": 7.564,
+      "e": 7.622
+     },
+     {
+      "w": "graça.",
+      "s": 7.669,
+      "e": 8.33
+     }
+    ],
+    "dur": 8.93
+   },
+   {
+    "type": "app",
+    "sub": "combo de Natal",
+    "timer": 5,
+    "kicker": "EXEMPLO · BARBEARIA",
+    "cards": [
+     {
+      "label": "1 · Combo corte + barba",
+      "value": "R$ 60,00",
+      "sub": "R$ 10 de desconto, não R$ 30",
+      "at": 0
+     },
+     {
+      "label": "2 · Sobra na barba",
+      "value": "R$ 17,00",
+      "sub": "em vez de perder R$ 3",
+      "tone": "good",
+      "color": "good",
+      "cue": "dezessete",
+      "at": 5.945
+     }
+    ],
+    "say": "Faz o combo a sessenta. O cliente ganha dez de desconto e você ainda ganha dezessete em cada barba.",
+    "voice": "voz/t31-04.mp3",
+    "words": [
+     {
+      "w": "Faz",
+      "s": 0.453,
+      "e": 0.697
+     },
+     {
+      "w": "o",
+      "s": 0.79,
+      "e": 0.824
+     },
+     {
+      "w": "combo",
+      "s": 0.894,
+      "e": 1.231
+     },
+     {
+      "w": "a",
+      "s": 1.266,
+      "e": 1.289
+     },
+     {
+      "w": "sessenta.",
+      "s": 1.335,
+      "e": 2.136
+     },
+     {
+      "w": "O",
+      "s": 2.554,
+      "e": 2.636
+     },
+     {
+      "w": "cliente",
+      "s": 2.717,
+      "e": 3.112
+     },
+     {
+      "w": "ganha",
+      "s": 3.158,
+      "e": 3.402
+     },
+     {
+      "w": "dez",
+      "s": 3.483,
+      "e": 3.727
+     },
+     {
+      "w": "de",
+      "s": 3.808,
+      "e": 3.878
+     },
+     {
+      "w": "desconto",
+      "s": 3.948,
+      "e": 4.644
+     },
+     {
+      "w": "e",
+      "s": 5.004,
+      "e": 5.12
+     },
+     {
+      "w": "você",
+      "s": 5.178,
+      "e": 5.434
+     },
+     {
+      "w": "ainda",
+      "s": 5.492,
+      "e": 5.724
+     },
+     {
+      "w": "ganha",
+      "s": 5.782,
+      "e": 6.037
+     },
+     {
+      "w": "dezessete",
+      "s": 6.095,
+      "e": 6.711
+     },
+     {
+      "w": "em",
+      "s": 6.734,
+      "e": 6.78
+     },
+     {
+      "w": "cada",
+      "s": 6.85,
+      "e": 7.105
+     },
+     {
+      "w": "barba.",
+      "s": 7.164,
+      "e": 7.756
+     }
+    ],
+    "dur": 8.09
+   },
+   {
+    "type": "end",
+    "question": "Você dá *brinde* no fim de ano? Comenta!",
+    "say": "Você dá brinde no fim de ano? Comenta sim ou não. Curte, compartilha com quem precisa, e segue pra mais contas.",
+    "voice": "voz/t31-05.mp3",
+    "words": [
+     {
+      "w": "Você",
+      "s": 0.18,
+      "e": 0.435
+     },
+     {
+      "w": "dá",
+      "s": 0.505,
+      "e": 0.598
+     },
+     {
+      "w": "brinde",
+      "s": 0.667,
+      "e": 0.992
+     },
+     {
+      "w": "no",
+      "s": 1.05,
+      "e": 1.132
+     },
+     {
+      "w": "fim",
+      "s": 1.178,
+      "e": 1.317
+     },
+     {
+      "w": "de",
+      "s": 1.364,
+      "e": 1.445
+     },
+     {
+      "w": "ano?",
+      "s": 1.503,
+      "e": 1.886
+     },
+     {
+      "w": "Comenta",
+      "s": 2.2,
+      "e": 2.687
+     },
+     {
+      "w": "sim",
+      "s": 2.757,
+      "e": 2.954
+     },
+     {
+      "w": "ou",
+      "s": 3.024,
+      "e": 3.082
+     },
+     {
+      "w": "não.",
+      "s": 3.14,
+      "e": 3.5
+     },
+     {
+      "w": "Curte,",
+      "s": 3.813,
+      "e": 4.429
+     },
+     {
+      "w": "compartilha",
+      "s": 4.545,
+      "e": 5.23
+     },
+     {
+      "w": "com",
+      "s": 5.276,
+      "e": 5.392
+     },
+     {
+      "w": "quem",
+      "s": 5.45,
+      "e": 5.59
+     },
+     {
+      "w": "precisa,",
+      "s": 5.636,
+      "e": 6.403
+     },
+     {
+      "w": "e",
+      "s": 6.635,
+      "e": 6.751
+     },
+     {
+      "w": "segue",
+      "s": 6.82,
+      "e": 7.111
+     },
+     {
+      "w": "pra",
+      "s": 7.157,
+      "e": 7.273
+     },
+     {
+      "w": "mais",
+      "s": 7.331,
+      "e": 7.505
+     },
+     {
+      "w": "contas.",
+      "s": 7.587,
+      "e": 8.26
+     }
+    ],
+    "dur": 9.09
+   }
+  ],
+  "caption": "Barba de brinde no Natal? Quem paga é você.\n\nCada barba de brinde: R$ 30 que não entram, R$ 3 de produto e 15 minutos de cadeira. Com 25 clientes no combo, são R$ 825 a menos no mês e mais de 6 horas de trabalho de graça. Combo corte + barba a R$ 60: o cliente ganha R$ 10 de desconto e você ainda fica com R$ 17 em cada barba.\n\nVocê dá brinde no fim de ano? Comenta sim ou não 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#barbearia #barbeiro #precificacao #natal #mei",
+  "yt_title": "Barba de brinde no Natal? Quanto o barbeiro perde #shorts",
+  "voz_usada": "YNOujSUmHtgN6anjqXPf"
  }
 ]
