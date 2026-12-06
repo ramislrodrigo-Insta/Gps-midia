@@ -4,6 +4,27 @@ A produção semanal acrescenta uma entrada datada no TOPO a cada domingo (ou qu
 números da semana por rede, por nicho, por formato/estilo, melhores e piores ganchos, e a decisão MANTER / TESTAR / MUDAR / PARAR.
 Nunca inventar números; dados do Buffer (`list_posts` com `includeMetrics`).
 
+## 2026-12-06 — reavaliação por nicho pelo botão (pedido: "reavalie os números e nichos e aprenda o que mais está tirando para focarmos")
+Fonte: Buffer `list_posts` sent com `includeMetrics` (posts de 22/11 a 05/12 15h; vídeos mais novos ainda sem métrica madura). Nicho de cada vídeo pela 1ª linha e hashtags. Amostra pequena: tratar como tendência, não como prova.
+| Nicho (vídeos) | TikTok views: média · mediana · melhor | YouTube Shorts: média · mediana · melhor |
+|---|---|---|
+| Barbearia (2) | 718 · 718 · **1.200** ("Quantos cortes pra tirar R$ 3.000?") | 18 · 18 · 19 |
+| Confeitaria (8 TikTok, 9 YouTube) | 274 · 219 · **657** ("Vendeu 40 panetones") | **41 · 40 · 98** ("Erro nº 3: esqueceu o gás") |
+| Série Ana Confeiteira (YouTube, 3) | — | 43 · 41 · 48 |
+| Salão / salão+barbearia (3) | 226 · 226 · 234 | 37 · 39 · 61 |
+| Revenda (1) | 213 | 60 |
+| Educativo genérico, sem nicho (7) | 226 · 223 · 270 | **20 · 17 · 44** |
+- O que os números dizem: no TikTok quase tudo fica preso no lote inicial (200-250 views); só 2 vídeos saíram dele, e os dois têm **um nicho claro + pergunta de dinheiro com resultado** (meta de R$ 3.000 na barbearia; "sobrou quanto?" no panetone de Natal). No YouTube, a **confeitaria** é o nicho mais constante (mediana 40, o dobro dos genéricos) e a série da Ana fica no mesmo nível. O **educativo genérico** ("4 partes do preço", "método", "maquininha", "Black Friday") é o pior nas duas redes e nunca saiu do lote.
+- Instagram: alcance de 0-21 em tudo (conta pequena); não serve para decidir nicho ainda.
+- **FOCO** (vale a partir da semana de 14/12, mix na ESTRATEGIA):
+  1. **Confeitaria** 6/semana (+1): é a semana antes do Natal (panetone, cestas, kits, encomendas) e é o nicho que mais rende no YouTube.
+  2. **Barbearia** 4/semana (+1): melhor média no TikTok, repetir o molde "Quantos cortes/clientes pra tirar R$ X?" e variações de meta (comissão, reajuste, combo).
+  3. **Loja/revenda** 2/semana (−1): só 1 dado; o teste "Quantas peças pra tirar R$ 3.000?" sai em 12/12 e decide se volta a 3.
+  4. **Educativos** 2/semana (−1) e **sempre dentro de um nicho** (margem, markup, ponto de equilíbrio contados com bolo, corte ou peça, com personagem): parar o educativo genérico.
+- MANTER: gancho = pergunta de dinheiro com número (meta ou "sobrou quanto?"), narração, "quanto cobrar" no título do Short.
+- TESTAR (2): (1) molde de meta em revenda (t29, 12/12) e (2) ponto de equilíbrio com data (t30, 13/12) — já agendados; comparar no domingo 13/12.
+- PARAR: educativo genérico sem nicho; "Método em N passos".
+
 ## 2026-12-06 12h40 — reavaliação pelo botão do painel (pedido: "reavaliar os números, pesquisar o nicho e melhorar os vídeos da próxima semana")
 - Rodou 1 hora depois da produção semanal. Números do Buffer iguais (as métricas atualizam 1x por dia), nenhum vídeo novo em `producao/entrada/`, nenhum arquivo em `referencias/pesquisa/` e lista de perfis em `referencias/concorrentes.md` vazia.
 - A semana 07-13/12 já está completa e foi montada com essas mesmas conclusões (entrada de hoje, logo abaixo). Não troquei vídeos já agendados: sem dado novo, refazer seria trocar uma aposta por outra.

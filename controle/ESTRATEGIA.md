@@ -2,7 +2,7 @@
 
 Tudo o que as tarefas automáticas e o Claude precisam para produzir, publicar e melhorar o conteúdo.
 Mudou alguma regra? Muda **aqui** (o painel mostra este arquivo). Aprendizados: `controle/APRENDIZADOS.md`.
-Temas já usados: `controle/HISTORICO-TEMAS.md`. Atualizado: 06/12/2026 (análise semanal; reestruturação de 04/12 pedida pelo Rodrigo).
+Temas já usados: `controle/HISTORICO-TEMAS.md`. Atualizado: 06/12/2026 (análise semanal e reavaliação por nicho; reestruturação de 04/12 pedida pelo Rodrigo).
 
 ## Contas e publicação (TUDO pelo Buffer)
 | Rede | Conta | Canal no Buffer |
@@ -30,14 +30,14 @@ Organização Buffer: `6b057ec86fac996102352894` (plano pago, sem limite de fila
 Por semana: 14 vídeos (= 42 publicações), 7 stories, 7 posts, 2 episódios da Ana.
 Mudar a frequência: só se a média de views das últimas 2 semanas se mantiver (para subir) ou o Rodrigo pedir.
 
-## Mix de nichos dos 14 vídeos da semana (Rodrigo, 04/12/2026)
+## Mix de nichos dos 14 vídeos da semana (Rodrigo 04/12; ajustado pelos números em 06/12, a pedido do Rodrigo no painel)
 | Nicho | Vídeos/semana |
 |---|---|
-| Confeitaria (foco nº 1) | 5 |
-| Barbearia | 3 |
-| Loja de produtos / revenda | 3 |
-| Educativos de preço: margem, markup, valor percebido, desconto, preço x custo, ponto de equilíbrio | 3 |
-Salão e MEI entram de vez em quando dentro dos educativos ou como teste. Vídeos do Rodrigo (entrada) contam no mix: se a entrada lotar a confeitaria, os horários livres vão para os nichos que faltam (06/12). Barbearia tem a melhor média por vídeo no TikTok (06/12): priorizar 3/semana. Ajuste semanal pelos números: no máximo 2 vídeos de mudança por nicho por semana.
+| Confeitaria (foco nº 1; mais constante no YouTube; Natal) | 6 |
+| Barbearia (melhor média no TikTok: 718 views, pico de 1.200) | 4 |
+| Loja de produtos / revenda (em teste: volta a 3 se o t29 de 12/12 passar da média) | 2 |
+| Educativos de preço (margem, markup, valor percebido, desconto, ponto de equilíbrio) — **sempre contados dentro de um nicho**, com personagem e produto | 2 |
+Educativo genérico, sem nicho, PAROU (pior nas duas redes: TikTok 226, YouTube 20). Salão e MEI entram como teste dentro dos educativos. Vídeos do Rodrigo (entrada) contam no mix: se a entrada lotar a confeitaria, os horários livres vão para os nichos que faltam. Gancho preferido: pergunta de dinheiro com número ("Quantos cortes pra tirar R$ 3.000?", "Vendeu 40 panetones. Sobrou quanto?"). Ajuste semanal pelos números: no máximo 2 vídeos de mudança por nicho por semana.
 
 ## Pilares (dentro dos nichos)
 Dor (gancho de dor + virada) · Educativo (conta animada) · Série numerada ("Erro de preço nº X") · Ferramenta (GPS do Preço como prova dentro de uma conta, nunca lista seca).
