@@ -1,0 +1,293 @@
+[
+ {
+  "arquivo": "videos/t25.mp4",
+  "tipo": "video",
+  "rede": "instagram",
+  "quando": "2026-12-07 12:00",
+  "buffer_id": "6b157f83fdf3e78978fb0874",
+  "origem": "automatica",
+  "sha": "31adb65cc2103e1f4edf0e56310696dcb884fd32"
+ },
+ {
+  "arquivo": "videos/t25.mp4",
+  "tipo": "video",
+  "rede": "youtube",
+  "quando": "2026-12-07 12:00",
+  "buffer_id": "6b157f8c288c645b1331274a",
+  "origem": "automatica",
+  "sha": "31adb65cc2103e1f4edf0e56310696dcb884fd32"
+ },
+ {
+  "arquivo": "videos/t26.mp4",
+  "tipo": "video",
+  "rede": "instagram",
+  "quando": "2026-12-07 20:00",
+  "buffer_id": "6b157fa8fdf3e78978fb3481",
+  "origem": "automatica",
+  "sha": "31adb65cc2103e1f4edf0e56310696dcb884fd32"
+ },
+ {
+  "arquivo": "videos/t26.mp4",
+  "tipo": "video",
+  "rede": "youtube",
+  "quando": "2026-12-07 20:00",
+  "buffer_id": "6b157fa9288c645b13314eaa",
+  "origem": "automatica",
+  "sha": "31adb65cc2103e1f4edf0e56310696dcb884fd32"
+ },
+ {
+  "arquivo": "videos/t27.mp4",
+  "tipo": "video",
+  "rede": "instagram",
+  "quando": "2026-12-08 12:00",
+  "buffer_id": "6b157faaa2e8d4ad120d764f",
+  "origem": "automatica",
+  "sha": "31adb65cc2103e1f4edf0e56310696dcb884fd32"
+ },
+ {
+  "arquivo": "videos/t27.mp4",
+  "tipo": "video",
+  "rede": "youtube",
+  "quando": "2026-12-08 12:00",
+  "buffer_id": "6b157faa636de0a9a94623c0",
+  "origem": "automatica",
+  "sha": "31adb65cc2103e1f4edf0e56310696dcb884fd32"
+ },
+ {
+  "arquivo": "videos/t28.mp4",
+  "tipo": "video",
+  "rede": "instagram",
+  "quando": "2026-12-08 20:00",
+  "buffer_id": "6b157fab636de0a9a9462498",
+  "origem": "automatica",
+  "sha": "31adb65cc2103e1f4edf0e56310696dcb884fd32"
+ },
+ {
+  "arquivo": "videos/t28.mp4",
+  "tipo": "video",
+  "rede": "youtube",
+  "quando": "2026-12-08 20:00",
+  "buffer_id": "6b157fac288c645b1331501e",
+  "origem": "automatica",
+  "sha": "31adb65cc2103e1f4edf0e56310696dcb884fd32"
+ },
+ {
+  "arquivo": "videos/t29.mp4",
+  "tipo": "video",
+  "rede": "tiktok",
+  "quando": "2026-12-12 20:00",
+  "buffer_id": "6b157fd6288c645b13317029",
+  "origem": "automatica",
+  "sha": "31adb65cc2103e1f4edf0e56310696dcb884fd32"
+ },
+ {
+  "arquivo": "videos/t29.mp4",
+  "tipo": "video",
+  "rede": "instagram",
+  "quando": "2026-12-12 20:00",
+  "buffer_id": "6b157fd8bad4bd5911ee09e5",
+  "origem": "automatica",
+  "sha": "31adb65cc2103e1f4edf0e56310696dcb884fd32"
+ },
+ {
+  "arquivo": "videos/t29.mp4",
+  "tipo": "video",
+  "rede": "youtube",
+  "quando": "2026-12-12 20:00",
+  "buffer_id": "6b157ff3bad4bd5911ee1852",
+  "origem": "automatica",
+  "sha": "31adb65cc2103e1f4edf0e56310696dcb884fd32"
+ },
+ {
+  "arquivo": "videos/t30.mp4",
+  "tipo": "video",
+  "rede": "tiktok",
+  "quando": "2026-12-13 12:00",
+  "buffer_id": "6b157ff4288c645b13318a1b",
+  "origem": "automatica",
+  "sha": "31adb65cc2103e1f4edf0e56310696dcb884fd32"
+ },
+ {
+  "arquivo": "videos/t30.mp4",
+  "tipo": "video",
+  "rede": "instagram",
+  "quando": "2026-12-13 12:00",
+  "buffer_id": "6b157ff6536c28d427808d2e",
+  "origem": "automatica",
+  "sha": "31adb65cc2103e1f4edf0e56310696dcb884fd32"
+ },
+ {
+  "arquivo": "videos/t30.mp4",
+  "tipo": "video",
+  "rede": "youtube",
+  "quando": "2026-12-13 12:00",
+  "buffer_id": "6b157ff7288c645b13318b10",
+  "origem": "automatica",
+  "sha": "31adb65cc2103e1f4edf0e56310696dcb884fd32"
+ },
+ {
+  "arquivo": "videos/t31.mp4",
+  "tipo": "video",
+  "rede": "tiktok",
+  "quando": "2026-12-13 20:00",
+  "buffer_id": "6b157ff7536c28d427808e1d",
+  "origem": "automatica",
+  "sha": "31adb65cc2103e1f4edf0e56310696dcb884fd32"
+ },
+ {
+  "arquivo": "videos/t31.mp4",
+  "tipo": "video",
+  "rede": "instagram",
+  "quando": "2026-12-13 20:00",
+  "buffer_id": "6b157ff8bad4bd5911ee1c19",
+  "origem": "automatica",
+  "sha": "31adb65cc2103e1f4edf0e56310696dcb884fd32"
+ },
+ {
+  "arquivo": "videos/t31.mp4",
+  "tipo": "video",
+  "rede": "youtube",
+  "quando": "2026-12-13 20:00",
+  "buffer_id": "6b157ff9288c645b13318c0d",
+  "origem": "automatica",
+  "sha": "31adb65cc2103e1f4edf0e56310696dcb884fd32"
+ },
+ {
+  "arquivo": "stories/s07_1.jpg",
+  "tipo": "story",
+  "rede": "instagram",
+  "quando": "2026-12-07 09:01",
+  "buffer_id": "6b1580010b3f568c37b2bc6b",
+  "origem": "automatica",
+  "sha": "31adb65cc2103e1f4edf0e56310696dcb884fd32"
+ },
+ {
+  "arquivo": "stories/s07_2.jpg",
+  "tipo": "story",
+  "rede": "instagram",
+  "quando": "2026-12-07 09:02",
+  "buffer_id": "6b158012288c645b13319e2d",
+  "origem": "automatica",
+  "sha": "31adb65cc2103e1f4edf0e56310696dcb884fd32"
+ },
+ {
+  "arquivo": "stories/s08_1.jpg",
+  "tipo": "story",
+  "rede": "instagram",
+  "quando": "2026-12-08 09:01",
+  "buffer_id": "6b158013b623788d98b0f297",
+  "origem": "automatica",
+  "sha": "31adb65cc2103e1f4edf0e56310696dcb884fd32"
+ },
+ {
+  "arquivo": "stories/s08_2.jpg",
+  "tipo": "story",
+  "rede": "instagram",
+  "quando": "2026-12-08 09:02",
+  "buffer_id": "6b158013bad4bd5911ee2f06",
+  "origem": "automatica",
+  "sha": "31adb65cc2103e1f4edf0e56310696dcb884fd32"
+ },
+ {
+  "arquivo": "stories/s09_1.jpg",
+  "tipo": "story",
+  "rede": "instagram",
+  "quando": "2026-12-09 09:01",
+  "buffer_id": "6b1580140b3f568c37b2c863",
+  "origem": "automatica",
+  "sha": "31adb65cc2103e1f4edf0e56310696dcb884fd32"
+ },
+ {
+  "arquivo": "stories/s09_2.jpg",
+  "tipo": "story",
+  "rede": "instagram",
+  "quando": "2026-12-09 09:02",
+  "buffer_id": "6b158015bad4bd5911ee2f81",
+  "origem": "automatica",
+  "sha": "31adb65cc2103e1f4edf0e56310696dcb884fd32"
+ },
+ {
+  "arquivo": "stories/s10_1.jpg",
+  "tipo": "story",
+  "rede": "instagram",
+  "quando": "2026-12-10 09:01",
+  "buffer_id": "6b158015bad4bd5911ee2fc8",
+  "origem": "automatica",
+  "sha": "31adb65cc2103e1f4edf0e56310696dcb884fd32"
+ },
+ {
+  "arquivo": "stories/s10_2.jpg",
+  "tipo": "story",
+  "rede": "instagram",
+  "quando": "2026-12-10 09:02",
+  "buffer_id": "6b158015288c645b13319f88",
+  "origem": "automatica",
+  "sha": "31adb65cc2103e1f4edf0e56310696dcb884fd32"
+ },
+ {
+  "arquivo": "stories/s11_1.jpg",
+  "tipo": "story",
+  "rede": "instagram",
+  "quando": "2026-12-11 09:01",
+  "buffer_id": "6b158027b623788d98b0ff93",
+  "origem": "automatica",
+  "sha": "31adb65cc2103e1f4edf0e56310696dcb884fd32"
+ },
+ {
+  "arquivo": "stories/s11_2.jpg",
+  "tipo": "story",
+  "rede": "instagram",
+  "quando": "2026-12-11 09:02",
+  "buffer_id": "6b15802753f3e69d92c46a39",
+  "origem": "automatica",
+  "sha": "31adb65cc2103e1f4edf0e56310696dcb884fd32"
+ },
+ {
+  "arquivo": "stories/s12_1.jpg",
+  "tipo": "story",
+  "rede": "instagram",
+  "quando": "2026-12-12 09:01",
+  "buffer_id": "6b15802853f3e69d92c46a5d",
+  "origem": "automatica",
+  "sha": "31adb65cc2103e1f4edf0e56310696dcb884fd32"
+ },
+ {
+  "arquivo": "stories/s12_2.jpg",
+  "tipo": "story",
+  "rede": "instagram",
+  "quando": "2026-12-12 09:02",
+  "buffer_id": "6b158028b623788d98b0ffe5",
+  "origem": "automatica",
+  "sha": "31adb65cc2103e1f4edf0e56310696dcb884fd32"
+ },
+ {
+  "arquivo": "stories/s13_1.jpg",
+  "tipo": "story",
+  "rede": "instagram",
+  "quando": "2026-12-13 09:00",
+  "buffer_id": "6b1580290b3f568c37b2d3e7",
+  "origem": "automatica",
+  "sha": "31adb65cc2103e1f4edf0e56310696dcb884fd32"
+ },
+ {
+  "arquivo": "stories/s13_2.jpg",
+  "tipo": "story",
+  "rede": "instagram",
+  "quando": "2026-12-13 09:01",
+  "buffer_id": "6b158029636de0a9a946769a",
+  "origem": "automatica",
+  "sha": "31adb65cc2103e1f4edf0e56310696dcb884fd32"
+ },
+ {
+  "arquivo": "stories/s13_3.jpg",
+  "tipo": "story",
+  "rede": "instagram",
+  "quando": "2026-12-13 09:02",
+  "buffer_id": "6b15802ab623788d98b100cd",
+  "origem": "automatica",
+  "sha": "31adb65cc2103e1f4edf0e56310696dcb884fd32"
+ },
+ {
+  "nota": "TikTok de t25-t28 (07-08/12) já estavam agendados antes desta rodada; vídeos/posts/stories 1 de 07-14/12 vindos da entrada estão em producao/entrada/agendados/2026-12-04/publicacoes.json"
+ }
+]

@@ -14,6 +14,10 @@
 - t25 bolo de andar a R$ 250, perde R$ 20 (confeitaria, educativo, festa de fim de ano) · t26 2 anos sem reajuste, R$ 600 a menos por mês (barbearia, dor emocional) — estilo claro, narrados em 02/12
 - t27 50 lembrancinhas de Natal a R$ 5, perdeu R$ 50 (confeitaria, educativo, encomenda corporativa, chat) · t28 12 horas de unha, R$ 10 por hora (salão/manicure, dor emocional) — estilo claro, SEM narração (chave ElevenLabs inválida em 03/12); falas guardadas em `fala_pendente` para regravar
 
+- t29 quantas peças pra tirar R$ 3.000 no mês, 141 peças (loja/revenda, educativo, molde do t13) · t30 até o dia 25 você só paga conta, ponto de equilíbrio R$ 10 mil (educativo/MEI) · t31 barba de brinde no Natal, R$ 825 a menos (barbearia, dor) — estilo claro, narrados em 06/12 (Viviane, Roberta, Victor); 12-13/12 nas 3 redes
+- Vídeos do Rodrigo (entrada, 09-12/12, nas 3 redes): cobrando certo no bolo de pote · 3 meses de graça · lucro por unidade (brownie) · faz por R$ 80 o bolo de 2 kg · quiz brigadeiro · perdeu R$ 4 no bolo de pote · atenção confeiteira. Minissérie "Vendeu tudo, sobrou nada" ep. 1.
+
 ## Instagram (reels e posts até 06/12)
 - 23-27/11: bolo x3, escova, panetone, vizinho, corte de R$ 30 (reels/carrosséis); posts: preço te pagando, faturar≠lucrar, medo de aumentar, copiar concorrente, vender mais ganhar menos.
 - 30/11-06/12 (reels narrados): bolo de 2 andares R$ 150 (conf) · comissão x aluguel de cadeira, 71 cortes (barb) · cesta de Natal R$ 120 sobra 0 (conf) · pé e mão R$ 50 sobra R$ 2 (salão) · gás do forno R$ 203/mês (conf) · quem paga seu 13º (MEI) · caixa de brownie amigo secreto R$ 35 (conf). Posts: 5 custos esquecidos do bolo (car) · tabela preço com lucro (img) · combo corte+barba R$ 55 por minuto (car) · "preço baixo fideliza o desconto" (texto) · 4 regras encomenda de Natal (car) · "faz mais barato que eu indico" (img) · kit de Natal revenda R$ 40 (car).
+- 07-13/12: stories (tela 1 = arte do Rodrigo; telas 2-3: chamada pros vídeos do dia + CTA) e posts do Rodrigo: chute x conta, carrossel bolo de pote, checklist, alerta brigadeiro R$ 1,50, multiplicou por 3, leite condensado subiu, comenta PREÇO, lucro R$ 0,76.

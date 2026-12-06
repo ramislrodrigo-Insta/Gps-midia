@@ -4,6 +4,26 @@ A produção semanal acrescenta uma entrada datada no TOPO a cada domingo (ou qu
 números da semana por rede, por nicho, por formato/estilo, melhores e piores ganchos, e a decisão MANTER / TESTAR / MUDAR / PARAR.
 Nunca inventar números; dados do Buffer (`list_posts` com `includeMetrics`).
 
+## 2026-12-06 — análise semanal (Buffer, métricas de 05-06/12; posts de 22/11 a 06/12)
+Fonte: `list_posts` sent com `includeMetrics`. Médias da conta: TikTok 283 views/vídeo (mediana 223, n=23), YouTube Shorts 34 (mediana 29, n=25), Reels 6,9 (n=11), imagens/carrosséis/stories do Instagram 1,4 (n=36).
+- **3 melhores** (mesmo vídeo somando as redes):
+  1. t13 "Quantos cortes pra tirar R$ 3.000 no mês?" (barbearia, educativo, texto animado sem narração, 23 s): TikTok **1.200 views**, 889 alcance, 29 curtidas, 2,5 s; YouTube 19. Único vídeo que passou de 1.000 e o único com curtidas de verdade.
+  2. t12 "Vendeu 40 panetones. Sobrou quanto?" (confeitaria, dor, Natal): TikTok 657 views, 1 curtida, 2,0 s; YouTube 40.
+  3. t20 "Erro de preço nº 3: esqueceu o gás" (confeitaria, série, estilo claro narrado): TikTok 248 views, 3,3 s, 3 curtidas; YouTube **98** (melhor Short comum do período). A série numerada também foi bem no YouTube com o nº 2 (61).
+- **3 piores**: t07 "Método Tabela GPS em 3 passos" (TikTok 202, 1,46 s, 0 curtidas); t11 "Bolo de pote a R$ 8" (TikTok 211, 1,49 s; YouTube 62); t22 "Dezembro lotado, janeiro no vermelho" (TikTok 91, YouTube 1 e Reel "quem paga seu 13º" 2 views; ainda com menos de 24 h de métricas).
+- **Narrado (estilo claro, t14+) x texto sem voz (t01-t13)**: retenção média no TikTok subiu de 2,06 s para **3,37 s** (+64%), mas views médias caíram de 323 para 224 (sem os 2 picos, os dois grupos ficam em ~210-230). A voz segura mais; o que tira um vídeo do lote inicial é o gancho/tema.
+- **Por nicho (TikTok)**: barbearia 1.200 / 235 (média 718), confeitaria ~260 (puxada pelo panetone), salão 226, revenda 213, genéricos 195-270.
+- **Por gancho**: os dois picos são **pergunta de dinheiro com meta ou resultado** ("Quantos cortes pra tirar R$ 3.000?", "Vendeu 40 panetones. Sobrou quanto?"). Lista seca e "Método" são os piores.
+- **Instagram**: reels seguram 4-16 s, mas alcance de 1-21; imagens, carrosséis e stories ficam em 0-5 de alcance (conta minúscula). Nenhum comentário, salvamento ou compartilhamento em nenhuma rede.
+- **Vozes**: Roberta (t27) e Victor (t28) só saem em 08/12; sem comparação ainda.
+- **Vídeos do Rodrigo (entrada)**: os 7 v1-v7 e o ep. 1 da minissérie saem de 06 a 12/12; comparar no próximo domingo.
+- **Pesquisa**: não havia arquivo em `referencias/pesquisa/` (a tarefa de sábado não gerou nada nesta semana). Busca na web: só relatórios gerais (Kwai/Forbes: "do viral ao seriado", séries com episódios; Metricool: vídeo curto segue como formato de maior alcance). Nenhum número de outros perfis foi usado. Datas: encomendas de Natal no pico, confraternizações, 13º.
+- **MANTER**: narração com as 3 vozes e estilo claro (retenção +64%); série "Erro de preço nº X" (vai bem no YouTube); temas de Natal na confeitaria.
+- **TESTAR (2 variáveis)**: (1) o molde de gancho do t13, "Quantas X pra tirar R$ 3.000 no mês?", em outro nicho: t29 loja/revenda (12/12 20h); (2) ponto de equilíbrio com gancho de data ("Até o dia 25 você só paga conta"): t30 (13/12 12h).
+- **MUDAR**: barbearia sobe (melhor média por vídeo): t31 barba de brinde no Natal (13/12 20h). A semana já tem 9 vídeos de confeitaria por causa da entrada do Rodrigo, então os 3 horários livres foram para loja, educativo e barbearia.
+- **PARAR**: "Método em N passos" (segue parado); imagem de frase solta no feed (alcance 0-1).
+- Produção desta rodada: t29-t31 narrados (Viviane, Roberta, Victor; 38-40 s), t25-t28 levados também para Reels e Shorts, stories completados para 3 telas (a arte do Rodrigo na tela 1 e telas 2-3 automáticas). Posts de feed 07-14/12 já estavam todos agendados pela entrada.
+
 ## 2026-12-04 — reestruturação (Rodrigo)
 - Tudo publica pelo Buffer, inclusive Instagram (stories, posts e reels). Windsor sai da publicação.
 - Um vídeo vai para as 3 redes (TikTok, Reels, Shorts) no mesmo horário: 12:00 e 20:00.

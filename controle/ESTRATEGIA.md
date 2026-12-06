@@ -2,7 +2,7 @@
 
 Tudo o que as tarefas automáticas e o Claude precisam para produzir, publicar e melhorar o conteúdo.
 Mudou alguma regra? Muda **aqui** (o painel mostra este arquivo). Aprendizados: `controle/APRENDIZADOS.md`.
-Temas já usados: `controle/HISTORICO-TEMAS.md`. Atualizado: 04/12/2026 (reestruturação pedida pelo Rodrigo).
+Temas já usados: `controle/HISTORICO-TEMAS.md`. Atualizado: 06/12/2026 (análise semanal; reestruturação de 04/12 pedida pelo Rodrigo).
 
 ## Contas e publicação (TUDO pelo Buffer)
 | Rede | Conta | Canal no Buffer |
@@ -37,14 +37,14 @@ Mudar a frequência: só se a média de views das últimas 2 semanas se mantiver
 | Barbearia | 3 |
 | Loja de produtos / revenda | 3 |
 | Educativos de preço: margem, markup, valor percebido, desconto, preço x custo, ponto de equilíbrio | 3 |
-Salão e MEI entram de vez em quando dentro dos educativos ou como teste. Ajuste semanal pelos números: no máximo 2 vídeos de mudança por nicho por semana.
+Salão e MEI entram de vez em quando dentro dos educativos ou como teste. Vídeos do Rodrigo (entrada) contam no mix: se a entrada lotar a confeitaria, os horários livres vão para os nichos que faltam (06/12). Barbearia tem a melhor média por vídeo no TikTok (06/12): priorizar 3/semana. Ajuste semanal pelos números: no máximo 2 vídeos de mudança por nicho por semana.
 
 ## Pilares (dentro dos nichos)
 Dor (gancho de dor + virada) · Educativo (conta animada) · Série numerada ("Erro de preço nº X") · Ferramenta (GPS do Preço como prova dentro de uma conta, nunca lista seca).
 Dor às 20:00, educativo às 12:00 de preferência.
 
 ## Estrutura de todo vídeo (25-35 s, narrado)
-1. **Gancho (0-3 s)**: texto visível no frame 0, até 8 palavras, falado nos 2 primeiros segundos. Mecânicas: R$ exato ("Perdeu R$ 50"), dor direta ("Agenda cheia. Conta vazia."), fala de cliente entre aspas, pergunta de dinheiro, série numerada.
+1. **Gancho (0-3 s)**: texto visível no frame 0, até 8 palavras, falado nos 2 primeiros segundos. Mecânicas: R$ exato ("Perdeu R$ 50"), dor direta ("Agenda cheia. Conta vazia."), fala de cliente entre aspas, pergunta de dinheiro, série numerada. **Molde campeão (06/12): pergunta com meta ou resultado — "Quantos cortes pra tirar R$ 3.000 no mês?" (1.200 views) e "Vendeu 40 panetones. Sobrou quanto?" (657). Em teste em outros nichos (t29 loja).**
 2. **Contexto**: a situação real (personagem, cliente no WhatsApp, agenda cheia).
 3. **Corpo**: 1 ideia por tela, a conta no cupom, re-fisgada no meio ("Parece bom, né?").
 4. **Virada**: o número que dói ou a regra em uma frase; o preço certo no app GPS do Preço.
@@ -63,7 +63,7 @@ Trocar de estilo: o Rodrigo pede no painel ou aqui; a próxima produção semana
 1ª linha = o gancho. 1-2 frases com a conta. Pergunta para comentar. "Segue o perfil pra mais contas de preço." "Valores de exemplo. Cada negócio tem sua conta." 3-5 hashtags (#precificacao + nicho). Instagram pode ter até 8 hashtags e "Segue @rodrigo_gpsdopreco". A mesma legenda vale para as 3 redes (no YouTube vira descrição).
 
 ## Instagram: stories e posts
-- Story 09:00: 3 telas 1080x1920 — (1) pergunta/enquete em texto, (2) dica ou chamada para o vídeo do dia, (3) CTA "Segue" ou "Manda CONTA no direct".
+- Story 09:00: 3 telas 1080x1920 (se a arte do Rodrigo ocupar a tela 1, a produção faz só as telas 2 e 3, às 09:01 e 09:02) — (1) pergunta/enquete em texto, (2) dica ou chamada para o vídeo do dia, (3) CTA "Segue" ou "Manda CONTA no direct".
 - Post 12:30: formato varia (base: 4 carrosséis, 2 imagens, 1 texto por semana; os números decidem). Carrossel: capa com promessa, conta passo a passo, slide final "Comenta CONTA", "salva", "segue". Sem frase genérica para vários nichos.
 - Gerador: `python3 motor/estatico/render_static.py producao/semana-AAAA-MM-DD/estaticos.json` (tipos cover, rows, quote, text, list, table, cta, story).
 
