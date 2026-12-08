@@ -365,12 +365,12 @@ const End = ({s, label}) => {
           {s.offer.sub && <div style={{fontFamily: INTER, fontWeight: 800, fontSize: 36, color: K.green}}>{s.offer.sub}</div>}
           <div style={{marginTop: 24, background: K.green, color: '#fff', fontFamily: INTER, fontWeight: 900, fontSize: 52, padding: '22px 70px', borderRadius: 60, boxShadow: '0 8px 0 #157544', transform: `scale(${1 + Math.sin(f / 6) * 0.03})`}}>{s.offer.button || 'Comprar agora'}</div>
         </> : <div style={{fontFamily: INTER, fontWeight: 900, fontSize: 58, color: K.ink, marginTop: 30, textAlign: 'center', lineHeight: 1.15}}><Rich text={s.question || ''} /></div>}
-        <div style={{display: 'flex', gap: 40, marginTop: 40}}>
+        <div style={{display: 'flex', gap: 10, marginTop: 40}}>
           {items.map(([k, lab], i) => (
             <Pop key={k} at={0.5 + i * 0.25}>
-              <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', width: 220, transform: `scale(${1 + Math.max(0, Math.sin((f - 15 - i * 8) / 6)) * 0.07})`}}>
+              <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', width: 260, transform: `scale(${1 + Math.max(0, Math.sin((f - 15 - i * 8) / 6)) * 0.07})`}}>
                 <svg width="110" height="110" viewBox="0 0 100 100">{ICON[k]}</svg>
-                <div style={{fontFamily: INTER, fontWeight: 900, color: K.ink, fontSize: 40, marginTop: 8}}>{lab}</div>
+                <div style={{fontFamily: INTER, fontWeight: 900, color: K.ink, fontSize: 40, marginTop: 8, whiteSpace: 'nowrap'}}>{lab}</div>
               </div>
             </Pop>
           ))}

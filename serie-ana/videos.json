@@ -883,5 +883,1179 @@
   "description": "A Ana começou a vender bento cake por R$ 35. Bolo pequeno, preço pequeno. Mas o trabalho não é pequeno.\n\nNa ponta do lápis: ingredientes R$ 9, caixinha com colher R$ 5, gás e luz R$ 4 e 1h30 de trabalho R$ 22,50. Custo real: R$ 40,50. Eram R$ 5,50 de prejuízo em cada bentinho, e R$ 165 a menos em 30 encomendas no mês.\n\nO preço certo, com 20% de lucro: R$ 40,50 ÷ 0,8 ≈ R$ 51. Ela vendeu 22 e sobrou mais dinheiro que com os 30 de antes, com 12 horas a menos de trabalho.\n\nVocê cobra pelo tamanho ou pelo trabalho? Comenta aqui. Se inscreve pro próximo episódio.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #bentocake #precificacao #quantocobrar #shorts",
   "published": true,
   "buffer_post_id": "6b0f32190b3f9a512efd90e6"
+ },
+ {
+  "id": "ana-ep04",
+  "series": "Ana Confeiteira · Ep. 4",
+  "handle": " ",
+  "music": "trilha1.m4a",
+  "narrado": true,
+  "estilo": "claro",
+  "bg": "rosa",
+  "nicho_selo": "CONFEITARIA",
+  "aviso": "Ana Confeiteira · Ep. 4 · Valores de exemplo",
+  "title": "Cento de brigadeiro a R$ 90 dá prejuízo? Faça a conta #shorts",
+  "data": "2026-12-08",
+  "scenes": [
+   {
+    "type": "headline",
+    "lines": [
+     "100 brigadeiros",
+     "por *R$ 90*.",
+     "_Dá prejuízo?_"
+    ],
+    "who": "ana",
+    "mood": "happy",
+    "moods": [
+     {
+      "mood": "shock",
+      "at": 4.4
+     }
+    ],
+    "charTop": 680,
+    "size": 84,
+    "say": "Cem brigadeiros por noventa reais. A Ana achava que ganhava bem, até contar as forminhas.",
+    "voice": "voz/ep04-01.mp3",
+    "dur": 6.72,
+    "words": [
+     {
+      "w": "Cem",
+      "s": 0.05,
+      "e": 0.3
+     },
+     {
+      "w": "brigadeiros",
+      "s": 0.32,
+      "e": 1.08
+     },
+     {
+      "w": "por",
+      "s": 1.12,
+      "e": 1.37
+     },
+     {
+      "w": "noventa",
+      "s": 1.38,
+      "e": 1.89
+     },
+     {
+      "w": "reais.",
+      "s": 1.91,
+      "e": 2.36
+     },
+     {
+      "w": "A",
+      "s": 2.59,
+      "e": 2.7
+     },
+     {
+      "w": "Ana",
+      "s": 2.7,
+      "e": 2.91
+     },
+     {
+      "w": "achava",
+      "s": 2.93,
+      "e": 3.3
+     },
+     {
+      "w": "que",
+      "s": 3.32,
+      "e": 3.53
+     },
+     {
+      "w": "ganhava",
+      "s": 3.54,
+      "e": 3.97
+     },
+     {
+      "w": "bem,",
+      "s": 3.99,
+      "e": 4.26
+     },
+     {
+      "w": "até",
+      "s": 4.49,
+      "e": 4.74
+     },
+     {
+      "w": "contar",
+      "s": 4.75,
+      "e": 5.18
+     },
+     {
+      "w": "as",
+      "s": 5.21,
+      "e": 5.39
+     },
+     {
+      "w": "forminhas.",
+      "s": 5.4,
+      "e": 6.08
+     }
+    ]
+   },
+   {
+    "type": "chat",
+    "name": "Cliente · festa da filha",
+    "avatar": "🎉",
+    "input": false,
+    "msgs": [
+     {
+      "text": "Oi, Ana! Quero *1 cento* de brigadeiro pra festa da minha filha",
+      "at": 0.2,
+      "me": false,
+      "time": "14:32"
+     },
+     {
+      "text": "Fica *R$ 90*",
+      "at": 2.5,
+      "me": true,
+      "time": "14:32"
+     },
+     {
+      "text": "R$ 90? *Fechado!*",
+      "at": 3.8,
+      "me": false,
+      "time": "14:32"
+     }
+    ],
+    "say": "A cliente pediu um cento pra festa da filha. Noventa reais? Fechado!",
+    "voice": "voz/ep04-02.mp3",
+    "dur": 5.18,
+    "words": [
+     {
+      "w": "A",
+      "s": 0.05,
+      "e": 0.15
+     },
+     {
+      "w": "cliente",
+      "s": 0.15,
+      "e": 0.55
+     },
+     {
+      "w": "pediu",
+      "s": 0.57,
+      "e": 0.87
+     },
+     {
+      "w": "um",
+      "s": 0.89,
+      "e": 1.04
+     },
+     {
+      "w": "cento",
+      "s": 1.05,
+      "e": 1.35
+     },
+     {
+      "w": "pra",
+      "s": 1.36,
+      "e": 1.56
+     },
+     {
+      "w": "festa",
+      "s": 1.57,
+      "e": 1.87
+     },
+     {
+      "w": "da",
+      "s": 1.89,
+      "e": 2.04
+     },
+     {
+      "w": "filha.",
+      "s": 2.04,
+      "e": 2.39
+     },
+     {
+      "w": "Noventa",
+      "s": 2.63,
+      "e": 3.18
+     },
+     {
+      "w": "reais?",
+      "s": 3.21,
+      "e": 3.68
+     },
+     {
+      "w": "Fechado!",
+      "s": 3.88,
+      "e": 4.54
+     }
+    ]
+   },
+   {
+    "type": "char",
+    "who": "ana",
+    "mood": "neutral",
+    "moods": [
+     {
+      "mood": "tired",
+      "at": 2.1
+     }
+    ],
+    "charTop": 640,
+    "cardsTop": 270,
+    "cards": [
+     {
+      "title": "1 cento = 3 horas",
+      "at": 0.1,
+      "w": 640,
+      "rows": [
+       {
+        "l": "Cozinhar",
+        "v": "🍫",
+        "at": 2.16
+       },
+       {
+        "l": "Esperar esfriar",
+        "v": "⏳",
+        "at": 2.95
+       },
+       {
+        "l": "Enrolar 1 por 1",
+        "v": "👐",
+        "at": 4.15
+       },
+       {
+        "l": "Pôr na forminha",
+        "v": "🧁",
+        "at": 5.4
+       }
+      ]
+     }
+    ],
+    "say": "Fazer um cento leva três horas: cozinhar, esperar esfriar, enrolar um por um e pôr na forminha.",
+    "voice": "voz/ep04-03.mp3",
+    "dur": 7.09,
+    "words": [
+     {
+      "w": "Fazer",
+      "s": 0.05,
+      "e": 0.4
+     },
+     {
+      "w": "um",
+      "s": 0.42,
+      "e": 0.59
+     },
+     {
+      "w": "cento",
+      "s": 0.6,
+      "e": 0.95
+     },
+     {
+      "w": "leva",
+      "s": 0.97,
+      "e": 1.26
+     },
+     {
+      "w": "três",
+      "s": 1.27,
+      "e": 1.57
+     },
+     {
+      "w": "horas:",
+      "s": 1.58,
+      "e": 1.99
+     },
+     {
+      "w": "cozinhar,",
+      "s": 2.16,
+      "e": 2.81
+     },
+     {
+      "w": "esperar",
+      "s": 2.85,
+      "e": 3.37
+     },
+     {
+      "w": "esfriar,",
+      "s": 3.4,
+      "e": 3.99
+     },
+     {
+      "w": "enrolar",
+      "s": 4.15,
+      "e": 4.63
+     },
+     {
+      "w": "um",
+      "s": 4.65,
+      "e": 4.83
+     },
+     {
+      "w": "por",
+      "s": 4.84,
+      "e": 5.08
+     },
+     {
+      "w": "um",
+      "s": 5.09,
+      "e": 5.27
+     },
+     {
+      "w": "e",
+      "s": 5.28,
+      "e": 5.4
+     },
+     {
+      "w": "pôr",
+      "s": 5.4,
+      "e": 5.64
+     },
+     {
+      "w": "na",
+      "s": 5.65,
+      "e": 5.83
+     },
+     {
+      "w": "forminha.",
+      "s": 5.84,
+      "e": 6.44
+     }
+    ]
+   },
+   {
+    "type": "receipt",
+    "title": "1 cento de brigadeiro",
+    "lines": [
+     {
+      "l": "Ingredientes",
+      "v": "R$ 38",
+      "at": 0.76
+     },
+     {
+      "l": "Forminhas e caixa",
+      "v": "R$ 14",
+      "at": 3.18
+     },
+     {
+      "l": "Gás",
+      "v": "R$ 4",
+      "at": 5.25
+     },
+     {
+      "l": "3 h de trabalho",
+      "v": "R$ 45",
+      "at": 6.65
+     }
+    ],
+    "say": "A conta: ingredientes, trinta e oito reais. Forminhas e caixa, catorze. Gás, quatro. Três horas de trabalho, quarenta e cinco.",
+    "voice": "voz/ep04-04.mp3",
+    "dur": 9.41,
+    "words": [
+     {
+      "w": "A",
+      "s": 0.05,
+      "e": 0.16
+     },
+     {
+      "w": "conta:",
+      "s": 0.17,
+      "e": 0.55
+     },
+     {
+      "w": "ingredientes,",
+      "s": 0.76,
+      "e": 1.61
+     },
+     {
+      "w": "trinta",
+      "s": 1.81,
+      "e": 2.18
+     },
+     {
+      "w": "e",
+      "s": 2.2,
+      "e": 2.3
+     },
+     {
+      "w": "oito",
+      "s": 2.31,
+      "e": 2.57
+     },
+     {
+      "w": "reais.",
+      "s": 2.58,
+      "e": 2.95
+     },
+     {
+      "w": "Forminhas",
+      "s": 3.18,
+      "e": 3.82
+     },
+     {
+      "w": "e",
+      "s": 3.86,
+      "e": 3.99
+     },
+     {
+      "w": "caixa,",
+      "s": 3.99,
+      "e": 4.45
+     },
+     {
+      "w": "catorze.",
+      "s": 4.47,
+      "e": 5.05
+     },
+     {
+      "w": "Gás,",
+      "s": 5.25,
+      "e": 5.76
+     },
+     {
+      "w": "quatro.",
+      "s": 6.0,
+      "e": 6.43
+     },
+     {
+      "w": "Três",
+      "s": 6.65,
+      "e": 6.89
+     },
+     {
+      "w": "horas",
+      "s": 6.91,
+      "e": 7.2
+     },
+     {
+      "w": "de",
+      "s": 7.21,
+      "e": 7.36
+     },
+     {
+      "w": "trabalho,",
+      "s": 7.37,
+      "e": 7.85
+     },
+     {
+      "w": "quarenta",
+      "s": 8.0,
+      "e": 8.39
+     },
+     {
+      "w": "e",
+      "s": 8.41,
+      "e": 8.5
+     },
+     {
+      "w": "cinco.",
+      "s": 8.5,
+      "e": 8.8
+     }
+    ]
+   },
+   {
+    "type": "receipt",
+    "title": "1 cento a R$ 90",
+    "kicker": "A CONTA DE VERDADE",
+    "lines": [
+     {
+      "l": "Custo de verdade",
+      "v": "R$ 101",
+      "at": 0.25
+     },
+     {
+      "l": "Preço cobrado",
+      "v": "R$ 90",
+      "at": 2.9
+     }
+    ],
+    "total": {
+     "l": "PREJUÍZO",
+     "v": "− R$ 11",
+     "tone": "bad",
+     "at": 4.4
+    },
+    "stickers": [
+     {
+      "text": "em cada cento",
+      "color": "red",
+      "top": 850,
+      "rot": -6,
+      "at": 5.7
+     }
+    ],
+    "say": "Custo de verdade: cento e um reais. Ela cobrava noventa. Onze reais de prejuízo em cada cento.",
+    "voice": "voz/ep04-05.mp3",
+    "dur": 7.48,
+    "words": [
+     {
+      "w": "Custo",
+      "s": 0.25,
+      "e": 0.57
+     },
+     {
+      "w": "de",
+      "s": 0.59,
+      "e": 0.75
+     },
+     {
+      "w": "verdade:",
+      "s": 0.76,
+      "e": 1.23
+     },
+     {
+      "w": "cento",
+      "s": 1.42,
+      "e": 1.83
+     },
+     {
+      "w": "e",
+      "s": 1.85,
+      "e": 1.98
+     },
+     {
+      "w": "um",
+      "s": 1.99,
+      "e": 2.19
+     },
+     {
+      "w": "reais.",
+      "s": 2.2,
+      "e": 2.68
+     },
+     {
+      "w": "Ela",
+      "s": 2.9,
+      "e": 3.13
+     },
+     {
+      "w": "cobrava",
+      "s": 3.14,
+      "e": 3.61
+     },
+     {
+      "w": "noventa.",
+      "s": 3.63,
+      "e": 4.15
+     },
+     {
+      "w": "Onze",
+      "s": 4.4,
+      "e": 4.71
+     },
+     {
+      "w": "reais",
+      "s": 4.73,
+      "e": 5.1
+     },
+     {
+      "w": "de",
+      "s": 5.12,
+      "e": 5.3
+     },
+     {
+      "w": "prejuízo",
+      "s": 5.31,
+      "e": 5.87
+     },
+     {
+      "w": "em",
+      "s": 5.9,
+      "e": 6.08
+     },
+     {
+      "w": "cada",
+      "s": 6.09,
+      "e": 6.4
+     },
+     {
+      "w": "cento.",
+      "s": 6.42,
+      "e": 6.85
+     }
+    ]
+   },
+   {
+    "type": "char",
+    "who": "ana",
+    "mood": "shock",
+    "moods": [
+     {
+      "mood": "sad",
+      "at": 3.47
+     }
+    ],
+    "charTop": 620,
+    "cardsTop": 280,
+    "cards": [
+     {
+      "big": {
+       "label": "Forminhas + caixa",
+       "value": "R$ 14",
+       "tone": "bad",
+       "at": 0.1
+      },
+      "w": 520,
+      "at": 0.1
+     }
+    ],
+    "stickers": [
+     {
+      "text": "Fora da conta",
+      "color": "y",
+      "top": 500,
+      "rot": -5,
+      "at": 3.6
+     }
+    ],
+    "say": "Só as forminhas e a caixa já eram catorze reais. Ela nunca tinha colocado isso na conta.",
+    "voice": "voz/ep04-06.mp3",
+    "dur": 6.15,
+    "words": [
+     {
+      "w": "Só",
+      "s": 0.05,
+      "e": 0.23
+     },
+     {
+      "w": "as",
+      "s": 0.24,
+      "e": 0.43
+     },
+     {
+      "w": "forminhas",
+      "s": 0.44,
+      "e": 1.06
+     },
+     {
+      "w": "e",
+      "s": 1.09,
+      "e": 1.21
+     },
+     {
+      "w": "a",
+      "s": 1.22,
+      "e": 1.34
+     },
+     {
+      "w": "caixa",
+      "s": 1.35,
+      "e": 1.72
+     },
+     {
+      "w": "já",
+      "s": 1.74,
+      "e": 1.92
+     },
+     {
+      "w": "eram",
+      "s": 1.93,
+      "e": 2.24
+     },
+     {
+      "w": "catorze",
+      "s": 2.26,
+      "e": 2.75
+     },
+     {
+      "w": "reais.",
+      "s": 2.78,
+      "e": 3.21
+     },
+     {
+      "w": "Ela",
+      "s": 3.47,
+      "e": 3.67
+     },
+     {
+      "w": "nunca",
+      "s": 3.68,
+      "e": 3.98
+     },
+     {
+      "w": "tinha",
+      "s": 3.99,
+      "e": 4.29
+     },
+     {
+      "w": "colocado",
+      "s": 4.31,
+      "e": 4.75
+     },
+     {
+      "w": "isso",
+      "s": 4.78,
+      "e": 5.02
+     },
+     {
+      "w": "na",
+      "s": 5.04,
+      "e": 5.19
+     },
+     {
+      "w": "conta.",
+      "s": 5.19,
+      "e": 5.54
+     }
+    ]
+   },
+   {
+    "type": "char",
+    "who": "ana",
+    "mood": "happy",
+    "charTop": 640,
+    "cardsTop": 270,
+    "cards": [
+     {
+      "kind": "agenda",
+      "title": "15 ENCOMENDAS",
+      "n": 15,
+      "w": 560,
+      "at": 0.1
+     }
+    ],
+    "say": "Nesse fim de ano vieram quinze encomendas.",
+    "voice": "voz/ep04-07.mp3",
+    "dur": 2.91,
+    "words": [
+     {
+      "w": "Nesse",
+      "s": 0.05,
+      "e": 0.35
+     },
+     {
+      "w": "fim",
+      "s": 0.37,
+      "e": 0.57
+     },
+     {
+      "w": "de",
+      "s": 0.58,
+      "e": 0.73
+     },
+     {
+      "w": "ano",
+      "s": 0.73,
+      "e": 0.93
+     },
+     {
+      "w": "vieram",
+      "s": 0.94,
+      "e": 1.29
+     },
+     {
+      "w": "quinze",
+      "s": 1.31,
+      "e": 1.66
+     },
+     {
+      "w": "encomendas.",
+      "s": 1.68,
+      "e": 2.28
+     }
+    ]
+   },
+   {
+    "type": "char",
+    "who": "ana",
+    "mood": "sad",
+    "charTop": 620,
+    "cardsTop": 270,
+    "cards": [
+     {
+      "big": {
+       "label": "15 centos × R$ 11",
+       "value": "− R$ 165",
+       "tone": "bad",
+       "at": 0.1
+      },
+      "w": 620,
+      "at": 0.1
+     }
+    ],
+    "stickers": [
+     {
+      "text": "Faltou no salário",
+      "color": "red",
+      "top": 500,
+      "rot": -5,
+      "at": 3.6
+     }
+    ],
+    "say": "Com quinze centos, faltaram cento e sessenta e cinco reais pra pagar o salário que ela queria.",
+    "voice": "voz/ep04-08.mp3",
+    "dur": 6.02,
+    "words": [
+     {
+      "w": "Com",
+      "s": 0.1,
+      "e": 0.31
+     },
+     {
+      "w": "quinze",
+      "s": 0.32,
+      "e": 0.7
+     },
+     {
+      "w": "centos,",
+      "s": 0.72,
+      "e": 1.14
+     },
+     {
+      "w": "faltaram",
+      "s": 1.16,
+      "e": 1.64
+     },
+     {
+      "w": "cento",
+      "s": 1.67,
+      "e": 1.99
+     },
+     {
+      "w": "e",
+      "s": 2.0,
+      "e": 2.11
+     },
+     {
+      "w": "sessenta",
+      "s": 2.12,
+      "e": 2.59
+     },
+     {
+      "w": "e",
+      "s": 2.62,
+      "e": 2.73
+     },
+     {
+      "w": "cinco",
+      "s": 2.73,
+      "e": 3.05
+     },
+     {
+      "w": "reais",
+      "s": 3.07,
+      "e": 3.39
+     },
+     {
+      "w": "pra",
+      "s": 3.4,
+      "e": 3.62
+     },
+     {
+      "w": "pagar",
+      "s": 3.63,
+      "e": 3.95
+     },
+     {
+      "w": "o",
+      "s": 3.96,
+      "e": 4.07
+     },
+     {
+      "w": "salário",
+      "s": 4.08,
+      "e": 4.5
+     },
+     {
+      "w": "que",
+      "s": 4.52,
+      "e": 4.74
+     },
+     {
+      "w": "ela",
+      "s": 4.75,
+      "e": 4.96
+     },
+     {
+      "w": "queria.",
+      "s": 4.97,
+      "e": 5.4
+     }
+    ]
+   },
+   {
+    "type": "app",
+    "sub": "em 2 min",
+    "kicker": "EXEMPLO · CENTO DE BRIGADEIRO",
+    "cards": [
+     {
+      "label": "1 · Custo de verdade",
+      "value": "R$ 101",
+      "sub": "material, gás e 3 horas de trabalho",
+      "at": 1.15
+     },
+     {
+      "label": "2 · Preço com 20% de lucro",
+      "value": "R$ 127",
+      "sub": "R$ 101 ÷ 0,8, arredondado",
+      "tone": "good",
+      "color": "good",
+      "at": 4.0
+     }
+    ],
+    "say": "O preço certo: cento e um, dividido por zero vírgula oito. Cento e vinte e sete reais o cento.",
+    "voice": "voz/ep04-09.mp3",
+    "dur": 6.67,
+    "words": [
+     {
+      "w": "O",
+      "s": 0.05,
+      "e": 0.17
+     },
+     {
+      "w": "preço",
+      "s": 0.17,
+      "e": 0.53
+     },
+     {
+      "w": "certo:",
+      "s": 0.55,
+      "e": 0.96
+     },
+     {
+      "w": "cento",
+      "s": 1.15,
+      "e": 1.5
+     },
+     {
+      "w": "e",
+      "s": 1.52,
+      "e": 1.63
+     },
+     {
+      "w": "um,",
+      "s": 1.64,
+      "e": 1.87
+     },
+     {
+      "w": "dividido",
+      "s": 1.89,
+      "e": 2.41
+     },
+     {
+      "w": "por",
+      "s": 2.44,
+      "e": 2.67
+     },
+     {
+      "w": "zero",
+      "s": 2.68,
+      "e": 2.98
+     },
+     {
+      "w": "vírgula",
+      "s": 2.99,
+      "e": 3.46
+     },
+     {
+      "w": "oito.",
+      "s": 3.48,
+      "e": 3.83
+     },
+     {
+      "w": "Cento",
+      "s": 4.01,
+      "e": 4.34
+     },
+     {
+      "w": "e",
+      "s": 4.35,
+      "e": 4.46
+     },
+     {
+      "w": "vinte",
+      "s": 4.47,
+      "e": 4.79
+     },
+     {
+      "w": "e",
+      "s": 4.81,
+      "e": 4.92
+     },
+     {
+      "w": "sete",
+      "s": 4.93,
+      "e": 5.2
+     },
+     {
+      "w": "reais",
+      "s": 5.21,
+      "e": 5.54
+     },
+     {
+      "w": "o",
+      "s": 5.56,
+      "e": 5.66
+     },
+     {
+      "w": "cento.",
+      "s": 5.67,
+      "e": 6.05
+     }
+    ]
+   },
+   {
+    "type": "chat",
+    "name": "Cliente · festa da filha",
+    "avatar": "🎉",
+    "input": false,
+    "msgs": [
+     {
+      "text": "R$ 127? Achei caro...",
+      "at": 0.2,
+      "me": false,
+      "time": "15:10"
+     },
+     {
+      "text": "Dá *R$ 1,27* por brigadeiro, com forminha e caixa de presente 🎁",
+      "at": 2.42,
+      "me": true,
+      "time": "15:11"
+     },
+     {
+      "text": "Visto assim, *fechou!*",
+      "at": 7.36,
+      "me": false,
+      "time": "15:12"
+     }
+    ],
+    "say": "A cliente achou caro. A Ana explicou: dá um real e vinte e sete por brigadeiro, com forminha e caixa de presente. Visto assim, fechou.",
+    "voice": "voz/ep04-10.mp3",
+    "dur": 9.36,
+    "words": [
+     {
+      "w": "A",
+      "s": 0.05,
+      "e": 0.15
+     },
+     {
+      "w": "cliente",
+      "s": 0.16,
+      "e": 0.56
+     },
+     {
+      "w": "achou",
+      "s": 0.59,
+      "e": 0.89
+     },
+     {
+      "w": "caro.",
+      "s": 0.91,
+      "e": 1.21
+     },
+     {
+      "w": "A",
+      "s": 1.43,
+      "e": 1.53
+     },
+     {
+      "w": "Ana",
+      "s": 1.53,
+      "e": 1.73
+     },
+     {
+      "w": "explicou:",
+      "s": 1.74,
+      "e": 2.24
+     },
+     {
+      "w": "dá",
+      "s": 2.42,
+      "e": 2.59
+     },
+     {
+      "w": "um",
+      "s": 2.6,
+      "e": 2.77
+     },
+     {
+      "w": "real",
+      "s": 2.78,
+      "e": 3.06
+     },
+     {
+      "w": "e",
+      "s": 3.08,
+      "e": 3.19
+     },
+     {
+      "w": "vinte",
+      "s": 3.2,
+      "e": 3.54
+     },
+     {
+      "w": "e",
+      "s": 3.56,
+      "e": 3.67
+     },
+     {
+      "w": "sete",
+      "s": 3.67,
+      "e": 3.96
+     },
+     {
+      "w": "por",
+      "s": 3.97,
+      "e": 4.2
+     },
+     {
+      "w": "brigadeiro,",
+      "s": 4.21,
+      "e": 4.89
+     },
+     {
+      "w": "com",
+      "s": 5.08,
+      "e": 5.31
+     },
+     {
+      "w": "forminha",
+      "s": 5.32,
+      "e": 5.83
+     },
+     {
+      "w": "e",
+      "s": 5.86,
+      "e": 5.97
+     },
+     {
+      "w": "caixa",
+      "s": 5.98,
+      "e": 6.32
+     },
+     {
+      "w": "de",
+      "s": 6.33,
+      "e": 6.5
+     },
+     {
+      "w": "presente.",
+      "s": 6.51,
+      "e": 7.08
+     },
+     {
+      "w": "Visto",
+      "s": 7.36,
+      "e": 7.67
+     },
+     {
+      "w": "assim,",
+      "s": 7.68,
+      "e": 8.04
+     },
+     {
+      "w": "fechou.",
+      "s": 8.23,
+      "e": 8.72
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "question": "Quanto você cobra no *cento*? Comenta!",
+    "follow": "Se inscreve",
+    "bottom": "Se inscreve pro *próximo episódio* da Ana",
+    "say": "Quanto você cobra no cento? Comenta aqui. Curte, compartilha com quem precisa, e se inscreve pro próximo episódio.",
+    "voice": "voz/ep04-11.mp3",
+    "dur": 8.05
+   }
+  ],
+  "description": "Cem brigadeiros por R$ 90. A Ana achava que ganhava bem, até contar as forminhas.\n\nNa ponta do lápis, um cento custa: ingredientes R$ 38, forminhas e caixa R$ 14, gás R$ 4 e 3 horas de trabalho R$ 45. Custo de verdade: R$ 101. Eram R$ 11 de prejuízo em cada cento, e R$ 165 a menos em 15 encomendas de fim de ano.\n\nQuanto cobrar no cento de brigadeiro, com 20% de lucro: R$ 101 ÷ 0,8 ≈ R$ 127. Dá R$ 1,27 por brigadeiro, com forminha e caixa.\n\nValores de exemplo. Cada negócio tem sua conta.\n\nQuanto você cobra no cento? Comenta aqui. Curte, compartilha com quem precisa, e se inscreve pro próximo episódio da Ana.\n\n#confeitaria #brigadeiro #precificacao #quantocobrar #shorts"
  }
 ]
