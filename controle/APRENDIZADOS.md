@@ -4,6 +4,15 @@ A produção semanal acrescenta uma entrada datada no TOPO a cada domingo (ou qu
 números da semana por rede, por nicho, por formato/estilo, melhores e piores ganchos, e a decisão MANTER / TESTAR / MUDAR / PARAR.
 Nunca inventar números; dados do Buffer (`list_posts` com `includeMetrics`).
 
+## 2026-12-11 (sexta) — YouTube · série Ana
+Fonte: Buffer `list_posts` sent do canal YouTube, 24/11-11/12, com métricas de 11/12 ~15h UTC (46 posts; os de 10-11/12 ainda sem dado e ficaram fora).
+- Episódios da Ana: ep1 48 e 43 (narrado), ep2 20, ep3 43, ep4 33 (3 dias no ar). Média 37, mediana 43. Shorts comuns (n=34, 24/11-09/12): média 39, **mediana 23**. A série fica ~2x a mediana dos Shorts comuns, mas abaixo dos melhores comuns.
+- Melhores Shorts comuns: "Trabalhei 3 meses de graça e não sabia" 257 (o mais visto do canal; dor pessoal em 1ª pessoa), "Erro de preço nº 3: esqueceu o gás" 104, "Kit de trufas a R$ 35. Sobra R$ 5." 82, "Dezembro lotado. Janeiro no vermelho." 79. Padrão: frase curta com número + resultado ruim ("sobra R$ 5", "janeiro no vermelho") ou confissão.
+- Pior episódio: ep2 Black Friday (20), tema de data que passou rápido; o ep. de Natal (panetone) chega no pico da data.
+- Gancho da série: os eps. com número no 1º segundo ("40 bolos... R$ 4 por hora", "bento cake por R$ 35") ficaram em 43-48. Manter número + "sobrou quanto?" na manchete de abertura (usado no ep5: "30 panetones a R$ 30. Sobrou quanto?").
+- Operação: o YouTube no Buffer aceita no máximo **5 vídeos por dia**. Em 11/12 o limite já estava cheio (o quiz do brigadeiro saiu 2x: 15h00 e 15h10 UTC; vários vídeos de 08-10/12 também aparecem 2x no canal). O ep5 foi agendado para 12/12 18h. Produção semanal: deixar 1 vaga livre no YouTube às terças e sextas para a Ana e evitar posts duplicados.
+- 0 comentários em todo o canal até agora: o CTA de comentário ainda não converte.
+
 ## 2026-12-06 14h40 — ciclo semanal de domingo (a semana 07-13/12 já estava pronta desde as 12h30)
 - **Agenda conferida no Buffer**: 07-13/12 completa nas 3 redes (14 vídeos em cada uma, 7 stories de 3 telas, 7 posts, minissérie ep. 1 no Instagram 09/12 e no YouTube 11/12). Nenhum horário livre e nenhum vídeo novo na entrada: nada a produzir nem a duplicar.
 - **Números**: iguais aos das entradas de hoje mais cedo (o Buffer atualizou as métricas pela última vez entre 05/12 20h e 06/12 3h; minissérie ep. 1 e t23 ainda sem dados).
