@@ -2059,5 +2059,1259 @@
   "description": "Cem brigadeiros por R$ 90. A Ana achava que ganhava bem, até contar as forminhas.\n\nNa ponta do lápis, um cento custa: ingredientes R$ 38, forminhas e caixa R$ 14, gás R$ 4 e 3 horas de trabalho R$ 45. Custo de verdade: R$ 101. Eram R$ 11 de prejuízo em cada cento, e R$ 165 a menos em 15 encomendas de fim de ano.\n\nQuanto cobrar no cento de brigadeiro, com 20% de lucro: R$ 101 ÷ 0,8 ≈ R$ 127. Dá R$ 1,27 por brigadeiro, com forminha e caixa.\n\nValores de exemplo. Cada negócio tem sua conta.\n\nQuanto você cobra no cento? Comenta aqui. Curte, compartilha com quem precisa, e se inscreve pro próximo episódio da Ana.\n\n#confeitaria #brigadeiro #precificacao #quantocobrar #shorts",
   "published": true,
   "buffer_post_id": "6b186c94ea3aabe9797e5105"
+ },
+ {
+  "id": "ana-ep05",
+  "series": "Ana Confeiteira · Ep. 5",
+  "handle": " ",
+  "music": "trilha2.m4a",
+  "narrado": true,
+  "estilo": "claro",
+  "bg": "rosa",
+  "nicho_selo": "CONFEITARIA",
+  "aviso": "Ana Confeiteira · Ep. 5 · Valores de exemplo",
+  "title": "Panetone de Natal: quanto cobrar? Ela copiou o preço do mercado #shorts",
+  "data": "2026-12-11",
+  "scenes": [
+   {
+    "type": "headline",
+    "lines": [
+     "30 panetones",
+     "a *R$ 30*.",
+     "_Sobrou quanto?_"
+    ],
+    "who": "ana",
+    "mood": "happy",
+    "moods": [
+     {
+      "mood": "happy",
+      "at": 0
+     }
+    ],
+    "charTop": 680,
+    "size": 84,
+    "stickers": [
+     {
+      "text": "🎄 Natal",
+      "color": "green",
+      "top": 600,
+      "rot": -6,
+      "at": 4.24
+     }
+    ],
+    "say": "Trinta panetones de Natal a trinta reais cada. Parecia o melhor dezembro da vida da Ana.",
+    "voice": "voz/ep05-01.mp3",
+    "dur": 7.61,
+    "words": [
+     {
+      "w": "Trinta",
+      "s": 0.0,
+      "e": 0.6
+     },
+     {
+      "w": "panetones",
+      "s": 0.62,
+      "e": 1.45
+     },
+     {
+      "w": "de",
+      "s": 1.47,
+      "e": 1.76
+     },
+     {
+      "w": "Natal",
+      "s": 1.78,
+      "e": 2.3
+     },
+     {
+      "w": "a",
+      "s": 2.32,
+      "e": 2.54
+     },
+     {
+      "w": "trinta",
+      "s": 2.56,
+      "e": 3.16
+     },
+     {
+      "w": "reais",
+      "s": 3.18,
+      "e": 3.7
+     },
+     {
+      "w": "cada.",
+      "s": 3.72,
+      "e": 4.16
+     },
+     {
+      "w": "Parecia",
+      "s": 4.34,
+      "e": 4.81
+     },
+     {
+      "w": "o",
+      "s": 4.83,
+      "e": 4.97
+     },
+     {
+      "w": "melhor",
+      "s": 4.99,
+      "e": 5.4
+     },
+     {
+      "w": "dezembro",
+      "s": 5.42,
+      "e": 5.95
+     },
+     {
+      "w": "da",
+      "s": 5.97,
+      "e": 6.17
+     },
+     {
+      "w": "vida",
+      "s": 6.19,
+      "e": 6.49
+     },
+     {
+      "w": "da",
+      "s": 6.51,
+      "e": 6.71
+     },
+     {
+      "w": "Ana.",
+      "s": 6.73,
+      "e": 6.98
+     }
+    ]
+   },
+   {
+    "type": "char",
+    "who": "ana",
+    "mood": "neutral",
+    "moods": [
+     {
+      "mood": "shock",
+      "at": 1.76
+     }
+    ],
+    "charTop": 660,
+    "cardsTop": 270,
+    "cards": [
+     {
+      "title": "🛒 Folheto do mercado",
+      "w": 620,
+      "at": 0.1,
+      "rows": [
+       {
+        "l": "Panetone 500 g",
+        "v": "R$ 30",
+        "at": 0.66
+       },
+       {
+        "l": "Feito por dia",
+        "v": "milhares",
+        "at": 3.09
+       },
+       {
+        "l": "Com máquina",
+        "v": "🏭",
+        "at": 4.51
+       }
+      ]
+     }
+    ],
+    "say": "Ela copiou o preço do mercado. Só que o mercado faz milhares por dia, com máquina.",
+    "voice": "voz/ep05-02.mp3",
+    "dur": 5.65,
+    "words": [
+     {
+      "w": "Ela",
+      "s": 0.0,
+      "e": 0.22
+     },
+     {
+      "w": "copiou",
+      "s": 0.24,
+      "e": 0.6
+     },
+     {
+      "w": "o",
+      "s": 0.62,
+      "e": 0.74
+     },
+     {
+      "w": "preço",
+      "s": 0.76,
+      "e": 1.07
+     },
+     {
+      "w": "do",
+      "s": 1.09,
+      "e": 1.26
+     },
+     {
+      "w": "mercado.",
+      "s": 1.28,
+      "e": 1.69
+     },
+     {
+      "w": "Só",
+      "s": 1.86,
+      "e": 2.05
+     },
+     {
+      "w": "que",
+      "s": 2.07,
+      "e": 2.3
+     },
+     {
+      "w": "o",
+      "s": 2.32,
+      "e": 2.46
+     },
+     {
+      "w": "mercado",
+      "s": 2.48,
+      "e": 2.92
+     },
+     {
+      "w": "faz",
+      "s": 2.94,
+      "e": 3.17
+     },
+     {
+      "w": "milhares",
+      "s": 3.19,
+      "e": 3.69
+     },
+     {
+      "w": "por",
+      "s": 3.71,
+      "e": 3.94
+     },
+     {
+      "w": "dia,",
+      "s": 3.96,
+      "e": 4.2
+     },
+     {
+      "w": "com",
+      "s": 4.35,
+      "e": 4.59
+     },
+     {
+      "w": "máquina.",
+      "s": 4.61,
+      "e": 5.05
+     }
+    ]
+   },
+   {
+    "type": "chat",
+    "name": "Cliente · cesta de Natal",
+    "avatar": "🎄",
+    "input": false,
+    "msgs": [
+     {
+      "text": "Ana, quanto tá o *panetone*?",
+      "at": 0.1,
+      "me": false,
+      "time": "10:05"
+     },
+     {
+      "text": "*R$ 30*, igual ao do mercado",
+      "at": 1.54,
+      "me": true,
+      "time": "10:06"
+     },
+     {
+      "text": "Quero *dois!* 😍",
+      "at": 3.4,
+      "me": false,
+      "time": "10:06"
+     }
+    ],
+    "say": "A cliente perguntou o preço. Trinta, igual ao do mercado. Quero dois!",
+    "voice": "voz/ep05-03.mp3",
+    "dur": 4.87,
+    "words": [
+     {
+      "w": "A",
+      "s": 0.0,
+      "e": 0.11
+     },
+     {
+      "w": "cliente",
+      "s": 0.13,
+      "e": 0.51
+     },
+     {
+      "w": "perguntou",
+      "s": 0.53,
+      "e": 0.99
+     },
+     {
+      "w": "o",
+      "s": 1.01,
+      "e": 1.13
+     },
+     {
+      "w": "preço.",
+      "s": 1.15,
+      "e": 1.43
+     },
+     {
+      "w": "Trinta,",
+      "s": 1.64,
+      "e": 2.07
+     },
+     {
+      "w": "igual",
+      "s": 2.25,
+      "e": 2.54
+     },
+     {
+      "w": "ao",
+      "s": 2.56,
+      "e": 2.73
+     },
+     {
+      "w": "do",
+      "s": 2.75,
+      "e": 2.91
+     },
+     {
+      "w": "mercado.",
+      "s": 2.93,
+      "e": 3.31
+     },
+     {
+      "w": "Quero",
+      "s": 3.5,
+      "e": 3.89
+     },
+     {
+      "w": "dois!",
+      "s": 3.91,
+      "e": 4.25
+     }
+    ]
+   },
+   {
+    "type": "receipt",
+    "title": "1 panetone",
+    "lines": [
+     {
+      "l": "Ingredientes",
+      "v": "R$ 14",
+      "at": 1.75
+     },
+     {
+      "l": "Embalagem e fita",
+      "v": "R$ 5",
+      "at": 4.22
+     },
+     {
+      "l": "Gás e luz",
+      "v": "R$ 2",
+      "at": 6.38
+     },
+     {
+      "l": "48 min de trabalho",
+      "v": "R$ 12",
+      "at": 7.76
+     }
+    ],
+    "say": "A conta de um panetone: ingredientes, catorze reais. Embalagem e fita, cinco. Gás e luz, dois. Quarenta e oito minutos de trabalho, doze.",
+    "voice": "voz/ep05-04.mp3",
+    "dur": 11.45,
+    "words": [
+     {
+      "w": "A",
+      "s": 0.2,
+      "e": 0.32
+     },
+     {
+      "w": "conta",
+      "s": 0.34,
+      "e": 0.66
+     },
+     {
+      "w": "de",
+      "s": 0.68,
+      "e": 0.86
+     },
+     {
+      "w": "um",
+      "s": 0.88,
+      "e": 1.05
+     },
+     {
+      "w": "panetone:",
+      "s": 1.07,
+      "e": 1.54
+     },
+     {
+      "w": "ingredientes,",
+      "s": 1.85,
+      "e": 2.77
+     },
+     {
+      "w": "catorze",
+      "s": 2.96,
+      "e": 3.55
+     },
+     {
+      "w": "reais.",
+      "s": 3.57,
+      "e": 4.03
+     },
+     {
+      "w": "Embalagem",
+      "s": 4.32,
+      "e": 5.08
+     },
+     {
+      "w": "e",
+      "s": 5.1,
+      "e": 5.29
+     },
+     {
+      "w": "fita,",
+      "s": 5.31,
+      "e": 5.72
+     },
+     {
+      "w": "cinco.",
+      "s": 5.74,
+      "e": 6.22
+     },
+     {
+      "w": "Gás",
+      "s": 6.48,
+      "e": 6.78
+     },
+     {
+      "w": "e",
+      "s": 6.8,
+      "e": 6.98
+     },
+     {
+      "w": "luz,",
+      "s": 7.0,
+      "e": 7.31
+     },
+     {
+      "w": "dois.",
+      "s": 7.54,
+      "e": 7.84
+     },
+     {
+      "w": "Quarenta",
+      "s": 7.86,
+      "e": 8.38
+     },
+     {
+      "w": "e",
+      "s": 8.4,
+      "e": 8.55
+     },
+     {
+      "w": "oito",
+      "s": 8.57,
+      "e": 8.87
+     },
+     {
+      "w": "minutos",
+      "s": 8.89,
+      "e": 9.36
+     },
+     {
+      "w": "de",
+      "s": 9.38,
+      "e": 9.57
+     },
+     {
+      "w": "trabalho,",
+      "s": 9.59,
+      "e": 10.12
+     },
+     {
+      "w": "doze.",
+      "s": 10.37,
+      "e": 10.83
+     }
+    ]
+   },
+   {
+    "type": "receipt",
+    "title": "1 panetone a R$ 30",
+    "kicker": "A CONTA DE VERDADE",
+    "lines": [
+     {
+      "l": "Custo real",
+      "v": "R$ 33",
+      "at": 0.1
+     },
+     {
+      "l": "Preço cobrado",
+      "v": "R$ 30",
+      "at": 1.77
+     }
+    ],
+    "total": {
+     "l": "PREJUÍZO",
+     "v": "− R$ 3",
+     "tone": "bad",
+     "at": 1.77
+    },
+    "stickers": [
+     {
+      "text": "em cada panetone",
+      "color": "red",
+      "top": 850,
+      "rot": -6,
+      "at": 4.43
+     }
+    ],
+    "say": "Custo real: trinta e três reais. Três reais de prejuízo em cada panetone.",
+    "voice": "voz/ep05-05.mp3",
+    "dur": 5.99,
+    "words": [
+     {
+      "w": "Custo",
+      "s": 0.22,
+      "e": 0.65
+     },
+     {
+      "w": "real:",
+      "s": 0.67,
+      "e": 1.04
+     },
+     {
+      "w": "trinta",
+      "s": 1.25,
+      "e": 1.68
+     },
+     {
+      "w": "e",
+      "s": 1.7,
+      "e": 1.85
+     },
+     {
+      "w": "três",
+      "s": 1.87,
+      "e": 2.18
+     },
+     {
+      "w": "reais.",
+      "s": 2.2,
+      "e": 2.57
+     },
+     {
+      "w": "Três",
+      "s": 2.84,
+      "e": 3.14
+     },
+     {
+      "w": "reais",
+      "s": 3.16,
+      "e": 3.53
+     },
+     {
+      "w": "de",
+      "s": 3.55,
+      "e": 3.74
+     },
+     {
+      "w": "prejuízo",
+      "s": 3.76,
+      "e": 4.29
+     },
+     {
+      "w": "em",
+      "s": 4.31,
+      "e": 4.51
+     },
+     {
+      "w": "cada",
+      "s": 4.53,
+      "e": 4.83
+     },
+     {
+      "w": "panetone.",
+      "s": 4.85,
+      "e": 5.38
+     }
+    ]
+   },
+   {
+    "type": "char",
+    "who": "ana",
+    "mood": "tired",
+    "charTop": 660,
+    "cardsTop": 270,
+    "cards": [
+     {
+      "kind": "agenda",
+      "title": "30 PANETONES · 1 SEMANA",
+      "n": 30,
+      "w": 600,
+      "at": 0.1
+     }
+    ],
+    "stickers": [
+     {
+      "text": "🔥 forno ligado",
+      "color": "y",
+      "top": 590,
+      "rot": -5,
+      "at": 1.38
+     }
+    ],
+    "say": "Foi uma semana inteira de forno ligado.",
+    "voice": "voz/ep05-06.mp3",
+    "dur": 2.8,
+    "words": [
+     {
+      "w": "Foi",
+      "s": 0.0,
+      "e": 0.22
+     },
+     {
+      "w": "uma",
+      "s": 0.24,
+      "e": 0.46
+     },
+     {
+      "w": "semana",
+      "s": 0.48,
+      "e": 0.84
+     },
+     {
+      "w": "inteira",
+      "s": 0.86,
+      "e": 1.27
+     },
+     {
+      "w": "de",
+      "s": 1.29,
+      "e": 1.46
+     },
+     {
+      "w": "forno",
+      "s": 1.48,
+      "e": 1.8
+     },
+     {
+      "w": "ligado.",
+      "s": 1.82,
+      "e": 2.18
+     }
+    ]
+   },
+   {
+    "type": "char",
+    "who": "ana",
+    "mood": "sad",
+    "charTop": 700,
+    "cardsTop": 260,
+    "cards": [
+     {
+      "title": "Extrato da semana",
+      "w": 700,
+      "at": 0.1,
+      "rows": [
+       {
+        "l": "Sobrou",
+        "v": "R$ 270",
+        "at": 0.84
+       },
+       {
+        "l": "Trabalho",
+        "v": "24 h",
+        "at": 2.53
+       },
+       {
+        "l": "Por hora",
+        "v": "R$ 11,25",
+        "tone": "bad",
+        "total": true,
+        "at": 4.65
+       }
+      ]
+     }
+    ],
+    "say": "No fim, sobraram duzentos e setenta reais por vinte e quatro horas de trabalho. Onze e vinte e cinco por hora.",
+    "voice": "voz/ep05-07.mp3",
+    "dur": 7.06,
+    "words": [
+     {
+      "w": "No",
+      "s": 0.0,
+      "e": 0.18
+     },
+     {
+      "w": "fim,",
+      "s": 0.2,
+      "e": 0.43
+     },
+     {
+      "w": "sobraram",
+      "s": 0.45,
+      "e": 0.92
+     },
+     {
+      "w": "duzentos",
+      "s": 0.94,
+      "e": 1.42
+     },
+     {
+      "w": "e",
+      "s": 1.44,
+      "e": 1.57
+     },
+     {
+      "w": "setenta",
+      "s": 1.59,
+      "e": 2.02
+     },
+     {
+      "w": "reais",
+      "s": 2.04,
+      "e": 2.36
+     },
+     {
+      "w": "por",
+      "s": 2.38,
+      "e": 2.61
+     },
+     {
+      "w": "vinte",
+      "s": 2.63,
+      "e": 2.96
+     },
+     {
+      "w": "e",
+      "s": 2.98,
+      "e": 3.11
+     },
+     {
+      "w": "quatro",
+      "s": 3.13,
+      "e": 3.51
+     },
+     {
+      "w": "horas",
+      "s": 3.53,
+      "e": 3.85
+     },
+     {
+      "w": "de",
+      "s": 3.87,
+      "e": 4.05
+     },
+     {
+      "w": "trabalho.",
+      "s": 4.07,
+      "e": 4.55
+     },
+     {
+      "w": "Onze",
+      "s": 4.75,
+      "e": 5.01
+     },
+     {
+      "w": "e",
+      "s": 5.03,
+      "e": 5.15
+     },
+     {
+      "w": "vinte",
+      "s": 5.17,
+      "e": 5.47
+     },
+     {
+      "w": "e",
+      "s": 5.49,
+      "e": 5.61
+     },
+     {
+      "w": "cinco",
+      "s": 5.63,
+      "e": 5.93
+     },
+     {
+      "w": "por",
+      "s": 5.95,
+      "e": 6.17
+     },
+     {
+      "w": "hora.",
+      "s": 6.19,
+      "e": 6.45
+     }
+    ]
+   },
+   {
+    "type": "app",
+    "sub": "em 2 min",
+    "kicker": "EXEMPLO · PANETONE",
+    "cards": [
+     {
+      "label": "1 · Custo real",
+      "value": "R$ 33",
+      "sub": "ingredientes, embalagem, gás e 48 min",
+      "at": 1.06
+     },
+     {
+      "label": "2 · Preço com 20% de lucro",
+      "value": "R$ 41,25",
+      "sub": "R$ 33 ÷ 0,8",
+      "at": 3.93
+     },
+     {
+      "label": "3 · Arredondado",
+      "value": "R$ 42",
+      "tone": "good",
+      "color": "good",
+      "at": 5.89
+     }
+    ],
+    "say": "O preço certo: trinta e três, dividido por zero vírgula oito. Quarenta e um e vinte e cinco. Ela arredondou para quarenta e dois.",
+    "voice": "voz/ep05-08.mp3",
+    "dur": 8.0,
+    "words": [
+     {
+      "w": "O",
+      "s": 0.0,
+      "e": 0.15
+     },
+     {
+      "w": "preço",
+      "s": 0.17,
+      "e": 0.54
+     },
+     {
+      "w": "certo:",
+      "s": 0.56,
+      "e": 0.93
+     },
+     {
+      "w": "trinta",
+      "s": 1.16,
+      "e": 1.55
+     },
+     {
+      "w": "e",
+      "s": 1.57,
+      "e": 1.7
+     },
+     {
+      "w": "três,",
+      "s": 1.72,
+      "e": 2.0
+     },
+     {
+      "w": "dividido",
+      "s": 2.02,
+      "e": 2.5
+     },
+     {
+      "w": "por",
+      "s": 2.52,
+      "e": 2.75
+     },
+     {
+      "w": "zero",
+      "s": 2.77,
+      "e": 3.05
+     },
+     {
+      "w": "vírgula",
+      "s": 3.07,
+      "e": 3.51
+     },
+     {
+      "w": "oito.",
+      "s": 3.53,
+      "e": 3.81
+     },
+     {
+      "w": "Quarenta",
+      "s": 4.03,
+      "e": 4.43
+     },
+     {
+      "w": "e",
+      "s": 4.45,
+      "e": 4.55
+     },
+     {
+      "w": "um",
+      "s": 4.57,
+      "e": 4.72
+     },
+     {
+      "w": "e",
+      "s": 4.74,
+      "e": 4.85
+     },
+     {
+      "w": "vinte",
+      "s": 4.87,
+      "e": 5.14
+     },
+     {
+      "w": "e",
+      "s": 5.16,
+      "e": 5.26
+     },
+     {
+      "w": "cinco.",
+      "s": 5.28,
+      "e": 5.56
+     },
+     {
+      "w": "Ela",
+      "s": 5.8,
+      "e": 5.97
+     },
+     {
+      "w": "arredondou",
+      "s": 5.99,
+      "e": 6.44
+     },
+     {
+      "w": "para",
+      "s": 6.46,
+      "e": 6.67
+     },
+     {
+      "w": "quarenta",
+      "s": 6.69,
+      "e": 7.05
+     },
+     {
+      "w": "e",
+      "s": 7.07,
+      "e": 7.17
+     },
+     {
+      "w": "dois.",
+      "s": 7.19,
+      "e": 7.4
+     }
+    ]
+   },
+   {
+    "type": "chat",
+    "name": "Cliente · cesta de Natal",
+    "avatar": "🎄",
+    "input": false,
+    "msgs": [
+     {
+      "text": "R$ 42? O do mercado é *R$ 30*...",
+      "at": 0.1,
+      "me": false,
+      "time": "10:20"
+     },
+     {
+      "text": "O meu é *artesanal*, feito ontem, com *recheio de verdade* 🎄",
+      "at": 3.3,
+      "me": true,
+      "time": "10:21"
+     }
+    ],
+    "say": "A cliente reclamou: o do mercado é trinta. E a Ana: o meu é artesanal, feito ontem, com recheio de verdade.",
+    "voice": "voz/ep05-09.mp3",
+    "dur": 8.13,
+    "words": [
+     {
+      "w": "A",
+      "s": 0.3,
+      "e": 0.43
+     },
+     {
+      "w": "cliente",
+      "s": 0.45,
+      "e": 0.91
+     },
+     {
+      "w": "reclamou:",
+      "s": 0.93,
+      "e": 1.44
+     },
+     {
+      "w": "o",
+      "s": 1.46,
+      "e": 1.6
+     },
+     {
+      "w": "do",
+      "s": 1.62,
+      "e": 1.81
+     },
+     {
+      "w": "mercado",
+      "s": 1.83,
+      "e": 2.28
+     },
+     {
+      "w": "é",
+      "s": 2.3,
+      "e": 2.44
+     },
+     {
+      "w": "trinta.",
+      "s": 2.46,
+      "e": 2.87
+     },
+     {
+      "w": "E",
+      "s": 3.08,
+      "e": 3.22
+     },
+     {
+      "w": "a",
+      "s": 3.24,
+      "e": 3.38
+     },
+     {
+      "w": "Ana:",
+      "s": 3.4,
+      "e": 3.65
+     },
+     {
+      "w": "o",
+      "s": 3.83,
+      "e": 3.99
+     },
+     {
+      "w": "meu",
+      "s": 4.01,
+      "e": 4.28
+     },
+     {
+      "w": "é",
+      "s": 4.3,
+      "e": 4.46
+     },
+     {
+      "w": "artesanal,",
+      "s": 4.48,
+      "e": 5.1
+     },
+     {
+      "w": "feito",
+      "s": 5.12,
+      "e": 5.51
+     },
+     {
+      "w": "ontem,",
+      "s": 5.53,
+      "e": 5.92
+     },
+     {
+      "w": "com",
+      "s": 5.94,
+      "e": 6.22
+     },
+     {
+      "w": "recheio",
+      "s": 6.24,
+      "e": 6.75
+     },
+     {
+      "w": "de",
+      "s": 6.77,
+      "e": 6.98
+     },
+     {
+      "w": "verdade.",
+      "s": 7.0,
+      "e": 7.51
+     }
+    ]
+   },
+   {
+    "type": "char",
+    "who": "ana",
+    "mood": "happy",
+    "charTop": 700,
+    "cardsTop": 250,
+    "cards": [
+     {
+      "title": "Antes · R$ 30",
+      "w": 440,
+      "at": 0.1,
+      "rows": [
+       {
+        "l": "Vendeu",
+        "v": "30",
+        "at": 0.1
+       },
+       {
+        "l": "Forno",
+        "v": "24 h",
+        "at": 0.1
+       },
+       {
+        "l": "Sobrou",
+        "v": "R$ 270",
+        "tone": "bad",
+        "total": true,
+        "at": 0.1
+       }
+      ]
+     },
+     {
+      "title": "Depois · R$ 42",
+      "w": 440,
+      "border": "good",
+      "at": 0.31,
+      "rows": [
+       {
+        "l": "Vendeu",
+        "v": "25",
+        "at": 0.68
+       },
+       {
+        "l": "Forno",
+        "v": "20 h",
+        "at": 4.28
+       },
+       {
+        "l": "Sobrou",
+        "v": "R$ 525",
+        "tone": "good",
+        "total": true,
+        "at": 2.15
+       }
+      ]
+     }
+    ],
+    "stickers": [
+     {
+      "text": "4 h a menos",
+      "color": "green",
+      "top": 580,
+      "rot": -5,
+      "at": 5.15
+     }
+    ],
+    "say": "Ela vendeu vinte e cinco. Sobraram quinhentos e vinte e cinco reais, com quatro horas a menos de forno.",
+    "voice": "voz/ep05-10.mp3",
+    "dur": 6.72,
+    "words": [
+     {
+      "w": "Ela",
+      "s": 0.18,
+      "e": 0.39
+     },
+     {
+      "w": "vendeu",
+      "s": 0.41,
+      "e": 0.76
+     },
+     {
+      "w": "vinte",
+      "s": 0.78,
+      "e": 1.09
+     },
+     {
+      "w": "e",
+      "s": 1.11,
+      "e": 1.23
+     },
+     {
+      "w": "cinco.",
+      "s": 1.25,
+      "e": 1.55
+     },
+     {
+      "w": "Sobraram",
+      "s": 1.76,
+      "e": 2.23
+     },
+     {
+      "w": "quinhentos",
+      "s": 2.25,
+      "e": 2.81
+     },
+     {
+      "w": "e",
+      "s": 2.83,
+      "e": 2.95
+     },
+     {
+      "w": "vinte",
+      "s": 2.97,
+      "e": 3.29
+     },
+     {
+      "w": "e",
+      "s": 3.31,
+      "e": 3.44
+     },
+     {
+      "w": "cinco",
+      "s": 3.46,
+      "e": 3.78
+     },
+     {
+      "w": "reais,",
+      "s": 3.8,
+      "e": 4.11
+     },
+     {
+      "w": "com",
+      "s": 4.13,
+      "e": 4.36
+     },
+     {
+      "w": "quatro",
+      "s": 4.38,
+      "e": 4.74
+     },
+     {
+      "w": "horas",
+      "s": 4.76,
+      "e": 5.08
+     },
+     {
+      "w": "a",
+      "s": 5.1,
+      "e": 5.23
+     },
+     {
+      "w": "menos",
+      "s": 5.25,
+      "e": 5.57
+     },
+     {
+      "w": "de",
+      "s": 5.59,
+      "e": 5.76
+     },
+     {
+      "w": "forno.",
+      "s": 5.78,
+      "e": 6.1
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "question": "Vai vender panetone? Comenta *PANETONE*!",
+    "follow": "Se inscreve",
+    "bottom": "Se inscreve pro *próximo episódio* da Ana",
+    "say": "Vai vender panetone esse Natal? Comenta PANETONE. Curte, compartilha com quem precisa, e se inscreve pro próximo episódio.",
+    "voice": "voz/ep05-11.mp3",
+    "dur": 7.92
+   }
+  ],
+  "description": "Trinta panetones de Natal a R$ 30 cada. Parecia o melhor dezembro da vida da Ana. Mas ela copiou o preço do mercado, e o mercado faz milhares por dia, com máquina.\n\nQuanto custa um panetone caseiro: ingredientes R$ 14, embalagem e fita R$ 5, gás e luz R$ 2 e 48 minutos de trabalho R$ 12. Custo real: R$ 33. Eram R$ 3 de prejuízo em cada panetone: sobraram R$ 270 por 24 horas de trabalho, R$ 11,25 por hora.\n\nQuanto cobrar no panetone, com 20% de lucro: R$ 33 ÷ 0,8 = R$ 41,25, arredondado para R$ 42. Ela vendeu 25 e sobraram R$ 525, com 4 horas a menos de forno.\n\nValores de exemplo. Cada negócio tem sua conta.\n\nVai vender panetone esse Natal? Comenta PANETONE. Curte, compartilha com quem precisa, e se inscreve pro próximo episódio da Ana.\n\n#confeitaria #panetone #natal #precificacao #quantocobrar #shorts"
  }
 ]
