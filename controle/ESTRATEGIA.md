@@ -96,12 +96,22 @@ Vídeos especiais feitos pelo Rodrigo. Cada episódio sai num horário próprio,
 YouTube 11/12 18h. Legenda pedindo para comentar 1, 2 ou 3 (o público escolhe o caminho) e "segue pra ver o próximo episódio". Não usar personagens
 nem temas da minissérie nos vídeos automáticos. Os próximos episódios entram por `producao/entrada/` (com `quando:` no .txt).
 
+## Minissérie da barbearia (Barbearia do Beto) — Rodrigo, 11/12/2026
+Série no formato da Bia (história com personagens, gancho no fim, público escolhe o caminho comentando 1, 2 ou 3), mas **produzida
+automaticamente** pela tarefa de produção semanal. **Só TikTok e YouTube** (nunca Instagram, que fica com a Bia e confeitaria).
+- 1 episódio por semana, fora da grade (não conta nos 14 vídeos): **YouTube quarta 18:00 · TikTok sábado 09:00**. Ep. 1 na semana de 14/12 (YouTube 16/12, TikTok 19/12).
+- 45-60 s, narrado (voz Victor Power), estilo "claro", protagonista `who: "beto"` (barbeiro), mais clientes e colegas da galeria. Cada episódio: abre com o resultado da votação do anterior, uma conta de preço de barbearia dentro da história (corte, comissão x aluguel de cadeira, fiado, reajuste, combo barba), termina em suspense + "O que o Beto faz? Comenta 1, 2 ou 3".
+- O próximo episódio segue a opção mais comentada no TikTok (ler os comentários pelo Windsor `tiktok_organic`; sem leitura, a produção escolhe e diz no painel).
+- Continuidade em `serie-barbearia/` (`BIBLIA.md` com personagens e o que já aconteceu; `episodios.json`). Legenda TikTok sem @; YouTube com `isAiGenerated: true`.
+- O Beto passa a ser **exclusivo da série**: vídeos automáticos de barbearia usam outro personagem.
+- Teste de 4 episódios: segue se a média no TikTok passar de 230 views ou o tempo médio assistido ficar acima de 10 s.
+
 ## Painel
 `controle/painel/` — escala de 7 dias atrás a 7 dias à frente nas 3 redes, com os vídeos tocando, números por rede e o botão para o Claude reavaliar. Regerar: ver `controle/painel/LEIA.md`.
 
 ## Tarefas automáticas
 | Tarefa | Quando | Faz |
 |---|---|---|
-| GPS · Produção semanal (todas as redes) | domingo 14h | analisa a semana, ajusta esta estratégia, produz e agenda tudo da semana seguinte, atualiza o painel |
+| GPS · Produção semanal (todas as redes) | domingo 14h | analisa a semana, ajusta esta estratégia, produz e agenda tudo da semana seguinte (inclui 1 episódio da Barbearia do Beto), atualiza o painel |
 | GPS · Reavaliar agora (botão do painel) | sob demanda | o mesmo ciclo quando o Rodrigo aperta o botão, com o pedido dele |
 | GPS · YouTube série de histórias | ter e sex 17h41 | episódio da Ana |
