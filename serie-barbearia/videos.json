@@ -1,0 +1,959 @@
+[
+ {
+  "id": "beto01",
+  "serie": "Barbearia do Beto",
+  "episodio": 1,
+  "pilar": "dor",
+  "nicho": "barbearia",
+  "voz": "victor",
+  "formato": "minissérie: história com personagens + conta + votação 1/2/3",
+  "gancho_tipo": "abertura da série com conflito (concorrente na frente)",
+  "narrado": true,
+  "estilo": "claro",
+  "bg": "creme",
+  "nicho_selo": "BARBEARIA",
+  "music": "trilha0.m4a",
+  "scenes": [
+   {
+    "type": "headline",
+    "lines": [
+     "Barbearia do Beto",
+     "*Ep. 1*: a placa nova"
+    ],
+    "who": "beto",
+    "mood": "happy",
+    "charTop": 640,
+    "size": 80,
+    "say": "Barbearia do Beto, episódio um. Segunda de manhã, o Beto abre a porta e vê uma placa nova do outro lado da rua.",
+    "moods": [
+     {
+      "mood": "shock",
+      "cue": "placa",
+      "at": 5.771
+     }
+    ],
+    "voice": "voz/beto01-01.mp3",
+    "words": [
+     {
+      "w": "Barbearia",
+      "s": 0,
+      "e": 0.639
+     },
+     {
+      "w": "do",
+      "s": 0.685,
+      "e": 0.766
+     },
+     {
+      "w": "Beto,",
+      "s": 0.824,
+      "e": 1.3
+     },
+     {
+      "w": "episódio",
+      "s": 1.393,
+      "e": 1.985
+     },
+     {
+      "w": "um.",
+      "s": 2.101,
+      "e": 2.473
+     },
+     {
+      "w": "Segunda",
+      "s": 2.891,
+      "e": 3.332
+     },
+     {
+      "w": "de",
+      "s": 3.367,
+      "e": 3.425
+     },
+     {
+      "w": "manhã,",
+      "s": 3.483,
+      "e": 3.971
+     },
+     {
+      "w": "o",
+      "s": 4.087,
+      "e": 4.156
+     },
+     {
+      "w": "Beto",
+      "s": 4.238,
+      "e": 4.54
+     },
+     {
+      "w": "abre",
+      "s": 4.609,
+      "e": 4.83
+     },
+     {
+      "w": "a",
+      "s": 4.853,
+      "e": 4.876
+     },
+     {
+      "w": "porta",
+      "s": 4.946,
+      "e": 5.387
+     },
+     {
+      "w": "e",
+      "s": 5.445,
+      "e": 5.515
+     },
+     {
+      "w": "vê",
+      "s": 5.584,
+      "e": 5.689
+     },
+     {
+      "w": "uma",
+      "s": 5.724,
+      "e": 5.875
+     },
+     {
+      "w": "placa",
+      "s": 5.921,
+      "e": 6.223
+     },
+     {
+      "w": "nova",
+      "s": 6.293,
+      "e": 6.641
+     },
+     {
+      "w": "do",
+      "s": 6.687,
+      "e": 6.757
+     },
+     {
+      "w": "outro",
+      "s": 6.873,
+      "e": 7.152
+     },
+     {
+      "w": "lado",
+      "s": 7.198,
+      "e": 7.442
+     },
+     {
+      "w": "da",
+      "s": 7.488,
+      "e": 7.57
+     },
+     {
+      "w": "rua.",
+      "s": 7.628,
+      "e": 8.104
+     }
+    ],
+    "dur": 8.41
+   },
+   {
+    "type": "headline",
+    "lines": [
+     "*Navalha de Ouro*",
+     "Corte: _R$ 60_"
+    ],
+    "who": "cliente",
+    "mood": "happy",
+    "charTop": 640,
+    "size": 88,
+    "say": "Barbearia Navalha de Ouro. Corte a sessenta. O Beto cobra trinta há quatro anos.",
+    "stickers": [
+     {
+      "text": "Inauguração!",
+      "cue": "barbearia",
+      "top": 540,
+      "rot": -6,
+      "color": "y",
+      "at": 0.006
+     }
+    ],
+    "voice": "voz/beto01-02.mp3",
+    "words": [
+     {
+      "w": "Barbearia",
+      "s": 0.156,
+      "e": 0.83
+     },
+     {
+      "w": "Navalha",
+      "s": 0.876,
+      "e": 1.329
+     },
+     {
+      "w": "de",
+      "s": 1.387,
+      "e": 1.457
+     },
+     {
+      "w": "Ouro.",
+      "s": 1.573,
+      "e": 2.002
+     },
+     {
+      "w": "Corte",
+      "s": 2.2,
+      "e": 2.559
+     },
+     {
+      "w": "a",
+      "s": 2.583,
+      "e": 2.606
+     },
+     {
+      "w": "sessenta.",
+      "s": 2.652,
+      "e": 3.361
+     },
+     {
+      "w": "O",
+      "s": 3.674,
+      "e": 3.755
+     },
+     {
+      "w": "Beto",
+      "s": 3.871,
+      "e": 4.15
+     },
+     {
+      "w": "cobra",
+      "s": 4.208,
+      "e": 4.51
+     },
+     {
+      "w": "trinta",
+      "s": 4.568,
+      "e": 5.067
+     },
+     {
+      "w": "há",
+      "s": 5.125,
+      "e": 5.207
+     },
+     {
+      "w": "quatro",
+      "s": 5.299,
+      "e": 5.671
+     },
+     {
+      "w": "anos.",
+      "s": 5.717,
+      "e": 6.217
+     }
+    ],
+    "dur": 6.52
+   },
+   {
+    "type": "chat",
+    "name": "Seu Jorge",
+    "avatar": "👴",
+    "status": "online",
+    "msgs": [
+     {
+      "text": "Beto, vi a barbearia nova aí na frente 👀",
+      "time": "09:40",
+      "at": 0
+     },
+     {
+      "text": "Lá é *R$ 60*! Você vai baixar ou subir? 😂",
+      "time": "09:41",
+      "cue": "lá",
+      "at": 5.464
+     }
+    ],
+    "say": "Meia hora depois, o Seu Jorge, cliente de dez anos, manda mensagem. Lá é sessenta! Você vai baixar ou subir?",
+    "voice": "voz/beto01-03.mp3",
+    "words": [
+     {
+      "w": "Meia",
+      "s": 0.157,
+      "e": 0.459
+     },
+     {
+      "w": "hora",
+      "s": 0.517,
+      "e": 0.714
+     },
+     {
+      "w": "depois,",
+      "s": 0.761,
+      "e": 1.388
+     },
+     {
+      "w": "o",
+      "s": 1.527,
+      "e": 1.608
+     },
+     {
+      "w": "Seu",
+      "s": 1.678,
+      "e": 1.864
+     },
+     {
+      "w": "Jorge,",
+      "s": 1.933,
+      "e": 2.514
+     },
+     {
+      "w": "cliente",
+      "s": 2.595,
+      "e": 3.013
+     },
+     {
+      "w": "de",
+      "s": 3.071,
+      "e": 3.129
+     },
+     {
+      "w": "dez",
+      "s": 3.199,
+      "e": 3.431
+     },
+     {
+      "w": "anos,",
+      "s": 3.57,
+      "e": 4.081
+     },
+     {
+      "w": "manda",
+      "s": 4.197,
+      "e": 4.441
+     },
+     {
+      "w": "mensagem.",
+      "s": 4.488,
+      "e": 5.254
+     },
+     {
+      "w": "Lá",
+      "s": 5.614,
+      "e": 5.846
+     },
+     {
+      "w": "é",
+      "s": 5.916,
+      "e": 5.939
+     },
+     {
+      "w": "sessenta!",
+      "s": 6.008,
+      "e": 6.833
+     },
+     {
+      "w": "Você",
+      "s": 7.251,
+      "e": 7.518
+     },
+     {
+      "w": "vai",
+      "s": 7.599,
+      "e": 7.692
+     },
+     {
+      "w": "baixar",
+      "s": 7.738,
+      "e": 8.238
+     },
+     {
+      "w": "ou",
+      "s": 8.33,
+      "e": 8.435
+     },
+     {
+      "w": "subir?",
+      "s": 8.493,
+      "e": 9.073
+     }
+    ],
+    "dur": 9.43
+   },
+   {
+    "type": "receipt",
+    "title": "1 corte do Beto: R$ 30",
+    "kicker": "A CONTA DO BETO",
+    "lines": [
+     {
+      "l": "Lâmina e produto",
+      "v": "R$ 3,00",
+      "cue": "produto",
+      "at": 2.439
+     },
+     {
+      "l": "Aluguel e luz por corte",
+      "v": "R$ 9,00",
+      "cue": "aluguel",
+      "at": 4.193
+     },
+     {
+      "l": "Cartão e toalha",
+      "v": "R$ 2,00",
+      "cue": "cartão",
+      "at": 7.037
+     }
+    ],
+    "total": {
+     "l": "SOBRA",
+     "v": "R$ 16,00",
+     "tone": "bad",
+     "cue": "sobram",
+     "at": 9.429
+    },
+    "say": "O Beto faz a conta pela primeira vez. Produto, três. Aluguel e luz, nove por corte. Cartão e toalha, dois. Sobram dezesseis.",
+    "voice": "voz/beto01-04.mp3",
+    "words": [
+     {
+      "w": "O",
+      "s": 0.209,
+      "e": 0.279
+     },
+     {
+      "w": "Beto",
+      "s": 0.395,
+      "e": 0.639
+     },
+     {
+      "w": "faz",
+      "s": 0.697,
+      "e": 0.86
+     },
+     {
+      "w": "a",
+      "s": 0.929,
+      "e": 0.952
+     },
+     {
+      "w": "conta",
+      "s": 1.022,
+      "e": 1.289
+     },
+     {
+      "w": "pela",
+      "s": 1.336,
+      "e": 1.498
+     },
+     {
+      "w": "primeira",
+      "s": 1.533,
+      "e": 1.893
+     },
+     {
+      "w": "vez.",
+      "s": 1.963,
+      "e": 2.427
+     },
+     {
+      "w": "Produto,",
+      "s": 2.589,
+      "e": 3.344
+     },
+     {
+      "w": "três.",
+      "s": 3.483,
+      "e": 4.145
+     },
+     {
+      "w": "Aluguel",
+      "s": 4.343,
+      "e": 4.853
+     },
+     {
+      "w": "e",
+      "s": 4.9,
+      "e": 4.946
+     },
+     {
+      "w": "luz,",
+      "s": 4.993,
+      "e": 5.527
+     },
+     {
+      "w": "nove",
+      "s": 5.689,
+      "e": 6.061
+     },
+     {
+      "w": "por",
+      "s": 6.107,
+      "e": 6.258
+     },
+     {
+      "w": "corte.",
+      "s": 6.328,
+      "e": 6.955
+     },
+     {
+      "w": "Cartão",
+      "s": 7.187,
+      "e": 7.698
+     },
+     {
+      "w": "e",
+      "s": 7.733,
+      "e": 7.756
+     },
+     {
+      "w": "toalha,",
+      "s": 7.814,
+      "e": 8.487
+     },
+     {
+      "w": "dois.",
+      "s": 8.627,
+      "e": 9.265
+     },
+     {
+      "w": "Sobram",
+      "s": 9.579,
+      "e": 10.031
+     },
+     {
+      "w": "dezesseis.",
+      "s": 10.089,
+      "e": 10.995
+     }
+    ],
+    "dur": 11.26
+   },
+   {
+    "type": "char",
+    "who": "beto",
+    "mood": "sad",
+    "cards": [
+     {
+      "title": "O mês do Beto",
+      "w": 660,
+      "rows": [
+       {
+        "l": "200 cortes × R$ 16",
+        "v": "R$ 3.200",
+        "cue": "duzentos",
+        "at": 0
+       },
+       {
+        "l": "Aluguel em 4 anos",
+        "v": "subiu 2 vezes",
+        "cue": "aluguel",
+        "at": 5.399
+       },
+       {
+        "l": "O corte em 4 anos",
+        "v": "R$ 30, igual",
+        "cue": "nenhuma",
+        "total": true,
+        "at": 8.104
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "charTop": 660,
+    "cardsTop": 290,
+    "say": "Duzentos cortes por mês: três mil e duzentos. Em quatro anos, o aluguel subiu duas vezes. O corte, nenhuma.",
+    "voice": "voz/beto01-05.mp3",
+    "words": [
+     {
+      "w": "Duzentos",
+      "s": 0.116,
+      "e": 0.743
+     },
+     {
+      "w": "cortes",
+      "s": 0.836,
+      "e": 1.207
+     },
+     {
+      "w": "por",
+      "s": 1.277,
+      "e": 1.416
+     },
+     {
+      "w": "mês:",
+      "s": 1.474,
+      "e": 1.962
+     },
+     {
+      "w": "três",
+      "s": 2.159,
+      "e": 2.461
+     },
+     {
+      "w": "mil",
+      "s": 2.542,
+      "e": 2.775
+     },
+     {
+      "w": "e",
+      "s": 2.891,
+      "e": 3.007
+     },
+     {
+      "w": "duzentos.",
+      "s": 3.065,
+      "e": 3.889
+     },
+     {
+      "w": "Em",
+      "s": 4.203,
+      "e": 4.353
+     },
+     {
+      "w": "quatro",
+      "s": 4.423,
+      "e": 4.806
+     },
+     {
+      "w": "anos,",
+      "s": 4.864,
+      "e": 5.34
+     },
+     {
+      "w": "o",
+      "s": 5.456,
+      "e": 5.503
+     },
+     {
+      "w": "aluguel",
+      "s": 5.549,
+      "e": 5.921
+     },
+     {
+      "w": "subiu",
+      "s": 5.979,
+      "e": 6.316
+     },
+     {
+      "w": "duas",
+      "s": 6.385,
+      "e": 6.652
+     },
+     {
+      "w": "vezes.",
+      "s": 6.734,
+      "e": 7.395
+     },
+     {
+      "w": "O",
+      "s": 7.627,
+      "e": 7.72
+     },
+     {
+      "w": "corte,",
+      "s": 7.836,
+      "e": 8.231
+     },
+     {
+      "w": "nenhuma.",
+      "s": 8.254,
+      "e": 8.893
+     }
+    ],
+    "dur": 9.2
+   },
+   {
+    "type": "char",
+    "who": "beto",
+    "mood": "neutral",
+    "cards": [
+     {
+      "title": "E agora, Beto?",
+      "w": 760,
+      "rows": [
+       {
+        "l": "1",
+        "v": "Baixa pra R$ 25 e briga no preço",
+        "cue": "um",
+        "at": 2.074
+       },
+       {
+        "l": "2",
+        "v": "Sobe pra R$ 40",
+        "cue": "dois",
+        "at": 5.894
+       },
+       {
+        "l": "3",
+        "v": "Fica nos R$ 30 e cria um combo",
+        "cue": "fica",
+        "at": 8.843
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "charTop": 660,
+    "cardsTop": 290,
+    "say": "O Beto tem três caminhos. Um: baixa pra vinte e cinco e briga no preço. Dois: sobe pra quarenta. Três: fica nos trinta e cria um combo.",
+    "voice": "voz/beto01-06.mp3",
+    "words": [
+     {
+      "w": "O",
+      "s": 0.157,
+      "e": 0.227
+     },
+     {
+      "w": "Beto",
+      "s": 0.343,
+      "e": 0.657
+     },
+     {
+      "w": "tem",
+      "s": 0.703,
+      "e": 0.854
+     },
+     {
+      "w": "três",
+      "s": 0.924,
+      "e": 1.179
+     },
+     {
+      "w": "caminhos.",
+      "s": 1.237,
+      "e": 1.957
+     },
+     {
+      "w": "Um:",
+      "s": 2.224,
+      "e": 2.619
+     },
+     {
+      "w": "baixa",
+      "s": 2.932,
+      "e": 3.327
+     },
+     {
+      "w": "pra",
+      "s": 3.373,
+      "e": 3.513
+     },
+     {
+      "w": "vinte",
+      "s": 3.571,
+      "e": 3.838
+     },
+     {
+      "w": "e",
+      "s": 3.873,
+      "e": 3.896
+     },
+     {
+      "w": "cinco",
+      "s": 3.931,
+      "e": 4.395
+     },
+     {
+      "w": "e",
+      "s": 4.511,
+      "e": 4.627
+     },
+     {
+      "w": "briga",
+      "s": 4.697,
+      "e": 4.964
+     },
+     {
+      "w": "no",
+      "s": 4.999,
+      "e": 5.08
+     },
+     {
+      "w": "preço.",
+      "s": 5.138,
+      "e": 5.73
+     },
+     {
+      "w": "Dois:",
+      "s": 6.044,
+      "e": 6.647
+     },
+     {
+      "w": "sobe",
+      "s": 6.88,
+      "e": 7.216
+     },
+     {
+      "w": "pra",
+      "s": 7.263,
+      "e": 7.379
+     },
+     {
+      "w": "quarenta.",
+      "s": 7.425,
+      "e": 8.075
+     },
+     {
+      "w": "Três:",
+      "s": 8.238,
+      "e": 8.83
+     },
+     {
+      "w": "fica",
+      "s": 8.993,
+      "e": 9.26
+     },
+     {
+      "w": "nos",
+      "s": 9.306,
+      "e": 9.445
+     },
+     {
+      "w": "trinta",
+      "s": 9.561,
+      "e": 10.026
+     },
+     {
+      "w": "e",
+      "s": 10.142,
+      "e": 10.258
+     },
+     {
+      "w": "cria",
+      "s": 10.304,
+      "e": 10.513
+     },
+     {
+      "w": "um",
+      "s": 10.537,
+      "e": 10.583
+     },
+     {
+      "w": "combo.",
+      "s": 10.676,
+      "e": 11.164
+     }
+    ],
+    "dur": 11.39
+   },
+   {
+    "type": "end",
+    "question": "O que o Beto faz? *Comenta 1, 2 ou 3*",
+    "say": "O que o Beto faz? Comenta um, dois ou três. O episódio dois segue o que vocês escolherem. Segue pra não perder.",
+    "voice": "voz/beto01-07.mp3",
+    "words": [
+     {
+      "w": "O",
+      "s": 0.081,
+      "e": 0.162
+     },
+     {
+      "w": "que",
+      "s": 0.244,
+      "e": 0.325
+     },
+     {
+      "w": "o",
+      "s": 0.36,
+      "e": 0.383
+     },
+     {
+      "w": "Beto",
+      "s": 0.429,
+      "e": 0.708
+     },
+     {
+      "w": "faz?",
+      "s": 0.778,
+      "e": 1.323
+     },
+     {
+      "w": "Comenta",
+      "s": 1.44,
+      "e": 1.916
+     },
+     {
+      "w": "um,",
+      "s": 2.032,
+      "e": 2.45
+     },
+     {
+      "w": "dois",
+      "s": 2.589,
+      "e": 2.914
+     },
+     {
+      "w": "ou",
+      "s": 3.053,
+      "e": 3.181
+     },
+     {
+      "w": "três.",
+      "s": 3.251,
+      "e": 3.831
+     },
+     {
+      "w": "O",
+      "s": 4.063,
+      "e": 4.133
+     },
+     {
+      "w": "episódio",
+      "s": 4.191,
+      "e": 4.725
+     },
+     {
+      "w": "dois",
+      "s": 4.783,
+      "e": 5.155
+     },
+     {
+      "w": "segue",
+      "s": 5.317,
+      "e": 5.712
+     },
+     {
+      "w": "o",
+      "s": 5.782,
+      "e": 5.84
+     },
+     {
+      "w": "que",
+      "s": 5.898,
+      "e": 5.967
+     },
+     {
+      "w": "vocês",
+      "s": 6.014,
+      "e": 6.409
+     },
+     {
+      "w": "escolherem.",
+      "s": 6.478,
+      "e": 7.198
+     },
+     {
+      "w": "Segue",
+      "s": 7.558,
+      "e": 7.964
+     },
+     {
+      "w": "pra",
+      "s": 8.022,
+      "e": 8.15
+     },
+     {
+      "w": "não",
+      "s": 8.197,
+      "e": 8.313
+     },
+     {
+      "w": "perder.",
+      "s": 8.347,
+      "e": 9.183
+     }
+    ],
+    "dur": 10.03
+   }
+  ],
+  "caption": "Barbearia do Beto · Ep. 1: a placa nova\n\nAbriu uma barbearia na frente cobrando R$ 60. O Beto cobra R$ 30 há 4 anos. Na conta: produto R$ 3, aluguel e luz R$ 9 por corte, cartão e toalha R$ 2. Sobram R$ 16 por corte, R$ 3.200 em 200 cortes. O aluguel subiu 2 vezes; o corte, nenhuma.\n\nO que o Beto faz?\n1 · Baixa pra R$ 25 e briga no preço\n2 · Sobe pra R$ 40\n3 · Fica nos R$ 30 e cria um combo\n\nComenta 1, 2 ou 3: o Ep. 2 segue o mais comentado. Segue o perfil pra ver o próximo episódio.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#barbearia #barbeiro #precificacao #serie #barbeariadobeto",
+  "yt_title": "Barbearia do Beto ep. 1: concorrente cobra R$ 60, e agora? #shorts",
+  "quando": {
+   "youtube": "2026-12-16T18:00:00-03:00",
+   "tiktok": "2026-12-19T09:00:00-03:00"
+  },
+  "voz_usada": "YNOujSUmHtgN6anjqXPf"
+ }
+]

@@ -1,1 +1,15 @@
-[]
+[
+ {
+  "ep": 1,
+  "titulo": "A placa nova",
+  "id": "beto01",
+  "youtube": "2026-12-16 18:00",
+  "tiktok": "2026-12-19 09:00",
+  "opcoes": [
+   "Baixa pra R$ 25 e briga no preço",
+   "Sobe pra R$ 40",
+   "Fica nos R$ 30 e cria um combo"
+  ],
+  "escolhida": null
+ }
+]

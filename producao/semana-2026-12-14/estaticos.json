@@ -1,0 +1,551 @@
+{
+ "items": [
+  {
+   "out": "stories/s14",
+   "kind": "story",
+   "slides": [
+    {
+     "t": "story",
+     "kicker": "pergunta do dia",
+     "title": "Quanto você cobra no *pavê*?",
+     "body": "Responde no direct 👇",
+     "size": 104
+    },
+    {
+     "t": "story",
+     "kicker": "hoje 12h no reel",
+     "title": "Quanto cobrar no *pavê de Natal*?",
+     "body": "a R$ 80, você pode estar perdendo.\n\nÀs 20h: quantos cortes só pra pagar as contas?",
+     "size": 100
+    },
+    {
+     "t": "story",
+     "title": "Segue e ativa *o sininho*",
+     "body": "Toda semana tem conta de preço\npra confeitaria, barbearia e loja.",
+     "end": "Segue o perfil",
+     "size": 112
+    }
+   ]
+  },
+  {
+   "out": "stories/s15",
+   "kind": "story",
+   "slides": [
+    {
+     "t": "story",
+     "kicker": "pergunta do dia",
+     "title": "Você cobra *taxa de urgência*?",
+     "body": "Responde no direct 👇",
+     "size": 104
+    },
+    {
+     "t": "story",
+     "kicker": "hoje 12h no reel",
+     "title": "Dia 23, 22h: *3 tortas* pra amanhã",
+     "body": "o que a Ana faz? Você escolhe.\n\nÀs 20h: 4 cortes por R$ 100?",
+     "size": 100
+    },
+    {
+     "t": "story",
+     "title": "Manda *CONTA* no direct",
+     "body": "Eu te mostro onde a conta\ncostuma vazar.",
+     "end": "Segue o perfil",
+     "size": 112
+    }
+   ]
+  },
+  {
+   "out": "stories/s16",
+   "kind": "story",
+   "slides": [
+    {
+     "t": "story",
+     "kicker": "pergunta do dia",
+     "title": "Vai dar *desconto* no Natal?",
+     "body": "Responde no direct 👇",
+     "size": 104
+    },
+    {
+     "t": "story",
+     "kicker": "hoje 12h no reel",
+     "title": "*20% off* no Natal?",
+     "body": "a conta de quanto vender a mais.\n\nÀs 20h: pudim a R$ 45 sobra quanto?",
+     "size": 100
+    },
+    {
+     "t": "story",
+     "title": "Salva e *compartilha*",
+     "body": "Manda pra quem cobra no chute.",
+     "end": "Segue o perfil",
+     "size": 112
+    }
+   ]
+  },
+  {
+   "out": "stories/s17",
+   "kind": "story",
+   "slides": [
+    {
+     "t": "story",
+     "kicker": "pergunta do dia",
+     "title": "Cliente já te pediu *30% off*?",
+     "body": "Responde no direct 👇",
+     "size": 104
+    },
+    {
+     "t": "story",
+     "kicker": "hoje 12h no reel",
+     "title": "10 caixas com *30% de desconto*",
+     "body": "dá lucro ou trabalho de graça?\n\nÀs 20h: assinatura de R$ 99 na barbearia.",
+     "size": 100
+    },
+    {
+     "t": "story",
+     "title": "Segue e ativa *o sininho*",
+     "body": "Toda semana tem conta de preço\npra confeitaria, barbearia e loja.",
+     "end": "Segue o perfil",
+     "size": 112
+    }
+   ]
+  },
+  {
+   "out": "stories/s18",
+   "kind": "story",
+   "slides": [
+    {
+     "t": "story",
+     "kicker": "pergunta do dia",
+     "title": "Quanto você cobra na *make de festa*?",
+     "body": "Responde no direct 👇",
+     "size": 104
+    },
+    {
+     "t": "story",
+     "kicker": "hoje 12h no reel",
+     "title": "Make a *R$ 80*: sobra quanto?",
+     "body": "a conta por hora.\n\nÀs 20h: sobraram 15 kits. Liquida ou guarda?",
+     "size": 100
+    },
+    {
+     "t": "story",
+     "title": "Manda *CONTA* no direct",
+     "body": "Eu te mostro onde a conta\ncostuma vazar.",
+     "end": "Segue o perfil",
+     "size": 112
+    }
+   ]
+  },
+  {
+   "out": "stories/s19",
+   "kind": "story",
+   "slides": [
+    {
+     "t": "story",
+     "kicker": "pergunta do dia",
+     "title": "Você vende *bolo em fatia*?",
+     "body": "Responde no direct 👇",
+     "size": 104
+    },
+    {
+     "t": "story",
+     "kicker": "hoje 12h no reel",
+     "title": "Bolo inteiro ou *16 fatias*?",
+     "body": "uma opção paga suas contas.\n\nÀs 20h: 1 falta por dia = R$ 1.040.",
+     "size": 100
+    },
+    {
+     "t": "story",
+     "title": "Salva e *compartilha*",
+     "body": "Manda pra quem cobra no chute.",
+     "end": "Segue o perfil",
+     "size": 112
+    }
+   ]
+  },
+  {
+   "out": "stories/s20",
+   "kind": "story",
+   "slides": [
+    {
+     "t": "story",
+     "kicker": "pergunta do dia",
+     "title": "Já levou *cano* em encomenda?",
+     "body": "Responde no direct 👇",
+     "size": 104
+    },
+    {
+     "t": "story",
+     "kicker": "hoje 12h no reel",
+     "title": "Vendeu *vale-presente*?",
+     "body": "cuidado com janeiro.\n\nÀs 20h: encomenda de Natal sem sinal.",
+     "size": 100
+    },
+    {
+     "t": "story",
+     "title": "Segue e ativa *o sininho*",
+     "body": "Toda semana tem conta de preço\npra confeitaria, barbearia e loja.",
+     "end": "Segue o perfil",
+     "size": 112
+    }
+   ]
+  },
+  {
+   "out": "posts/p15",
+   "kind": "post",
+   "slides": [
+    {
+     "t": "cover",
+     "title": "Encomenda pra amanhã? Cobre a *urgência*",
+     "sub": "a conta da torta de última hora",
+     "size": 104
+    },
+    {
+     "t": "rows",
+     "title": "No preço normal",
+     "sub": "torta de limão a R$ 60",
+     "rows": [
+      {
+       "l": "Ingredientes",
+       "v": "R$ 22"
+      },
+      {
+       "l": "Embalagem e gás",
+       "v": "R$ 5"
+      },
+      {
+       "l": "1h30 de trabalho",
+       "v": "R$ 30"
+      },
+      {
+       "l": "Sobra",
+       "v": "R$ 3",
+       "tone": "bad",
+       "total": true
+      }
+     ],
+     "ex": true
+    },
+    {
+     "t": "text",
+     "title": "3 tortas = _R$ 9_",
+     "body": "por uma noite em claro\nno dia 23 de dezembro.",
+     "size": 96
+    },
+    {
+     "t": "rows",
+     "title": "Com 30% de urgência",
+     "sub": "R$ 60 × 1,30",
+     "rows": [
+      {
+       "l": "Preço da torta",
+       "v": "R$ 78"
+      },
+      {
+       "l": "Custo",
+       "v": "R$ 57"
+      },
+      {
+       "l": "Sobra nas 3",
+       "v": "R$ 63",
+       "tone": "good",
+       "total": true
+      }
+     ],
+     "ex": true
+    },
+    {
+     "t": "list",
+     "title": "Regra da urgência",
+     "items": [
+      [
+       "Prazo normal: 48 horas",
+       ""
+      ],
+      [
+       "Menos que isso: *+30%*",
+       ""
+      ],
+      [
+       "Sinal de 50% pra confirmar",
+       ""
+      ]
+     ]
+    },
+    {
+     "t": "cta",
+     "title": "Comenta *URGÊNCIA*",
+     "body": "se você já virou a noite por encomenda."
+    }
+   ]
+  },
+  {
+   "out": "posts/p16",
+   "kind": "post",
+   "slides": [
+    {
+     "t": "table",
+     "title": "Preço de Natal *com 30% de lucro*",
+     "sub": "salva e usa no próximo orçamento",
+     "head": [
+      "produto",
+      "custo",
+      "preço"
+     ],
+     "rows": [
+      [
+       "Pudim grande",
+       "R$ 41",
+       "R$ 58,57"
+      ],
+      [
+       "Pavê 2 kg",
+       "R$ 86",
+       "R$ 122,86"
+      ],
+      [
+       "Torta de limão",
+       "R$ 57",
+       "R$ 81,43"
+      ],
+      [
+       "Bolo 2 kg",
+       "R$ 77",
+       "R$ 110,00"
+      ],
+      [
+       "Caixa de bombom",
+       "R$ 28",
+       "R$ 40,00"
+      ]
+     ],
+     "note": "preço = custo ÷ (1 − *0,30*)",
+     "size": 80,
+     "ex": true
+    }
+   ]
+  },
+  {
+   "out": "posts/p17",
+   "kind": "post",
+   "slides": [
+    {
+     "t": "cover",
+     "title": "Desconto por quantidade: *a conta* antes do sim",
+     "sub": "10 caixas de bombom com 30% off",
+     "size": 100
+    },
+    {
+     "t": "rows",
+     "title": "1 caixa a R$ 40",
+     "rows": [
+      {
+       "l": "Chocolate e recheio",
+       "v": "R$ 13"
+      },
+      {
+       "l": "Caixa e fita",
+       "v": "R$ 3"
+      },
+      {
+       "l": "Seus 36 minutos",
+       "v": "R$ 12"
+      },
+      {
+       "l": "Sobra",
+       "v": "R$ 12",
+       "tone": "good",
+       "total": true
+      }
+     ],
+     "ex": true
+    },
+    {
+     "t": "text",
+     "title": "Com 30% off: _R$ 28_",
+     "body": "Exatamente o custo.\n10 caixas de trabalho, *lucro zero*.",
+     "size": 96
+    },
+    {
+     "t": "rows",
+     "title": "Com 10% off",
+     "rows": [
+      {
+       "l": "Preço da caixa",
+       "v": "R$ 36"
+      },
+      {
+       "l": "Sobra por caixa",
+       "v": "R$ 8"
+      },
+      {
+       "l": "Sobra nas 10",
+       "v": "R$ 80",
+       "tone": "good",
+       "total": true
+      }
+     ],
+     "note": "a cliente ainda economiza R$ 40",
+     "ex": true
+    },
+    {
+     "t": "text",
+     "title": "A regra",
+     "body": "O desconto nunca pode ser maior\nque a sua *sobra* em cada unidade.",
+     "size": 92
+    },
+    {
+     "t": "cta",
+     "title": "Comenta *DESCONTO*",
+     "body": "e conta quanto você dá por quantidade."
+    }
+   ]
+  },
+  {
+   "out": "posts/p18",
+   "kind": "post",
+   "slides": [
+    {
+     "t": "quote",
+     "who": "o cliente:",
+     "title": "“Natal é época de desconto, né?”",
+     "sub": "Pra quem trabalha dobrado,\nNatal é época de cobrar o preço certo.",
+     "mark": false,
+     "size": 96
+    }
+   ]
+  },
+  {
+   "out": "posts/p19",
+   "kind": "post",
+   "slides": [
+    {
+     "t": "cover",
+     "title": "Bolo inteiro ou *em fatias*?",
+     "sub": "o mesmo bolo, sobras bem diferentes",
+     "size": 112
+    },
+    {
+     "t": "rows",
+     "title": "Inteiro a R$ 80",
+     "rows": [
+      {
+       "l": "Bolo (ingredientes, gás, 2h)",
+       "v": "R$ 72"
+      },
+      {
+       "l": "Caixa",
+       "v": "R$ 5"
+      },
+      {
+       "l": "Sobra",
+       "v": "R$ 3",
+       "tone": "bad",
+       "total": true
+      }
+     ],
+     "ex": true
+    },
+    {
+     "t": "rows",
+     "title": "16 fatias a R$ 8",
+     "rows": [
+      {
+       "l": "Vende",
+       "v": "R$ 128"
+      },
+      {
+       "l": "Bolo",
+       "v": "R$ 72"
+      },
+      {
+       "l": "16 embalagens",
+       "v": "R$ 12,80"
+      },
+      {
+       "l": "Sobra",
+       "v": "R$ 43,20",
+       "tone": "good",
+       "total": true
+      }
+     ],
+     "ex": true
+    },
+    {
+     "t": "text",
+     "title": "E se sobrar *4 fatias*?",
+     "body": "Vendendo 12: sobram R$ 14,40.\nAinda quase 5x o bolo inteiro.",
+     "size": 92
+    },
+    {
+     "t": "rows",
+     "title": "Preço da fatia",
+     "sub": "pelas fatias que você vende de verdade",
+     "rows": [
+      {
+       "l": "R$ 72 ÷ 12 + R$ 0,80",
+       "v": "R$ 6,80"
+      },
+      {
+       "l": "Com 30% de lucro",
+       "v": "R$ 9,71",
+       "tone": "good",
+       "total": true
+      }
+     ],
+     "note": "R$ 6,80 ÷ 0,70",
+     "ex": true
+    },
+    {
+     "t": "cta",
+     "title": "Comenta *FATIA*",
+     "body": "se você vende bolo em fatia."
+    }
+   ]
+  },
+  {
+   "out": "posts/p20",
+   "kind": "post",
+   "slides": [
+    {
+     "t": "cover",
+     "title": "Sinal de *50%*: como pedir sem perder cliente",
+     "sub": "3 frases prontas pra copiar",
+     "size": 100
+    },
+    {
+     "t": "text",
+     "kicker": "a conta",
+     "title": "Sem sinal, a perda é _R$ 160_",
+     "body": "Encomenda de R$ 180 abandonada:\ningredientes R$ 70, embalagens R$ 10, suas 4h R$ 80.",
+     "ex": true
+    },
+    {
+     "t": "text",
+     "kicker": "frase 1",
+     "title": "“Pra reservar sua data, o sinal é de 50% no Pix.”",
+     "body": "Curta, sem pedir desculpa.",
+     "size": 84
+    },
+    {
+     "t": "text",
+     "kicker": "frase 2",
+     "title": "“O sinal compra os ingredientes da sua encomenda.”",
+     "body": "Mostra pra que serve o dinheiro.",
+     "size": 84
+    },
+    {
+     "t": "text",
+     "kicker": "frase 3",
+     "title": "“Sem sinal até amanhã, libero a data pra lista de espera.”",
+     "body": "Prazo claro, sem briga.",
+     "size": 84
+    },
+    {
+     "t": "cta",
+     "title": "Comenta *SINAL*",
+     "body": "se você já levou cano de cliente."
+    }
+   ]
+  }
+ ]
+}

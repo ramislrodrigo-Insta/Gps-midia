@@ -4,6 +4,28 @@ A produção semanal acrescenta uma entrada datada no TOPO a cada domingo (ou qu
 números da semana por rede, por nicho, por formato/estilo, melhores e piores ganchos, e a decisão MANTER / TESTAR / MUDAR / PARAR.
 Nunca inventar números; dados do Buffer (`list_posts` com `includeMetrics`).
 
+## 2026-12-13 (domingo 14h40) — ciclo semanal (semana-alvo 14-20/12)
+Fonte: Buffer `list_posts` sent com `includeMetrics` (158 posts de 29/11 a 13/12; métricas atualizadas entre 01/12 e 13/12 17h UTC; vídeos de 12-13/12 ainda imaturos). Médias de vídeo no período: TikTok 259 views (mediana 226, n=33) · Reels 402 (mediana 41, n=23, puxada pela minissérie) · Shorts 65 (mediana 26, n=33).
+- **3 melhores** (mesmo vídeo somando as redes):
+  1. **Minissérie Bia "Vendeu tudo, sobrou nada" Ep. 1** (entrada do Rodrigo, 52 s, história com votação): Instagram **4.511 views**, 3.533 alcance, 203 curtidas, **95 comentários**, 8 salvamentos, 26,5 s de tempo médio · YouTube **1.148** views, 40 curtidas, 5 comentários · TikTok 237 views mas **23,7 s** de tempo médio e 3 comentários (os outros vídeos ficam em 2-7 s). Primeiro vídeo com comentários de verdade. Ep. 2 (11/12): Instagram 298 em 2 dias, 19,4 s.
+  2. "Quantos cortes pra tirar R$ 3.000?" (t13, barbearia, meta): TikTok **1.380** (subiu de 1.200), 47 curtidas · YouTube 19.
+  3. Vídeos do Rodrigo com personagem/cupom/WhatsApp no Instagram: "Você perdeu R$ 4 nesse bolo de pote" **1.250** (71 curtidas, 7 salvamentos) e "Faz por R$ 80 o bolo de 2 kg?" (fala de cliente) **1.238** (27 curtidas, 12,5 s). No TikTok os dois ficaram no lote (225 e 224) e no YouTube em 4-9.
+  - Melhor vídeo automático: t29 "Quantas peças pra tirar R$ 3.000?" (loja, molde do t13): Instagram **494** (424 alcance), TikTok 228 (5,8 s), YouTube 0.
+- **3 piores** (maduros): t28 "12 horas de unha, R$ 10 por hora" (IG 25 · TT 243 · YT 8) · t25 "Bolo de andar a R$ 250" (IG 10 · TT 243 · YT 12) · t26 "2 anos sem reajuste" (IG 6 · TT 232 · YT 26). Saíram em 07-08/12, antes do salto da conta do Instagram.
+- **O que os dados dizem**:
+  - **História com personagens + escolha do público** é o formato que mais rende em todas as redes (views, tempo assistido e comentários). Confirma a pesquisa ("do viral ao seriado", Kwai/Forbes) e justifica a minissérie do Beto, que estreia nesta semana.
+  - **Instagram acordou a partir de 09/12** (estreia da Bia): reels de 09-12/12 ficaram em 176-1.250; antes, 3-41. Não dá para separar formato de momento: os automáticos t25-t28 saíram antes do salto. O t29 (automático, 12/12) fez 494, então o automático também sobe com a conta.
+  - **TikTok continua preso no lote de 200-260** em quase tudo (33 vídeos; só 2 saíram: t13 e t12). Tempo médio subiu (4-7 s nesta semana x 2-3,5 s antes), mas não destravou views.
+  - **YouTube caiu**: Shorts de 07-13/12 com 0-33 views (antes 36-104). Coincide com vídeos duplicados no canal e o limite de 5/dia estourado (11/12 e 13/12, o t30 foi reenviado em 13/12 e deu erro de limite). Hipótese, não prova.
+  - Loja (t29): passou da média no Instagram (494 x 402), não no TikTok (228 x 259). Inconclusivo: fica em 2.
+  - Vozes: Roberta, Victor e Viviane com tempos no TikTok parecidos (4,4-6 s); sem diferença clara. Narrado x sem narração: o t28 (sem voz) teve 6,1 s, igual aos narrados.
+- **Pesquisa**: `referencias/pesquisa/` segue vazia (a tarefa de sábado não gravou arquivo) e `referencias/concorrentes.md` sem perfis. Busca na web: só relatórios gerais (TikTok Next 2026, Kwai/Forbes "do viral ao seriado", Meio & Mensagem). Nenhum número de outros perfis usado. Datas da semana: últimas encomendas de Natal, amigo secreto, confraternização, 13º.
+- **MANTER**: 14 vídeos/semana narrados, estilo claro, mix confeitaria 6 · barbearia 4 · loja 2 · educativo-dentro-de-nicho 2 (salão nesta semana); pergunta de dinheiro com número; "quanto cobrar" no título do Short.
+- **TESTAR (2 variáveis)**: (A) **mini-história com escolha "Comenta 1 ou 2"** num vídeo comum (t34 confeitaria 15/12 12h, t41 loja 18/12 20h); (B) **fala de cliente no WhatsApp como gancho no frame 0** (t35 barbearia 15/12 20h, t38 confeitaria 17/12 12h; base: "Faz por R$ 80?" 1.238 no Instagram). Comparar com a média de cada rede no domingo 20/12.
+- **MUDAR**: estreia da **Barbearia do Beto** (Ep. 1: YouTube 16/12 18h, TikTok 19/12 9h). YouTube com no máximo 3 publicações por dia (2 da grade + Ana ou Beto) e nunca reenviar post com erro de limite sem conferir se já saiu.
+- **PARAR**: reenviar post do YouTube que deu "daily posting limit" (gera duplicado ou erro).
+- Produção desta rodada: t32-t45 (14 vídeos, todos narrados: Roberta 6, Victor 6, Viviane 2), Beto Ep. 1, 7 stories de 3 telas, 6 posts de feed (14/12 já tinha post do Rodrigo). Nenhum vídeo novo em `producao/entrada/`.
+
 ## 2026-12-11 (sexta) — YouTube · série Ana
 Fonte: Buffer `list_posts` sent do canal YouTube, 24/11-11/12, com métricas de 11/12 ~15h UTC (46 posts; os de 10-11/12 ainda sem dado e ficaram fora).
 - Episódios da Ana: ep1 48 e 43 (narrado), ep2 20, ep3 43, ep4 33 (3 dias no ar). Média 37, mediana 43. Shorts comuns (n=34, 24/11-09/12): média 39, **mediana 23**. A série fica ~2x a mediana dos Shorts comuns, mas abaixo dos melhores comuns.

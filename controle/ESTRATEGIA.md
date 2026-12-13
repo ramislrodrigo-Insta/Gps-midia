@@ -2,7 +2,7 @@
 
 Tudo o que as tarefas automáticas e o Claude precisam para produzir, publicar e melhorar o conteúdo.
 Mudou alguma regra? Muda **aqui** (o painel mostra este arquivo). Aprendizados: `controle/APRENDIZADOS.md`.
-Temas já usados: `controle/HISTORICO-TEMAS.md`. Atualizado: 06/12/2026 (análise semanal e reavaliação por nicho; reestruturação de 04/12 pedida pelo Rodrigo).
+Temas já usados: `controle/HISTORICO-TEMAS.md`. Atualizado: 13/12/2026 (ciclo semanal: história com escolha e fala de cliente em teste; limite do YouTube; Beto estreia).
 
 ## Contas e publicação (TUDO pelo Buffer)
 | Rede | Conta | Canal no Buffer |
@@ -14,6 +14,7 @@ Organização Buffer: `6b057ec86fac996102352894` (plano pago, sem limite de fila
 - Publicar SEMPRE com `create_post`, `schedulingType: automatic`, `mode: customScheduled`, `dueAt` com `-03:00`. Nada de Windsor para publicar (Windsor fica só para leitura, se precisar).
 - Mídia: URL `https://raw.githubusercontent.com/ramislrodrigo-Insta/gps-midia/<sha>/<caminho>` (o jsDelivr às vezes falha no Buffer; se o raw falhar, tentar uma vez o jsDelivr `https://cdn.jsdelivr.net/gh/ramislrodrigo-Insta/gps-midia@<sha>/<caminho>`).
 - Antes de criar, conferir no Buffer (`list_posts` do canal, status scheduled) que o horário está livre: nunca duplicar.
+- **YouTube (13/12)**: no máximo 3 publicações por dia (2 da grade + Ana ou Beto; o Buffer barra em 5/dia). Post com erro "daily posting limit" NÃO se reenvia com shareNow: conferir se já saiu e, se não, reagendar para outro dia.
 - **Erro "flagged this post as potential spam" no Instagram (06/12)**: pode ser alarme falso; em 04, 05 e 06/12 o post saiu mesmo assim 1-2 min depois. Antes de reenviar, conferir se está no ar (Buffer `via: network` ou leitura pelo Windsor `instagram`: media_caption, media_permalink, timestamp). Se estiver, não reenviar.
 - TikTok: `assets [{video:{url}}]`. Nunca escrever o @ do perfil na legenda do TikTok (o Buffer corta e marca o perfil errado).
 - Instagram reel: `metadata.instagram {type:"reel", shouldShareToFeed:true}`, `video.metadata.thumbnailOffset: 1500`.
@@ -36,9 +37,9 @@ Mudar a frequência: só se a média de views das últimas 2 semanas se mantiver
 |---|---|
 | Confeitaria (foco nº 1; mais constante no YouTube; Natal) | 6 |
 | Barbearia (melhor média no TikTok: 718 views, pico de 1.200) | 4 |
-| Loja de produtos / revenda (em teste: volta a 3 se o t29 de 12/12 passar da média) | 2 |
+| Loja de produtos / revenda (t29: passou da média no Instagram, 494, mas não no TikTok, 228; segue 2) | 2 |
 | Educativos de preço (margem, markup, valor percebido, desconto, ponto de equilíbrio) — **sempre contados dentro de um nicho**, com personagem e produto | 2 |
-Educativo genérico, sem nicho, PAROU (pior nas duas redes: TikTok 226, YouTube 20). Salão e MEI entram como teste dentro dos educativos. Vídeos do Rodrigo (entrada) contam no mix: se a entrada lotar a confeitaria, os horários livres vão para os nichos que faltam. Gancho preferido: pergunta de dinheiro com número ("Quantos cortes pra tirar R$ 3.000?", "Vendeu 40 panetones. Sobrou quanto?"). Ajuste semanal pelos números: no máximo 2 vídeos de mudança por nicho por semana.
+Educativo genérico, sem nicho, PAROU (pior nas duas redes: TikTok 226, YouTube 20). Salão e MEI entram como teste dentro dos educativos. Vídeos do Rodrigo (entrada) contam no mix: se a entrada lotar a confeitaria, os horários livres vão para os nichos que faltam. **Formato que mais rende (13/12): história com personagens + escolha do público** (minissérie Bia ep. 1: Instagram 4.511 views e 95 comentários, YouTube 1.148, TikTok 23,7 s de tempo médio). Em teste nos vídeos comuns (semana de 14/12): mini-história com "Comenta 1 ou 2" (t34, t41) e fala de cliente no WhatsApp como gancho no frame 0 (t35, t38). Gancho preferido: pergunta de dinheiro com número ("Quantos cortes pra tirar R$ 3.000?", "Vendeu 40 panetones. Sobrou quanto?"). Ajuste semanal pelos números: no máximo 2 vídeos de mudança por nicho por semana.
 
 ## Pilares (dentro dos nichos)
 Dor (gancho de dor + virada) · Educativo (conta animada) · Série numerada ("Erro de preço nº X") · Ferramenta (GPS do Preço como prova dentro de uma conta, nunca lista seca).
