@@ -3317,5 +3317,1316 @@
   "buffer_post_id": "6b1c6142b64bd9c0f1e691cb",
   "agendado_para": "2026-12-12T18:00-03:00",
   "obs": "Limite de 5 vídeos/dia do YouTube no Buffer atingido em 11/12; agendado para 12/12 18h."
+ },
+ {
+  "id": "ana-ep06",
+  "series": "Ana Confeiteira · Ep. 6",
+  "handle": " ",
+  "music": "trilha0.m4a",
+  "narrado": true,
+  "estilo": "claro",
+  "bg": "rosa",
+  "nicho_selo": "CONFEITARIA",
+  "aviso": "Ana Confeiteira · Ep. 6 · Valores de exemplo",
+  "title": "Bolo de pote no iFood: quanto cobrar? O preço do balcão dá prejuízo #shorts",
+  "data": "2026-12-15",
+  "scenes": [
+   {
+    "type": "headline",
+    "lines": [
+     "Vendeu muito",
+     "no *app*.",
+     "_Sobrou quanto?_"
+    ],
+    "who": "ana",
+    "mood": "happy",
+    "moods": [
+     {
+      "mood": "happy",
+      "at": 0
+     },
+     {
+      "mood": "shock",
+      "cue": "só"
+     }
+    ],
+    "charTop": 680,
+    "size": 88,
+    "stickers": [
+     {
+      "text": "🔔 Novo pedido!",
+      "color": "green",
+      "top": 600,
+      "rot": -6,
+      "cue": "começou"
+     },
+     {
+      "text": "🔔 Novo pedido!",
+      "color": "pink",
+      "top": 1010,
+      "rot": 5,
+      "cue": "muito"
+     },
+     {
+      "text": "abaixo do custo",
+      "color": "red",
+      "top": 820,
+      "rot": -4,
+      "cue": "barato"
+     }
+    ],
+    "say": "A Ana entrou no aplicativo de delivery e começou a vender muito. Só que cada pote saía mais barato do que custava.",
+    "voice": "voz/ep06-01.mp3",
+    "dur": 8.16,
+    "words": [
+     {
+      "w": "A",
+      "s": 0.0,
+      "e": 0.12
+     },
+     {
+      "w": "Ana",
+      "s": 0.14,
+      "e": 0.64
+     },
+     {
+      "w": "entrou",
+      "s": 0.66,
+      "e": 1.06
+     },
+     {
+      "w": "no",
+      "s": 1.08,
+      "e": 1.25
+     },
+     {
+      "w": "aplicativo",
+      "s": 1.27,
+      "e": 1.89
+     },
+     {
+      "w": "de",
+      "s": 1.91,
+      "e": 2.09
+     },
+     {
+      "w": "delivery",
+      "s": 2.11,
+      "e": 2.62
+     },
+     {
+      "w": "e",
+      "s": 2.64,
+      "e": 2.76
+     },
+     {
+      "w": "começou",
+      "s": 2.78,
+      "e": 3.23
+     },
+     {
+      "w": "a",
+      "s": 3.25,
+      "e": 3.37
+     },
+     {
+      "w": "vender",
+      "s": 3.39,
+      "e": 3.78
+     },
+     {
+      "w": "muito.",
+      "s": 3.8,
+      "e": 4.43
+     },
+     {
+      "w": "Só",
+      "s": 4.45,
+      "e": 4.63
+     },
+     {
+      "w": "que",
+      "s": 4.65,
+      "e": 4.88
+     },
+     {
+      "w": "cada",
+      "s": 4.9,
+      "e": 5.18
+     },
+     {
+      "w": "pote",
+      "s": 5.2,
+      "e": 5.49
+     },
+     {
+      "w": "saía",
+      "s": 5.51,
+      "e": 5.8
+     },
+     {
+      "w": "mais",
+      "s": 5.82,
+      "e": 6.1
+     },
+     {
+      "w": "barato",
+      "s": 6.12,
+      "e": 6.52
+     },
+     {
+      "w": "do",
+      "s": 6.54,
+      "e": 6.71
+     },
+     {
+      "w": "que",
+      "s": 6.73,
+      "e": 6.96
+     },
+     {
+      "w": "custava.",
+      "s": 6.98,
+      "e": 7.55
+     }
+    ]
+   },
+   {
+    "type": "char",
+    "who": "ana",
+    "mood": "neutral",
+    "charTop": 700,
+    "cardsTop": 280,
+    "cards": [
+     {
+      "title": "🏪 Balcão",
+      "w": 440,
+      "cue": "balcão",
+      "rows": [
+       {
+        "l": "Bolo de pote",
+        "v": "R$ 10",
+        "cue": "dez"
+       }
+      ]
+     },
+     {
+      "title": "📱 Aplicativo",
+      "w": 440,
+      "cue": "aplicativo",
+      "rows": [
+       {
+        "l": "Bolo de pote",
+        "v": "R$ 10",
+        "cue": "mesmo"
+       }
+      ]
+     }
+    ],
+    "stickers": [
+     {
+      "text": "mesmo preço",
+      "color": "y",
+      "top": 600,
+      "rot": -5,
+      "cue": "preço"
+     }
+    ],
+    "say": "No balcão, o bolo de pote dela custa dez reais. No aplicativo, ela pôs o mesmo preço.",
+    "voice": "voz/ep06-02.mp3",
+    "dur": 6.17,
+    "words": [
+     {
+      "w": "No",
+      "s": 0.0,
+      "e": 0.17
+     },
+     {
+      "w": "balcão,",
+      "s": 0.19,
+      "e": 0.69
+     },
+     {
+      "w": "o",
+      "s": 0.71,
+      "e": 0.83
+     },
+     {
+      "w": "bolo",
+      "s": 0.85,
+      "e": 1.13
+     },
+     {
+      "w": "de",
+      "s": 1.15,
+      "e": 1.32
+     },
+     {
+      "w": "pote",
+      "s": 1.34,
+      "e": 1.62
+     },
+     {
+      "w": "dela",
+      "s": 1.64,
+      "e": 1.92
+     },
+     {
+      "w": "custa",
+      "s": 1.94,
+      "e": 2.28
+     },
+     {
+      "w": "dez",
+      "s": 2.3,
+      "e": 2.52
+     },
+     {
+      "w": "reais.",
+      "s": 2.54,
+      "e": 2.99
+     },
+     {
+      "w": "No",
+      "s": 3.01,
+      "e": 3.36
+     },
+     {
+      "w": "aplicativo,",
+      "s": 3.38,
+      "e": 4.1
+     },
+     {
+      "w": "ela",
+      "s": 4.12,
+      "e": 4.35
+     },
+     {
+      "w": "pôs",
+      "s": 4.37,
+      "e": 4.59
+     },
+     {
+      "w": "o",
+      "s": 4.61,
+      "e": 4.73
+     },
+     {
+      "w": "mesmo",
+      "s": 4.75,
+      "e": 5.09
+     },
+     {
+      "w": "preço.",
+      "s": 5.11,
+      "e": 5.55
+     }
+    ]
+   },
+   {
+    "type": "receipt",
+    "title": "1 bolo de pote",
+    "lines": [
+     {
+      "l": "Ingredientes",
+      "v": "R$ 3,50",
+      "cue": "ingredientes"
+     },
+     {
+      "l": "Pote+colher+adesivo",
+      "v": "R$ 1,50",
+      "cue": "colher"
+     },
+     {
+      "l": "Gás",
+      "v": "R$ 0,50",
+      "cue": "gás"
+     },
+     {
+      "l": "10 min de trabalho",
+      "v": "R$ 2,50",
+      "cue": "minutos"
+     }
+    ],
+    "say": "A conta do pote: ingredientes, três e cinquenta. Pote, colher e adesivo, um e cinquenta. Gás, cinquenta centavos. Dez minutos de trabalho, dois e cinquenta.",
+    "voice": "voz/ep06-03.mp3",
+    "dur": 11.4,
+    "words": [
+     {
+      "w": "A",
+      "s": 0.0,
+      "e": 0.11
+     },
+     {
+      "w": "conta",
+      "s": 0.13,
+      "e": 0.45
+     },
+     {
+      "w": "do",
+      "s": 0.47,
+      "e": 0.64
+     },
+     {
+      "w": "pote:",
+      "s": 0.66,
+      "e": 1.25
+     },
+     {
+      "w": "ingredientes,",
+      "s": 1.27,
+      "e": 2.06
+     },
+     {
+      "w": "três",
+      "s": 2.08,
+      "e": 2.52
+     },
+     {
+      "w": "e",
+      "s": 2.54,
+      "e": 2.65
+     },
+     {
+      "w": "cinquenta.",
+      "s": 2.67,
+      "e": 3.52
+     },
+     {
+      "w": "Pote,",
+      "s": 3.54,
+      "e": 3.92
+     },
+     {
+      "w": "colher",
+      "s": 3.94,
+      "e": 4.32
+     },
+     {
+      "w": "e",
+      "s": 4.34,
+      "e": 4.45
+     },
+     {
+      "w": "adesivo,",
+      "s": 4.47,
+      "e": 5.0
+     },
+     {
+      "w": "um",
+      "s": 5.02,
+      "e": 5.32
+     },
+     {
+      "w": "e",
+      "s": 5.34,
+      "e": 5.45
+     },
+     {
+      "w": "cinquenta.",
+      "s": 5.47,
+      "e": 6.27
+     },
+     {
+      "w": "Gás,",
+      "s": 6.29,
+      "e": 6.61
+     },
+     {
+      "w": "cinquenta",
+      "s": 6.63,
+      "e": 7.29
+     },
+     {
+      "w": "centavos.",
+      "s": 7.31,
+      "e": 7.9
+     },
+     {
+      "w": "Dez",
+      "s": 7.92,
+      "e": 8.31
+     },
+     {
+      "w": "minutos",
+      "s": 8.33,
+      "e": 8.76
+     },
+     {
+      "w": "de",
+      "s": 8.78,
+      "e": 8.95
+     },
+     {
+      "w": "trabalho,",
+      "s": 8.97,
+      "e": 9.55
+     },
+     {
+      "w": "dois",
+      "s": 9.57,
+      "e": 9.99
+     },
+     {
+      "w": "e",
+      "s": 10.01,
+      "e": 10.12
+     },
+     {
+      "w": "cinquenta.",
+      "s": 10.14,
+      "e": 10.78
+     }
+    ]
+   },
+   {
+    "type": "receipt",
+    "title": "No balcão",
+    "kicker": "CUSTO X PREÇO",
+    "lines": [
+     {
+      "l": "Custo",
+      "v": "R$ 8",
+      "cue": "custo"
+     },
+     {
+      "l": "Preço no balcão",
+      "v": "R$ 10",
+      "cue": "balcão"
+     }
+    ],
+    "total": {
+     "l": "LUCRO 20%",
+     "v": "+ R$ 2",
+     "tone": "good",
+     "cue": "vinte"
+    },
+    "stickers": [
+     {
+      "text": "✓ certinho",
+      "color": "green",
+      "top": 1000,
+      "rot": -5,
+      "cue": "certinho"
+     }
+    ],
+    "say": "Custo: oito reais. No balcão, dez reais dá vinte por cento de lucro. Certinho.",
+    "voice": "voz/ep06-04.mp3",
+    "dur": 6.15,
+    "words": [
+     {
+      "w": "Custo:",
+      "s": 0.0,
+      "e": 0.65
+     },
+     {
+      "w": "oito",
+      "s": 0.67,
+      "e": 0.95
+     },
+     {
+      "w": "reais.",
+      "s": 0.97,
+      "e": 1.42
+     },
+     {
+      "w": "No",
+      "s": 1.44,
+      "e": 1.81
+     },
+     {
+      "w": "balcão,",
+      "s": 1.83,
+      "e": 2.33
+     },
+     {
+      "w": "dez",
+      "s": 2.35,
+      "e": 2.58
+     },
+     {
+      "w": "reais",
+      "s": 2.6,
+      "e": 2.94
+     },
+     {
+      "w": "dá",
+      "s": 2.96,
+      "e": 3.13
+     },
+     {
+      "w": "vinte",
+      "s": 3.15,
+      "e": 3.49
+     },
+     {
+      "w": "por",
+      "s": 3.51,
+      "e": 3.74
+     },
+     {
+      "w": "cento",
+      "s": 3.76,
+      "e": 4.1
+     },
+     {
+      "w": "de",
+      "s": 4.12,
+      "e": 4.29
+     },
+     {
+      "w": "lucro.",
+      "s": 4.31,
+      "e": 4.9
+     },
+     {
+      "w": "Certinho.",
+      "s": 4.92,
+      "e": 5.53
+     }
+    ]
+   },
+   {
+    "type": "receipt",
+    "title": "No aplicativo",
+    "kicker": "TAXA DO APP · EXEMPLO",
+    "lines": [
+     {
+      "l": "Preço no app",
+      "v": "R$ 10",
+      "cue": "aplicativo"
+     },
+     {
+      "l": "Taxa do app 25%",
+      "v": "− R$ 2,50",
+      "tone": "bad",
+      "cue": "vinte"
+     }
+    ],
+    "total": {
+     "l": "SOBRA",
+     "v": "R$ 7,50",
+     "tone": "bad",
+     "cue": "sobram"
+    },
+    "say": "Mas o aplicativo fica com uma taxa. No exemplo, vinte e cinco por cento. De dez reais, sobram sete e cinquenta.",
+    "voice": "voz/ep06-05.mp3",
+    "dur": 7.58,
+    "words": [
+     {
+      "w": "Mas",
+      "s": 0.0,
+      "e": 0.21
+     },
+     {
+      "w": "o",
+      "s": 0.23,
+      "e": 0.34
+     },
+     {
+      "w": "aplicativo",
+      "s": 0.36,
+      "e": 0.93
+     },
+     {
+      "w": "fica",
+      "s": 0.95,
+      "e": 1.22
+     },
+     {
+      "w": "com",
+      "s": 1.24,
+      "e": 1.45
+     },
+     {
+      "w": "uma",
+      "s": 1.47,
+      "e": 1.68
+     },
+     {
+      "w": "taxa.",
+      "s": 1.7,
+      "e": 2.23
+     },
+     {
+      "w": "No",
+      "s": 2.25,
+      "e": 2.41
+     },
+     {
+      "w": "exemplo,",
+      "s": 2.43,
+      "e": 2.96
+     },
+     {
+      "w": "vinte",
+      "s": 2.98,
+      "e": 3.29
+     },
+     {
+      "w": "e",
+      "s": 3.31,
+      "e": 3.42
+     },
+     {
+      "w": "cinco",
+      "s": 3.44,
+      "e": 3.76
+     },
+     {
+      "w": "por",
+      "s": 3.78,
+      "e": 3.99
+     },
+     {
+      "w": "cento.",
+      "s": 4.01,
+      "e": 4.64
+     },
+     {
+      "w": "De",
+      "s": 4.66,
+      "e": 4.82
+     },
+     {
+      "w": "dez",
+      "s": 4.84,
+      "e": 5.05
+     },
+     {
+      "w": "reais,",
+      "s": 5.07,
+      "e": 5.49
+     },
+     {
+      "w": "sobram",
+      "s": 5.51,
+      "e": 5.87
+     },
+     {
+      "w": "sete",
+      "s": 5.89,
+      "e": 6.16
+     },
+     {
+      "w": "e",
+      "s": 6.18,
+      "e": 6.29
+     },
+     {
+      "w": "cinquenta.",
+      "s": 6.31,
+      "e": 6.93
+     }
+    ]
+   },
+   {
+    "type": "receipt",
+    "title": "1 pote vendido no app",
+    "kicker": "A CONTA DE VERDADE",
+    "lines": [
+     {
+      "l": "Sobra",
+      "v": "R$ 7,50",
+      "at": 0.1
+     },
+     {
+      "l": "Custo do pote",
+      "v": "R$ 8",
+      "cue": "custa"
+     }
+    ],
+    "total": {
+     "l": "PREJUÍZO",
+     "v": "− R$ 0,50",
+     "tone": "bad",
+     "cue": "centavos"
+    },
+    "stickers": [
+     {
+      "text": "em cada venda",
+      "color": "red",
+      "top": 900,
+      "rot": -6,
+      "cue": "cada"
+     }
+    ],
+    "say": "Sete e cinquenta, num pote que custa oito. Cinquenta centavos de prejuízo em cada venda.",
+    "voice": "voz/ep06-06.mp3",
+    "dur": 6.51,
+    "words": [
+     {
+      "w": "Sete",
+      "s": 0.0,
+      "e": 0.3
+     },
+     {
+      "w": "e",
+      "s": 0.32,
+      "e": 0.44
+     },
+     {
+      "w": "cinquenta,",
+      "s": 0.46,
+      "e": 1.16
+     },
+     {
+      "w": "num",
+      "s": 1.18,
+      "e": 1.42
+     },
+     {
+      "w": "pote",
+      "s": 1.44,
+      "e": 1.73
+     },
+     {
+      "w": "que",
+      "s": 1.75,
+      "e": 1.99
+     },
+     {
+      "w": "custa",
+      "s": 2.01,
+      "e": 2.36
+     },
+     {
+      "w": "oito.",
+      "s": 2.38,
+      "e": 2.79
+     },
+     {
+      "w": "Cinquenta",
+      "s": 2.81,
+      "e": 3.61
+     },
+     {
+      "w": "centavos",
+      "s": 3.63,
+      "e": 4.16
+     },
+     {
+      "w": "de",
+      "s": 4.18,
+      "e": 4.36
+     },
+     {
+      "w": "prejuízo",
+      "s": 4.38,
+      "e": 4.9
+     },
+     {
+      "w": "em",
+      "s": 4.92,
+      "e": 5.1
+     },
+     {
+      "w": "cada",
+      "s": 5.12,
+      "e": 5.42
+     },
+     {
+      "w": "venda.",
+      "s": 5.44,
+      "e": 5.91
+     }
+    ]
+   },
+   {
+    "type": "char",
+    "who": "ana",
+    "mood": "neutral",
+    "moods": [
+     {
+      "mood": "shock",
+      "cue": "cem"
+     },
+     {
+      "mood": "sad",
+      "cue": "bolso"
+     }
+    ],
+    "charTop": 700,
+    "cardsTop": 270,
+    "cards": [
+     {
+      "title": "Mês no aplicativo",
+      "w": 700,
+      "at": 0.1,
+      "rows": [
+       {
+        "l": "Potes vendidos",
+        "v": "200",
+        "cue": "duzentos"
+       },
+       {
+        "l": "Prejuízo por pote",
+        "v": "− R$ 0,50",
+        "tone": "bad",
+        "cue": "mês"
+       },
+       {
+        "l": "No mês",
+        "v": "− R$ 100",
+        "tone": "bad",
+        "total": true,
+        "cue": "cem"
+       }
+      ]
+     }
+    ],
+    "stickers": [],
+    "say": "Duzentos potes vendidos pelo app no mês. Cem reais a menos no bolso.",
+    "voice": "voz/ep06-07.mp3",
+    "dur": 5.1,
+    "words": [
+     {
+      "w": "Duzentos",
+      "s": 0.0,
+      "e": 0.51
+     },
+     {
+      "w": "potes",
+      "s": 0.53,
+      "e": 0.87
+     },
+     {
+      "w": "vendidos",
+      "s": 0.89,
+      "e": 1.4
+     },
+     {
+      "w": "pelo",
+      "s": 1.42,
+      "e": 1.71
+     },
+     {
+      "w": "app",
+      "s": 1.73,
+      "e": 1.96
+     },
+     {
+      "w": "no",
+      "s": 1.98,
+      "e": 2.15
+     },
+     {
+      "w": "mês.",
+      "s": 2.17,
+      "e": 2.67
+     },
+     {
+      "w": "Cem",
+      "s": 2.69,
+      "e": 2.92
+     },
+     {
+      "w": "reais",
+      "s": 2.94,
+      "e": 3.28
+     },
+     {
+      "w": "a",
+      "s": 3.3,
+      "e": 3.42
+     },
+     {
+      "w": "menos",
+      "s": 3.44,
+      "e": 3.78
+     },
+     {
+      "w": "no",
+      "s": 3.8,
+      "e": 3.98
+     },
+     {
+      "w": "bolso.",
+      "s": 4.0,
+      "e": 4.45
+     }
+    ]
+   },
+   {
+    "type": "app",
+    "sub": "preço no app",
+    "kicker": "EXEMPLO · BOLO DE POTE",
+    "cards": [
+     {
+      "label": "1 · Custo",
+      "value": "R$ 8",
+      "cue": "custo"
+     },
+     {
+      "label": "2 · Sobra depois da taxa e do lucro",
+      "value": "55%",
+      "sub": "100% − 25% de taxa − 20% de lucro",
+      "cue": "sobra"
+     },
+     {
+      "label": "3 · A conta",
+      "value": "R$ 8 ÷ 0,55",
+      "color": "good",
+      "cue": "oito"
+     }
+    ],
+    "say": "O certo é dividir o custo pelo que sobra depois da taxa e do lucro. Oito, dividido por zero vírgula cinquenta e cinco.",
+    "voice": "voz/ep06-08.mp3",
+    "dur": 7.79,
+    "words": [
+     {
+      "w": "O",
+      "s": 0.0,
+      "e": 0.11
+     },
+     {
+      "w": "certo",
+      "s": 0.13,
+      "e": 0.45
+     },
+     {
+      "w": "é",
+      "s": 0.47,
+      "e": 0.58
+     },
+     {
+      "w": "dividir",
+      "s": 0.6,
+      "e": 1.03
+     },
+     {
+      "w": "o",
+      "s": 1.05,
+      "e": 1.16
+     },
+     {
+      "w": "custo",
+      "s": 1.18,
+      "e": 1.5
+     },
+     {
+      "w": "pelo",
+      "s": 1.52,
+      "e": 1.79
+     },
+     {
+      "w": "que",
+      "s": 1.81,
+      "e": 2.03
+     },
+     {
+      "w": "sobra",
+      "s": 2.05,
+      "e": 2.37
+     },
+     {
+      "w": "depois",
+      "s": 2.39,
+      "e": 2.76
+     },
+     {
+      "w": "da",
+      "s": 2.78,
+      "e": 2.94
+     },
+     {
+      "w": "taxa",
+      "s": 2.96,
+      "e": 3.23
+     },
+     {
+      "w": "e",
+      "s": 3.25,
+      "e": 3.36
+     },
+     {
+      "w": "do",
+      "s": 3.38,
+      "e": 3.55
+     },
+     {
+      "w": "lucro.",
+      "s": 3.57,
+      "e": 3.99
+     },
+     {
+      "w": "Oito,",
+      "s": 4.01,
+      "e": 4.58
+     },
+     {
+      "w": "dividido",
+      "s": 4.6,
+      "e": 5.07
+     },
+     {
+      "w": "por",
+      "s": 5.09,
+      "e": 5.31
+     },
+     {
+      "w": "zero",
+      "s": 5.33,
+      "e": 5.6
+     },
+     {
+      "w": "vírgula",
+      "s": 5.62,
+      "e": 6.05
+     },
+     {
+      "w": "cinquenta",
+      "s": 6.07,
+      "e": 6.6
+     },
+     {
+      "w": "e",
+      "s": 6.62,
+      "e": 6.73
+     },
+     {
+      "w": "cinco.",
+      "s": 6.75,
+      "e": 7.17
+     }
+    ]
+   },
+   {
+    "type": "char",
+    "who": "ana",
+    "mood": "neutral",
+    "moods": [
+     {
+      "mood": "happy",
+      "cue": "noventa"
+     }
+    ],
+    "charTop": 700,
+    "cardsTop": 270,
+    "cards": [
+     {
+      "title": "📱 Aplicativo",
+      "w": 450,
+      "border": "good",
+      "at": 0.1,
+      "rows": [
+       {
+        "l": "Conta",
+        "v": "R$ 14,55",
+        "at": 0.1
+       },
+       {
+        "l": "Preço",
+        "v": "R$ 14,90",
+        "tone": "good",
+        "total": true,
+        "cue": "noventa"
+       }
+      ]
+     },
+     {
+      "title": "🏪 Balcão",
+      "w": 450,
+      "cue": "manteve",
+      "rows": [
+       {
+        "l": "Preço",
+        "v": "R$ 10",
+        "total": true,
+        "cue": "dez"
+       }
+      ]
+     }
+    ],
+    "say": "Dá catorze e cinquenta e cinco. A Ana pôs catorze e noventa no aplicativo, e manteve dez no balcão.",
+    "voice": "voz/ep06-09.mp3",
+    "dur": 6.67,
+    "words": [
+     {
+      "w": "Dá",
+      "s": 0.0,
+      "e": 0.31
+     },
+     {
+      "w": "catorze",
+      "s": 0.33,
+      "e": 0.74
+     },
+     {
+      "w": "e",
+      "s": 0.76,
+      "e": 0.87
+     },
+     {
+      "w": "cinquenta",
+      "s": 0.89,
+      "e": 1.4
+     },
+     {
+      "w": "e",
+      "s": 1.42,
+      "e": 1.53
+     },
+     {
+      "w": "cinco.",
+      "s": 1.55,
+      "e": 2.18
+     },
+     {
+      "w": "A",
+      "s": 2.2,
+      "e": 2.3
+     },
+     {
+      "w": "Ana",
+      "s": 2.32,
+      "e": 2.53
+     },
+     {
+      "w": "pôs",
+      "s": 2.55,
+      "e": 2.76
+     },
+     {
+      "w": "catorze",
+      "s": 2.78,
+      "e": 3.19
+     },
+     {
+      "w": "e",
+      "s": 3.21,
+      "e": 3.32
+     },
+     {
+      "w": "noventa",
+      "s": 3.34,
+      "e": 3.75
+     },
+     {
+      "w": "no",
+      "s": 3.77,
+      "e": 3.93
+     },
+     {
+      "w": "aplicativo,",
+      "s": 3.95,
+      "e": 4.62
+     },
+     {
+      "w": "e",
+      "s": 4.64,
+      "e": 4.74
+     },
+     {
+      "w": "manteve",
+      "s": 4.76,
+      "e": 5.18
+     },
+     {
+      "w": "dez",
+      "s": 5.2,
+      "e": 5.4
+     },
+     {
+      "w": "no",
+      "s": 5.42,
+      "e": 5.58
+     },
+     {
+      "w": "balcão.",
+      "s": 5.6,
+      "e": 6.06
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "lines": [
+     "Mesmo pote,",
+     "*dois preços*.",
+     "+Todo pedido+",
+     "+dá lucro+"
+    ],
+    "who": "ana",
+    "mood": "happy",
+    "charTop": 760,
+    "size": 84,
+    "stickers": [
+     {
+      "text": "📱 R$ 14,90 · 🏪 R$ 10",
+      "color": "y",
+      "top": 700,
+      "rot": -4,
+      "size": 48,
+      "cue": "dois"
+     }
+    ],
+    "say": "Mesmo pote, dois preços. E agora todo pedido dá lucro.",
+    "voice": "voz/ep06-10.mp3",
+    "dur": 4.81,
+    "words": [
+     {
+      "w": "Mesmo",
+      "s": 0.0,
+      "e": 0.54
+     },
+     {
+      "w": "pote,",
+      "s": 0.56,
+      "e": 1.0
+     },
+     {
+      "w": "dois",
+      "s": 1.02,
+      "e": 1.34
+     },
+     {
+      "w": "preços.",
+      "s": 1.36,
+      "e": 1.93
+     },
+     {
+      "w": "E",
+      "s": 1.95,
+      "e": 2.09
+     },
+     {
+      "w": "agora",
+      "s": 2.11,
+      "e": 2.65
+     },
+     {
+      "w": "todo",
+      "s": 2.67,
+      "e": 2.99
+     },
+     {
+      "w": "pedido",
+      "s": 3.01,
+      "e": 3.46
+     },
+     {
+      "w": "dá",
+      "s": 3.48,
+      "e": 3.68
+     },
+     {
+      "w": "lucro.",
+      "s": 3.7,
+      "e": 4.2
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "question": "Cobra o mesmo preço no *app* e no balcão? *Comenta!*",
+    "follow": "Se inscreve",
+    "bottom": "Se inscreve pro *próximo episódio* da Ana",
+    "say": "Você cobra o mesmo preço no app e no balcão? Comenta aqui. Curte, compartilha com quem precisa, e se inscreve pro próximo episódio.",
+    "voice": "voz/ep06-11.mp3",
+    "dur": 10.2
+   }
+  ],
+  "description": "A Ana entrou no aplicativo de delivery e começou a vender muito. Só que cada bolo de pote saía mais barato do que custava.\n\nNo balcão, o pote custa R$ 10. A conta: ingredientes R$ 3,50, pote, colher e adesivo R$ 1,50, gás R$ 0,50 e 10 minutos de trabalho R$ 2,50. Custo: R$ 8. No balcão, R$ 10 dá 20% de lucro.\n\nNo aplicativo, com uma taxa de 25% (exemplo), de R$ 10 sobram R$ 7,50, num pote que custa R$ 8: R$ 0,50 de prejuízo em cada venda. Com 200 potes no mês, R$ 100 a menos no bolso.\n\nQuanto cobrar no app: divida o custo pelo que sobra depois da taxa e do lucro. R$ 8 ÷ 0,55 = R$ 14,55. A Ana pôs R$ 14,90 no app e manteve R$ 10 no balcão. Mesmo pote, dois preços, e todo pedido dá lucro.\n\nValores de exemplo. A taxa muda de app para app e de plano para plano: use a sua.\n\nVocê cobra o mesmo preço no app e no balcão? Comenta aqui. Curte, compartilha com quem precisa, e se inscreve pro próximo episódio da Ana.\n\n#confeitaria #bolodepote #ifood #delivery #precificacao #quantocobrar #shorts"
  }
 ]
