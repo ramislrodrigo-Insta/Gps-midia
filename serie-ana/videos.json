@@ -4632,5 +4632,1193 @@
   "buffer_post_id": "6b21a7e79f30ec2de90d16ac",
   "enviado_em": "2026-12-15T17:49-03:00",
   "obs": "Legenda karaokê com tempos aproximados (silencedetect + proporção por palavra), sem alinhamento do ElevenLabs: não havia ELEVEN_API_KEY nesta execução; a voz é a gravada em serie-ana/audio."
+ },
+ {
+  "id": "ana-ep07",
+  "series": "Ana Confeiteira · Ep. 7",
+  "handle": " ",
+  "music": "trilha1.m4a",
+  "narrado": true,
+  "estilo": "claro",
+  "bg": "creme",
+  "nicho_selo": "CONFEITARIA",
+  "aviso": "Ana Confeiteira · Ep. 7 · Valores de exemplo",
+  "title": "\"A vizinha faz por R$ 90\": quanto cobrar no bolo sem copiar o prejuízo? #shorts",
+  "data": "2026-12-18",
+  "scenes": [
+   {
+    "type": "headline",
+    "lines": [
+     "\"A vizinha faz",
+     "por *R$ 90*!\"",
+     "_Baixar o preço?_"
+    ],
+    "who": "ana",
+    "mood": "neutral",
+    "moods": [
+     {
+      "mood": "neutral",
+      "at": 0
+     },
+     {
+      "mood": "shock",
+      "cue": "quase"
+     }
+    ],
+    "charTop": 700,
+    "size": 86,
+    "stickers": [
+     {
+      "text": "💬 a vizinha faz por 90!",
+      "color": "pink",
+      "top": 630,
+      "rot": -5,
+      "cue": "vizinha"
+     }
+    ],
+    "say": "A cliente disse: a vizinha faz esse bolo por noventa. E a Ana quase baixou o preço.",
+    "voice": "voz/ep07-01.mp3",
+    "dur": 5.96,
+    "words": [
+     {
+      "w": "A",
+      "s": 0.0,
+      "e": 0.08
+     },
+     {
+      "w": "cliente",
+      "s": 0.07,
+      "e": 0.51
+     },
+     {
+      "w": "disse:",
+      "s": 0.53,
+      "e": 1.33
+     },
+     {
+      "w": "a",
+      "s": 1.35,
+      "e": 1.43
+     },
+     {
+      "w": "vizinha",
+      "s": 1.42,
+      "e": 1.86
+     },
+     {
+      "w": "faz",
+      "s": 1.88,
+      "e": 2.05
+     },
+     {
+      "w": "esse",
+      "s": 2.07,
+      "e": 2.32
+     },
+     {
+      "w": "bolo",
+      "s": 2.34,
+      "e": 2.58
+     },
+     {
+      "w": "por",
+      "s": 2.6,
+      "e": 2.78
+     },
+     {
+      "w": "noventa.",
+      "s": 2.8,
+      "e": 3.76
+     },
+     {
+      "w": "E",
+      "s": 3.78,
+      "e": 3.86
+     },
+     {
+      "w": "a",
+      "s": 3.85,
+      "e": 3.93
+     },
+     {
+      "w": "Ana",
+      "s": 3.91,
+      "e": 4.09
+     },
+     {
+      "w": "quase",
+      "s": 4.11,
+      "e": 4.42
+     },
+     {
+      "w": "baixou",
+      "s": 4.44,
+      "e": 4.82
+     },
+     {
+      "w": "o",
+      "s": 4.84,
+      "e": 4.92
+     },
+     {
+      "w": "preço.",
+      "s": 4.9,
+      "e": 5.54
+     }
+    ]
+   },
+   {
+    "type": "char",
+    "who": "ana",
+    "mood": "neutral",
+    "moods": [
+     {
+      "mood": "shock",
+      "cue": "vizinha"
+     },
+     {
+      "mood": "sad",
+      "cue": "pensando"
+     }
+    ],
+    "charTop": 700,
+    "cardsTop": 280,
+    "cards": [
+     {
+      "title": "🎂 Bolo da Ana",
+      "w": 440,
+      "cue": "cento",
+      "rows": [
+       {
+        "l": "Preço",
+        "v": "R$ 141",
+        "cue": "cento"
+       }
+      ]
+     },
+     {
+      "title": "🏠 Vizinha",
+      "w": 440,
+      "cue": "vizinha",
+      "rows": [
+       {
+        "l": "Preço",
+        "v": "R$ 90",
+        "tone": "bad",
+        "cue": "noventa"
+       }
+      ]
+     }
+    ],
+    "stickers": [
+     {
+      "text": "será que eu tô cara? 🤔",
+      "color": "y",
+      "top": 620,
+      "rot": -4,
+      "cue": "será"
+     }
+    ],
+    "say": "Cento e quarenta e um? A vizinha faz por noventa! E a Ana ficou pensando: será que eu estou cara?",
+    "voice": "voz/ep07-02.mp3",
+    "dur": 7.06,
+    "words": [
+     {
+      "w": "Cento",
+      "s": 0.18,
+      "e": 0.49
+     },
+     {
+      "w": "e",
+      "s": 0.51,
+      "e": 0.59
+     },
+     {
+      "w": "quarenta",
+      "s": 0.57,
+      "e": 1.08
+     },
+     {
+      "w": "e",
+      "s": 1.1,
+      "e": 1.18
+     },
+     {
+      "w": "um?",
+      "s": 1.17,
+      "e": 1.61
+     },
+     {
+      "w": "A",
+      "s": 1.63,
+      "e": 1.71
+     },
+     {
+      "w": "vizinha",
+      "s": 1.69,
+      "e": 2.13
+     },
+     {
+      "w": "faz",
+      "s": 2.15,
+      "e": 2.33
+     },
+     {
+      "w": "por",
+      "s": 2.35,
+      "e": 2.53
+     },
+     {
+      "w": "noventa!",
+      "s": 2.55,
+      "e": 3.32
+     },
+     {
+      "w": "E",
+      "s": 3.34,
+      "e": 3.42
+     },
+     {
+      "w": "a",
+      "s": 3.41,
+      "e": 3.49
+     },
+     {
+      "w": "Ana",
+      "s": 3.47,
+      "e": 3.65
+     },
+     {
+      "w": "ficou",
+      "s": 3.67,
+      "e": 3.98
+     },
+     {
+      "w": "pensando:",
+      "s": 4.0,
+      "e": 5.12
+     },
+     {
+      "w": "será",
+      "s": 5.14,
+      "e": 5.39
+     },
+     {
+      "w": "que",
+      "s": 5.41,
+      "e": 5.59
+     },
+     {
+      "w": "eu",
+      "s": 5.61,
+      "e": 5.72
+     },
+     {
+      "w": "estou",
+      "s": 5.74,
+      "e": 6.05
+     },
+     {
+      "w": "cara?",
+      "s": 6.07,
+      "e": 6.64
+     }
+    ]
+   },
+   {
+    "type": "receipt",
+    "title": "Se baixar pra R$ 90",
+    "kicker": "CADA BOLO",
+    "lines": [
+     {
+      "l": "Preço novo",
+      "v": "R$ 90",
+      "cue": "baixasse"
+     }
+    ],
+    "total": {
+     "l": "PREJUÍZO",
+     "v": "− R$ 23",
+     "tone": "bad",
+     "cue": "vinte"
+    },
+    "stickers": [
+     {
+      "text": "em cada bolo",
+      "color": "red",
+      "top": 980,
+      "rot": -5,
+      "cue": "prejuízo"
+     }
+    ],
+    "say": "Se baixasse para noventa, cada bolo daria vinte e três reais de prejuízo.",
+    "voice": "voz/ep07-03.mp3",
+    "dur": 5.21,
+    "words": [
+     {
+      "w": "Se",
+      "s": 0.0,
+      "e": 0.11
+     },
+     {
+      "w": "baixasse",
+      "s": 0.13,
+      "e": 0.65
+     },
+     {
+      "w": "para",
+      "s": 0.67,
+      "e": 0.92
+     },
+     {
+      "w": "noventa,",
+      "s": 0.94,
+      "e": 1.89
+     },
+     {
+      "w": "cada",
+      "s": 1.91,
+      "e": 2.16
+     },
+     {
+      "w": "bolo",
+      "s": 2.18,
+      "e": 2.43
+     },
+     {
+      "w": "daria",
+      "s": 2.45,
+      "e": 2.77
+     },
+     {
+      "w": "vinte",
+      "s": 2.79,
+      "e": 3.1
+     },
+     {
+      "w": "e",
+      "s": 3.12,
+      "e": 3.2
+     },
+     {
+      "w": "três",
+      "s": 3.19,
+      "e": 3.44
+     },
+     {
+      "w": "reais",
+      "s": 3.46,
+      "e": 3.78
+     },
+     {
+      "w": "de",
+      "s": 3.8,
+      "e": 3.91
+     },
+     {
+      "w": "prejuízo.",
+      "s": 3.93,
+      "e": 4.79
+     }
+    ]
+   },
+   {
+    "type": "char",
+    "who": "ana",
+    "mood": "neutral",
+    "charTop": 700,
+    "cardsTop": 290,
+    "cards": [
+     {
+      "title": "🧮 A conta da vizinha",
+      "w": 700,
+      "cue": "conta",
+      "rows": [
+       {
+        "l": "Mesmo bolo",
+        "v": "✓",
+        "tone": "good",
+        "cue": "mesmo"
+       },
+       {
+        "l": "Mesmos ingredientes",
+        "v": "✓",
+        "tone": "good",
+        "cue": "mesmos"
+       }
+      ]
+     }
+    ],
+    "stickers": [],
+    "say": "Então a Ana fez a conta da vizinha. Mesmo bolo, mesmos ingredientes.",
+    "voice": "voz/ep07-04.mp3",
+    "dur": 5.23,
+    "words": [
+     {
+      "w": "Então",
+      "s": 0.0,
+      "e": 0.31
+     },
+     {
+      "w": "a",
+      "s": 0.33,
+      "e": 0.41
+     },
+     {
+      "w": "Ana",
+      "s": 0.39,
+      "e": 0.57
+     },
+     {
+      "w": "fez",
+      "s": 0.59,
+      "e": 0.76
+     },
+     {
+      "w": "a",
+      "s": 0.78,
+      "e": 0.86
+     },
+     {
+      "w": "conta",
+      "s": 0.85,
+      "e": 1.15
+     },
+     {
+      "w": "da",
+      "s": 1.17,
+      "e": 1.28
+     },
+     {
+      "w": "vizinha.",
+      "s": 1.3,
+      "e": 2.41
+     },
+     {
+      "w": "Mesmo",
+      "s": 2.43,
+      "e": 2.73
+     },
+     {
+      "w": "bolo,",
+      "s": 2.75,
+      "e": 3.32
+     },
+     {
+      "w": "mesmos",
+      "s": 3.34,
+      "e": 3.71
+     },
+     {
+      "w": "ingredientes.",
+      "s": 3.73,
+      "e": 4.81
+     }
+    ]
+   },
+   {
+    "type": "receipt",
+    "title": "Bolo da vizinha",
+    "kicker": "A CONTA DA VIZINHA",
+    "lines": [
+     {
+      "l": "Preço",
+      "v": "R$ 90",
+      "at": 0.1
+     },
+     {
+      "l": "Material+gás+luz",
+      "v": "− R$ 38",
+      "tone": "bad",
+      "cue": "trinta"
+     },
+     {
+      "l": "Sobra",
+      "v": "R$ 52",
+      "cue": "sobram"
+     },
+     {
+      "l": "Trabalho",
+      "v": "5 horas",
+      "cue": "cinco"
+     }
+    ],
+    "total": {
+     "l": "POR HORA",
+     "v": "R$ 10,40",
+     "tone": "bad",
+     "cue": "dez"
+    },
+    "say": "Ingredientes, embalagem, gás e luz: trinta e oito reais. Dos noventa, sobram cinquenta e dois, por cinco horas de trabalho. Dez e quarenta por hora.",
+    "voice": "voz/ep07-05.mp3",
+    "dur": 10.27,
+    "words": [
+     {
+      "w": "Ingredientes,",
+      "s": 0.0,
+      "e": 0.98
+     },
+     {
+      "w": "embalagem,",
+      "s": 1.0,
+      "e": 1.8
+     },
+     {
+      "w": "gás",
+      "s": 1.82,
+      "e": 1.98
+     },
+     {
+      "w": "e",
+      "s": 2.0,
+      "e": 2.08
+     },
+     {
+      "w": "luz:",
+      "s": 2.06,
+      "e": 2.51
+     },
+     {
+      "w": "trinta",
+      "s": 2.53,
+      "e": 3.08
+     },
+     {
+      "w": "e",
+      "s": 3.1,
+      "e": 3.18
+     },
+     {
+      "w": "oito",
+      "s": 3.15,
+      "e": 3.37
+     },
+     {
+      "w": "reais.",
+      "s": 3.39,
+      "e": 4.23
+     },
+     {
+      "w": "Dos",
+      "s": 4.25,
+      "e": 4.41
+     },
+     {
+      "w": "noventa,",
+      "s": 4.43,
+      "e": 5.11
+     },
+     {
+      "w": "sobram",
+      "s": 5.13,
+      "e": 5.46
+     },
+     {
+      "w": "cinquenta",
+      "s": 5.48,
+      "e": 5.99
+     },
+     {
+      "w": "e",
+      "s": 6.01,
+      "e": 6.09
+     },
+     {
+      "w": "dois,",
+      "s": 6.07,
+      "e": 6.58
+     },
+     {
+      "w": "por",
+      "s": 6.6,
+      "e": 6.76
+     },
+     {
+      "w": "cinco",
+      "s": 6.78,
+      "e": 7.05
+     },
+     {
+      "w": "horas",
+      "s": 7.07,
+      "e": 7.34
+     },
+     {
+      "w": "de",
+      "s": 7.36,
+      "e": 7.46
+     },
+     {
+      "w": "trabalho.",
+      "s": 7.48,
+      "e": 8.44
+     },
+     {
+      "w": "Dez",
+      "s": 8.46,
+      "e": 8.62
+     },
+     {
+      "w": "e",
+      "s": 8.64,
+      "e": 8.72
+     },
+     {
+      "w": "quarenta",
+      "s": 8.7,
+      "e": 9.15
+     },
+     {
+      "w": "por",
+      "s": 9.17,
+      "e": 9.33
+     },
+     {
+      "w": "hora.",
+      "s": 9.35,
+      "e": 9.85
+     }
+    ]
+   },
+   {
+    "type": "char",
+    "who": "ana",
+    "mood": "neutral",
+    "moods": [
+     {
+      "mood": "sad",
+      "cue": "igual"
+     }
+    ],
+    "charTop": 700,
+    "cardsTop": 280,
+    "cards": [
+     {
+      "title": "Falta na conta",
+      "w": 700,
+      "at": 0.1,
+      "rows": [
+       {
+        "l": "Salário da vizinha",
+        "v": "R$ 0",
+        "tone": "bad",
+        "cue": "salário"
+       },
+       {
+        "l": "Salário da Ana (ep. 1)",
+        "v": "R$ 0",
+        "tone": "bad",
+        "cue": "igual"
+       }
+      ]
+     }
+    ],
+    "stickers": [
+     {
+      "text": "lembra do ep. 1? 🙈",
+      "color": "pink",
+      "top": 640,
+      "rot": -5,
+      "cue": "antes"
+     }
+    ],
+    "say": "A vizinha não está ganhando. Ela só não colocou o salário dela na conta. Igual a Ana fazia antes.",
+    "voice": "voz/ep07-06.mp3",
+    "dur": 6.46,
+    "words": [
+     {
+      "w": "A",
+      "s": 0.0,
+      "e": 0.08
+     },
+     {
+      "w": "vizinha",
+      "s": 0.06,
+      "e": 0.46
+     },
+     {
+      "w": "não",
+      "s": 0.48,
+      "e": 0.64
+     },
+     {
+      "w": "está",
+      "s": 0.66,
+      "e": 0.88
+     },
+     {
+      "w": "ganhando.",
+      "s": 0.9,
+      "e": 1.67
+     },
+     {
+      "w": "Ela",
+      "s": 1.69,
+      "e": 2.08
+     },
+     {
+      "w": "só",
+      "s": 2.1,
+      "e": 2.2
+     },
+     {
+      "w": "não",
+      "s": 2.22,
+      "e": 2.38
+     },
+     {
+      "w": "colocou",
+      "s": 2.4,
+      "e": 2.8
+     },
+     {
+      "w": "o",
+      "s": 2.82,
+      "e": 2.9
+     },
+     {
+      "w": "salário",
+      "s": 2.88,
+      "e": 3.28
+     },
+     {
+      "w": "dela",
+      "s": 3.3,
+      "e": 3.52
+     },
+     {
+      "w": "na",
+      "s": 3.54,
+      "e": 3.64
+     },
+     {
+      "w": "conta.",
+      "s": 3.66,
+      "e": 4.25
+     },
+     {
+      "w": "Igual",
+      "s": 4.27,
+      "e": 4.75
+     },
+     {
+      "w": "a",
+      "s": 4.77,
+      "e": 4.85
+     },
+     {
+      "w": "Ana",
+      "s": 4.83,
+      "e": 4.99
+     },
+     {
+      "w": "fazia",
+      "s": 5.01,
+      "e": 5.29
+     },
+     {
+      "w": "antes.",
+      "s": 5.31,
+      "e": 6.04
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "lines": [
+     "Copiar o preço",
+     "de quem não",
+     "fez a conta é",
+     "_copiar o prejuízo_"
+    ],
+    "who": "ana",
+    "mood": "neutral",
+    "charTop": 780,
+    "size": 80,
+    "stickers": [],
+    "say": "Copiar o preço de quem não fez a conta é copiar o prejuízo.",
+    "voice": "voz/ep07-07.mp3",
+    "dur": 5.02,
+    "words": [
+     {
+      "w": "Copiar",
+      "s": 0.0,
+      "e": 0.77
+     },
+     {
+      "w": "o",
+      "s": 0.79,
+      "e": 0.87
+     },
+     {
+      "w": "preço",
+      "s": 0.88,
+      "e": 1.28
+     },
+     {
+      "w": "de",
+      "s": 1.3,
+      "e": 1.45
+     },
+     {
+      "w": "quem",
+      "s": 1.47,
+      "e": 1.79
+     },
+     {
+      "w": "não",
+      "s": 1.81,
+      "e": 2.05
+     },
+     {
+      "w": "fez",
+      "s": 2.07,
+      "e": 2.3
+     },
+     {
+      "w": "a",
+      "s": 2.32,
+      "e": 2.4
+     },
+     {
+      "w": "conta",
+      "s": 2.41,
+      "e": 2.82
+     },
+     {
+      "w": "é",
+      "s": 2.84,
+      "e": 2.92
+     },
+     {
+      "w": "copiar",
+      "s": 2.92,
+      "e": 3.41
+     },
+     {
+      "w": "o",
+      "s": 3.43,
+      "e": 3.51
+     },
+     {
+      "w": "prejuízo.",
+      "s": 3.52,
+      "e": 4.6
+     }
+    ]
+   },
+   {
+    "type": "chat",
+    "name": "Cliente · aniversário",
+    "avatar": "🎂",
+    "input": false,
+    "msgs": [
+     {
+      "text": "O meu inclui *meu tempo*, embalagem bonita e entrega no dia certo 🎂",
+      "me": true,
+      "time": "16:20",
+      "at": 1.25
+     },
+     {
+      "text": "Justo. *Pode fazer!*",
+      "me": false,
+      "time": "16:21",
+      "at": 6.04
+     }
+    ],
+    "say": "A Ana explicou: o meu inclui meu tempo, embalagem bonita e entrega no dia certo. E a cliente: justo, pode fazer.",
+    "voice": "voz/ep07-08.mp3",
+    "dur": 8.47,
+    "words": [
+     {
+      "w": "A",
+      "s": 0.0,
+      "e": 0.08
+     },
+     {
+      "w": "Ana",
+      "s": 0.06,
+      "e": 0.22
+     },
+     {
+      "w": "explicou:",
+      "s": 0.24,
+      "e": 1.27
+     },
+     {
+      "w": "o",
+      "s": 1.29,
+      "e": 1.37
+     },
+     {
+      "w": "meu",
+      "s": 1.35,
+      "e": 1.51
+     },
+     {
+      "w": "inclui",
+      "s": 1.53,
+      "e": 1.87
+     },
+     {
+      "w": "meu",
+      "s": 1.89,
+      "e": 2.05
+     },
+     {
+      "w": "tempo,",
+      "s": 2.07,
+      "e": 2.65
+     },
+     {
+      "w": "embalagem",
+      "s": 2.67,
+      "e": 3.2
+     },
+     {
+      "w": "bonita",
+      "s": 3.22,
+      "e": 3.56
+     },
+     {
+      "w": "e",
+      "s": 3.58,
+      "e": 3.66
+     },
+     {
+      "w": "entrega",
+      "s": 3.64,
+      "e": 4.04
+     },
+     {
+      "w": "no",
+      "s": 4.06,
+      "e": 4.16
+     },
+     {
+      "w": "dia",
+      "s": 4.18,
+      "e": 4.34
+     },
+     {
+      "w": "certo.",
+      "s": 4.36,
+      "e": 4.94
+     },
+     {
+      "w": "E",
+      "s": 4.96,
+      "e": 5.04
+     },
+     {
+      "w": "a",
+      "s": 5.02,
+      "e": 5.1
+     },
+     {
+      "w": "cliente:",
+      "s": 5.08,
+      "e": 6.12
+     },
+     {
+      "w": "justo,",
+      "s": 6.14,
+      "e": 7.21
+     },
+     {
+      "w": "pode",
+      "s": 7.23,
+      "e": 7.45
+     },
+     {
+      "w": "fazer.",
+      "s": 7.47,
+      "e": 8.05
+     }
+    ]
+   },
+   {
+    "type": "char",
+    "who": "ana",
+    "mood": "happy",
+    "charTop": 700,
+    "cardsTop": 290,
+    "cards": [
+     {
+      "title": "✅ 20 clientes",
+      "w": 440,
+      "border": "good",
+      "cue": "vinte",
+      "rows": [
+       {
+        "l": "Preço",
+        "v": "certo",
+        "tone": "good",
+        "cue": "vinte"
+       }
+      ]
+     },
+     {
+      "title": "❌ 40 clientes",
+      "w": 440,
+      "cue": "quarenta",
+      "rows": [
+       {
+        "l": "Trabalho",
+        "v": "de graça",
+        "tone": "bad",
+        "cue": "quarenta"
+       }
+      ]
+     }
+    ],
+    "stickers": [
+     {
+      "text": "nem todo cliente fica. tudo bem 💛",
+      "color": "y",
+      "top": 620,
+      "rot": -4,
+      "size": 44,
+      "cue": "tudo"
+     }
+    ],
+    "say": "Nem todo cliente fica. E tudo bem: a Ana prefere vinte clientes pagando o preço certo do que quarenta fazendo ela trabalhar de graça.",
+    "voice": "voz/ep07-09.mp3",
+    "dur": 8.97,
+    "words": [
+     {
+      "w": "Nem",
+      "s": 0.0,
+      "e": 0.18
+     },
+     {
+      "w": "todo",
+      "s": 0.2,
+      "e": 0.44
+     },
+     {
+      "w": "cliente",
+      "s": 0.46,
+      "e": 0.9
+     },
+     {
+      "w": "fica.",
+      "s": 0.92,
+      "e": 1.81
+     },
+     {
+      "w": "E",
+      "s": 1.83,
+      "e": 1.91
+     },
+     {
+      "w": "tudo",
+      "s": 1.9,
+      "e": 2.14
+     },
+     {
+      "w": "bem:",
+      "s": 2.16,
+      "e": 2.92
+     },
+     {
+      "w": "a",
+      "s": 2.94,
+      "e": 3.02
+     },
+     {
+      "w": "Ana",
+      "s": 3.01,
+      "e": 3.19
+     },
+     {
+      "w": "prefere",
+      "s": 3.21,
+      "e": 3.64
+     },
+     {
+      "w": "vinte",
+      "s": 3.66,
+      "e": 3.97
+     },
+     {
+      "w": "clientes",
+      "s": 3.99,
+      "e": 4.49
+     },
+     {
+      "w": "pagando",
+      "s": 4.51,
+      "e": 4.95
+     },
+     {
+      "w": "o",
+      "s": 4.97,
+      "e": 5.05
+     },
+     {
+      "w": "preço",
+      "s": 5.04,
+      "e": 5.34
+     },
+     {
+      "w": "certo",
+      "s": 5.36,
+      "e": 5.67
+     },
+     {
+      "w": "do",
+      "s": 5.69,
+      "e": 5.8
+     },
+     {
+      "w": "que",
+      "s": 5.82,
+      "e": 6.0
+     },
+     {
+      "w": "quarenta",
+      "s": 6.02,
+      "e": 6.52
+     },
+     {
+      "w": "fazendo",
+      "s": 6.54,
+      "e": 6.98
+     },
+     {
+      "w": "ela",
+      "s": 7.0,
+      "e": 7.17
+     },
+     {
+      "w": "trabalhar",
+      "s": 7.19,
+      "e": 7.76
+     },
+     {
+      "w": "de",
+      "s": 7.78,
+      "e": 7.89
+     },
+     {
+      "w": "graça.",
+      "s": 7.91,
+      "e": 8.55
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "question": "Já perdeu cliente pra *concorrência*? *Comenta!*",
+    "follow": "Se inscreve",
+    "bottom": "Se inscreve pro *próximo episódio* da Ana",
+    "say": "Já perdeu cliente pra concorrência? Comenta aqui. Curte, compartilha com quem precisa, e se inscreve pro próximo episódio.",
+    "voice": "voz/ep07-10.mp3",
+    "dur": 8.76
+   }
+  ],
+  "description": "A cliente disse: \"a vizinha faz esse bolo por R$ 90\". E a Ana quase baixou o preço.\n\nO bolo da Ana custa R$ 141. Se baixasse para R$ 90, cada bolo daria R$ 23 de prejuízo.\n\nEntão a Ana fez a conta da vizinha. Mesmo bolo, mesmos ingredientes: ingredientes, embalagem, gás e luz dão R$ 38. Dos R$ 90, sobram R$ 52 por 5 horas de trabalho: R$ 10,40 por hora. A vizinha não está ganhando, ela só não colocou o salário dela na conta. Igual a Ana fazia antes.\n\nCopiar o preço de quem não fez a conta é copiar o prejuízo.\n\nA Ana explicou que o preço dela inclui o tempo dela, embalagem bonita e entrega no dia certo. E a cliente fechou. Nem todo cliente fica, e tudo bem: melhor 20 clientes pagando o preço certo do que 40 fazendo você trabalhar de graça.\n\nValores de exemplo. Cada negócio tem sua conta.\n\nJá perdeu cliente pra concorrência? Comenta aqui. Curte, compartilha com quem precisa, e se inscreve pro próximo episódio da Ana.\n\n#confeitaria #bolocaseiro #concorrencia #precificacao #quantocobrar #shorts",
+  "obs": "Legenda karaokê com tempos aproximados (silencedetect + proporção por palavra); voz gravada em serie-ana/audio (ElevenLabs Jenifer)."
  }
 ]
