@@ -4,6 +4,15 @@ A produção semanal acrescenta uma entrada datada no TOPO a cada domingo (ou qu
 números da semana por rede, por nicho, por formato/estilo, melhores e piores ganchos, e a decisão MANTER / TESTAR / MUDAR / PARAR.
 Nunca inventar números; dados do Buffer (`list_posts` com `includeMetrics`).
 
+## 2026-12-18 (sexta) — YouTube · série Ana
+Fonte: Buffer `list_posts` sent do canal YouTube, 24/11-18/12, com `includeMetrics` (75 posts; vídeos de 16-18/12 ainda imaturos).
+- Episódios da Ana: ep1 48 · ep2 20 · ep3 45 · ep4 36 · ep5 (panetone) 20 · ep6 (bolo de pote no app, 3 dias) 5. Mediana 28, média 29. Shorts comuns desde 24/11 (n=68): **mediana 16**, média 46 (puxada pela Bia ep. 1, 1.163). A série segue acima da mediana dos comuns, mas **caindo a cada episódio desde o ep3** e 0 comentários em 6 episódios.
+- Melhores Shorts comuns: Bia "Vendeu tudo. Sobrou nada" Ep. 1 **1.163** (5 comentários), "Trabalhei 3 meses de graça e não sabia" 256, "Você perdeu R$ 4 nesse bolo de pote" 167, "Erro de preço nº 3: esqueceu o gás" 104.
+- Mesmo tema, gancho diferente: bolo de pote no comum ("Você perdeu R$ 4 nesse bolo de pote", 2ª pessoa + perda em R$ no 1º segundo) fez 167; o ep6 da Ana (abre com a história "A Ana entrou no aplicativo...") fez 5. Hipótese: no Short, o gancho em "você" + R$ perdido vale mais que a narração em 3ª pessoa.
+- Duração: os episódios da Ana têm 60-72 s; os comuns, 30-50 s, e a Bia ep. 1, 52 s com votação. Hipótese (não testada): encurtar para ~45 s e terminar com escolha "Comenta 1 ou 2", como a Bia.
+- Sugestão para os próximos roteiros (ep9 em diante, a decidir pelo Rodrigo): 1ª fala em 2ª pessoa com R$ ("Você cobraria R$ 90 nesse bolo?") e episódio de até ~45 s.
+- Operação: em 18/12 o Short das 12h saiu 2x (agendado 15h08 UTC + reenvio shareNow 15h09 UTC). Com o das 20h, o dia já tinha 3 publicações; o ep7 foi agendado para sáb 19/12 18h para respeitar o limite de 3/dia.
+
 ## 2026-12-13 (domingo 14h40) — ciclo semanal (semana-alvo 14-20/12)
 Fonte: Buffer `list_posts` sent com `includeMetrics` (158 posts de 29/11 a 13/12; métricas atualizadas entre 01/12 e 13/12 17h UTC; vídeos de 12-13/12 ainda imaturos). Médias de vídeo no período: TikTok 259 views (mediana 226, n=33) · Reels 402 (mediana 41, n=23, puxada pela minissérie) · Shorts 65 (mediana 26, n=33).
 - **3 melhores** (mesmo vídeo somando as redes):
