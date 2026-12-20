@@ -29,7 +29,7 @@ def first(t):
 
 def resolve(url):
     """URL do repo (raw/jsDelivr, qualquer sha) -> caminho local atual."""
-    m = re.search(r'gps-midia(?:@|/)[0-9a-f]{40}/(.+)$', url or '')
+    m = re.search(r'gps-midia(?:@|/)[0-9a-f]{40}/(.+)$', url or '', re.I)
     if not m:
         return None
     p = m.group(1)
@@ -92,13 +92,25 @@ def dados():
         rep = [resolve(u) for u in p['media']]
         if rep and all(rep):
             porchave.setdefault((norm(p['first_line']), p['media_kind']), rep)
+    # 20/12: mídia enviada ao Buffer por upload_asset (URL do S3) -> arquivo local pelo publicacoes.json da semana
+    porid = {}
+    for f in glob.glob(os.path.join(ROOT, 'producao', 'semana-*', 'publicacoes.json')):
+        base = os.path.relpath(os.path.dirname(f), ROOT)
+        for it in J(f):
+            arq = it.get('arquivo')
+            arqs = arq if isinstance(arq, list) else [arq]
+            loc = [a if os.path.exists(os.path.join(ROOT, a)) else os.path.join(base, a) for a in arqs if a]
+            if it.get('buffer_id') and loc and all(os.path.exists(os.path.join(ROOT, l)) for l in loc):
+                porid[it['buffer_id']] = loc
     for p in snap['posts']:
         due = datetime.fromisoformat(p['due'].replace('Z', '+00:00')).astimezone(BRT)
         dia = due.strftime('%Y-%m-%d')
         key = norm(p['first_line'])
         local, meta, kind = [], {}, p['media_kind']
         rep = [resolve(u) for u in p['media']]
-        if all(rep) and rep:
+        if p['id'] in porid:
+            local = porid[p['id']]
+        elif all(rep) and rep:
             local = rep
         elif key:
             local = porchave.get((key, kind), [])
