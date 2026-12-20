@@ -1,0 +1,8710 @@
+[
+ {
+  "id": "t46",
+  "dueAt": "2026-12-21T12:00:00-03:00",
+  "pilar": "educativo",
+  "nicho": "confeitaria",
+  "voz": "roberta",
+  "formato": "claro: manchete + cupom + manchete + app",
+  "gancho_tipo": "R$ exato com perda (\"Rabanada a R$ 45? Perdeu R$ 2\")",
+  "narrado": true,
+  "estilo": "claro",
+  "bg": "rosa",
+  "nicho_selo": "CONFEITARIA",
+  "music": "trilha0.m4a",
+  "scenes": [
+   {
+    "type": "headline",
+    "lines": [
+     "Rabanada a *R$ 45* o quilo?",
+     "_Perdeu R$ 2._"
+    ],
+    "who": "ana",
+    "mood": "shock",
+    "charTop": 640,
+    "size": 76,
+    "say": "Rabanada a quarenta e cinco reais o quilo? Você perdeu dois reais. Olha a conta.",
+    "voice": "voz/t46-01.mp3",
+    "words": [
+     {
+      "w": "Rabanada",
+      "s": 0,
+      "e": 0.743
+     },
+     {
+      "w": "a",
+      "s": 0.766,
+      "e": 0.789
+     },
+     {
+      "w": "quarenta",
+      "s": 0.871,
+      "e": 1.37
+     },
+     {
+      "w": "e",
+      "s": 1.405,
+      "e": 1.428
+     },
+     {
+      "w": "cinco",
+      "s": 1.463,
+      "e": 1.811
+     },
+     {
+      "w": "reais",
+      "s": 1.869,
+      "e": 2.171
+     },
+     {
+      "w": "o",
+      "s": 2.252,
+      "e": 2.287
+     },
+     {
+      "w": "quilo?",
+      "s": 2.357,
+      "e": 2.937
+     },
+     {
+      "w": "Você",
+      "s": 3.135,
+      "e": 3.355
+     },
+     {
+      "w": "perdeu",
+      "s": 3.425,
+      "e": 3.785
+     },
+     {
+      "w": "dois",
+      "s": 3.855,
+      "e": 4.122
+     },
+     {
+      "w": "reais.",
+      "s": 4.18,
+      "e": 4.54
+     },
+     {
+      "w": "Olha",
+      "s": 4.574,
+      "e": 4.748
+     },
+     {
+      "w": "a",
+      "s": 4.865,
+      "e": 4.911
+     },
+     {
+      "w": "conta.",
+      "s": 4.981,
+      "e": 5.457
+     }
+    ],
+    "dur": 5.71
+   },
+   {
+    "type": "receipt",
+    "title": "1 kg de rabanada",
+    "kicker": "EXEMPLO · CONFEITARIA",
+    "lines": [
+     {
+      "l": "Ingredientes",
+      "v": "R$ 22,00",
+      "at": 0,
+      "cue": "pão"
+     },
+     {
+      "l": "Gás e embalagem",
+      "v": "R$ 5,00",
+      "at": 4.186,
+      "cue": "gás"
+     },
+     {
+      "l": "1 hora sua",
+      "v": "R$ 20,00",
+      "at": 5.811,
+      "cue": "uma"
+     }
+    ],
+    "total": {
+     "l": "CUSTO",
+     "v": "R$ 47,00",
+     "tone": "bad",
+     "cue": "custo",
+     "at": 8.656
+    },
+    "say": "Pão, leite, ovos e leite condensado: vinte e dois. Gás e embalagem, cinco. Uma hora do seu trabalho, vinte. Custo: quarenta e sete.",
+    "voice": "voz/t46-02.mp3",
+    "words": [
+     {
+      "w": "Pão,",
+      "s": 0.098,
+      "e": 0.504
+     },
+     {
+      "w": "leite,",
+      "s": 0.644,
+      "e": 1.108
+     },
+     {
+      "w": "ovos",
+      "s": 1.247,
+      "e": 1.631
+     },
+     {
+      "w": "e",
+      "s": 1.689,
+      "e": 1.712
+     },
+     {
+      "w": "leite",
+      "s": 1.758,
+      "e": 1.956
+     },
+     {
+      "w": "condensado:",
+      "s": 1.99,
+      "e": 2.85
+     },
+     {
+      "w": "vinte",
+      "s": 3.082,
+      "e": 3.465
+     },
+     {
+      "w": "e",
+      "s": 3.488,
+      "e": 3.511
+     },
+     {
+      "w": "dois.",
+      "s": 3.569,
+      "e": 4.138
+     },
+     {
+      "w": "Gás",
+      "s": 4.336,
+      "e": 4.591
+     },
+     {
+      "w": "e",
+      "s": 4.638,
+      "e": 4.661
+     },
+     {
+      "w": "embalagem,",
+      "s": 4.684,
+      "e": 5.206
+     },
+     {
+      "w": "cinco.",
+      "s": 5.23,
+      "e": 5.764
+     },
+     {
+      "w": "Uma",
+      "s": 5.961,
+      "e": 6.217
+     },
+     {
+      "w": "hora",
+      "s": 6.263,
+      "e": 6.472
+     },
+     {
+      "w": "do",
+      "s": 6.507,
+      "e": 6.576
+     },
+     {
+      "w": "seu",
+      "s": 6.634,
+      "e": 6.739
+     },
+     {
+      "w": "trabalho,",
+      "s": 6.774,
+      "e": 7.412
+     },
+     {
+      "w": "vinte.",
+      "s": 7.575,
+      "e": 8.225
+     },
+     {
+      "w": "Custo:",
+      "s": 8.806,
+      "e": 9.444
+     },
+     {
+      "w": "quarenta",
+      "s": 9.641,
+      "e": 10.164
+     },
+     {
+      "w": "e",
+      "s": 10.21,
+      "e": 10.234
+     },
+     {
+      "w": "sete.",
+      "s": 10.315,
+      "e": 10.977
+     }
+    ],
+    "dur": 11.21
+   },
+   {
+    "type": "headline",
+    "lines": [
+     "Vendeu a R$ 45:",
+     "_−R$ 2_ por quilo."
+    ],
+    "who": "ana",
+    "mood": "sad",
+    "charTop": 640,
+    "size": 88,
+    "say": "Vendendo a quarenta e cinco, a sua hora virou desconto. Em vinte quilos na semana do Natal, são quarenta reais a menos.",
+    "stickers": [
+     {
+      "text": "20 kg: −R$ 40",
+      "cue": "vinte",
+      "top": 540,
+      "rot": -5,
+      "color": "y",
+      "at": 3.484
+     }
+    ],
+    "voice": "voz/t46-03.mp3",
+    "words": [
+     {
+      "w": "Vendendo",
+      "s": 0.081,
+      "e": 0.546
+     },
+     {
+      "w": "a",
+      "s": 0.569,
+      "e": 0.592
+     },
+     {
+      "w": "quarenta",
+      "s": 0.627,
+      "e": 0.952
+     },
+     {
+      "w": "e",
+      "s": 0.975,
+      "e": 0.999
+     },
+     {
+      "w": "cinco,",
+      "s": 1.033,
+      "e": 1.37
+     },
+     {
+      "w": "a",
+      "s": 1.393,
+      "e": 1.417
+     },
+     {
+      "w": "sua",
+      "s": 1.475,
+      "e": 1.66
+     },
+     {
+      "w": "hora",
+      "s": 1.707,
+      "e": 1.962
+     },
+     {
+      "w": "virou",
+      "s": 2.032,
+      "e": 2.322
+     },
+     {
+      "w": "desconto.",
+      "s": 2.38,
+      "e": 3.065
+     },
+     {
+      "w": "Em",
+      "s": 3.379,
+      "e": 3.541
+     },
+     {
+      "w": "vinte",
+      "s": 3.634,
+      "e": 3.971
+     },
+     {
+      "w": "quilos",
+      "s": 4.064,
+      "e": 4.435
+     },
+     {
+      "w": "na",
+      "s": 4.493,
+      "e": 4.574
+     },
+     {
+      "w": "semana",
+      "s": 4.632,
+      "e": 4.992
+     },
+     {
+      "w": "do",
+      "s": 5.027,
+      "e": 5.085
+     },
+     {
+      "w": "Natal,",
+      "s": 5.143,
+      "e": 5.724
+     },
+     {
+      "w": "são",
+      "s": 5.886,
+      "e": 6.13
+     },
+     {
+      "w": "quarenta",
+      "s": 6.188,
+      "e": 6.815
+     },
+     {
+      "w": "reais",
+      "s": 6.873,
+      "e": 7.268
+     },
+     {
+      "w": "a",
+      "s": 7.338,
+      "e": 7.361
+     },
+     {
+      "w": "menos.",
+      "s": 7.442,
+      "e": 8.115
+     }
+    ],
+    "dur": 8.47
+   },
+   {
+    "type": "app",
+    "sub": "preço da rabanada",
+    "timer": 5,
+    "kicker": "EXEMPLO · RABANADA",
+    "cards": [
+     {
+      "label": "1 · Custo do quilo",
+      "value": "R$ 47,00",
+      "sub": "ingredientes + gás + 1 hora sua",
+      "at": 0
+     },
+     {
+      "label": "2 · Preço com 30% de lucro",
+      "value": "R$ 67,14",
+      "sub": "R$ 47 ÷ 0,70",
+      "tone": "good",
+      "color": "good",
+      "cue": "sessenta",
+      "at": 5.272
+     }
+    ],
+    "say": "No GPS do Preço: custo de quarenta e sete. Com trinta por cento de lucro, sessenta e sete e catorze o quilo.",
+    "voice": "voz/t46-04.mp3",
+    "words": [
+     {
+      "w": "No",
+      "s": 0.209,
+      "e": 0.337
+     },
+     {
+      "w": "GPS",
+      "s": 0.372,
+      "e": 0.767
+     },
+     {
+      "w": "do",
+      "s": 0.848,
+      "e": 0.918
+     },
+     {
+      "w": "Preço:",
+      "s": 0.964,
+      "e": 1.568
+     },
+     {
+      "w": "custo",
+      "s": 1.73,
+      "e": 2.09
+     },
+     {
+      "w": "de",
+      "s": 2.137,
+      "e": 2.206
+     },
+     {
+      "w": "quarenta",
+      "s": 2.253,
+      "e": 2.624
+     },
+     {
+      "w": "e",
+      "s": 2.648,
+      "e": 2.671
+     },
+     {
+      "w": "sete.",
+      "s": 2.729,
+      "e": 3.321
+     },
+     {
+      "w": "Com",
+      "s": 3.518,
+      "e": 3.716
+     },
+     {
+      "w": "trinta",
+      "s": 3.785,
+      "e": 4.099
+     },
+     {
+      "w": "por",
+      "s": 4.145,
+      "e": 4.261
+     },
+     {
+      "w": "cento",
+      "s": 4.308,
+      "e": 4.575
+     },
+     {
+      "w": "de",
+      "s": 4.621,
+      "e": 4.679
+     },
+     {
+      "w": "lucro,",
+      "s": 4.761,
+      "e": 5.26
+     },
+     {
+      "w": "sessenta",
+      "s": 5.422,
+      "e": 5.933
+     },
+     {
+      "w": "e",
+      "s": 5.956,
+      "e": 5.98
+     },
+     {
+      "w": "sete",
+      "s": 6.026,
+      "e": 6.467
+     },
+     {
+      "w": "e",
+      "s": 6.583,
+      "e": 6.723
+     },
+     {
+      "w": "catorze",
+      "s": 6.781,
+      "e": 7.222
+     },
+     {
+      "w": "o",
+      "s": 7.245,
+      "e": 7.268
+     },
+     {
+      "w": "quilo.",
+      "s": 7.315,
+      "e": 7.814
+     }
+    ],
+    "dur": 8.21
+   },
+   {
+    "type": "end",
+    "question": "Quanto você cobra *no quilo da rabanada*? Comenta!",
+    "say": "Quanto você cobra no quilo da rabanada? Comenta aqui. Curte, compartilha com quem precisa, e segue pra mais contas.",
+    "voice": "voz/t46-05.mp3",
+    "words": [
+     {
+      "w": "Quanto",
+      "s": 0.244,
+      "e": 0.51
+     },
+     {
+      "w": "você",
+      "s": 0.557,
+      "e": 0.754
+     },
+     {
+      "w": "cobra",
+      "s": 0.87,
+      "e": 1.242
+     },
+     {
+      "w": "no",
+      "s": 1.288,
+      "e": 1.369
+     },
+     {
+      "w": "quilo",
+      "s": 1.416,
+      "e": 1.613
+     },
+     {
+      "w": "da",
+      "s": 1.66,
+      "e": 1.729
+     },
+     {
+      "w": "rabanada?",
+      "s": 1.776,
+      "e": 2.542
+     },
+     {
+      "w": "Comenta",
+      "s": 2.774,
+      "e": 3.111
+     },
+     {
+      "w": "aqui.",
+      "s": 3.134,
+      "e": 3.494
+     },
+     {
+      "w": "Curte,",
+      "s": 4.074,
+      "e": 4.597
+     },
+     {
+      "w": "compartilha",
+      "s": 4.62,
+      "e": 5.235
+     },
+     {
+      "w": "com",
+      "s": 5.282,
+      "e": 5.398
+     },
+     {
+      "w": "quem",
+      "s": 5.444,
+      "e": 5.572
+     },
+     {
+      "w": "precisa,",
+      "s": 5.607,
+      "e": 6.338
+     },
+     {
+      "w": "e",
+      "s": 6.373,
+      "e": 6.489
+     },
+     {
+      "w": "segue",
+      "s": 6.571,
+      "e": 6.803
+     },
+     {
+      "w": "pra",
+      "s": 6.838,
+      "e": 6.965
+     },
+     {
+      "w": "mais",
+      "s": 7.012,
+      "e": 7.186
+     },
+     {
+      "w": "contas.",
+      "s": 7.256,
+      "e": 8.01
+     }
+    ],
+    "dur": 8.84
+   }
+  ],
+  "caption": "Rabanada a R$ 45 o quilo? Perdeu R$ 2.\n\nIngredientes R$ 22, gás e embalagem R$ 5 e 1 hora sua (R$ 20): o quilo custa R$ 47. Em 20 kg na semana do Natal, são R$ 40 a menos. Com 30% de lucro: R$ 67,14 o quilo.\n\nQuanto você cobra no quilo da rabanada? Comenta 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#rabanada #confeitaria #precificacao #natal #docesdenatal",
+  "yt_title": "Quanto cobrar na rabanada de Natal? A R$ 45 o quilo dá prejuízo #shorts",
+  "voz_usada": "RGymW84CSmfVugnA5tvA"
+ },
+ {
+  "id": "t47",
+  "dueAt": "2026-12-21T20:00:00-03:00",
+  "pilar": "dor",
+  "nicho": "barbearia",
+  "voz": "victor",
+  "formato": "fala de cliente no WhatsApp (frame 0) + cupom + manchete + app",
+  "gancho_tipo": "fala de cliente (\"Corta meu filho dia 24 às 20h?\")",
+  "narrado": true,
+  "estilo": "claro",
+  "bg": "branco",
+  "nicho_selo": "BARBEARIA",
+  "music": "trilha0.m4a",
+  "scenes": [
+   {
+    "type": "chat",
+    "name": "Paulo",
+    "avatar": "🎅",
+    "status": "online",
+    "msgs": [
+     {
+      "text": "Corta meu filho dia 24 às *20h*? 🎄",
+      "time": "18:12",
+      "at": 0
+     },
+     {
+      "text": "Mesmo preço né, R$ 40 😅",
+      "time": "18:12",
+      "at": 3.437,
+      "cue": "mesmo"
+     }
+    ],
+    "say": "Corta meu filho dia vinte e quatro, às oito da noite? Mesmo preço, né? Quarenta.",
+    "voice": "voz/t47-01.mp3",
+    "words": [
+     {
+      "w": "Corta",
+      "s": 0,
+      "e": 0.383
+     },
+     {
+      "w": "meu",
+      "s": 0.418,
+      "e": 0.534
+     },
+     {
+      "w": "filho",
+      "s": 0.604,
+      "e": 0.882
+     },
+     {
+      "w": "dia",
+      "s": 0.929,
+      "e": 1.068
+     },
+     {
+      "w": "vinte",
+      "s": 1.126,
+      "e": 1.416
+     },
+     {
+      "w": "e",
+      "s": 1.44,
+      "e": 1.463
+     },
+     {
+      "w": "quatro,",
+      "s": 1.533,
+      "e": 2.078
+     },
+     {
+      "w": "às",
+      "s": 2.194,
+      "e": 2.345
+     },
+     {
+      "w": "oito",
+      "s": 2.438,
+      "e": 2.67
+     },
+     {
+      "w": "da",
+      "s": 2.728,
+      "e": 2.798
+     },
+     {
+      "w": "noite?",
+      "s": 2.856,
+      "e": 3.355
+     },
+     {
+      "w": "Mesmo",
+      "s": 3.587,
+      "e": 3.913
+     },
+     {
+      "w": "preço,",
+      "s": 3.971,
+      "e": 4.354
+     },
+     {
+      "w": "né?",
+      "s": 4.377,
+      "e": 4.679
+     },
+     {
+      "w": "Quarenta.",
+      "s": 4.876,
+      "e": 5.596
+     }
+    ],
+    "dur": 5.83
+   },
+   {
+    "type": "receipt",
+    "title": "1 corte às 20h do dia 24",
+    "kicker": "EXEMPLO · BARBEARIA",
+    "lines": [
+     {
+      "l": "Corte",
+      "v": "R$ 40,00",
+      "at": 0.14,
+      "cue": "corte"
+     },
+     {
+      "l": "Produto e cartão",
+      "v": "−R$ 5,00",
+      "at": 1.823,
+      "cue": "produto"
+     },
+     {
+      "l": "Luz e ar (1h extra)",
+      "v": "−R$ 5,00",
+      "at": 4.052,
+      "cue": "luz"
+     }
+    ],
+    "total": {
+     "l": "SOBRA",
+     "v": "R$ 30,00",
+     "tone": "bad",
+     "cue": "sobram",
+     "at": 7.605
+    },
+    "say": "O corte: quarenta. Produto e cartão, cinco. Luz e ar ligados uma hora a mais, cinco. Sobram trinta.",
+    "voice": "voz/t47-02.mp3",
+    "words": [
+     {
+      "w": "O",
+      "s": 0.081,
+      "e": 0.173
+     },
+     {
+      "w": "corte:",
+      "s": 0.29,
+      "e": 0.824
+     },
+     {
+      "w": "quarenta.",
+      "s": 0.986,
+      "e": 1.66
+     },
+     {
+      "w": "Produto",
+      "s": 1.973,
+      "e": 2.449
+     },
+     {
+      "w": "e",
+      "s": 2.472,
+      "e": 2.495
+     },
+     {
+      "w": "cartão,",
+      "s": 2.53,
+      "e": 3.122
+     },
+     {
+      "w": "cinco.",
+      "s": 3.238,
+      "e": 3.784
+     },
+     {
+      "w": "Luz",
+      "s": 4.202,
+      "e": 4.481
+     },
+     {
+      "w": "e",
+      "s": 4.516,
+      "e": 4.55
+     },
+     {
+      "w": "ar",
+      "s": 4.632,
+      "e": 4.736
+     },
+     {
+      "w": "ligados",
+      "s": 4.783,
+      "e": 5.386
+     },
+     {
+      "w": "uma",
+      "s": 5.526,
+      "e": 5.793
+     },
+     {
+      "w": "hora",
+      "s": 5.839,
+      "e": 6.06
+     },
+     {
+      "w": "a",
+      "s": 6.083,
+      "e": 6.106
+     },
+     {
+      "w": "mais,",
+      "s": 6.176,
+      "e": 6.687
+     },
+     {
+      "w": "cinco.",
+      "s": 6.849,
+      "e": 7.441
+     },
+     {
+      "w": "Sobram",
+      "s": 7.755,
+      "e": 8.149
+     },
+     {
+      "w": "trinta.",
+      "s": 8.208,
+      "e": 8.753
+     }
+    ],
+    "dur": 9.08
+   },
+   {
+    "type": "headline",
+    "lines": [
+     "Véspera de Natal:",
+     "saiu às 21h por _R$ 30_."
+    ],
+    "who": "cliente",
+    "mood": "sad",
+    "charTop": 640,
+    "size": 80,
+    "say": "Você chega em casa às nove da noite da véspera de Natal. Por trinta reais. Fora do horário, a sua hora vale mais.",
+    "voice": "voz/t47-03.mp3",
+    "words": [
+     {
+      "w": "Você",
+      "s": 0.18,
+      "e": 0.424
+     },
+     {
+      "w": "chega",
+      "s": 0.494,
+      "e": 0.726
+     },
+     {
+      "w": "em",
+      "s": 0.749,
+      "e": 0.807
+     },
+     {
+      "w": "casa",
+      "s": 0.865,
+      "e": 1.237
+     },
+     {
+      "w": "às",
+      "s": 1.295,
+      "e": 1.457
+     },
+     {
+      "w": "nove",
+      "s": 1.573,
+      "e": 1.829
+     },
+     {
+      "w": "da",
+      "s": 1.875,
+      "e": 1.968
+     },
+     {
+      "w": "noite",
+      "s": 2.026,
+      "e": 2.34
+     },
+     {
+      "w": "da",
+      "s": 2.386,
+      "e": 2.479
+     },
+     {
+      "w": "véspera",
+      "s": 2.537,
+      "e": 2.99
+     },
+     {
+      "w": "de",
+      "s": 3.036,
+      "e": 3.094
+     },
+     {
+      "w": "Natal.",
+      "s": 3.153,
+      "e": 3.733
+     },
+     {
+      "w": "Por",
+      "s": 3.896,
+      "e": 4.081
+     },
+     {
+      "w": "trinta",
+      "s": 4.139,
+      "e": 4.453
+     },
+     {
+      "w": "reais.",
+      "s": 4.499,
+      "e": 5.138
+     },
+     {
+      "w": "Fora",
+      "s": 5.556,
+      "e": 5.846
+     },
+     {
+      "w": "do",
+      "s": 5.881,
+      "e": 5.962
+     },
+     {
+      "w": "horário,",
+      "s": 6.009,
+      "e": 6.543
+     },
+     {
+      "w": "a",
+      "s": 6.705,
+      "e": 6.763
+     },
+     {
+      "w": "sua",
+      "s": 6.821,
+      "e": 6.995
+     },
+     {
+      "w": "hora",
+      "s": 7.042,
+      "e": 7.239
+     },
+     {
+      "w": "vale",
+      "s": 7.286,
+      "e": 7.471
+     },
+     {
+      "w": "mais.",
+      "s": 7.53,
+      "e": 8.087
+     }
+    ],
+    "dur": 8.39
+   },
+   {
+    "type": "app",
+    "sub": "horário especial",
+    "timer": 5,
+    "kicker": "EXEMPLO · BARBEARIA",
+    "cards": [
+     {
+      "label": "1 · Corte + 25% fora do horário",
+      "value": "R$ 50,00",
+      "sub": "R$ 40 × 1,25",
+      "at": 0
+     },
+     {
+      "label": "2 · Sobra",
+      "value": "R$ 40,00",
+      "sub": "R$ 10 a mais por corte",
+      "tone": "good",
+      "color": "good",
+      "cue": "sobram",
+      "at": 5.219
+     }
+    ],
+    "say": "Com vinte e cinco por cento de taxa de horário especial: cinquenta reais. Sobram quarenta. Dez a mais por corte.",
+    "voice": "voz/t47-04.mp3",
+    "words": [
+     {
+      "w": "Com",
+      "s": 0.156,
+      "e": 0.33
+     },
+     {
+      "w": "vinte",
+      "s": 0.4,
+      "e": 0.679
+     },
+     {
+      "w": "e",
+      "s": 0.702,
+      "e": 0.725
+     },
+     {
+      "w": "cinco",
+      "s": 0.783,
+      "e": 1.05
+     },
+     {
+      "w": "por",
+      "s": 1.108,
+      "e": 1.248
+     },
+     {
+      "w": "cento",
+      "s": 1.294,
+      "e": 1.596
+     },
+     {
+      "w": "de",
+      "s": 1.654,
+      "e": 1.712
+     },
+     {
+      "w": "taxa",
+      "s": 1.782,
+      "e": 2.095
+     },
+     {
+      "w": "de",
+      "s": 2.153,
+      "e": 2.2
+     },
+     {
+      "w": "horário",
+      "s": 2.223,
+      "e": 2.583
+     },
+     {
+      "w": "especial:",
+      "s": 2.618,
+      "e": 3.419
+     },
+     {
+      "w": "cinquenta",
+      "s": 3.779,
+      "e": 4.289
+     },
+     {
+      "w": "reais.",
+      "s": 4.336,
+      "e": 4.951
+     },
+     {
+      "w": "Sobram",
+      "s": 5.369,
+      "e": 5.752
+     },
+     {
+      "w": "quarenta.",
+      "s": 5.799,
+      "e": 6.437
+     },
+     {
+      "w": "Dez",
+      "s": 6.797,
+      "e": 7.099
+     },
+     {
+      "w": "a",
+      "s": 7.18,
+      "e": 7.203
+     },
+     {
+      "w": "mais",
+      "s": 7.273,
+      "e": 7.517
+     },
+     {
+      "w": "por",
+      "s": 7.587,
+      "e": 7.738
+     },
+     {
+      "w": "corte.",
+      "s": 7.796,
+      "e": 8.388
+     }
+    ],
+    "dur": 8.64
+   },
+   {
+    "type": "end",
+    "question": "Você cobra a mais *fora do horário*? Comenta!",
+    "say": "Você cobra a mais fora do horário? Comenta sim ou não. Curte, compartilha com quem precisa, e segue pra mais contas.",
+    "voice": "voz/t47-05.mp3",
+    "words": [
+     {
+      "w": "Você",
+      "s": 0.099,
+      "e": 0.378
+     },
+     {
+      "w": "cobra",
+      "s": 0.459,
+      "e": 0.807
+     },
+     {
+      "w": "a",
+      "s": 0.831,
+      "e": 0.854
+     },
+     {
+      "w": "mais",
+      "s": 0.923,
+      "e": 1.179
+     },
+     {
+      "w": "fora",
+      "s": 1.248,
+      "e": 1.515
+     },
+     {
+      "w": "do",
+      "s": 1.562,
+      "e": 1.632
+     },
+     {
+      "w": "horário?",
+      "s": 1.666,
+      "e": 2.212
+     },
+     {
+      "w": "Comenta",
+      "s": 2.409,
+      "e": 2.932
+     },
+     {
+      "w": "sim",
+      "s": 2.99,
+      "e": 3.269
+     },
+     {
+      "w": "ou",
+      "s": 3.362,
+      "e": 3.501
+     },
+     {
+      "w": "não.",
+      "s": 3.582,
+      "e": 3.965
+     },
+     {
+      "w": "Curte,",
+      "s": 4.279,
+      "e": 4.917
+     },
+     {
+      "w": "compartilha",
+      "s": 5.08,
+      "e": 5.753
+     },
+     {
+      "w": "com",
+      "s": 5.8,
+      "e": 5.927
+     },
+     {
+      "w": "quem",
+      "s": 5.974,
+      "e": 6.113
+     },
+     {
+      "w": "precisa,",
+      "s": 6.148,
+      "e": 6.926
+     },
+     {
+      "w": "e",
+      "s": 7.088,
+      "e": 7.204
+     },
+     {
+      "w": "segue",
+      "s": 7.274,
+      "e": 7.564
+     },
+     {
+      "w": "pra",
+      "s": 7.611,
+      "e": 7.739
+     },
+     {
+      "w": "mais",
+      "s": 7.785,
+      "e": 7.947
+     },
+     {
+      "w": "contas.",
+      "s": 8.04,
+      "e": 8.876
+     }
+    ],
+    "dur": 9.71
+   }
+  ],
+  "caption": "\"Corta meu filho dia 24 às 20h? Mesmo preço né?\"\n\nCorte a R$ 40, menos R$ 5 de produto e cartão e R$ 5 de luz e ar ligados 1 hora a mais: sobram R$ 30 pra sair às 21h na véspera de Natal. Com 25% de taxa de horário especial, o corte vai a R$ 50 e sobram R$ 40.\n\nVocê cobra a mais fora do horário? Comenta sim ou não 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#barbearia #barbeiro #precificacao #natal #agendabarbearia",
+  "yt_title": "Quanto cobrar no corte fora do horário? Véspera de Natal #shorts",
+  "voz_usada": "YNOujSUmHtgN6anjqXPf"
+ },
+ {
+  "id": "t48",
+  "dueAt": "2026-12-22T12:00:00-03:00",
+  "pilar": "dor",
+  "nicho": "confeitaria",
+  "voz": "roberta",
+  "formato": "TESTE mini-história: personagem + chat + 2 cupons + escolha \"comenta 1 ou 2\"",
+  "gancho_tipo": "situação com data e escolha (\"Só 1 tarde livre antes do Natal\")",
+  "narrado": true,
+  "estilo": "claro",
+  "bg": "blush",
+  "nicho_selo": "CONFEITARIA",
+  "music": "trilha0.m4a",
+  "scenes": [
+   {
+    "type": "headline",
+    "lines": [
+     "Só *1 tarde livre*",
+     "antes do Natal."
+    ],
+    "who": "ana",
+    "mood": "tired",
+    "charTop": 640,
+    "size": 88,
+    "say": "Dia vinte e dois. A Ana só tem uma tarde livre antes do Natal. E chegaram dois pedidos.",
+    "voice": "voz/t48-01.mp3",
+    "words": [
+     {
+      "w": "Dia",
+      "s": 0,
+      "e": 0.232
+     },
+     {
+      "w": "vinte",
+      "s": 0.279,
+      "e": 0.499
+     },
+     {
+      "w": "e",
+      "s": 0.522,
+      "e": 0.546
+     },
+     {
+      "w": "dois.",
+      "s": 0.592,
+      "e": 1.057
+     },
+     {
+      "w": "A",
+      "s": 1.37,
+      "e": 1.416
+     },
+     {
+      "w": "Ana",
+      "s": 1.486,
+      "e": 1.637
+     },
+     {
+      "w": "só",
+      "s": 1.683,
+      "e": 1.776
+     },
+     {
+      "w": "tem",
+      "s": 1.834,
+      "e": 1.962
+     },
+     {
+      "w": "uma",
+      "s": 1.985,
+      "e": 2.125
+     },
+     {
+      "w": "tarde",
+      "s": 2.183,
+      "e": 2.45
+     },
+     {
+      "w": "livre",
+      "s": 2.508,
+      "e": 2.752
+     },
+     {
+      "w": "antes",
+      "s": 2.775,
+      "e": 2.961
+     },
+     {
+      "w": "do",
+      "s": 2.984,
+      "e": 3.03
+     },
+     {
+      "w": "Natal.",
+      "s": 3.088,
+      "e": 3.657
+     },
+     {
+      "w": "E",
+      "s": 3.855,
+      "e": 3.936
+     },
+     {
+      "w": "chegaram",
+      "s": 3.994,
+      "e": 4.342
+     },
+     {
+      "w": "dois",
+      "s": 4.377,
+      "e": 4.551
+     },
+     {
+      "w": "pedidos.",
+      "s": 4.598,
+      "e": 5.41
+     }
+    ],
+    "dur": 5.72
+   },
+   {
+    "type": "chat",
+    "name": "Pedidos de hoje",
+    "avatar": "📲",
+    "status": "online",
+    "msgs": [
+     {
+      "text": "1 · Bolo de *3 kg* por R$ 220, com entrega",
+      "time": "10:02",
+      "at": 0
+     },
+     {
+      "text": "2 · *40 brownies* a R$ 6 (R$ 240), eu busco",
+      "time": "10:05",
+      "at": 5.138,
+      "cue": "dois"
+     }
+    ],
+    "say": "Pedido um: bolo de três quilos por duzentos e vinte, com entrega. Pedido dois: quarenta brownies a seis reais, e a cliente busca.",
+    "voice": "voz/t48-02.mp3",
+    "words": [
+     {
+      "w": "Pedido",
+      "s": 0.157,
+      "e": 0.54
+     },
+     {
+      "w": "um:",
+      "s": 0.621,
+      "e": 0.946
+     },
+     {
+      "w": "bolo",
+      "s": 1.306,
+      "e": 1.608
+     },
+     {
+      "w": "de",
+      "s": 1.666,
+      "e": 1.736
+     },
+     {
+      "w": "três",
+      "s": 1.782,
+      "e": 2.038
+     },
+     {
+      "w": "quilos",
+      "s": 2.084,
+      "e": 2.363
+     },
+     {
+      "w": "por",
+      "s": 2.421,
+      "e": 2.537
+     },
+     {
+      "w": "duzentos",
+      "s": 2.595,
+      "e": 3.001
+     },
+     {
+      "w": "e",
+      "s": 3.048,
+      "e": 3.071
+     },
+     {
+      "w": "vinte,",
+      "s": 3.129,
+      "e": 3.408
+     },
+     {
+      "w": "com",
+      "s": 3.442,
+      "e": 3.524
+     },
+     {
+      "w": "entrega.",
+      "s": 3.57,
+      "e": 4.209
+     },
+     {
+      "w": "Pedido",
+      "s": 4.87,
+      "e": 5.242
+     },
+     {
+      "w": "dois:",
+      "s": 5.288,
+      "e": 5.822
+     },
+     {
+      "w": "quarenta",
+      "s": 5.985,
+      "e": 6.403
+     },
+     {
+      "w": "brownies",
+      "s": 6.449,
+      "e": 6.786
+     },
+     {
+      "w": "a",
+      "s": 6.844,
+      "e": 6.867
+     },
+     {
+      "w": "seis",
+      "s": 6.925,
+      "e": 7.111
+     },
+     {
+      "w": "reais,",
+      "s": 7.169,
+      "e": 7.738
+     },
+     {
+      "w": "e",
+      "s": 7.901,
+      "e": 8.017
+     },
+     {
+      "w": "a",
+      "s": 8.063,
+      "e": 8.086
+     },
+     {
+      "w": "cliente",
+      "s": 8.133,
+      "e": 8.574
+     },
+     {
+      "w": "busca.",
+      "s": 8.644,
+      "e": 9.212
+     }
+    ],
+    "dur": 9.57
+   },
+   {
+    "type": "receipt",
+    "title": "1 · Bolo de 3 kg",
+    "kicker": "EXEMPLO · CONFEITARIA",
+    "lines": [
+     {
+      "l": "Ingredientes",
+      "v": "R$ 80,00",
+      "at": 0.907,
+      "cue": "ingredientes"
+     },
+     {
+      "l": "Caixa e gás",
+      "v": "R$ 15,00",
+      "at": 3.241,
+      "cue": "caixa"
+     }
+    ],
+    "total": {
+     "l": "SOBRA",
+     "v": "R$ 125,00",
+     "tone": "good",
+     "cue": "sobram",
+     "at": 4.82
+    },
+    "say": "No bolo: ingredientes, oitenta. Caixa e gás, quinze. Sobram cento e vinte e cinco. Mas são quatro horas de forno e uma de entrega.",
+    "voice": "voz/t48-03.mp3",
+    "words": [
+     {
+      "w": "No",
+      "s": 0.209,
+      "e": 0.337
+     },
+     {
+      "w": "bolo:",
+      "s": 0.395,
+      "e": 0.86
+     },
+     {
+      "w": "ingredientes,",
+      "s": 1.057,
+      "e": 2.125
+     },
+     {
+      "w": "oitenta.",
+      "s": 2.218,
+      "e": 2.973
+     },
+     {
+      "w": "Caixa",
+      "s": 3.391,
+      "e": 3.774
+     },
+     {
+      "w": "e",
+      "s": 3.797,
+      "e": 3.82
+     },
+     {
+      "w": "gás,",
+      "s": 3.867,
+      "e": 4.18
+     },
+     {
+      "w": "quinze.",
+      "s": 4.227,
+      "e": 4.83
+     },
+     {
+      "w": "Sobram",
+      "s": 4.97,
+      "e": 5.307
+     },
+     {
+      "w": "cento",
+      "s": 5.353,
+      "e": 5.632
+     },
+     {
+      "w": "e",
+      "s": 5.655,
+      "e": 5.678
+     },
+     {
+      "w": "vinte",
+      "s": 5.724,
+      "e": 5.957
+     },
+     {
+      "w": "e",
+      "s": 5.98,
+      "e": 6.003
+     },
+     {
+      "w": "cinco.",
+      "s": 6.038,
+      "e": 6.607
+     },
+     {
+      "w": "Mas",
+      "s": 6.769,
+      "e": 6.955
+     },
+     {
+      "w": "são",
+      "s": 6.978,
+      "e": 7.129
+     },
+     {
+      "w": "quatro",
+      "s": 7.164,
+      "e": 7.466
+     },
+     {
+      "w": "horas",
+      "s": 7.489,
+      "e": 7.721
+     },
+     {
+      "w": "de",
+      "s": 7.756,
+      "e": 7.814
+     },
+     {
+      "w": "forno",
+      "s": 7.896,
+      "e": 8.267
+     },
+     {
+      "w": "e",
+      "s": 8.302,
+      "e": 8.372
+     },
+     {
+      "w": "uma",
+      "s": 8.418,
+      "e": 8.557
+     },
+     {
+      "w": "de",
+      "s": 8.604,
+      "e": 8.662
+     },
+     {
+      "w": "entrega.",
+      "s": 8.685,
+      "e": 9.382
+     }
+    ],
+    "dur": 9.86
+   },
+   {
+    "type": "receipt",
+    "title": "2 · 40 brownies",
+    "kicker": "EXEMPLO · CONFEITARIA",
+    "lines": [
+     {
+      "l": "Ingredientes",
+      "v": "R$ 75,00",
+      "at": 1.308,
+      "cue": "ingredientes"
+     },
+     {
+      "l": "40 embalagens",
+      "v": "R$ 40,00",
+      "at": 4.57,
+      "cue": "embalagens"
+     },
+     {
+      "l": "Gás",
+      "v": "R$ 5,00",
+      "at": 6.451,
+      "cue": "gás"
+     }
+    ],
+    "total": {
+     "l": "SOBRA",
+     "v": "R$ 120,00",
+     "tone": "good",
+     "cue": "sobram",
+     "at": 7.948
+    },
+    "say": "Nos brownies: ingredientes, setenta e cinco. Quarenta embalagens, quarenta. Gás, cinco. Sobram cento e vinte, em quatro horas e sem entrega.",
+    "voice": "voz/t48-04.mp3",
+    "words": [
+     {
+      "w": "Nos",
+      "s": 0.331,
+      "e": 0.529
+     },
+     {
+      "w": "brownies:",
+      "s": 0.598,
+      "e": 1.295
+     },
+     {
+      "w": "ingredientes,",
+      "s": 1.458,
+      "e": 2.572
+     },
+     {
+      "w": "setenta",
+      "s": 2.711,
+      "e": 3.28
+     },
+     {
+      "w": "e",
+      "s": 3.304,
+      "e": 3.327
+     },
+     {
+      "w": "cinco.",
+      "s": 3.385,
+      "e": 4.035
+     },
+     {
+      "w": "Quarenta",
+      "s": 4.267,
+      "e": 4.697
+     },
+     {
+      "w": "embalagens,",
+      "s": 4.72,
+      "e": 5.544
+     },
+     {
+      "w": "quarenta.",
+      "s": 5.614,
+      "e": 6.403
+     },
+     {
+      "w": "Gás,",
+      "s": 6.601,
+      "e": 7.112
+     },
+     {
+      "w": "cinco.",
+      "s": 7.228,
+      "e": 7.901
+     },
+     {
+      "w": "Sobram",
+      "s": 8.098,
+      "e": 8.447
+     },
+     {
+      "w": "cento",
+      "s": 8.493,
+      "e": 8.76
+     },
+     {
+      "w": "e",
+      "s": 8.783,
+      "e": 8.806
+     },
+     {
+      "w": "vinte,",
+      "s": 8.876,
+      "e": 9.422
+     },
+     {
+      "w": "em",
+      "s": 9.561,
+      "e": 9.665
+     },
+     {
+      "w": "quatro",
+      "s": 9.723,
+      "e": 10.06
+     },
+     {
+      "w": "horas",
+      "s": 10.083,
+      "e": 10.327
+     },
+     {
+      "w": "e",
+      "s": 10.408,
+      "e": 10.466
+     },
+     {
+      "w": "sem",
+      "s": 10.524,
+      "e": 10.675
+     },
+     {
+      "w": "entrega.",
+      "s": 10.71,
+      "e": 11.314
+     }
+    ],
+    "dur": 11.62
+   },
+   {
+    "type": "char",
+    "who": "ana",
+    "mood": "neutral",
+    "cards": [
+     {
+      "title": "Por hora",
+      "w": 720,
+      "rows": [
+       {
+        "l": "1 · Bolo: R$ 125 ÷ 5h",
+        "v": "R$ 25/h",
+        "at": 1.04,
+        "cue": "bolo"
+       },
+       {
+        "l": "2 · Brownies: R$ 120 ÷ 4h",
+        "v": "R$ 30/h",
+        "at": 2.63,
+        "cue": "brownies"
+       },
+       {
+        "l": "Qual a Ana aceita?",
+        "v": "1 ou 2",
+        "at": 4.023,
+        "cue": "qual",
+        "total": true
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "charTop": 660,
+    "cardsTop": 290,
+    "say": "Por hora: o bolo paga vinte e cinco. Os brownies, trinta. Qual a Ana aceita?",
+    "voice": "voz/t48-05.mp3",
+    "words": [
+     {
+      "w": "Por",
+      "s": 0.156,
+      "e": 0.412
+     },
+     {
+      "w": "hora:",
+      "s": 0.458,
+      "e": 0.888
+     },
+     {
+      "w": "o",
+      "s": 1.05,
+      "e": 1.132
+     },
+     {
+      "w": "bolo",
+      "s": 1.19,
+      "e": 1.375
+     },
+     {
+      "w": "paga",
+      "s": 1.41,
+      "e": 1.596
+     },
+     {
+      "w": "vinte",
+      "s": 1.631,
+      "e": 1.828
+     },
+     {
+      "w": "e",
+      "s": 1.852,
+      "e": 1.875
+     },
+     {
+      "w": "cinco.",
+      "s": 1.898,
+      "e": 2.42
+     },
+     {
+      "w": "Os",
+      "s": 2.583,
+      "e": 2.734
+     },
+     {
+      "w": "brownies,",
+      "s": 2.78,
+      "e": 3.105
+     },
+     {
+      "w": "trinta.",
+      "s": 3.129,
+      "e": 3.756
+     },
+     {
+      "w": "Qual",
+      "s": 4.173,
+      "e": 4.394
+     },
+     {
+      "w": "a",
+      "s": 4.429,
+      "e": 4.499
+     },
+     {
+      "w": "Ana",
+      "s": 4.557,
+      "e": 4.731
+     },
+     {
+      "w": "aceita?",
+      "s": 4.754,
+      "e": 5.427
+     }
+    ],
+    "dur": 5.69
+   },
+   {
+    "type": "end",
+    "question": "Qual pedido a Ana aceita? *Comenta 1 ou 2*",
+    "say": "Qual pedido você aceitaria? Comenta um ou dois. Curte, compartilha com quem precisa, e segue pra mais contas.",
+    "voice": "voz/t48-06.mp3",
+    "words": [
+     {
+      "w": "Qual",
+      "s": 0.116,
+      "e": 0.313
+     },
+     {
+      "w": "pedido",
+      "s": 0.359,
+      "e": 0.638
+     },
+     {
+      "w": "você",
+      "s": 0.673,
+      "e": 0.847
+     },
+     {
+      "w": "aceitaria?",
+      "s": 0.893,
+      "e": 1.729
+     },
+     {
+      "w": "Comenta",
+      "s": 2.217,
+      "e": 2.647
+     },
+     {
+      "w": "um",
+      "s": 2.693,
+      "e": 2.751
+     },
+     {
+      "w": "ou",
+      "s": 2.821,
+      "e": 2.867
+     },
+     {
+      "w": "dois.",
+      "s": 2.925,
+      "e": 3.459
+     },
+     {
+      "w": "Curte,",
+      "s": 3.726,
+      "e": 4.202
+     },
+     {
+      "w": "compartilha",
+      "s": 4.225,
+      "e": 4.76
+     },
+     {
+      "w": "com",
+      "s": 4.794,
+      "e": 4.91
+     },
+     {
+      "w": "quem",
+      "s": 4.945,
+      "e": 5.073
+     },
+     {
+      "w": "precisa,",
+      "s": 5.119,
+      "e": 5.851
+     },
+     {
+      "w": "e",
+      "s": 5.921,
+      "e": 6.037
+     },
+     {
+      "w": "segue",
+      "s": 6.095,
+      "e": 6.28
+     },
+     {
+      "w": "pra",
+      "s": 6.315,
+      "e": 6.42
+     },
+     {
+      "w": "mais",
+      "s": 6.455,
+      "e": 6.594
+     },
+     {
+      "w": "contas.",
+      "s": 6.652,
+      "e": 7.418
+     }
+    ],
+    "dur": 8.25
+   }
+  ],
+  "caption": "Só 1 tarde livre antes do Natal. Qual pedido aceitar?\n\n1 · Bolo de 3 kg por R$ 220 com entrega: ingredientes R$ 80, caixa e gás R$ 15, sobram R$ 125 em 5 horas (R$ 25 por hora).\n2 · 40 brownies a R$ 6: ingredientes R$ 75, embalagens R$ 40, gás R$ 5, sobram R$ 120 em 4 horas (R$ 30 por hora).\n\nQual você aceitaria? Comenta 1 ou 2 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #confeiteira #precificacao #encomendas #natal",
+  "yt_title": "Quanto cobrar na encomenda de Natal? Bolo de R$ 220 ou 40 brownies #shorts",
+  "teste": "A: mini-história com escolha, só na confeitaria",
+  "voz_usada": "RGymW84CSmfVugnA5tvA"
+ },
+ {
+  "id": "t49",
+  "dueAt": "2026-12-22T20:00:00-03:00",
+  "pilar": "educativo",
+  "nicho": "salão",
+  "voz": "roberta",
+  "formato": "claro: manchete + cupom + manchete + app",
+  "gancho_tipo": "pergunta de dinheiro com número (\"Escova a R$ 50: sobra quanto?\")",
+  "narrado": true,
+  "estilo": "claro",
+  "bg": "blush",
+  "nicho_selo": "SALÃO",
+  "music": "trilha0.m4a",
+  "scenes": [
+   {
+    "type": "headline",
+    "lines": [
+     "Escova a *R$ 50*",
+     "no dia 23: sobra quanto?"
+    ],
+    "who": "cliente",
+    "mood": "neutral",
+    "charTop": 640,
+    "size": 76,
+    "say": "Escova a cinquenta reais no dia vinte e três. Sobra quanto pra você?",
+    "voice": "voz/t49-01.mp3",
+    "words": [
+     {
+      "w": "Escova",
+      "s": 0,
+      "e": 0.372
+     },
+     {
+      "w": "a",
+      "s": 0.395,
+      "e": 0.418
+     },
+     {
+      "w": "cinquenta",
+      "s": 0.441,
+      "e": 0.882
+     },
+     {
+      "w": "reais",
+      "s": 0.929,
+      "e": 1.184
+     },
+     {
+      "w": "no",
+      "s": 1.231,
+      "e": 1.277
+     },
+     {
+      "w": "dia",
+      "s": 1.324,
+      "e": 1.44
+     },
+     {
+      "w": "vinte",
+      "s": 1.498,
+      "e": 1.73
+     },
+     {
+      "w": "e",
+      "s": 1.753,
+      "e": 1.776
+     },
+     {
+      "w": "três.",
+      "s": 1.811,
+      "e": 2.09
+     },
+     {
+      "w": "Sobra",
+      "s": 2.113,
+      "e": 2.322
+     },
+     {
+      "w": "quanto",
+      "s": 2.357,
+      "e": 2.543
+     },
+     {
+      "w": "pra",
+      "s": 2.577,
+      "e": 2.659
+     },
+     {
+      "w": "você?",
+      "s": 2.694,
+      "e": 3.135
+     }
+    ],
+    "dur": 3.4
+   },
+   {
+    "type": "receipt",
+    "title": "1 escova de R$ 50",
+    "kicker": "EXEMPLO · SALÃO",
+    "lines": [
+     {
+      "l": "Produtos",
+      "v": "R$ 6,00",
+      "at": 0,
+      "cue": "produtos"
+     },
+     {
+      "l": "Secador e chapinha",
+      "v": "R$ 3,00",
+      "at": 1.44,
+      "cue": "secador"
+     },
+     {
+      "l": "Cadeira alugada",
+      "v": "R$ 10,00",
+      "at": 3.275,
+      "cue": "cadeira"
+     },
+     {
+      "l": "Cartão",
+      "v": "R$ 2,50",
+      "at": 5.074,
+      "cue": "cartão"
+     }
+    ],
+    "total": {
+     "l": "SOBRA",
+     "v": "R$ 28,50",
+     "tone": "bad",
+     "cue": "sobram",
+     "at": 7.419
+    },
+    "say": "Produtos, seis. Secador e chapinha, três. Cadeira alugada, dez. Cartão, dois e cinquenta. Sobram vinte e oito e cinquenta por uma hora.",
+    "voice": "voz/t49-02.mp3",
+    "words": [
+     {
+      "w": "Produtos,",
+      "s": 0.116,
+      "e": 0.685
+     },
+     {
+      "w": "seis.",
+      "s": 0.731,
+      "e": 1.277
+     },
+     {
+      "w": "Secador",
+      "s": 1.59,
+      "e": 1.997
+     },
+     {
+      "w": "e",
+      "s": 2.055,
+      "e": 2.078
+     },
+     {
+      "w": "chapinha,",
+      "s": 2.124,
+      "e": 2.542
+     },
+     {
+      "w": "três.",
+      "s": 2.566,
+      "e": 3.111
+     },
+     {
+      "w": "Cadeira",
+      "s": 3.425,
+      "e": 3.738
+     },
+     {
+      "w": "alugada,",
+      "s": 3.761,
+      "e": 4.307
+     },
+     {
+      "w": "dez.",
+      "s": 4.504,
+      "e": 5.027
+     },
+     {
+      "w": "Cartão,",
+      "s": 5.224,
+      "e": 5.77
+     },
+     {
+      "w": "dois",
+      "s": 5.886,
+      "e": 6.234
+     },
+     {
+      "w": "e",
+      "s": 6.397,
+      "e": 6.513
+     },
+     {
+      "w": "cinquenta.",
+      "s": 6.536,
+      "e": 7.152
+     },
+     {
+      "w": "Sobram",
+      "s": 7.569,
+      "e": 7.883
+     },
+     {
+      "w": "vinte",
+      "s": 7.929,
+      "e": 8.162
+     },
+     {
+      "w": "e",
+      "s": 8.185,
+      "e": 8.208
+     },
+     {
+      "w": "oito",
+      "s": 8.243,
+      "e": 8.44
+     },
+     {
+      "w": "e",
+      "s": 8.463,
+      "e": 8.487
+     },
+     {
+      "w": "cinquenta",
+      "s": 8.51,
+      "e": 9.044
+     },
+     {
+      "w": "por",
+      "s": 9.114,
+      "e": 9.276
+     },
+     {
+      "w": "uma",
+      "s": 9.334,
+      "e": 9.474
+     },
+     {
+      "w": "hora.",
+      "s": 9.52,
+      "e": 9.938
+     }
+    ],
+    "dur": 10.25
+   },
+   {
+    "type": "headline",
+    "lines": [
+     "12 escovas no dia 23:",
+     "12 horas em pé por _R$ 342_."
+    ],
+    "who": "cliente",
+    "mood": "tired",
+    "charTop": 640,
+    "size": 70,
+    "say": "Doze escovas no dia vinte e três: doze horas em pé por trezentos e quarenta e dois reais.",
+    "voice": "voz/t49-03.mp3",
+    "words": [
+     {
+      "w": "Doze",
+      "s": 0.156,
+      "e": 0.47
+     },
+     {
+      "w": "escovas",
+      "s": 0.493,
+      "e": 0.934
+     },
+     {
+      "w": "no",
+      "s": 0.981,
+      "e": 1.027
+     },
+     {
+      "w": "dia",
+      "s": 1.074,
+      "e": 1.201
+     },
+     {
+      "w": "vinte",
+      "s": 1.259,
+      "e": 1.503
+     },
+     {
+      "w": "e",
+      "s": 1.526,
+      "e": 1.549
+     },
+     {
+      "w": "três:",
+      "s": 1.584,
+      "e": 2.118
+     },
+     {
+      "w": "doze",
+      "s": 2.315,
+      "e": 2.536
+     },
+     {
+      "w": "horas",
+      "s": 2.559,
+      "e": 2.757
+     },
+     {
+      "w": "em",
+      "s": 2.815,
+      "e": 2.873
+     },
+     {
+      "w": "pé",
+      "s": 2.931,
+      "e": 3.058
+     },
+     {
+      "w": "por",
+      "s": 3.116,
+      "e": 3.233
+     },
+     {
+      "w": "trezentos",
+      "s": 3.279,
+      "e": 3.72
+     },
+     {
+      "w": "e",
+      "s": 3.767,
+      "e": 3.79
+     },
+     {
+      "w": "quarenta",
+      "s": 3.825,
+      "e": 4.127
+     },
+     {
+      "w": "e",
+      "s": 4.15,
+      "e": 4.173
+     },
+     {
+      "w": "dois",
+      "s": 4.208,
+      "e": 4.359
+     },
+     {
+      "w": "reais.",
+      "s": 4.417,
+      "e": 4.951
+     }
+    ],
+    "dur": 5.2
+   },
+   {
+    "type": "app",
+    "sub": "preço da escova",
+    "timer": 5,
+    "kicker": "EXEMPLO · SALÃO",
+    "cards": [
+     {
+      "label": "1 · Custos sem a sua hora",
+      "value": "R$ 21,50",
+      "sub": "produtos + secador + cadeira + cartão",
+      "at": 0
+     },
+     {
+      "label": "2 · Escova com hora de R$ 35",
+      "value": "R$ 56,50",
+      "sub": "R$ 21,50 + R$ 35",
+      "tone": "good",
+      "color": "good",
+      "cue": "sai",
+      "at": 4.802
+     }
+    ],
+    "say": "Os custos dão vinte e um e cinquenta. Pra sua hora valer trinta e cinco, a escova sai a cinquenta e seis e cinquenta.",
+    "voice": "voz/t49-04.mp3",
+    "words": [
+     {
+      "w": "Os",
+      "s": 0.099,
+      "e": 0.262
+     },
+     {
+      "w": "custos",
+      "s": 0.297,
+      "e": 0.575
+     },
+     {
+      "w": "dão",
+      "s": 0.61,
+      "e": 0.738
+     },
+     {
+      "w": "vinte",
+      "s": 0.784,
+      "e": 1.016
+     },
+     {
+      "w": "e",
+      "s": 1.04,
+      "e": 1.063
+     },
+     {
+      "w": "um",
+      "s": 1.144,
+      "e": 1.237
+     },
+     {
+      "w": "e",
+      "s": 1.295,
+      "e": 1.318
+     },
+     {
+      "w": "cinquenta.",
+      "s": 1.341,
+      "e": 2.003
+     },
+     {
+      "w": "Pra",
+      "s": 2.584,
+      "e": 2.723
+     },
+     {
+      "w": "sua",
+      "s": 2.77,
+      "e": 2.944
+     },
+     {
+      "w": "hora",
+      "s": 2.978,
+      "e": 3.141
+     },
+     {
+      "w": "valer",
+      "s": 3.176,
+      "e": 3.396
+     },
+     {
+      "w": "trinta",
+      "s": 3.455,
+      "e": 3.71
+     },
+     {
+      "w": "e",
+      "s": 3.733,
+      "e": 3.756
+     },
+     {
+      "w": "cinco,",
+      "s": 3.803,
+      "e": 4.279
+     },
+     {
+      "w": "a",
+      "s": 4.476,
+      "e": 4.546
+     },
+     {
+      "w": "escova",
+      "s": 4.569,
+      "e": 4.906
+     },
+     {
+      "w": "sai",
+      "s": 4.952,
+      "e": 5.092
+     },
+     {
+      "w": "a",
+      "s": 5.126,
+      "e": 5.15
+     },
+     {
+      "w": "cinquenta",
+      "s": 5.184,
+      "e": 5.614
+     },
+     {
+      "w": "e",
+      "s": 5.637,
+      "e": 5.66
+     },
+     {
+      "w": "seis",
+      "s": 5.707,
+      "e": 5.893
+     },
+     {
+      "w": "e",
+      "s": 5.951,
+      "e": 5.974
+     },
+     {
+      "w": "cinquenta.",
+      "s": 6.009,
+      "e": 6.705
+     }
+    ],
+    "dur": 7.19
+   },
+   {
+    "type": "end",
+    "question": "Quanto você cobra *na escova*? Comenta!",
+    "say": "Quanto você cobra na escova? Comenta aqui. Curte, compartilha com quem precisa, e segue pra mais contas.",
+    "voice": "voz/t49-05.mp3",
+    "words": [
+     {
+      "w": "Quanto",
+      "s": 0.331,
+      "e": 0.563
+     },
+     {
+      "w": "você",
+      "s": 0.598,
+      "e": 0.772
+     },
+     {
+      "w": "cobra",
+      "s": 0.842,
+      "e": 1.097
+     },
+     {
+      "w": "na",
+      "s": 1.144,
+      "e": 1.19
+     },
+     {
+      "w": "escova?",
+      "s": 1.213,
+      "e": 1.84
+     },
+     {
+      "w": "Comenta",
+      "s": 1.98,
+      "e": 2.351
+     },
+     {
+      "w": "aqui.",
+      "s": 2.374,
+      "e": 2.758
+     },
+     {
+      "w": "Curte,",
+      "s": 3.175,
+      "e": 3.768
+     },
+     {
+      "w": "compartilha",
+      "s": 3.907,
+      "e": 4.406
+     },
+     {
+      "w": "com",
+      "s": 4.441,
+      "e": 4.545
+     },
+     {
+      "w": "quem",
+      "s": 4.592,
+      "e": 4.72
+     },
+     {
+      "w": "precisa,",
+      "s": 4.754,
+      "e": 5.451
+     },
+     {
+      "w": "e",
+      "s": 5.59,
+      "e": 5.706
+     },
+     {
+      "w": "segue",
+      "s": 5.765,
+      "e": 5.962
+     },
+     {
+      "w": "pra",
+      "s": 5.997,
+      "e": 6.101
+     },
+     {
+      "w": "mais",
+      "s": 6.148,
+      "e": 6.287
+     },
+     {
+      "w": "contas.",
+      "s": 6.357,
+      "e": 7.123
+     }
+    ],
+    "dur": 7.97
+   }
+  ],
+  "caption": "Escova a R$ 50 no dia 23: sobra quanto?\n\nProdutos R$ 6, secador e chapinha R$ 3, cadeira alugada R$ 10 e cartão R$ 2,50: sobram R$ 28,50 por hora. 12 escovas = 12 horas em pé por R$ 342. Pra sua hora valer R$ 35, a escova sai a R$ 56,50.\n\nQuanto você cobra na escova? Comenta 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#salaodebeleza #cabeleireira #escova #precificacao #natal",
+  "yt_title": "Quanto cobrar na escova? A R$ 50, sobra quanto no dia 23 #shorts",
+  "voz_usada": "RGymW84CSmfVugnA5tvA"
+ },
+ {
+  "id": "t50",
+  "dueAt": "2026-12-23T12:00:00-03:00",
+  "pilar": "educativo",
+  "nicho": "confeitaria",
+  "voz": "roberta",
+  "formato": "claro: manchete + cupom + manchete + app",
+  "gancho_tipo": "R$ exato com sobra (\"Bolo gelado a R$ 60? Sobra R$ 3\")",
+  "narrado": true,
+  "estilo": "claro",
+  "bg": "creme",
+  "nicho_selo": "CONFEITARIA",
+  "music": "trilha0.m4a",
+  "scenes": [
+   {
+    "type": "headline",
+    "lines": [
+     "Bolo gelado a *R$ 60*?",
+     "Sobra _R$ 3_."
+    ],
+    "who": "ana",
+    "mood": "sad",
+    "charTop": 640,
+    "size": 84,
+    "say": "Bolo gelado de travessa a sessenta reais pro Ano Novo? Sobram três reais.",
+    "voice": "voz/t50-01.mp3",
+    "words": [
+     {
+      "w": "Bolo",
+      "s": 0,
+      "e": 0.313
+     },
+     {
+      "w": "gelado",
+      "s": 0.372,
+      "e": 0.731
+     },
+     {
+      "w": "de",
+      "s": 0.778,
+      "e": 0.836
+     },
+     {
+      "w": "travessa",
+      "s": 0.882,
+      "e": 1.324
+     },
+     {
+      "w": "a",
+      "s": 1.347,
+      "e": 1.486
+     },
+     {
+      "w": "sessenta",
+      "s": 1.556,
+      "e": 1.916
+     },
+     {
+      "w": "reais",
+      "s": 1.962,
+      "e": 2.194
+     },
+     {
+      "w": "pro",
+      "s": 2.229,
+      "e": 2.334
+     },
+     {
+      "w": "Ano",
+      "s": 2.357,
+      "e": 2.461
+     },
+     {
+      "w": "Novo?",
+      "s": 2.508,
+      "e": 2.995
+     },
+     {
+      "w": "Sobram",
+      "s": 3.413,
+      "e": 3.901
+     },
+     {
+      "w": "três",
+      "s": 3.971,
+      "e": 4.307
+     },
+     {
+      "w": "reais.",
+      "s": 4.354,
+      "e": 4.772
+     }
+    ],
+    "dur": 4.93
+   },
+   {
+    "type": "receipt",
+    "title": "1 bolo gelado (travessa)",
+    "kicker": "EXEMPLO · CONFEITARIA",
+    "lines": [
+     {
+      "l": "Ingredientes",
+      "v": "R$ 28,00",
+      "at": 0,
+      "cue": "ingredientes"
+     },
+     {
+      "l": "Travessa e papel",
+      "v": "R$ 7,00",
+      "at": 1.8,
+      "cue": "travessa"
+     },
+     {
+      "l": "Gás",
+      "v": "R$ 2,00",
+      "at": 4.76,
+      "cue": "gás"
+     },
+     {
+      "l": "1 hora sua",
+      "v": "R$ 20,00",
+      "at": 5.945,
+      "cue": "uma"
+     }
+    ],
+    "total": {
+     "l": "SOBRA",
+     "v": "R$ 3,00",
+     "tone": "bad",
+     "cue": "sobram",
+     "at": 7.953
+    },
+    "say": "Ingredientes, vinte e oito. Travessa e papel alumínio, sete. Gás, dois. Uma hora sua, vinte. Sobram três.",
+    "voice": "voz/t50-02.mp3",
+    "words": [
+     {
+      "w": "Ingredientes,",
+      "s": 0.011,
+      "e": 0.696
+     },
+     {
+      "w": "vinte",
+      "s": 0.731,
+      "e": 1.009
+     },
+     {
+      "w": "e",
+      "s": 1.033,
+      "e": 1.056
+     },
+     {
+      "w": "oito.",
+      "s": 1.102,
+      "e": 1.59
+     },
+     {
+      "w": "Travessa",
+      "s": 1.95,
+      "e": 2.612
+     },
+     {
+      "w": "e",
+      "s": 2.646,
+      "e": 2.67
+     },
+     {
+      "w": "papel",
+      "s": 2.716,
+      "e": 2.995
+     },
+     {
+      "w": "alumínio,",
+      "s": 3.03,
+      "e": 3.645
+     },
+     {
+      "w": "sete.",
+      "s": 3.807,
+      "e": 4.492
+     },
+     {
+      "w": "Gás,",
+      "s": 4.91,
+      "e": 5.328
+     },
+     {
+      "w": "dois.",
+      "s": 5.363,
+      "e": 5.978
+     },
+     {
+      "w": "Uma",
+      "s": 6.095,
+      "e": 6.292
+     },
+     {
+      "w": "hora",
+      "s": 6.327,
+      "e": 6.513
+     },
+     {
+      "w": "sua,",
+      "s": 6.571,
+      "e": 6.977
+     },
+     {
+      "w": "vinte.",
+      "s": 7.116,
+      "e": 7.743
+     },
+     {
+      "w": "Sobram",
+      "s": 8.103,
+      "e": 8.567
+     },
+     {
+      "w": "três.",
+      "s": 8.626,
+      "e": 9.229
+     }
+    ],
+    "dur": 9.54
+   },
+   {
+    "type": "headline",
+    "lines": [
+     "10 travessas no Réveillon:",
+     "_R$ 30_ de lucro."
+    ],
+    "who": "ana",
+    "mood": "tired",
+    "charTop": 640,
+    "size": 80,
+    "say": "Dez travessas pro Réveillon: trinta reais de lucro. O resto é só o seu salário.",
+    "voice": "voz/t50-03.mp3",
+    "words": [
+     {
+      "w": "Dez",
+      "s": 0.157,
+      "e": 0.412
+     },
+     {
+      "w": "travessas",
+      "s": 0.459,
+      "e": 0.911
+     },
+     {
+      "w": "pro",
+      "s": 0.958,
+      "e": 1.062
+     },
+     {
+      "w": "Réveillon:",
+      "s": 1.097,
+      "e": 1.643
+     },
+     {
+      "w": "trinta",
+      "s": 1.759,
+      "e": 2.188
+     },
+     {
+      "w": "reais",
+      "s": 2.247,
+      "e": 2.525
+     },
+     {
+      "w": "de",
+      "s": 2.548,
+      "e": 2.618
+     },
+     {
+      "w": "lucro.",
+      "s": 2.676,
+      "e": 3.257
+     },
+     {
+      "w": "O",
+      "s": 3.617,
+      "e": 3.733
+     },
+     {
+      "w": "resto",
+      "s": 3.826,
+      "e": 4.128
+     },
+     {
+      "w": "é",
+      "s": 4.151,
+      "e": 4.174
+     },
+     {
+      "w": "só",
+      "s": 4.221,
+      "e": 4.372
+     },
+     {
+      "w": "o",
+      "s": 4.395,
+      "e": 4.418
+     },
+     {
+      "w": "seu",
+      "s": 4.464,
+      "e": 4.615
+     },
+     {
+      "w": "salário.",
+      "s": 4.673,
+      "e": 5.382
+     }
+    ],
+    "dur": 5.71
+   },
+   {
+    "type": "app",
+    "sub": "preço do bolo gelado",
+    "timer": 5,
+    "kicker": "EXEMPLO · BOLO GELADO",
+    "cards": [
+     {
+      "label": "1 · Custo da travessa",
+      "value": "R$ 57,00",
+      "sub": "ingredientes + travessa + gás + 1 hora",
+      "at": 0
+     },
+     {
+      "label": "2 · Preço com 30% de lucro",
+      "value": "R$ 81,43",
+      "sub": "R$ 57 ÷ 0,70",
+      "tone": "good",
+      "color": "good",
+      "cue": "oitenta",
+      "at": 3.872
+     }
+    ],
+    "say": "Custo de cinquenta e sete. Com trinta por cento de lucro: oitenta e um e quarenta e três.",
+    "voice": "voz/t50-04.mp3",
+    "words": [
+     {
+      "w": "Custo",
+      "s": 0.18,
+      "e": 0.481
+     },
+     {
+      "w": "de",
+      "s": 0.539,
+      "e": 0.609
+     },
+     {
+      "w": "cinquenta",
+      "s": 0.644,
+      "e": 1.085
+     },
+     {
+      "w": "e",
+      "s": 1.108,
+      "e": 1.132
+     },
+     {
+      "w": "sete.",
+      "s": 1.201,
+      "e": 1.84
+     },
+     {
+      "w": "Com",
+      "s": 2.327,
+      "e": 2.502
+     },
+     {
+      "w": "trinta",
+      "s": 2.548,
+      "e": 2.85
+     },
+     {
+      "w": "por",
+      "s": 2.885,
+      "e": 2.989
+     },
+     {
+      "w": "cento",
+      "s": 3.024,
+      "e": 3.256
+     },
+     {
+      "w": "de",
+      "s": 3.303,
+      "e": 3.361
+     },
+     {
+      "w": "lucro:",
+      "s": 3.419,
+      "e": 3.86
+     },
+     {
+      "w": "oitenta",
+      "s": 4.022,
+      "e": 4.568
+     },
+     {
+      "w": "e",
+      "s": 4.603,
+      "e": 4.696
+     },
+     {
+      "w": "um",
+      "s": 4.789,
+      "e": 4.951
+     },
+     {
+      "w": "e",
+      "s": 5.114,
+      "e": 5.23
+     },
+     {
+      "w": "quarenta",
+      "s": 5.288,
+      "e": 5.636
+     },
+     {
+      "w": "e",
+      "s": 5.659,
+      "e": 5.683
+     },
+     {
+      "w": "três.",
+      "s": 5.717,
+      "e": 6.263
+     }
+    ],
+    "dur": 6.74
+   },
+   {
+    "type": "end",
+    "question": "Você vende *bolo gelado* no Ano Novo? Comenta!",
+    "say": "Você vende bolo gelado no Ano Novo? Comenta sim ou não. Curte, compartilha com quem precisa, e segue pra mais contas.",
+    "voice": "voz/t50-05.mp3",
+    "words": [
+     {
+      "w": "Você",
+      "s": 0.331,
+      "e": 0.54
+     },
+     {
+      "w": "vende",
+      "s": 0.61,
+      "e": 0.795
+     },
+     {
+      "w": "bolo",
+      "s": 0.853,
+      "e": 1.039
+     },
+     {
+      "w": "gelado",
+      "s": 1.086,
+      "e": 1.469
+     },
+     {
+      "w": "no",
+      "s": 1.504,
+      "e": 1.562
+     },
+     {
+      "w": "Ano",
+      "s": 1.585,
+      "e": 1.701
+     },
+     {
+      "w": "Novo?",
+      "s": 1.747,
+      "e": 2.281
+     },
+     {
+      "w": "Comenta",
+      "s": 2.444,
+      "e": 2.897
+     },
+     {
+      "w": "sim",
+      "s": 2.978,
+      "e": 3.373
+     },
+     {
+      "w": "ou",
+      "s": 3.454,
+      "e": 3.524
+     },
+     {
+      "w": "não.",
+      "s": 3.57,
+      "e": 3.733
+     },
+     {
+      "w": "Curte,",
+      "s": 3.767,
+      "e": 4.418
+     },
+     {
+      "w": "compartilha",
+      "s": 4.615,
+      "e": 5.172
+     },
+     {
+      "w": "com",
+      "s": 5.207,
+      "e": 5.323
+     },
+     {
+      "w": "quem",
+      "s": 5.358,
+      "e": 5.497
+     },
+     {
+      "w": "precisa,",
+      "s": 5.532,
+      "e": 6.275
+     },
+     {
+      "w": "e",
+      "s": 6.415,
+      "e": 6.507
+     },
+     {
+      "w": "segue",
+      "s": 6.565,
+      "e": 6.798
+     },
+     {
+      "w": "pra",
+      "s": 6.832,
+      "e": 6.949
+     },
+     {
+      "w": "mais",
+      "s": 6.983,
+      "e": 7.111
+     },
+     {
+      "w": "contas.",
+      "s": 7.181,
+      "e": 7.947
+     }
+    ],
+    "dur": 8.77
+   }
+  ],
+  "caption": "Bolo gelado a R$ 60? Sobra R$ 3.\n\nIngredientes R$ 28, travessa e papel alumínio R$ 7, gás R$ 2 e 1 hora sua (R$ 20): custo R$ 57. Em 10 travessas no Réveillon, R$ 30 de lucro. Com 30% de lucro, a travessa sai a R$ 81,43.\n\nVocê vende bolo gelado no Ano Novo? Comenta 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#bologelado #confeitaria #precificacao #reveillon #anonovo",
+  "yt_title": "Quanto cobrar no bolo gelado de Ano Novo? A R$ 60 sobra R$ 3 #shorts",
+  "voz_usada": "RGymW84CSmfVugnA5tvA"
+ },
+ {
+  "id": "t51",
+  "dueAt": "2026-12-23T20:00:00-03:00",
+  "pilar": "dor",
+  "nicho": "barbearia",
+  "voz": "victor",
+  "formato": "claro: manchete + cupom + manchete + app",
+  "gancho_tipo": "contraste com número (\"Dezembro: 280 cortes. Janeiro: 190\")",
+  "narrado": true,
+  "estilo": "claro",
+  "bg": "creme",
+  "nicho_selo": "BARBEARIA",
+  "music": "trilha0.m4a",
+  "scenes": [
+   {
+    "type": "headline",
+    "lines": [
+     "Dezembro: *280 cortes*.",
+     "Janeiro: _190_."
+    ],
+    "who": "cliente",
+    "mood": "shock",
+    "charTop": 640,
+    "size": 80,
+    "say": "Dezembro: duzentos e oitenta cortes. Janeiro: cento e noventa. E o aluguel não diminui.",
+    "voice": "voz/t51-01.mp3",
+    "words": [
+     {
+      "w": "Dezembro:",
+      "s": 0,
+      "e": 0.94
+     },
+     {
+      "w": "duzentos",
+      "s": 1.207,
+      "e": 1.858
+     },
+     {
+      "w": "e",
+      "s": 1.904,
+      "e": 1.927
+     },
+     {
+      "w": "oitenta",
+      "s": 1.962,
+      "e": 2.426
+     },
+     {
+      "w": "cortes.",
+      "s": 2.496,
+      "e": 3.286
+     },
+     {
+      "w": "Janeiro:",
+      "s": 3.448,
+      "e": 4.168
+     },
+     {
+      "w": "cento",
+      "s": 4.331,
+      "e": 4.644
+     },
+     {
+      "w": "e",
+      "s": 4.667,
+      "e": 4.69
+     },
+     {
+      "w": "noventa.",
+      "s": 4.725,
+      "e": 5.433
+     },
+     {
+      "w": "E",
+      "s": 5.596,
+      "e": 5.689
+     },
+     {
+      "w": "o",
+      "s": 5.759,
+      "e": 5.782
+     },
+     {
+      "w": "aluguel",
+      "s": 5.817,
+      "e": 6.2
+     },
+     {
+      "w": "não",
+      "s": 6.246,
+      "e": 6.351
+     },
+     {
+      "w": "diminui.",
+      "s": 6.397,
+      "e": 7.024
+     }
+    ],
+    "dur": 7.31
+   },
+   {
+    "type": "receipt",
+    "title": "Janeiro, corte a R$ 40",
+    "kicker": "EXEMPLO · BARBEARIA",
+    "lines": [
+     {
+      "l": "190 cortes × R$ 35",
+      "v": "R$ 6.650",
+      "at": 2.851,
+      "cue": "cento"
+     },
+     {
+      "l": "Contas fixas",
+      "v": "−R$ 3.000",
+      "at": 7.181,
+      "cue": "contas"
+     }
+    ],
+    "total": {
+     "l": "SOBRA",
+     "v": "R$ 3.650",
+     "tone": "bad",
+     "cue": "sobram",
+     "at": 9.654
+    },
+    "say": "Cada corte de quarenta deixa trinta e cinco. Cento e noventa cortes: seis mil seiscentos e cinquenta. Contas fixas: três mil. Sobram três mil seiscentos e cinquenta.",
+    "voice": "voz/t51-02.mp3",
+    "words": [
+     {
+      "w": "Cada",
+      "s": 0.133,
+      "e": 0.435
+     },
+     {
+      "w": "corte",
+      "s": 0.493,
+      "e": 0.806
+     },
+     {
+      "w": "de",
+      "s": 0.853,
+      "e": 0.923
+     },
+     {
+      "w": "quarenta",
+      "s": 0.969,
+      "e": 1.445
+     },
+     {
+      "w": "deixa",
+      "s": 1.503,
+      "e": 1.805
+     },
+     {
+      "w": "trinta",
+      "s": 1.863,
+      "e": 2.176
+     },
+     {
+      "w": "e",
+      "s": 2.211,
+      "e": 2.246
+     },
+     {
+      "w": "cinco.",
+      "s": 2.281,
+      "e": 2.803
+     },
+     {
+      "w": "Cento",
+      "s": 3.001,
+      "e": 3.349
+     },
+     {
+      "w": "e",
+      "s": 3.384,
+      "e": 3.407
+     },
+     {
+      "w": "noventa",
+      "s": 3.454,
+      "e": 3.883
+     },
+     {
+      "w": "cortes:",
+      "s": 3.941,
+      "e": 4.661
+     },
+     {
+      "w": "seis",
+      "s": 4.823,
+      "e": 5.125
+     },
+     {
+      "w": "mil",
+      "s": 5.218,
+      "e": 5.416
+     },
+     {
+      "w": "seiscentos",
+      "s": 5.485,
+      "e": 6.089
+     },
+     {
+      "w": "e",
+      "s": 6.17,
+      "e": 6.193
+     },
+     {
+      "w": "cinquenta.",
+      "s": 6.228,
+      "e": 6.971
+     },
+     {
+      "w": "Contas",
+      "s": 7.331,
+      "e": 7.714
+     },
+     {
+      "w": "fixas:",
+      "s": 7.796,
+      "e": 8.446
+     },
+     {
+      "w": "três",
+      "s": 8.608,
+      "e": 8.91
+     },
+     {
+      "w": "mil.",
+      "s": 8.991,
+      "e": 9.386
+     },
+     {
+      "w": "Sobram",
+      "s": 9.804,
+      "e": 10.257
+     },
+     {
+      "w": "três",
+      "s": 10.35,
+      "e": 10.709
+     },
+     {
+      "w": "mil",
+      "s": 10.825,
+      "e": 11.069
+     },
+     {
+      "w": "seiscentos",
+      "s": 11.139,
+      "e": 11.777
+     },
+     {
+      "w": "e",
+      "s": 11.847,
+      "e": 11.87
+     },
+     {
+      "w": "cinquenta.",
+      "s": 11.905,
+      "e": 12.695
+     }
+    ],
+    "dur": 12.98
+   },
+   {
+    "type": "headline",
+    "lines": [
+     "Janeiro paga",
+     "_R$ 3.150_ a menos."
+    ],
+    "who": "cliente",
+    "mood": "sad",
+    "charTop": 640,
+    "size": 84,
+    "say": "Comparado a dezembro, são três mil cento e cinquenta a menos. Quem gastou dezembro inteiro sente em janeiro.",
+    "voice": "voz/t51-03.mp3",
+    "words": [
+     {
+      "w": "Comparado",
+      "s": 0.134,
+      "e": 0.691
+     },
+     {
+      "w": "a",
+      "s": 0.714,
+      "e": 0.737
+     },
+     {
+      "w": "dezembro,",
+      "s": 0.772,
+      "e": 1.538
+     },
+     {
+      "w": "são",
+      "s": 1.701,
+      "e": 1.922
+     },
+     {
+      "w": "três",
+      "s": 1.98,
+      "e": 2.27
+     },
+     {
+      "w": "mil",
+      "s": 2.351,
+      "e": 2.525
+     },
+     {
+      "w": "cento",
+      "s": 2.572,
+      "e": 2.885
+     },
+     {
+      "w": "e",
+      "s": 2.92,
+      "e": 2.943
+     },
+     {
+      "w": "cinquenta",
+      "s": 2.966,
+      "e": 3.5
+     },
+     {
+      "w": "a",
+      "s": 3.524,
+      "e": 3.547
+     },
+     {
+      "w": "menos.",
+      "s": 3.593,
+      "e": 4.185
+     },
+     {
+      "w": "Quem",
+      "s": 4.499,
+      "e": 4.65
+     },
+     {
+      "w": "gastou",
+      "s": 4.685,
+      "e": 5.033
+     },
+     {
+      "w": "dezembro",
+      "s": 5.091,
+      "e": 5.579
+     },
+     {
+      "w": "inteiro",
+      "s": 5.602,
+      "e": 6.02
+     },
+     {
+      "w": "sente",
+      "s": 6.09,
+      "e": 6.403
+     },
+     {
+      "w": "em",
+      "s": 6.426,
+      "e": 6.473
+     },
+     {
+      "w": "janeiro.",
+      "s": 6.542,
+      "e": 7.169
+     }
+    ],
+    "dur": 7.5
+   },
+   {
+    "type": "app",
+    "sub": "caixa de janeiro",
+    "timer": 5,
+    "kicker": "EXEMPLO · BARBEARIA",
+    "cards": [
+     {
+      "label": "1 · Guarda R$ 10 por corte",
+      "value": "R$ 2.800",
+      "sub": "280 cortes de dezembro",
+      "at": 0
+     },
+     {
+      "label": "2 · Janeiro com a reserva",
+      "value": "R$ 6.450",
+      "sub": "R$ 3.650 + R$ 2.800",
+      "tone": "good",
+      "color": "good",
+      "cue": "janeiro",
+      "at": 5.591
+     }
+    ],
+    "say": "Guarde dez reais de cada corte de dezembro: dois mil e oitocentos. Janeiro fecha com seis mil quatrocentos e cinquenta, perto de dezembro.",
+    "voice": "voz/t51-04.mp3",
+    "words": [
+     {
+      "w": "Guarde",
+      "s": 0.18,
+      "e": 0.621
+     },
+     {
+      "w": "dez",
+      "s": 0.737,
+      "e": 1.016
+     },
+     {
+      "w": "reais",
+      "s": 1.097,
+      "e": 1.504
+     },
+     {
+      "w": "de",
+      "s": 1.55,
+      "e": 1.62
+     },
+     {
+      "w": "cada",
+      "s": 1.666,
+      "e": 1.922
+     },
+     {
+      "w": "corte",
+      "s": 2.003,
+      "e": 2.374
+     },
+     {
+      "w": "de",
+      "s": 2.444,
+      "e": 2.514
+     },
+     {
+      "w": "dezembro:",
+      "s": 2.583,
+      "e": 3.338
+     },
+     {
+      "w": "dois",
+      "s": 3.535,
+      "e": 3.826
+     },
+     {
+      "w": "mil",
+      "s": 3.907,
+      "e": 4.151
+     },
+     {
+      "w": "e",
+      "s": 4.22,
+      "e": 4.337
+     },
+     {
+      "w": "oitocentos.",
+      "s": 4.371,
+      "e": 5.381
+     },
+     {
+      "w": "Janeiro",
+      "s": 5.741,
+      "e": 6.229
+     },
+     {
+      "w": "fecha",
+      "s": 6.299,
+      "e": 6.635
+     },
+     {
+      "w": "com",
+      "s": 6.682,
+      "e": 6.821
+     },
+     {
+      "w": "seis",
+      "s": 6.914,
+      "e": 7.216
+     },
+     {
+      "w": "mil",
+      "s": 7.309,
+      "e": 7.495
+     },
+     {
+      "w": "quatrocentos",
+      "s": 7.541,
+      "e": 8.296
+     },
+     {
+      "w": "e",
+      "s": 8.365,
+      "e": 8.389
+     },
+     {
+      "w": "cinquenta,",
+      "s": 8.423,
+      "e": 9.155
+     },
+     {
+      "w": "perto",
+      "s": 9.352,
+      "e": 9.712
+     },
+     {
+      "w": "de",
+      "s": 9.77,
+      "e": 9.84
+     },
+     {
+      "w": "dezembro.",
+      "s": 9.898,
+      "e": 10.664
+     }
+    ],
+    "dur": 10.99
+   },
+   {
+    "type": "end",
+    "question": "Você guarda dinheiro *pra janeiro*? Comenta!",
+    "say": "Você guarda dinheiro pra janeiro? Comenta sim ou não. Curte, compartilha com quem precisa, e segue pra mais contas.",
+    "voice": "voz/t51-05.mp3",
+    "words": [
+     {
+      "w": "Você",
+      "s": 0.18,
+      "e": 0.435
+     },
+     {
+      "w": "guarda",
+      "s": 0.505,
+      "e": 0.807
+     },
+     {
+      "w": "dinheiro",
+      "s": 0.853,
+      "e": 1.213
+     },
+     {
+      "w": "pra",
+      "s": 1.26,
+      "e": 1.376
+     },
+     {
+      "w": "janeiro?",
+      "s": 1.422,
+      "e": 2.014
+     },
+     {
+      "w": "Comenta",
+      "s": 2.328,
+      "e": 2.85
+     },
+     {
+      "w": "sim",
+      "s": 2.908,
+      "e": 3.106
+     },
+     {
+      "w": "ou",
+      "s": 3.164,
+      "e": 3.233
+     },
+     {
+      "w": "não.",
+      "s": 3.303,
+      "e": 3.675
+     },
+     {
+      "w": "Curte,",
+      "s": 3.942,
+      "e": 4.592
+     },
+     {
+      "w": "compartilha",
+      "s": 4.789,
+      "e": 5.497
+     },
+     {
+      "w": "com",
+      "s": 5.544,
+      "e": 5.672
+     },
+     {
+      "w": "quem",
+      "s": 5.73,
+      "e": 5.881
+     },
+     {
+      "w": "precisa,",
+      "s": 5.927,
+      "e": 6.658
+     },
+     {
+      "w": "e",
+      "s": 6.856,
+      "e": 6.972
+     },
+     {
+      "w": "segue",
+      "s": 7.042,
+      "e": 7.378
+     },
+     {
+      "w": "pra",
+      "s": 7.425,
+      "e": 7.552
+     },
+     {
+      "w": "mais",
+      "s": 7.599,
+      "e": 7.773
+     },
+     {
+      "w": "contas.",
+      "s": 7.889,
+      "e": 8.771
+     }
+    ],
+    "dur": 9.62
+   }
+  ],
+  "caption": "Dezembro: 280 cortes. Janeiro: 190.\n\nCorte a R$ 40 deixa R$ 35. Em janeiro, 190 cortes dão R$ 6.650; menos R$ 3.000 de contas fixas, sobram R$ 3.650, R$ 3.150 a menos que dezembro. Guardando R$ 10 de cada corte de dezembro (R$ 2.800), janeiro fecha com R$ 6.450.\n\nVocê guarda dinheiro pra janeiro? Comenta sim ou não 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#barbearia #barbeiro #precificacao #janeiro #financasbarbearia",
+  "yt_title": "Barbearia em janeiro: quanto guardar de cada corte em dezembro? #shorts",
+  "voz_usada": "YNOujSUmHtgN6anjqXPf"
+ },
+ {
+  "id": "t52",
+  "dueAt": "2026-12-24T12:00:00-03:00",
+  "pilar": "educativo",
+  "nicho": "loja/revenda",
+  "voz": "viviane",
+  "formato": "claro: manchete + cupom + personagem + app",
+  "gancho_tipo": "pergunta de dinheiro com número (\"Vendeu R$ 6.000. Quanto é seu?\")",
+  "narrado": true,
+  "estilo": "claro",
+  "bg": "branco",
+  "nicho_selo": "LOJA",
+  "music": "trilha0.m4a",
+  "scenes": [
+   {
+    "type": "headline",
+    "lines": [
+     "Vendeu *R$ 6.000*",
+     "no Natal. Quanto é seu?"
+    ],
+    "who": "cliente",
+    "mood": "happy",
+    "charTop": 640,
+    "size": 80,
+    "say": "Vendeu seis mil reais no Natal. Quanto desse dinheiro é seu?",
+    "voice": "voz/t52-01.mp3",
+    "words": [
+     {
+      "w": "Vendeu",
+      "s": 0,
+      "e": 0.488
+     },
+     {
+      "w": "seis",
+      "s": 0.569,
+      "e": 0.824
+     },
+     {
+      "w": "mil",
+      "s": 0.882,
+      "e": 1.01
+     },
+     {
+      "w": "reais",
+      "s": 1.057,
+      "e": 1.37
+     },
+     {
+      "w": "no",
+      "s": 1.428,
+      "e": 1.498
+     },
+     {
+      "w": "Natal.",
+      "s": 1.544,
+      "e": 2.101
+     },
+     {
+      "w": "Quanto",
+      "s": 2.218,
+      "e": 2.531
+     },
+     {
+      "w": "desse",
+      "s": 2.589,
+      "e": 2.821
+     },
+     {
+      "w": "dinheiro",
+      "s": 2.868,
+      "e": 3.228
+     },
+     {
+      "w": "é",
+      "s": 3.262,
+      "e": 3.286
+     },
+     {
+      "w": "seu?",
+      "s": 3.379,
+      "e": 3.878
+     }
+    ],
+    "dur": 4.1
+   },
+   {
+    "type": "receipt",
+    "title": "R$ 6.000 vendidos",
+    "kicker": "EXEMPLO · LOJA",
+    "lines": [
+     {
+      "l": "Repor as peças",
+      "v": "−R$ 3.000",
+      "at": 0,
+      "cue": "repor"
+     },
+     {
+      "l": "Cartão (4%)",
+      "v": "−R$ 240",
+      "at": 2.601,
+      "cue": "cartão"
+     },
+     {
+      "l": "Sacolas",
+      "v": "−R$ 150",
+      "at": 4.749,
+      "cue": "sacolas"
+     }
+    ],
+    "total": {
+     "l": "SOBRA",
+     "v": "R$ 2.610",
+     "tone": "bad",
+     "cue": "sobram",
+     "at": 6.92
+    },
+    "say": "Repor as peças vendidas: três mil. Cartão, duzentos e quarenta. Sacolas, cento e cinquenta. Sobram dois mil seiscentos e dez.",
+    "voice": "voz/t52-02.mp3",
+    "words": [
+     {
+      "w": "Repor",
+      "s": 0.069,
+      "e": 0.464
+     },
+     {
+      "w": "as",
+      "s": 0.522,
+      "e": 0.592
+     },
+     {
+      "w": "peças",
+      "s": 0.661,
+      "e": 0.986
+     },
+     {
+      "w": "vendidas:",
+      "s": 1.033,
+      "e": 1.718
+     },
+     {
+      "w": "três",
+      "s": 1.787,
+      "e": 2.136
+     },
+     {
+      "w": "mil.",
+      "s": 2.217,
+      "e": 2.588
+     },
+     {
+      "w": "Cartão,",
+      "s": 2.751,
+      "e": 3.401
+     },
+     {
+      "w": "duzentos",
+      "s": 3.459,
+      "e": 3.993
+     },
+     {
+      "w": "e",
+      "s": 4.051,
+      "e": 4.074
+     },
+     {
+      "w": "quarenta.",
+      "s": 4.121,
+      "e": 4.736
+     },
+     {
+      "w": "Sacolas,",
+      "s": 4.899,
+      "e": 5.677
+     },
+     {
+      "w": "cento",
+      "s": 5.723,
+      "e": 6.037
+     },
+     {
+      "w": "e",
+      "s": 6.06,
+      "e": 6.083
+     },
+     {
+      "w": "cinquenta.",
+      "s": 6.118,
+      "e": 6.756
+     },
+     {
+      "w": "Sobram",
+      "s": 7.07,
+      "e": 7.499
+     },
+     {
+      "w": "dois",
+      "s": 7.546,
+      "e": 7.778
+     },
+     {
+      "w": "mil",
+      "s": 7.848,
+      "e": 7.999
+     },
+     {
+      "w": "seiscentos",
+      "s": 8.057,
+      "e": 8.637
+     },
+     {
+      "w": "e",
+      "s": 8.695,
+      "e": 8.718
+     },
+     {
+      "w": "dez.",
+      "s": 8.777,
+      "e": 9.241
+     }
+    ],
+    "dur": 9.51
+   },
+   {
+    "type": "char",
+    "who": "cliente",
+    "mood": "sad",
+    "cards": [
+     {
+      "title": "E o aluguel?",
+      "w": 720,
+      "rows": [
+       {
+        "l": "Sobra do Natal",
+        "v": "R$ 2.610",
+        "at": 0
+       },
+       {
+        "l": "Gastou a reposição?",
+        "v": "loja vazia",
+        "at": 2.172,
+        "cue": "gastar",
+        "total": true
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "charTop": 660,
+    "cardsTop": 290,
+    "say": "E isso antes do aluguel. Se gastar os três mil da reposição, a loja começa janeiro vazia.",
+    "voice": "voz/t52-03.mp3",
+    "words": [
+     {
+      "w": "E",
+      "s": 0.116,
+      "e": 0.232
+     },
+     {
+      "w": "isso",
+      "s": 0.395,
+      "e": 0.697
+     },
+     {
+      "w": "antes",
+      "s": 0.743,
+      "e": 1.091
+     },
+     {
+      "w": "do",
+      "s": 1.138,
+      "e": 1.219
+     },
+     {
+      "w": "aluguel.",
+      "s": 1.289,
+      "e": 1.916
+     },
+     {
+      "w": "Se",
+      "s": 2.113,
+      "e": 2.276
+     },
+     {
+      "w": "gastar",
+      "s": 2.322,
+      "e": 2.763
+     },
+     {
+      "w": "os",
+      "s": 2.821,
+      "e": 2.879
+     },
+     {
+      "w": "três",
+      "s": 2.926,
+      "e": 3.193
+     },
+     {
+      "w": "mil",
+      "s": 3.251,
+      "e": 3.378
+     },
+     {
+      "w": "da",
+      "s": 3.425,
+      "e": 3.506
+     },
+     {
+      "w": "reposição,",
+      "s": 3.564,
+      "e": 4.354
+     },
+     {
+      "w": "a",
+      "s": 4.412,
+      "e": 4.47
+     },
+     {
+      "w": "loja",
+      "s": 4.551,
+      "e": 4.818
+     },
+     {
+      "w": "começa",
+      "s": 4.865,
+      "e": 5.306
+     },
+     {
+      "w": "janeiro",
+      "s": 5.375,
+      "e": 5.793
+     },
+     {
+      "w": "vazia.",
+      "s": 5.84,
+      "e": 6.397
+     }
+    ],
+    "dur": 6.68
+   },
+   {
+    "type": "app",
+    "sub": "dinheiro da reposição",
+    "timer": 5,
+    "kicker": "EXEMPLO · LOJA",
+    "cards": [
+     {
+      "label": "1 · Separa no dia da venda",
+      "value": "o custo da peça",
+      "sub": "volta pro estoque",
+      "at": 0
+     },
+     {
+      "label": "2 · Seu de verdade",
+      "value": "R$ 2.610",
+      "sub": "antes de aluguel e salário",
+      "tone": "good",
+      "color": "good",
+      "cue": "seu",
+      "at": 5.823
+     }
+    ],
+    "say": "No GPS do Preço, a regra é simples: separa o custo da peça no dia da venda. O que é seu de verdade: dois mil seiscentos e dez.",
+    "voice": "voz/t52-04.mp3",
+    "words": [
+     {
+      "w": "No",
+      "s": 0.133,
+      "e": 0.284
+     },
+     {
+      "w": "GPS",
+      "s": 0.319,
+      "e": 0.714
+     },
+     {
+      "w": "do",
+      "s": 0.83,
+      "e": 0.899
+     },
+     {
+      "w": "Preço,",
+      "s": 0.957,
+      "e": 1.341
+     },
+     {
+      "w": "a",
+      "s": 1.387,
+      "e": 1.48
+     },
+     {
+      "w": "regra",
+      "s": 1.526,
+      "e": 1.805
+     },
+     {
+      "w": "é",
+      "s": 1.828,
+      "e": 1.851
+     },
+     {
+      "w": "simples:",
+      "s": 1.933,
+      "e": 2.49
+     },
+     {
+      "w": "separa",
+      "s": 2.571,
+      "e": 3.082
+     },
+     {
+      "w": "o",
+      "s": 3.128,
+      "e": 3.175
+     },
+     {
+      "w": "custo",
+      "s": 3.21,
+      "e": 3.535
+     },
+     {
+      "w": "da",
+      "s": 3.581,
+      "e": 3.697
+     },
+     {
+      "w": "peça",
+      "s": 3.767,
+      "e": 4.127
+     },
+     {
+      "w": "no",
+      "s": 4.185,
+      "e": 4.301
+     },
+     {
+      "w": "dia",
+      "s": 4.359,
+      "e": 4.533
+     },
+     {
+      "w": "da",
+      "s": 4.58,
+      "e": 4.684
+     },
+     {
+      "w": "venda.",
+      "s": 4.754,
+      "e": 5.218
+     },
+     {
+      "w": "O",
+      "s": 5.45,
+      "e": 5.532
+     },
+     {
+      "w": "que",
+      "s": 5.648,
+      "e": 5.764
+     },
+     {
+      "w": "é",
+      "s": 5.81,
+      "e": 5.892
+     },
+     {
+      "w": "seu",
+      "s": 5.973,
+      "e": 6.124
+     },
+     {
+      "w": "de",
+      "s": 6.17,
+      "e": 6.24
+     },
+     {
+      "w": "verdade:",
+      "s": 6.298,
+      "e": 6.797
+     },
+     {
+      "w": "dois",
+      "s": 6.913,
+      "e": 7.215
+     },
+     {
+      "w": "mil",
+      "s": 7.285,
+      "e": 7.436
+     },
+     {
+      "w": "seiscentos",
+      "s": 7.471,
+      "e": 8.005
+     },
+     {
+      "w": "e",
+      "s": 8.063,
+      "e": 8.086
+     },
+     {
+      "w": "dez.",
+      "s": 8.144,
+      "e": 8.632
+     }
+    ],
+    "dur": 8.99
+   },
+   {
+    "type": "end",
+    "question": "Você separa *o dinheiro do estoque*? Comenta!",
+    "say": "Você separa o dinheiro da reposição? Comenta sim ou não. Curte, compartilha com quem precisa, e segue pra mais contas.",
+    "voice": "voz/t52-05.mp3",
+    "words": [
+     {
+      "w": "Você",
+      "s": 0.209,
+      "e": 0.476
+     },
+     {
+      "w": "separa",
+      "s": 0.592,
+      "e": 0.986
+     },
+     {
+      "w": "o",
+      "s": 1.021,
+      "e": 1.044
+     },
+     {
+      "w": "dinheiro",
+      "s": 1.102,
+      "e": 1.567
+     },
+     {
+      "w": "da",
+      "s": 1.613,
+      "e": 1.683
+     },
+     {
+      "w": "reposição?",
+      "s": 1.741,
+      "e": 2.635
+     },
+     {
+      "w": "Comenta",
+      "s": 2.798,
+      "e": 3.366
+     },
+     {
+      "w": "sim",
+      "s": 3.459,
+      "e": 3.692
+     },
+     {
+      "w": "ou",
+      "s": 3.773,
+      "e": 3.82
+     },
+     {
+      "w": "não.",
+      "s": 3.889,
+      "e": 4.168
+     },
+     {
+      "w": "Curte,",
+      "s": 4.226,
+      "e": 4.772
+     },
+     {
+      "w": "compartilha",
+      "s": 4.83,
+      "e": 5.492
+     },
+     {
+      "w": "com",
+      "s": 5.55,
+      "e": 5.666
+     },
+     {
+      "w": "quem",
+      "s": 5.724,
+      "e": 5.863
+     },
+     {
+      "w": "precisa,",
+      "s": 5.91,
+      "e": 6.583
+     },
+     {
+      "w": "e",
+      "s": 6.664,
+      "e": 6.78
+     },
+     {
+      "w": "segue",
+      "s": 6.873,
+      "e": 7.198
+     },
+     {
+      "w": "pra",
+      "s": 7.245,
+      "e": 7.384
+     },
+     {
+      "w": "mais",
+      "s": 7.442,
+      "e": 7.639
+     },
+     {
+      "w": "contas.",
+      "s": 7.721,
+      "e": 8.568
+     }
+    ],
+    "dur": 9.4
+   }
+  ],
+  "caption": "Vendeu R$ 6.000 no Natal. Quanto é seu?\n\nRepor as peças: R$ 3.000. Cartão (4%): R$ 240. Sacolas: R$ 150. Sobram R$ 2.610, e isso antes do aluguel. Se gastar a reposição, a loja começa janeiro vazia.\n\nVocê separa o dinheiro do estoque? Comenta sim ou não 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#lojadeRoupas #revenda #precificacao #estoque #natal",
+  "yt_title": "Loja: vendeu R$ 6.000 no Natal, quanto é lucro? Quanto cobrar e repor #shorts",
+  "voz_usada": "RPK3rjRcGgrmLKag7pHZ"
+ },
+ {
+  "id": "t53",
+  "dueAt": "2026-12-24T20:00:00-03:00",
+  "pilar": "dor",
+  "nicho": "confeitaria",
+  "voz": "victor",
+  "formato": "claro: manchete + cupom + manchete + app",
+  "gancho_tipo": "dor com número (\"Natal inteiro na cozinha por R$ 12 a hora\")",
+  "narrado": true,
+  "estilo": "claro",
+  "bg": "rosa",
+  "nicho_selo": "CONFEITARIA",
+  "music": "trilha0.m4a",
+  "scenes": [
+   {
+    "type": "headline",
+    "lines": [
+     "Natal inteiro na cozinha",
+     "por _R$ 12_ a hora."
+    ],
+    "who": "ana",
+    "mood": "tired",
+    "charTop": 640,
+    "size": 74,
+    "say": "Três dias de dezoito horas na cozinha pro Natal. E no fim, doze reais por hora.",
+    "voice": "voz/t53-01.mp3",
+    "words": [
+     {
+      "w": "Três",
+      "s": 0,
+      "e": 0.383
+     },
+     {
+      "w": "dias",
+      "s": 0.464,
+      "e": 0.789
+     },
+     {
+      "w": "de",
+      "s": 0.848,
+      "e": 0.94
+     },
+     {
+      "w": "dezoito",
+      "s": 0.998,
+      "e": 1.544
+     },
+     {
+      "w": "horas",
+      "s": 1.66,
+      "e": 1.95
+     },
+     {
+      "w": "na",
+      "s": 2.009,
+      "e": 2.078
+     },
+     {
+      "w": "cozinha",
+      "s": 2.136,
+      "e": 2.601
+     },
+     {
+      "w": "pro",
+      "s": 2.647,
+      "e": 2.786
+     },
+     {
+      "w": "Natal.",
+      "s": 2.833,
+      "e": 3.471
+     },
+     {
+      "w": "E",
+      "s": 3.831,
+      "e": 3.924
+     },
+     {
+      "w": "no",
+      "s": 3.994,
+      "e": 4.075
+     },
+     {
+      "w": "fim,",
+      "s": 4.156,
+      "e": 4.632
+     },
+     {
+      "w": "doze",
+      "s": 5.05,
+      "e": 5.41
+     },
+     {
+      "w": "reais",
+      "s": 5.468,
+      "e": 5.805
+     },
+     {
+      "w": "por",
+      "s": 5.863,
+      "e": 6.037
+     },
+     {
+      "w": "hora.",
+      "s": 6.084,
+      "e": 6.536
+     }
+    ],
+    "dur": 6.9
+   },
+   {
+    "type": "receipt",
+    "title": "25 encomendas de Natal",
+    "kicker": "EXEMPLO · CONFEITARIA",
+    "lines": [
+     {
+      "l": "Faturou",
+      "v": "R$ 1.800",
+      "at": 2.114,
+      "cue": "faturou"
+     },
+     {
+      "l": "Ingredientes",
+      "v": "−R$ 900",
+      "at": 4.703,
+      "cue": "ingredientes"
+     },
+     {
+      "l": "Embalagem e gás",
+      "v": "−R$ 250",
+      "at": 7.432,
+      "cue": "embalagem"
+     }
+    ],
+    "total": {
+     "l": "SOBRA",
+     "v": "R$ 650",
+     "tone": "bad",
+     "cue": "sobram",
+     "at": 11.007
+    },
+    "say": "Vinte e cinco encomendas. Faturou mil e oitocentos. Ingredientes, novecentos. Embalagem e gás, duzentos e cinquenta. Sobram seiscentos e cinquenta.",
+    "voice": "voz/t53-02.mp3",
+    "words": [
+     {
+      "w": "Vinte",
+      "s": 0.209,
+      "e": 0.593
+     },
+     {
+      "w": "e",
+      "s": 0.616,
+      "e": 0.639
+     },
+     {
+      "w": "cinco",
+      "s": 0.685,
+      "e": 0.999
+     },
+     {
+      "w": "encomendas.",
+      "s": 1.034,
+      "e": 1.951
+     },
+     {
+      "w": "Faturou",
+      "s": 2.264,
+      "e": 2.764
+     },
+     {
+      "w": "mil",
+      "s": 2.856,
+      "e": 3.135
+     },
+     {
+      "w": "e",
+      "s": 3.274,
+      "e": 3.391
+     },
+     {
+      "w": "oitocentos.",
+      "s": 3.437,
+      "e": 4.54
+     },
+     {
+      "w": "Ingredientes,",
+      "s": 4.853,
+      "e": 5.956
+     },
+     {
+      "w": "novecentos.",
+      "s": 6.096,
+      "e": 7.222
+     },
+     {
+      "w": "Embalagem",
+      "s": 7.582,
+      "e": 8.232
+     },
+     {
+      "w": "e",
+      "s": 8.278,
+      "e": 8.302
+     },
+     {
+      "w": "gás,",
+      "s": 8.36,
+      "e": 8.987
+     },
+     {
+      "w": "duzentos",
+      "s": 9.184,
+      "e": 9.846
+     },
+     {
+      "w": "e",
+      "s": 9.915,
+      "e": 9.939
+     },
+     {
+      "w": "cinquenta.",
+      "s": 9.973,
+      "e": 10.798
+     },
+     {
+      "w": "Sobram",
+      "s": 11.157,
+      "e": 11.633
+     },
+     {
+      "w": "seiscentos",
+      "s": 11.703,
+      "e": 12.33
+     },
+     {
+      "w": "e",
+      "s": 12.4,
+      "e": 12.423
+     },
+     {
+      "w": "cinquenta.",
+      "s": 12.458,
+      "e": 13.259
+     }
+    ],
+    "dur": 13.56
+   },
+   {
+    "type": "headline",
+    "lines": [
+     "R$ 650 ÷ 54 horas",
+     "= _R$ 12_ por hora."
+    ],
+    "who": "ana",
+    "mood": "sad",
+    "charTop": 640,
+    "size": 80,
+    "say": "Seiscentos e cinquenta divididos por cinquenta e quatro horas: doze reais por hora. Na época mais cheia do ano.",
+    "voice": "voz/t53-03.mp3",
+    "words": [
+     {
+      "w": "Seiscentos",
+      "s": 0.157,
+      "e": 0.831
+     },
+     {
+      "w": "e",
+      "s": 0.9,
+      "e": 0.924
+     },
+     {
+      "w": "cinquenta",
+      "s": 0.958,
+      "e": 1.481
+     },
+     {
+      "w": "divididos",
+      "s": 1.527,
+      "e": 2.096
+     },
+     {
+      "w": "por",
+      "s": 2.154,
+      "e": 2.282
+     },
+     {
+      "w": "cinquenta",
+      "s": 2.317,
+      "e": 2.828
+     },
+     {
+      "w": "e",
+      "s": 2.851,
+      "e": 2.874
+     },
+     {
+      "w": "quatro",
+      "s": 2.92,
+      "e": 3.304
+     },
+     {
+      "w": "horas:",
+      "s": 3.327,
+      "e": 3.919
+     },
+     {
+      "w": "doze",
+      "s": 4.232,
+      "e": 4.604
+     },
+     {
+      "w": "reais",
+      "s": 4.662,
+      "e": 4.987
+     },
+     {
+      "w": "por",
+      "s": 5.057,
+      "e": 5.219
+     },
+     {
+      "w": "hora.",
+      "s": 5.266,
+      "e": 5.695
+     },
+     {
+      "w": "Na",
+      "s": 5.962,
+      "e": 6.125
+     },
+     {
+      "w": "época",
+      "s": 6.195,
+      "e": 6.45
+     },
+     {
+      "w": "mais",
+      "s": 6.496,
+      "e": 6.671
+     },
+     {
+      "w": "cheia",
+      "s": 6.694,
+      "e": 6.938
+     },
+     {
+      "w": "do",
+      "s": 6.984,
+      "e": 7.077
+     },
+     {
+      "w": "ano.",
+      "s": 7.193,
+      "e": 7.611
+     }
+    ],
+    "dur": 7.92
+   },
+   {
+    "type": "app",
+    "sub": "preço da próxima data",
+    "timer": 5,
+    "kicker": "EXEMPLO · CONFEITARIA",
+    "cards": [
+     {
+      "label": "1 · Sua hora a R$ 25",
+      "value": "R$ 1.350",
+      "sub": "54 horas × R$ 25",
+      "at": 0
+     },
+     {
+      "label": "2 · Faturamento necessário",
+      "value": "R$ 2.500",
+      "sub": "+39% nos preços",
+      "tone": "good",
+      "color": "good",
+      "cue": "dois",
+      "at": 6.52
+     }
+    ],
+    "say": "Pra sua hora valer vinte e cinco, a sobra tem que ser mil trezentos e cinquenta. O faturamento: dois mil e quinhentos. Trinta e nove por cento a mais.",
+    "voice": "voz/t53-04.mp3",
+    "words": [
+     {
+      "w": "Pra",
+      "s": 0.156,
+      "e": 0.331
+     },
+     {
+      "w": "sua",
+      "s": 0.377,
+      "e": 0.598
+     },
+     {
+      "w": "hora",
+      "s": 0.656,
+      "e": 0.853
+     },
+     {
+      "w": "valer",
+      "s": 0.888,
+      "e": 1.178
+     },
+     {
+      "w": "vinte",
+      "s": 1.248,
+      "e": 1.515
+     },
+     {
+      "w": "e",
+      "s": 1.538,
+      "e": 1.561
+     },
+     {
+      "w": "cinco,",
+      "s": 1.584,
+      "e": 2.177
+     },
+     {
+      "w": "a",
+      "s": 2.374,
+      "e": 2.444
+     },
+     {
+      "w": "sobra",
+      "s": 2.513,
+      "e": 2.838
+     },
+     {
+      "w": "tem",
+      "s": 2.885,
+      "e": 2.989
+     },
+     {
+      "w": "que",
+      "s": 3.024,
+      "e": 3.094
+     },
+     {
+      "w": "ser",
+      "s": 3.163,
+      "e": 3.326
+     },
+     {
+      "w": "mil",
+      "s": 3.419,
+      "e": 3.616
+     },
+     {
+      "w": "trezentos",
+      "s": 3.686,
+      "e": 4.301
+     },
+     {
+      "w": "e",
+      "s": 4.383,
+      "e": 4.406
+     },
+     {
+      "w": "cinquenta.",
+      "s": 4.441,
+      "e": 5.242
+     },
+     {
+      "w": "O",
+      "s": 5.474,
+      "e": 5.544
+     },
+     {
+      "w": "faturamento:",
+      "s": 5.625,
+      "e": 6.437
+     },
+     {
+      "w": "dois",
+      "s": 6.67,
+      "e": 6.972
+     },
+     {
+      "w": "mil",
+      "s": 7.053,
+      "e": 7.227
+     },
+     {
+      "w": "e",
+      "s": 7.273,
+      "e": 7.308
+     },
+     {
+      "w": "quinhentos.",
+      "s": 7.355,
+      "e": 8.156
+     },
+     {
+      "w": "Trinta",
+      "s": 8.423,
+      "e": 8.783
+     },
+     {
+      "w": "e",
+      "s": 8.818,
+      "e": 8.841
+     },
+     {
+      "w": "nove",
+      "s": 8.887,
+      "e": 9.166
+     },
+     {
+      "w": "por",
+      "s": 9.212,
+      "e": 9.352
+     },
+     {
+      "w": "cento",
+      "s": 9.386,
+      "e": 9.653
+     },
+     {
+      "w": "a",
+      "s": 9.7,
+      "e": 9.723
+     },
+     {
+      "w": "mais.",
+      "s": 9.77,
+      "e": 10.257
+     }
+    ],
+    "dur": 10.56
+   },
+   {
+    "type": "end",
+    "question": "Quantas horas você *trabalhou no Natal*? Comenta!",
+    "say": "Quantas horas você trabalhou nesse Natal? Comenta aqui. Curte, compartilha com quem precisa, e segue pra mais contas.",
+    "voice": "voz/t53-05.mp3",
+    "words": [
+     {
+      "w": "Quantas",
+      "s": 0.157,
+      "e": 0.528
+     },
+     {
+      "w": "horas",
+      "s": 0.609,
+      "e": 0.853
+     },
+     {
+      "w": "você",
+      "s": 0.9,
+      "e": 1.097
+     },
+     {
+      "w": "trabalhou",
+      "s": 1.178,
+      "e": 1.608
+     },
+     {
+      "w": "nesse",
+      "s": 1.643,
+      "e": 1.852
+     },
+     {
+      "w": "Natal?",
+      "s": 1.898,
+      "e": 2.513
+     },
+     {
+      "w": "Comenta",
+      "s": 2.827,
+      "e": 3.315
+     },
+     {
+      "w": "aqui.",
+      "s": 3.338,
+      "e": 3.814
+     },
+     {
+      "w": "Curte,",
+      "s": 4.232,
+      "e": 4.812
+     },
+     {
+      "w": "compartilha",
+      "s": 4.952,
+      "e": 5.625
+     },
+     {
+      "w": "com",
+      "s": 5.671,
+      "e": 5.787
+     },
+     {
+      "w": "quem",
+      "s": 5.834,
+      "e": 5.973
+     },
+     {
+      "w": "precisa,",
+      "s": 6.02,
+      "e": 6.716
+     },
+     {
+      "w": "e",
+      "s": 6.856,
+      "e": 6.972
+     },
+     {
+      "w": "segue",
+      "s": 7.053,
+      "e": 7.39
+     },
+     {
+      "w": "pra",
+      "s": 7.436,
+      "e": 7.564
+     },
+     {
+      "w": "mais",
+      "s": 7.61,
+      "e": 7.773
+     },
+     {
+      "w": "contas.",
+      "s": 7.889,
+      "e": 8.841
+     }
+    ],
+    "dur": 9.69
+   }
+  ],
+  "caption": "Natal inteiro na cozinha por R$ 12 a hora.\n\n25 encomendas, R$ 1.800 faturados. Ingredientes R$ 900, embalagem e gás R$ 250: sobram R$ 650 por 54 horas de trabalho. Pra sua hora valer R$ 25, o faturamento teria que ser R$ 2.500: 39% a mais nos preços.\n\nQuantas horas você trabalhou nesse Natal? Comenta 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #confeiteira #precificacao #natal #encomendasdenatal",
+  "yt_title": "Quanto cobrar nas encomendas de Natal? 54 horas por R$ 12 a hora #shorts",
+  "voz_usada": "YNOujSUmHtgN6anjqXPf"
+ },
+ {
+  "id": "t54",
+  "dueAt": "2026-12-25T12:00:00-03:00",
+  "pilar": "educativo",
+  "nicho": "confeitaria",
+  "voz": "viviane",
+  "formato": "claro: manchete + cupom + manchete + app",
+  "gancho_tipo": "R$ exato com sobra (\"Pão de mel a R$ 4? Sobram 10 centavos\")",
+  "narrado": true,
+  "estilo": "claro",
+  "bg": "rosa",
+  "nicho_selo": "CONFEITARIA",
+  "music": "trilha0.m4a",
+  "scenes": [
+   {
+    "type": "headline",
+    "lines": [
+     "Pão de mel a *R$ 4*?",
+     "Sobram _10 centavos_."
+    ],
+    "who": "ana",
+    "mood": "shock",
+    "charTop": 640,
+    "size": 84,
+    "say": "Pão de mel a quatro reais? Sobram dez centavos.",
+    "voice": "voz/t54-01.mp3",
+    "words": [
+     {
+      "w": "Pão",
+      "s": 0,
+      "e": 0.267
+     },
+     {
+      "w": "de",
+      "s": 0.325,
+      "e": 0.406
+     },
+     {
+      "w": "mel",
+      "s": 0.476,
+      "e": 0.685
+     },
+     {
+      "w": "a",
+      "s": 0.743,
+      "e": 0.801
+     },
+     {
+      "w": "quatro",
+      "s": 0.871,
+      "e": 1.242
+     },
+     {
+      "w": "reais?",
+      "s": 1.3,
+      "e": 1.834
+     },
+     {
+      "w": "Sobram",
+      "s": 1.927,
+      "e": 2.357
+     },
+     {
+      "w": "dez",
+      "s": 2.438,
+      "e": 2.659
+     },
+     {
+      "w": "centavos.",
+      "s": 2.694,
+      "e": 3.39
+     }
+    ],
+    "dur": 3.57
+   },
+   {
+    "type": "receipt",
+    "title": "1 pão de mel",
+    "kicker": "EXEMPLO · CONFEITARIA",
+    "lines": [
+     {
+      "l": "Ingredientes",
+      "v": "R$ 1,80",
+      "at": 0,
+      "cue": "ingredientes"
+     },
+     {
+      "l": "Embalagem e fita",
+      "v": "R$ 0,90",
+      "at": 2.306,
+      "cue": "embalagem"
+     },
+     {
+      "l": "Gás",
+      "v": "R$ 0,20",
+      "at": 5.347,
+      "cue": "gás"
+     },
+     {
+      "l": "3 minutos seus",
+      "v": "R$ 1,00",
+      "at": 7.217,
+      "cue": "três"
+     }
+    ],
+    "total": {
+     "l": "SOBRA",
+     "v": "R$ 0,10",
+     "tone": "bad",
+     "cue": "sobram",
+     "at": 9.829
+    },
+    "say": "Ingredientes, um e oitenta. Embalagem e fita, noventa centavos. Gás, vinte centavos. Três minutos do seu trabalho, um real. Sobram dez centavos.",
+    "voice": "voz/t54-02.mp3",
+    "words": [
+     {
+      "w": "Ingredientes,",
+      "s": 0.029,
+      "e": 0.993
+     },
+     {
+      "w": "um",
+      "s": 1.109,
+      "e": 1.318
+     },
+     {
+      "w": "e",
+      "s": 1.388,
+      "e": 1.504
+     },
+     {
+      "w": "oitenta.",
+      "s": 1.55,
+      "e": 2.142
+     },
+     {
+      "w": "Embalagem",
+      "s": 2.456,
+      "e": 3.245
+     },
+     {
+      "w": "e",
+      "s": 3.326,
+      "e": 3.408
+     },
+     {
+      "w": "fita,",
+      "s": 3.501,
+      "e": 3.965
+     },
+     {
+      "w": "noventa",
+      "s": 4.035,
+      "e": 4.476
+     },
+     {
+      "w": "centavos.",
+      "s": 4.511,
+      "e": 5.265
+     },
+     {
+      "w": "Gás,",
+      "s": 5.497,
+      "e": 5.973
+     },
+     {
+      "w": "vinte",
+      "s": 6.09,
+      "e": 6.403
+     },
+     {
+      "w": "centavos.",
+      "s": 6.449,
+      "e": 7.169
+     },
+     {
+      "w": "Três",
+      "s": 7.367,
+      "e": 7.657
+     },
+     {
+      "w": "minutos",
+      "s": 7.703,
+      "e": 8.121
+     },
+     {
+      "w": "do",
+      "s": 8.156,
+      "e": 8.226
+     },
+     {
+      "w": "seu",
+      "s": 8.284,
+      "e": 8.388
+     },
+     {
+      "w": "trabalho,",
+      "s": 8.423,
+      "e": 9.004
+     },
+     {
+      "w": "um",
+      "s": 9.073,
+      "e": 9.213
+     },
+     {
+      "w": "real.",
+      "s": 9.282,
+      "e": 9.782
+     },
+     {
+      "w": "Sobram",
+      "s": 9.979,
+      "e": 10.35
+     },
+     {
+      "w": "dez",
+      "s": 10.42,
+      "e": 10.617
+     },
+     {
+      "w": "centavos.",
+      "s": 10.652,
+      "e": 11.372
+     }
+    ],
+    "dur": 11.62
+   },
+   {
+    "type": "headline",
+    "lines": [
+     "100 pães de mel:",
+     "_R$ 10_ de lucro."
+    ],
+    "who": "ana",
+    "mood": "sad",
+    "charTop": 640,
+    "size": 88,
+    "say": "Cem pães de mel: dez reais de lucro. Cinco horas de trabalho, e o negócio quase não ganha nada.",
+    "voice": "voz/t54-03.mp3",
+    "words": [
+     {
+      "w": "Cem",
+      "s": 0.099,
+      "e": 0.343
+     },
+     {
+      "w": "pães",
+      "s": 0.401,
+      "e": 0.598
+     },
+     {
+      "w": "de",
+      "s": 0.633,
+      "e": 0.703
+     },
+     {
+      "w": "mel:",
+      "s": 0.761,
+      "e": 1.156
+     },
+     {
+      "w": "dez",
+      "s": 1.295,
+      "e": 1.562
+     },
+     {
+      "w": "reais",
+      "s": 1.608,
+      "e": 1.852
+     },
+     {
+      "w": "de",
+      "s": 1.887,
+      "e": 1.957
+     },
+     {
+      "w": "lucro.",
+      "s": 2.003,
+      "e": 2.433
+     },
+     {
+      "w": "Cinco",
+      "s": 2.526,
+      "e": 2.897
+     },
+     {
+      "w": "horas",
+      "s": 2.92,
+      "e": 3.129
+     },
+     {
+      "w": "de",
+      "s": 3.153,
+      "e": 3.211
+     },
+     {
+      "w": "trabalho,",
+      "s": 3.257,
+      "e": 3.849
+     },
+     {
+      "w": "e",
+      "s": 3.884,
+      "e": 3.965
+     },
+     {
+      "w": "o",
+      "s": 3.989,
+      "e": 4.023
+     },
+     {
+      "w": "negócio",
+      "s": 4.07,
+      "e": 4.523
+     },
+     {
+      "w": "quase",
+      "s": 4.569,
+      "e": 4.859
+     },
+     {
+      "w": "não",
+      "s": 4.906,
+      "e": 5.045
+     },
+     {
+      "w": "ganha",
+      "s": 5.08,
+      "e": 5.324
+     },
+     {
+      "w": "nada.",
+      "s": 5.37,
+      "e": 5.811
+     }
+    ],
+    "dur": 6.08
+   },
+   {
+    "type": "app",
+    "sub": "preço do pão de mel",
+    "timer": 5,
+    "kicker": "EXEMPLO · PÃO DE MEL",
+    "cards": [
+     {
+      "label": "1 · Custo do pão de mel",
+      "value": "R$ 3,90",
+      "sub": "com os seus 3 minutos",
+      "at": 0
+     },
+     {
+      "label": "2 · Preço com 30% de lucro",
+      "value": "R$ 5,57",
+      "sub": "R$ 3,90 ÷ 0,70",
+      "tone": "good",
+      "color": "good",
+      "cue": "cinco",
+      "at": 4.68
+     }
+    ],
+    "say": "No GPS do Preço: custo de três e noventa. Com trinta por cento de lucro: cinco e cinquenta e sete.",
+    "voice": "voz/t54-04.mp3",
+    "words": [
+     {
+      "w": "No",
+      "s": 0.117,
+      "e": 0.256
+     },
+     {
+      "w": "GPS",
+      "s": 0.302,
+      "e": 0.709
+     },
+     {
+      "w": "do",
+      "s": 0.79,
+      "e": 0.871
+     },
+     {
+      "w": "Preço:",
+      "s": 0.941,
+      "e": 1.382
+     },
+     {
+      "w": "custo",
+      "s": 1.417,
+      "e": 1.754
+     },
+     {
+      "w": "de",
+      "s": 1.812,
+      "e": 1.893
+     },
+     {
+      "w": "três",
+      "s": 1.939,
+      "e": 2.206
+     },
+     {
+      "w": "e",
+      "s": 2.253,
+      "e": 2.276
+     },
+     {
+      "w": "noventa.",
+      "s": 2.322,
+      "e": 2.926
+     },
+     {
+      "w": "Com",
+      "s": 3.24,
+      "e": 3.425
+     },
+     {
+      "w": "trinta",
+      "s": 3.483,
+      "e": 3.774
+     },
+     {
+      "w": "por",
+      "s": 3.82,
+      "e": 3.936
+     },
+     {
+      "w": "cento",
+      "s": 3.971,
+      "e": 4.226
+     },
+     {
+      "w": "de",
+      "s": 4.284,
+      "e": 4.354
+     },
+     {
+      "w": "lucro:",
+      "s": 4.412,
+      "e": 4.807
+     },
+     {
+      "w": "cinco",
+      "s": 4.83,
+      "e": 5.155
+     },
+     {
+      "w": "e",
+      "s": 5.19,
+      "e": 5.213
+     },
+     {
+      "w": "cinquenta",
+      "s": 5.236,
+      "e": 5.678
+     },
+     {
+      "w": "e",
+      "s": 5.724,
+      "e": 5.747
+     },
+     {
+      "w": "sete.",
+      "s": 5.805,
+      "e": 6.293
+     }
+    ],
+    "dur": 6.54
+   },
+   {
+    "type": "end",
+    "question": "Quanto você cobra *no pão de mel*? Comenta!",
+    "say": "Quanto você cobra no pão de mel? Comenta aqui. Curte, compartilha com quem precisa, e segue pra mais contas.",
+    "voice": "voz/t54-05.mp3",
+    "words": [
+     {
+      "w": "Quanto",
+      "s": 0.098,
+      "e": 0.365
+     },
+     {
+      "w": "você",
+      "s": 0.412,
+      "e": 0.621
+     },
+     {
+      "w": "cobra",
+      "s": 0.714,
+      "e": 0.981
+     },
+     {
+      "w": "no",
+      "s": 1.015,
+      "e": 1.097
+     },
+     {
+      "w": "pão",
+      "s": 1.155,
+      "e": 1.317
+     },
+     {
+      "w": "de",
+      "s": 1.352,
+      "e": 1.422
+     },
+     {
+      "w": "mel?",
+      "s": 1.48,
+      "e": 1.898
+     },
+     {
+      "w": "Comenta",
+      "s": 2.095,
+      "e": 2.548
+     },
+     {
+      "w": "aqui.",
+      "s": 2.571,
+      "e": 2.931
+     },
+     {
+      "w": "Curte,",
+      "s": 3.047,
+      "e": 3.477
+     },
+     {
+      "w": "compartilha",
+      "s": 3.535,
+      "e": 4.197
+     },
+     {
+      "w": "com",
+      "s": 4.243,
+      "e": 4.359
+     },
+     {
+      "w": "quem",
+      "s": 4.406,
+      "e": 4.545
+     },
+     {
+      "w": "precisa,",
+      "s": 4.58,
+      "e": 5.16
+     },
+     {
+      "w": "e",
+      "s": 5.207,
+      "e": 5.288
+     },
+     {
+      "w": "segue",
+      "s": 5.358,
+      "e": 5.636
+     },
+     {
+      "w": "pra",
+      "s": 5.671,
+      "e": 5.799
+     },
+     {
+      "w": "mais",
+      "s": 5.857,
+      "e": 6.043
+     },
+     {
+      "w": "contas.",
+      "s": 6.112,
+      "e": 6.739
+     }
+    ],
+    "dur": 7.58
+   }
+  ],
+  "caption": "Pão de mel a R$ 4? Sobram 10 centavos.\n\nIngredientes R$ 1,80, embalagem e fita R$ 0,90, gás R$ 0,20 e 3 minutos seus (R$ 1): custo R$ 3,90. Em 100 pães de mel, R$ 10 de lucro. Com 30% de lucro: R$ 5,57.\n\nQuanto você cobra no pão de mel? Comenta 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#paodemel #confeitaria #precificacao #docesdenatal #natal",
+  "yt_title": "Quanto cobrar no pão de mel? A R$ 4 sobram 10 centavos #shorts",
+  "voz_usada": "RPK3rjRcGgrmLKag7pHZ"
+ },
+ {
+  "id": "t55",
+  "dueAt": "2026-12-25T20:00:00-03:00",
+  "pilar": "educativo",
+  "nicho": "barbearia",
+  "voz": "victor",
+  "formato": "fala de cliente no WhatsApp (frame 0) + cupom + manchete + app",
+  "gancho_tipo": "fala de cliente (\"Vai pra R$ 45 em janeiro? Absurdo\")",
+  "narrado": true,
+  "estilo": "claro",
+  "bg": "branco",
+  "nicho_selo": "BARBEARIA",
+  "music": "trilha0.m4a",
+  "scenes": [
+   {
+    "type": "chat",
+    "name": "Ricardo",
+    "avatar": "😤",
+    "status": "online",
+    "msgs": [
+     {
+      "text": "Soube que o corte vai pra *R$ 45* em janeiro?",
+      "time": "19:30",
+      "at": 0
+     },
+     {
+      "text": "Absurdo, vou procurar outro 😤",
+      "time": "19:31",
+      "at": 3.147,
+      "cue": "absurdo"
+     }
+    ],
+    "say": "Soube que o corte vai pra quarenta e cinco em janeiro? Absurdo, vou procurar outro.",
+    "voice": "voz/t55-01.mp3",
+    "words": [
+     {
+      "w": "Soube",
+      "s": 0,
+      "e": 0.441
+     },
+     {
+      "w": "que",
+      "s": 0.464,
+      "e": 0.534
+     },
+     {
+      "w": "o",
+      "s": 0.569,
+      "e": 0.604
+     },
+     {
+      "w": "corte",
+      "s": 0.662,
+      "e": 0.987
+     },
+     {
+      "w": "vai",
+      "s": 1.033,
+      "e": 1.161
+     },
+     {
+      "w": "pra",
+      "s": 1.207,
+      "e": 1.312
+     },
+     {
+      "w": "quarenta",
+      "s": 1.37,
+      "e": 1.8
+     },
+     {
+      "w": "e",
+      "s": 1.834,
+      "e": 1.869
+     },
+     {
+      "w": "cinco",
+      "s": 1.892,
+      "e": 2.229
+     },
+     {
+      "w": "em",
+      "s": 2.252,
+      "e": 2.299
+     },
+     {
+      "w": "janeiro?",
+      "s": 2.345,
+      "e": 2.984
+     },
+     {
+      "w": "Absurdo,",
+      "s": 3.297,
+      "e": 4.122
+     },
+     {
+      "w": "vou",
+      "s": 4.261,
+      "e": 4.423
+     },
+     {
+      "w": "procurar",
+      "s": 4.458,
+      "e": 4.888
+     },
+     {
+      "w": "outro.",
+      "s": 4.946,
+      "e": 5.399
+     }
+    ],
+    "dur": 5.71
+   },
+   {
+    "type": "receipt",
+    "title": "Hoje: corte a R$ 40",
+    "kicker": "EXEMPLO · BARBEARIA",
+    "lines": [
+     {
+      "l": "Custo por corte",
+      "v": "−R$ 8,00",
+      "at": 1.713,
+      "cue": "custo"
+     },
+     {
+      "l": "Sobra por corte",
+      "v": "R$ 32,00",
+      "at": 2.99,
+      "cue": "sobram"
+     }
+    ],
+    "total": {
+     "l": "200 CORTES",
+     "v": "R$ 6.400",
+     "tone": "good",
+     "cue": "duzentos",
+     "at": 5.091
+    },
+    "say": "Hoje, a quarenta, o custo é oito. Sobram trinta e dois por corte. Duzentos cortes: seis mil e quatrocentos.",
+    "voice": "voz/t55-02.mp3",
+    "words": [
+     {
+      "w": "Hoje,",
+      "s": 0.156,
+      "e": 0.632
+     },
+     {
+      "w": "a",
+      "s": 0.702,
+      "e": 0.76
+     },
+     {
+      "w": "quarenta,",
+      "s": 0.829,
+      "e": 1.526
+     },
+     {
+      "w": "o",
+      "s": 1.723,
+      "e": 1.793
+     },
+     {
+      "w": "custo",
+      "s": 1.863,
+      "e": 2.165
+     },
+     {
+      "w": "é",
+      "s": 2.211,
+      "e": 2.234
+     },
+     {
+      "w": "oito.",
+      "s": 2.292,
+      "e": 2.78
+     },
+     {
+      "w": "Sobram",
+      "s": 3.14,
+      "e": 3.535
+     },
+     {
+      "w": "trinta",
+      "s": 3.604,
+      "e": 3.929
+     },
+     {
+      "w": "e",
+      "s": 3.964,
+      "e": 3.999
+     },
+     {
+      "w": "dois",
+      "s": 4.034,
+      "e": 4.254
+     },
+     {
+      "w": "por",
+      "s": 4.312,
+      "e": 4.44
+     },
+     {
+      "w": "corte.",
+      "s": 4.498,
+      "e": 5.044
+     },
+     {
+      "w": "Duzentos",
+      "s": 5.241,
+      "e": 5.857
+     },
+     {
+      "w": "cortes:",
+      "s": 5.926,
+      "e": 6.565
+     },
+     {
+      "w": "seis",
+      "s": 6.762,
+      "e": 7.076
+     },
+     {
+      "w": "mil",
+      "s": 7.169,
+      "e": 7.389
+     },
+     {
+      "w": "e",
+      "s": 7.424,
+      "e": 7.47
+     },
+     {
+      "w": "quatrocentos.",
+      "s": 7.528,
+      "e": 8.573
+     }
+    ],
+    "dur": 8.84
+   },
+   {
+    "type": "headline",
+    "lines": [
+     "A R$ 45, quantos clientes",
+     "você *pode perder*?"
+    ],
+    "who": "cliente",
+    "mood": "neutral",
+    "charTop": 640,
+    "size": 70,
+    "say": "A quarenta e cinco, sobram trinta e sete. Quantos clientes você pode perder e ainda ganhar o mesmo?",
+    "voice": "voz/t55-03.mp3",
+    "words": [
+     {
+      "w": "A",
+      "s": 0.117,
+      "e": 0.186
+     },
+     {
+      "w": "quarenta",
+      "s": 0.267,
+      "e": 0.639
+     },
+     {
+      "w": "e",
+      "s": 0.674,
+      "e": 0.72
+     },
+     {
+      "w": "cinco,",
+      "s": 0.743,
+      "e": 1.312
+     },
+     {
+      "w": "sobram",
+      "s": 1.51,
+      "e": 1.904
+     },
+     {
+      "w": "trinta",
+      "s": 1.986,
+      "e": 2.369
+     },
+     {
+      "w": "e",
+      "s": 2.415,
+      "e": 2.45
+     },
+     {
+      "w": "sete.",
+      "s": 2.508,
+      "e": 3.1
+     },
+     {
+      "w": "Quantos",
+      "s": 3.46,
+      "e": 3.808
+     },
+     {
+      "w": "clientes",
+      "s": 3.855,
+      "e": 4.331
+     },
+     {
+      "w": "você",
+      "s": 4.377,
+      "e": 4.574
+     },
+     {
+      "w": "pode",
+      "s": 4.644,
+      "e": 4.853
+     },
+     {
+      "w": "perder",
+      "s": 4.9,
+      "e": 5.364
+     },
+     {
+      "w": "e",
+      "s": 5.503,
+      "e": 5.643
+     },
+     {
+      "w": "ainda",
+      "s": 5.689,
+      "e": 5.968
+     },
+     {
+      "w": "ganhar",
+      "s": 6.014,
+      "e": 6.304
+     },
+     {
+      "w": "o",
+      "s": 6.351,
+      "e": 6.374
+     },
+     {
+      "w": "mesmo?",
+      "s": 6.42,
+      "e": 6.966
+     }
+    ],
+    "dur": 7.3
+   },
+   {
+    "type": "app",
+    "sub": "reajuste",
+    "timer": 5,
+    "kicker": "EXEMPLO · BARBEARIA",
+    "cards": [
+     {
+      "label": "1 · Cortes pra empatar",
+      "value": "173 cortes",
+      "sub": "R$ 6.400 ÷ R$ 37",
+      "at": 0
+     },
+     {
+      "label": "2 · Pode perder",
+      "value": "27 clientes",
+      "sub": "13,5% da agenda, e ganha o mesmo",
+      "tone": "good",
+      "color": "good",
+      "cue": "vinte",
+      "at": 7.263
+     }
+    ],
+    "say": "Seis mil e quatrocentos divididos por trinta e sete: cento e setenta e três cortes. Você pode perder vinte e sete clientes e ainda ganha o mesmo.",
+    "voice": "voz/t55-04.mp3",
+    "words": [
+     {
+      "w": "Seis",
+      "s": 0.18,
+      "e": 0.528
+     },
+     {
+      "w": "mil",
+      "s": 0.644,
+      "e": 0.877
+     },
+     {
+      "w": "e",
+      "s": 0.911,
+      "e": 0.958
+     },
+     {
+      "w": "quatrocentos",
+      "s": 1.004,
+      "e": 1.782
+     },
+     {
+      "w": "divididos",
+      "s": 1.84,
+      "e": 2.409
+     },
+     {
+      "w": "por",
+      "s": 2.479,
+      "e": 2.63
+     },
+     {
+      "w": "trinta",
+      "s": 2.699,
+      "e": 3.013
+     },
+     {
+      "w": "e",
+      "s": 3.048,
+      "e": 3.083
+     },
+     {
+      "w": "sete:",
+      "s": 3.117,
+      "e": 3.698
+     },
+     {
+      "w": "cento",
+      "s": 4.011,
+      "e": 4.383
+     },
+     {
+      "w": "e",
+      "s": 4.418,
+      "e": 4.441
+     },
+     {
+      "w": "setenta",
+      "s": 4.487,
+      "e": 4.987
+     },
+     {
+      "w": "e",
+      "s": 5.021,
+      "e": 5.056
+     },
+     {
+      "w": "três",
+      "s": 5.103,
+      "e": 5.335
+     },
+     {
+      "w": "cortes.",
+      "s": 5.416,
+      "e": 6.136
+     },
+     {
+      "w": "Você",
+      "s": 6.368,
+      "e": 6.624
+     },
+     {
+      "w": "pode",
+      "s": 6.693,
+      "e": 6.914
+     },
+     {
+      "w": "perder",
+      "s": 6.96,
+      "e": 7.332
+     },
+     {
+      "w": "vinte",
+      "s": 7.413,
+      "e": 7.738
+     },
+     {
+      "w": "e",
+      "s": 7.761,
+      "e": 7.785
+     },
+     {
+      "w": "sete",
+      "s": 7.843,
+      "e": 8.156
+     },
+     {
+      "w": "clientes",
+      "s": 8.191,
+      "e": 8.76
+     },
+     {
+      "w": "e",
+      "s": 8.957,
+      "e": 9.096
+     },
+     {
+      "w": "ainda",
+      "s": 9.143,
+      "e": 9.433
+     },
+     {
+      "w": "ganha",
+      "s": 9.491,
+      "e": 9.77
+     },
+     {
+      "w": "o",
+      "s": 9.805,
+      "e": 9.828
+     },
+     {
+      "w": "mesmo.",
+      "s": 9.886,
+      "e": 10.443
+     }
+    ],
+    "dur": 10.75
+   },
+   {
+    "type": "end",
+    "question": "Você vai *reajustar* em janeiro? Comenta!",
+    "say": "Você vai reajustar o preço em janeiro? Comenta sim ou não. Curte, compartilha com quem precisa, e segue pra mais contas.",
+    "voice": "voz/t55-05.mp3",
+    "words": [
+     {
+      "w": "Você",
+      "s": 0.157,
+      "e": 0.412
+     },
+     {
+      "w": "vai",
+      "s": 0.493,
+      "e": 0.621
+     },
+     {
+      "w": "reajustar",
+      "s": 0.656,
+      "e": 1.26
+     },
+     {
+      "w": "o",
+      "s": 1.318,
+      "e": 1.341
+     },
+     {
+      "w": "preço",
+      "s": 1.411,
+      "e": 1.748
+     },
+     {
+      "w": "em",
+      "s": 1.782,
+      "e": 1.829
+     },
+     {
+      "w": "janeiro?",
+      "s": 1.875,
+      "e": 2.525
+     },
+     {
+      "w": "Comenta",
+      "s": 2.839,
+      "e": 3.408
+     },
+     {
+      "w": "sim",
+      "s": 3.478,
+      "e": 3.698
+     },
+     {
+      "w": "ou",
+      "s": 3.768,
+      "e": 3.849
+     },
+     {
+      "w": "não.",
+      "s": 3.919,
+      "e": 4.244
+     },
+     {
+      "w": "Curte,",
+      "s": 4.662,
+      "e": 5.254
+     },
+     {
+      "w": "compartilha",
+      "s": 5.416,
+      "e": 6.136
+     },
+     {
+      "w": "com",
+      "s": 6.183,
+      "e": 6.299
+     },
+     {
+      "w": "quem",
+      "s": 6.357,
+      "e": 6.496
+     },
+     {
+      "w": "precisa,",
+      "s": 6.531,
+      "e": 7.204
+     },
+     {
+      "w": "e",
+      "s": 7.32,
+      "e": 7.437
+     },
+     {
+      "w": "segue",
+      "s": 7.506,
+      "e": 7.843
+     },
+     {
+      "w": "pra",
+      "s": 7.889,
+      "e": 8.005
+     },
+     {
+      "w": "mais",
+      "s": 8.052,
+      "e": 8.249
+     },
+     {
+      "w": "contas.",
+      "s": 8.319,
+      "e": 9.155
+     }
+    ],
+    "dur": 10.0
+   }
+  ],
+  "caption": "\"Vai pra R$ 45 em janeiro? Absurdo!\"\n\nCorte a R$ 40 com R$ 8 de custo: sobram R$ 32. 200 cortes = R$ 6.400. A R$ 45, sobram R$ 37: 173 cortes já dão os mesmos R$ 6.400. Dá pra perder 27 clientes (13,5% da agenda) e ganhar o mesmo.\n\nVocê vai reajustar em janeiro? Comenta sim ou não 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#barbearia #barbeiro #precificacao #reajuste #janeiro",
+  "yt_title": "Quanto cobrar no corte em 2027? Reajuste de R$ 40 pra R$ 45 #shorts",
+  "teste": "fala de cliente (mantida)",
+  "voz_usada": "YNOujSUmHtgN6anjqXPf"
+ },
+ {
+  "id": "t56",
+  "dueAt": "2026-12-26T12:00:00-03:00",
+  "pilar": "educativo",
+  "nicho": "salão",
+  "voz": "roberta",
+  "formato": "claro: manchete + cupom + manchete + app",
+  "gancho_tipo": "contradição (\"3x sem juros? Os juros são seus\")",
+  "narrado": true,
+  "estilo": "claro",
+  "bg": "blush",
+  "nicho_selo": "SALÃO",
+  "music": "trilha0.m4a",
+  "scenes": [
+   {
+    "type": "headline",
+    "lines": [
+     "Progressiva em *3x sem juros*?",
+     "Os juros são _seus_."
+    ],
+    "who": "cliente",
+    "mood": "shock",
+    "charTop": 640,
+    "size": 66,
+    "say": "Progressiva de duzentos reais em três vezes sem juros? Sem juros pra cliente. Os juros ficam com você.",
+    "voice": "voz/t56-01.mp3",
+    "words": [
+     {
+      "w": "Progressiva",
+      "s": 0,
+      "e": 0.58
+     },
+     {
+      "w": "de",
+      "s": 0.627,
+      "e": 0.685
+     },
+     {
+      "w": "duzentos",
+      "s": 0.743,
+      "e": 1.231
+     },
+     {
+      "w": "reais",
+      "s": 1.3,
+      "e": 1.533
+     },
+     {
+      "w": "em",
+      "s": 1.591,
+      "e": 1.637
+     },
+     {
+      "w": "três",
+      "s": 1.683,
+      "e": 1.939
+     },
+     {
+      "w": "vezes",
+      "s": 1.962,
+      "e": 2.206
+     },
+     {
+      "w": "sem",
+      "s": 2.229,
+      "e": 2.392
+     },
+     {
+      "w": "juros?",
+      "s": 2.461,
+      "e": 3.1
+     },
+     {
+      "w": "Sem",
+      "s": 3.587,
+      "e": 3.808
+     },
+     {
+      "w": "juros",
+      "s": 3.855,
+      "e": 4.098
+     },
+     {
+      "w": "pra",
+      "s": 4.145,
+      "e": 4.238
+     },
+     {
+      "w": "cliente.",
+      "s": 4.284,
+      "e": 4.981
+     },
+     {
+      "w": "Os",
+      "s": 5.341,
+      "e": 5.445
+     },
+     {
+      "w": "juros",
+      "s": 5.468,
+      "e": 5.7
+     },
+     {
+      "w": "ficam",
+      "s": 5.747,
+      "e": 5.956
+     },
+     {
+      "w": "com",
+      "s": 6.002,
+      "e": 6.095
+     },
+     {
+      "w": "você.",
+      "s": 6.13,
+      "e": 6.641
+     }
+    ],
+    "dur": 6.97
+   },
+   {
+    "type": "receipt",
+    "title": "Progressiva de R$ 200 em 3x",
+    "kicker": "EXEMPLO · SALÃO",
+    "lines": [
+     {
+      "l": "Produto",
+      "v": "−R$ 45,00",
+      "at": 0.03,
+      "cue": "produto"
+     },
+     {
+      "l": "Taxa do 3x (9,9%)",
+      "v": "−R$ 19,80",
+      "at": 1.829,
+      "cue": "taxa"
+     }
+    ],
+    "total": {
+     "l": "SOBRA",
+     "v": "R$ 135,20",
+     "tone": "bad",
+     "cue": "sobram",
+     "at": 7.147
+    },
+    "say": "Produto, quarenta e cinco. Taxa do parcelado, nove vírgula nove por cento: dezenove e oitenta. Sobram cento e trinta e cinco e vinte.",
+    "voice": "voz/t56-02.mp3",
+    "words": [
+     {
+      "w": "Produto,",
+      "s": 0.18,
+      "e": 0.644
+     },
+     {
+      "w": "quarenta",
+      "s": 0.667,
+      "e": 1.016
+     },
+     {
+      "w": "e",
+      "s": 1.039,
+      "e": 1.062
+     },
+     {
+      "w": "cinco.",
+      "s": 1.109,
+      "e": 1.712
+     },
+     {
+      "w": "Taxa",
+      "s": 1.979,
+      "e": 2.258
+     },
+     {
+      "w": "do",
+      "s": 2.293,
+      "e": 2.351
+     },
+     {
+      "w": "parcelado,",
+      "s": 2.386,
+      "e": 3.349
+     },
+     {
+      "w": "nove",
+      "s": 3.547,
+      "e": 3.86
+     },
+     {
+      "w": "vírgula",
+      "s": 3.907,
+      "e": 4.452
+     },
+     {
+      "w": "nove",
+      "s": 4.65,
+      "e": 4.882
+     },
+     {
+      "w": "por",
+      "s": 4.917,
+      "e": 5.044
+     },
+     {
+      "w": "cento:",
+      "s": 5.102,
+      "e": 5.428
+     },
+     {
+      "w": "dezenove",
+      "s": 5.451,
+      "e": 5.834
+     },
+     {
+      "w": "e",
+      "s": 5.857,
+      "e": 5.88
+     },
+     {
+      "w": "oitenta.",
+      "s": 5.904,
+      "e": 6.635
+     },
+     {
+      "w": "Sobram",
+      "s": 7.297,
+      "e": 7.668
+     },
+     {
+      "w": "cento",
+      "s": 7.726,
+      "e": 8.098
+     },
+     {
+      "w": "e",
+      "s": 8.179,
+      "e": 8.226
+     },
+     {
+      "w": "trinta",
+      "s": 8.272,
+      "e": 8.527
+     },
+     {
+      "w": "e",
+      "s": 8.551,
+      "e": 8.574
+     },
+     {
+      "w": "cinco",
+      "s": 8.609,
+      "e": 8.887
+     },
+     {
+      "w": "e",
+      "s": 8.911,
+      "e": 8.945
+     },
+     {
+      "w": "vinte.",
+      "s": 8.992,
+      "e": 9.572
+     }
+    ],
+    "dur": 9.93
+   },
+   {
+    "type": "headline",
+    "lines": [
+     "10 progressivas no mês:",
+     "_R$ 198_ pra maquininha."
+    ],
+    "who": "cliente",
+    "mood": "sad",
+    "charTop": 640,
+    "size": 72,
+    "say": "Dez progressivas parceladas no mês: cento e noventa e oito reais pra maquininha.",
+    "voice": "voz/t56-03.mp3",
+    "words": [
+     {
+      "w": "Dez",
+      "s": 0.209,
+      "e": 0.43
+     },
+     {
+      "w": "progressivas",
+      "s": 0.476,
+      "e": 1.045
+     },
+     {
+      "w": "parceladas",
+      "s": 1.103,
+      "e": 1.637
+     },
+     {
+      "w": "no",
+      "s": 1.672,
+      "e": 1.719
+     },
+     {
+      "w": "mês:",
+      "s": 1.777,
+      "e": 2.253
+     },
+     {
+      "w": "cento",
+      "s": 2.671,
+      "e": 3.077
+     },
+     {
+      "w": "e",
+      "s": 3.112,
+      "e": 3.135
+     },
+     {
+      "w": "noventa",
+      "s": 3.182,
+      "e": 3.634
+     },
+     {
+      "w": "e",
+      "s": 3.658,
+      "e": 3.681
+     },
+     {
+      "w": "oito",
+      "s": 3.727,
+      "e": 3.948
+     },
+     {
+      "w": "reais",
+      "s": 4.006,
+      "e": 4.308
+     },
+     {
+      "w": "pra",
+      "s": 4.354,
+      "e": 4.47
+     },
+     {
+      "w": "maquininha.",
+      "s": 4.505,
+      "e": 5.225
+     }
+    ],
+    "dur": 5.71
+   },
+   {
+    "type": "app",
+    "sub": "preço no parcelado",
+    "timer": 5,
+    "kicker": "EXEMPLO · SALÃO",
+    "cards": [
+     {
+      "label": "1 · Preço no Pix",
+      "value": "R$ 200,00",
+      "sub": "sobra R$ 155",
+      "at": 0
+     },
+     {
+      "label": "2 · Preço no 3x",
+      "value": "R$ 221,98",
+      "sub": "R$ 200 ÷ (1 − 0,099)",
+      "tone": "good",
+      "color": "good",
+      "cue": "divide",
+      "at": 5.219
+     }
+    ],
+    "say": "No GPS do Preço: no Pix, duzentos. No três vezes, divide pela taxa: duzentos e vinte e um e noventa e oito.",
+    "voice": "voz/t56-04.mp3",
+    "words": [
+     {
+      "w": "No",
+      "s": 0.331,
+      "e": 0.482
+     },
+     {
+      "w": "GPS",
+      "s": 0.54,
+      "e": 0.969
+     },
+     {
+      "w": "do",
+      "s": 1.085,
+      "e": 1.167
+     },
+     {
+      "w": "Preço:",
+      "s": 1.236,
+      "e": 1.886
+     },
+     {
+      "w": "no",
+      "s": 2.2,
+      "e": 2.328
+     },
+     {
+      "w": "Pix,",
+      "s": 2.409,
+      "e": 2.989
+     },
+     {
+      "w": "duzentos.",
+      "s": 3.082,
+      "e": 4.034
+     },
+     {
+      "w": "No",
+      "s": 4.348,
+      "e": 4.499
+     },
+     {
+      "w": "três",
+      "s": 4.557,
+      "e": 4.847
+     },
+     {
+      "w": "vezes,",
+      "s": 4.917,
+      "e": 5.346
+     },
+     {
+      "w": "divide",
+      "s": 5.369,
+      "e": 5.671
+     },
+     {
+      "w": "pela",
+      "s": 5.718,
+      "e": 5.915
+     },
+     {
+      "w": "taxa:",
+      "s": 5.973,
+      "e": 6.565
+     },
+     {
+      "w": "duzentos",
+      "s": 6.763,
+      "e": 7.239
+     },
+     {
+      "w": "e",
+      "s": 7.285,
+      "e": 7.308
+     },
+     {
+      "w": "vinte",
+      "s": 7.366,
+      "e": 7.889
+     },
+     {
+      "w": "e",
+      "s": 8.005,
+      "e": 8.202
+     },
+     {
+      "w": "um",
+      "s": 8.272,
+      "e": 8.365
+     },
+     {
+      "w": "e",
+      "s": 8.388,
+      "e": 8.411
+     },
+     {
+      "w": "noventa",
+      "s": 8.434,
+      "e": 8.783
+     },
+     {
+      "w": "e",
+      "s": 8.806,
+      "e": 8.829
+     },
+     {
+      "w": "oito.",
+      "s": 8.864,
+      "e": 9.317
+     }
+    ],
+    "dur": 9.8
+   },
+   {
+    "type": "end",
+    "question": "Você cobra *diferente no parcelado*? Comenta!",
+    "say": "Você cobra diferente no parcelado? Comenta sim ou não. Curte, compartilha com quem precisa, e segue pra mais contas.",
+    "voice": "voz/t56-05.mp3",
+    "words": [
+     {
+      "w": "Você",
+      "s": 0.331,
+      "e": 0.563
+     },
+     {
+      "w": "cobra",
+      "s": 0.632,
+      "e": 0.911
+     },
+     {
+      "w": "diferente",
+      "s": 0.957,
+      "e": 1.434
+     },
+     {
+      "w": "no",
+      "s": 1.468,
+      "e": 1.527
+     },
+     {
+      "w": "parcelado?",
+      "s": 1.573,
+      "e": 2.351
+     },
+     {
+      "w": "Comenta",
+      "s": 2.549,
+      "e": 2.943
+     },
+     {
+      "w": "sim",
+      "s": 3.001,
+      "e": 3.164
+     },
+     {
+      "w": "ou",
+      "s": 3.233,
+      "e": 3.28
+     },
+     {
+      "w": "não.",
+      "s": 3.338,
+      "e": 3.733
+     },
+     {
+      "w": "Curte,",
+      "s": 3.965,
+      "e": 4.662
+     },
+     {
+      "w": "compartilha",
+      "s": 4.859,
+      "e": 5.486
+     },
+     {
+      "w": "com",
+      "s": 5.521,
+      "e": 5.648
+     },
+     {
+      "w": "quem",
+      "s": 5.695,
+      "e": 5.823
+     },
+     {
+      "w": "precisa,",
+      "s": 5.869,
+      "e": 6.647
+     },
+     {
+      "w": "e",
+      "s": 6.763,
+      "e": 6.879
+     },
+     {
+      "w": "segue",
+      "s": 6.949,
+      "e": 7.169
+     },
+     {
+      "w": "pra",
+      "s": 7.204,
+      "e": 7.309
+     },
+     {
+      "w": "mais",
+      "s": 7.343,
+      "e": 7.471
+     },
+     {
+      "w": "contas.",
+      "s": 7.529,
+      "e": 8.319
+     }
+    ],
+    "dur": 9.14
+   }
+  ],
+  "caption": "Progressiva em 3x sem juros? Os juros são seus.\n\nProgressiva de R$ 200: produto R$ 45 e taxa do parcelado em 3x de 9,9% (R$ 19,80, taxa de exemplo). Sobram R$ 135,20; no Pix, R$ 155. Em 10 progressivas, R$ 198 pra maquininha. Preço no 3x que repassa a taxa: R$ 221,98.\n\nVocê cobra diferente no parcelado? Comenta sim ou não 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#salaodebeleza #progressiva #cabeleireira #precificacao #maquininha",
+  "yt_title": "Quanto cobrar na progressiva parcelada? Taxa do 3x sem juros #shorts",
+  "voz_usada": "RGymW84CSmfVugnA5tvA"
+ },
+ {
+  "id": "t57",
+  "dueAt": "2026-12-26T20:00:00-03:00",
+  "pilar": "dor",
+  "nicho": "confeitaria",
+  "voz": "roberta",
+  "formato": "TESTE mini-história: chat + cupom + manchete + escolha \"comenta 1 ou 2\"",
+  "gancho_tipo": "fala de cliente (\"Faz por R$ 3, preço de amiga\")",
+  "narrado": true,
+  "estilo": "claro",
+  "bg": "creme",
+  "nicho_selo": "CONFEITARIA",
+  "music": "trilha0.m4a",
+  "scenes": [
+   {
+    "type": "chat",
+    "name": "Amiga Carol",
+    "avatar": "🥂",
+    "status": "online",
+    "msgs": [
+     {
+      "text": "Amiga! Faz *50 copinhos de mousse* pro Réveillon? 🥂",
+      "time": "11:20",
+      "at": 0
+     },
+     {
+      "text": "Faz por R$ 3 cada, preço de amiga né 😘",
+      "time": "11:21",
+      "at": 5.318,
+      "cue": "preço"
+     }
+    ],
+    "say": "Amiga! Faz cinquenta copinhos de mousse pro Réveillon? Faz por três reais cada, preço de amiga, né?",
+    "voice": "voz/t57-01.mp3",
+    "words": [
+     {
+      "w": "Amiga!",
+      "s": 0,
+      "e": 0.697
+     },
+     {
+      "w": "Faz",
+      "s": 0.778,
+      "e": 1.033
+     },
+     {
+      "w": "cinquenta",
+      "s": 1.057,
+      "e": 1.486
+     },
+     {
+      "w": "copinhos",
+      "s": 1.533,
+      "e": 1.974
+     },
+     {
+      "w": "de",
+      "s": 2.009,
+      "e": 2.067
+     },
+     {
+      "w": "mousse",
+      "s": 2.136,
+      "e": 2.45
+     },
+     {
+      "w": "pro",
+      "s": 2.496,
+      "e": 2.601
+     },
+     {
+      "w": "Réveillon?",
+      "s": 2.635,
+      "e": 3.262
+     },
+     {
+      "w": "Faz",
+      "s": 3.843,
+      "e": 4.087
+     },
+     {
+      "w": "por",
+      "s": 4.145,
+      "e": 4.272
+     },
+     {
+      "w": "três",
+      "s": 4.354,
+      "e": 4.656
+     },
+     {
+      "w": "reais",
+      "s": 4.702,
+      "e": 5.027
+     },
+     {
+      "w": "cada,",
+      "s": 5.097,
+      "e": 5.445
+     },
+     {
+      "w": "preço",
+      "s": 5.468,
+      "e": 5.759
+     },
+     {
+      "w": "de",
+      "s": 5.805,
+      "e": 5.851
+     },
+     {
+      "w": "amiga,",
+      "s": 5.886,
+      "e": 6.269
+     },
+     {
+      "w": "né?",
+      "s": 6.293,
+      "e": 6.606
+     }
+    ],
+    "dur": 6.97
+   },
+   {
+    "type": "receipt",
+    "title": "50 copinhos a R$ 3",
+    "kicker": "EXEMPLO · CONFEITARIA",
+    "lines": [
+     {
+      "l": "Ingredientes",
+      "v": "R$ 70,00",
+      "at": 0.059,
+      "cue": "ingredientes"
+     },
+     {
+      "l": "Copinhos e colheres",
+      "v": "R$ 30,00",
+      "at": 2.404,
+      "cue": "copinhos"
+     },
+     {
+      "l": "Gás",
+      "v": "R$ 5,00",
+      "at": 4.552,
+      "cue": "gás"
+     }
+    ],
+    "total": {
+     "l": "SOBRA",
+     "v": "R$ 45,00",
+     "tone": "bad",
+     "cue": "sobram",
+     "at": 6.34
+    },
+    "say": "Ingredientes, setenta. Copinhos e colheres, trinta. Gás, cinco. Sobram quarenta e cinco, por três horas de trabalho.",
+    "voice": "voz/t57-02.mp3",
+    "words": [
+     {
+      "w": "Ingredientes,",
+      "s": 0.209,
+      "e": 1.242
+     },
+     {
+      "w": "setenta.",
+      "s": 1.324,
+      "e": 2.136
+     },
+     {
+      "w": "Copinhos",
+      "s": 2.554,
+      "e": 3.019
+     },
+     {
+      "w": "e",
+      "s": 3.077,
+      "e": 3.1
+     },
+     {
+      "w": "colheres,",
+      "s": 3.146,
+      "e": 3.634
+     },
+     {
+      "w": "trinta.",
+      "s": 3.657,
+      "e": 4.284
+     },
+     {
+      "w": "Gás,",
+      "s": 4.702,
+      "e": 5.294
+     },
+     {
+      "w": "cinco.",
+      "s": 5.387,
+      "e": 6.072
+     },
+     {
+      "w": "Sobram",
+      "s": 6.49,
+      "e": 6.85
+     },
+     {
+      "w": "quarenta",
+      "s": 6.885,
+      "e": 7.268
+     },
+     {
+      "w": "e",
+      "s": 7.291,
+      "e": 7.314
+     },
+     {
+      "w": "cinco,",
+      "s": 7.372,
+      "e": 7.709
+     },
+     {
+      "w": "por",
+      "s": 7.732,
+      "e": 7.86
+     },
+     {
+      "w": "três",
+      "s": 7.941,
+      "e": 8.278
+     },
+     {
+      "w": "horas",
+      "s": 8.359,
+      "e": 8.591
+     },
+     {
+      "w": "de",
+      "s": 8.626,
+      "e": 8.684
+     },
+     {
+      "w": "trabalho.",
+      "s": 8.731,
+      "e": 9.416
+     }
+    ],
+    "dur": 9.68
+   },
+   {
+    "type": "headline",
+    "lines": [
+     "3 horas por _R$ 45_:",
+     "*R$ 15* por hora."
+    ],
+    "who": "ana",
+    "mood": "sad",
+    "charTop": 640,
+    "size": 84,
+    "say": "Quinze reais por hora. No preço normal, a cinco reais, sobrariam cento e quarenta e cinco.",
+    "voice": "voz/t57-03.mp3",
+    "words": [
+     {
+      "w": "Quinze",
+      "s": 0.116,
+      "e": 0.511
+     },
+     {
+      "w": "reais",
+      "s": 0.557,
+      "e": 0.859
+     },
+     {
+      "w": "por",
+      "s": 0.917,
+      "e": 1.068
+     },
+     {
+      "w": "hora.",
+      "s": 1.115,
+      "e": 1.521
+     },
+     {
+      "w": "No",
+      "s": 1.835,
+      "e": 1.939
+     },
+     {
+      "w": "preço",
+      "s": 1.985,
+      "e": 2.218
+     },
+     {
+      "w": "normal,",
+      "s": 2.252,
+      "e": 2.612
+     },
+     {
+      "w": "a",
+      "s": 2.647,
+      "e": 2.682
+     },
+     {
+      "w": "cinco",
+      "s": 2.705,
+      "e": 2.937
+     },
+     {
+      "w": "reais,",
+      "s": 2.996,
+      "e": 3.355
+     },
+     {
+      "w": "sobrariam",
+      "s": 3.379,
+      "e": 3.82
+     },
+     {
+      "w": "cento",
+      "s": 3.855,
+      "e": 4.064
+     },
+     {
+      "w": "e",
+      "s": 4.087,
+      "e": 4.11
+     },
+     {
+      "w": "quarenta",
+      "s": 4.145,
+      "e": 4.435
+     },
+     {
+      "w": "e",
+      "s": 4.458,
+      "e": 4.482
+     },
+     {
+      "w": "cinco.",
+      "s": 4.516,
+      "e": 5.016
+     }
+    ],
+    "dur": 5.35
+   },
+   {
+    "type": "char",
+    "who": "ana",
+    "mood": "neutral",
+    "cards": [
+     {
+      "title": "E agora, Ana?",
+      "w": 780,
+      "rows": [
+       {
+        "l": "1",
+        "v": "Faz por R$ 3: é amiga",
+        "at": 1.411,
+        "cue": "um"
+       },
+       {
+        "l": "2",
+        "v": "Cobra R$ 5 e mostra a conta",
+        "at": 4.906,
+        "cue": "dois"
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "charTop": 660,
+    "cardsTop": 290,
+    "say": "A Ana pensa. Um: faz por três, porque é amiga. Dois: cobra cinco e mostra a conta.",
+    "voice": "voz/t57-04.mp3",
+    "words": [
+     {
+      "w": "A",
+      "s": 0.18,
+      "e": 0.249
+     },
+     {
+      "w": "Ana",
+      "s": 0.331,
+      "e": 0.481
+     },
+     {
+      "w": "pensa.",
+      "s": 0.539,
+      "e": 1.143
+     },
+     {
+      "w": "Um:",
+      "s": 1.561,
+      "e": 2.084
+     },
+     {
+      "w": "faz",
+      "s": 2.397,
+      "e": 2.629
+     },
+     {
+      "w": "por",
+      "s": 2.699,
+      "e": 2.85
+     },
+     {
+      "w": "três,",
+      "s": 2.931,
+      "e": 3.361
+     },
+     {
+      "w": "porque",
+      "s": 3.419,
+      "e": 3.674
+     },
+     {
+      "w": "é",
+      "s": 3.709,
+      "e": 3.732
+     },
+     {
+      "w": "amiga.",
+      "s": 3.755,
+      "e": 4.394
+     },
+     {
+      "w": "Dois:",
+      "s": 5.056,
+      "e": 5.822
+     },
+     {
+      "w": "cobra",
+      "s": 5.985,
+      "e": 6.298
+     },
+     {
+      "w": "cinco",
+      "s": 6.344,
+      "e": 6.623
+     },
+     {
+      "w": "e",
+      "s": 6.646,
+      "e": 6.67
+     },
+     {
+      "w": "mostra",
+      "s": 6.716,
+      "e": 7.018
+     },
+     {
+      "w": "a",
+      "s": 7.041,
+      "e": 7.064
+     },
+     {
+      "w": "conta.",
+      "s": 7.111,
+      "e": 7.68
+     }
+    ],
+    "dur": 8.16
+   },
+   {
+    "type": "end",
+    "question": "O que a Ana faz? *Comenta 1 ou 2*",
+    "say": "O que você faria? Comenta um ou dois. Curte, compartilha com quem precisa, e segue pra mais contas.",
+    "voice": "voz/t57-05.mp3",
+    "words": [
+     {
+      "w": "O",
+      "s": 0.331,
+      "e": 0.447
+     },
+     {
+      "w": "que",
+      "s": 0.506,
+      "e": 0.575
+     },
+     {
+      "w": "você",
+      "s": 0.622,
+      "e": 0.819
+     },
+     {
+      "w": "faria?",
+      "s": 0.889,
+      "e": 1.307
+     },
+     {
+      "w": "Comenta",
+      "s": 1.353,
+      "e": 1.771
+     },
+     {
+      "w": "um",
+      "s": 1.829,
+      "e": 1.887
+     },
+     {
+      "w": "ou",
+      "s": 2.003,
+      "e": 2.061
+     },
+     {
+      "w": "dois.",
+      "s": 2.131,
+      "e": 2.665
+     },
+     {
+      "w": "Curte,",
+      "s": 3.443,
+      "e": 3.965
+     },
+     {
+      "w": "compartilha",
+      "s": 4.0,
+      "e": 4.557
+     },
+     {
+      "w": "com",
+      "s": 4.604,
+      "e": 4.732
+     },
+     {
+      "w": "quem",
+      "s": 4.778,
+      "e": 4.917
+     },
+     {
+      "w": "precisa,",
+      "s": 4.964,
+      "e": 5.626
+     },
+     {
+      "w": "e",
+      "s": 5.672,
+      "e": 5.765
+     },
+     {
+      "w": "segue",
+      "s": 5.835,
+      "e": 6.078
+     },
+     {
+      "w": "pra",
+      "s": 6.113,
+      "e": 6.229
+     },
+     {
+      "w": "mais",
+      "s": 6.276,
+      "e": 6.415
+     },
+     {
+      "w": "contas.",
+      "s": 6.485,
+      "e": 7.228
+     }
+    ],
+    "dur": 8.05
+   }
+  ],
+  "caption": "\"Faz por R$ 3 cada, preço de amiga?\"\n\n50 copinhos de mousse pro Réveillon a R$ 3: ingredientes R$ 70, copinhos e colheres R$ 30, gás R$ 5. Sobram R$ 45 por 3 horas (R$ 15 por hora). A R$ 5, sobrariam R$ 145.\n\n1 · Faz por R$ 3: é amiga\n2 · Cobra R$ 5 e mostra a conta\n\nO que você faria? Comenta 1 ou 2 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #mousse #precificacao #reveillon #docinhos",
+  "yt_title": "Quanto cobrar no copinho de mousse? Preço de amiga no Réveillon #shorts",
+  "teste": "A: mini-história com escolha, só na confeitaria",
+  "voz_usada": "RGymW84CSmfVugnA5tvA"
+ },
+ {
+  "id": "t58",
+  "dueAt": "2026-12-27T12:00:00-03:00",
+  "pilar": "educativo",
+  "nicho": "confeitaria",
+  "voz": "roberta",
+  "formato": "TESTE molde campeão (meta) na confeitaria: manchete + cupom + manchete + app",
+  "gancho_tipo": "pergunta com meta (\"Quantos bolos pra tirar R$ 3.000?\")",
+  "narrado": true,
+  "estilo": "claro",
+  "bg": "rosa",
+  "nicho_selo": "CONFEITARIA",
+  "music": "trilha0.m4a",
+  "scenes": [
+   {
+    "type": "headline",
+    "lines": [
+     "Quantos bolos pra tirar",
+     "*R$ 3.000* em janeiro?"
+    ],
+    "who": "ana",
+    "mood": "neutral",
+    "charTop": 640,
+    "size": 70,
+    "say": "Quantos bolos você precisa vender pra tirar três mil reais em janeiro?",
+    "voice": "voz/t58-01.mp3",
+    "words": [
+     {
+      "w": "Quantos",
+      "s": 0,
+      "e": 0.383
+     },
+     {
+      "w": "bolos",
+      "s": 0.441,
+      "e": 0.72
+     },
+     {
+      "w": "você",
+      "s": 0.755,
+      "e": 0.929
+     },
+     {
+      "w": "precisa",
+      "s": 0.975,
+      "e": 1.289
+     },
+     {
+      "w": "vender",
+      "s": 1.335,
+      "e": 1.614
+     },
+     {
+      "w": "pra",
+      "s": 1.66,
+      "e": 1.776
+     },
+     {
+      "w": "tirar",
+      "s": 1.811,
+      "e": 2.055
+     },
+     {
+      "w": "três",
+      "s": 2.136,
+      "e": 2.415
+     },
+     {
+      "w": "mil",
+      "s": 2.485,
+      "e": 2.601
+     },
+     {
+      "w": "reais",
+      "s": 2.647,
+      "e": 2.937
+     },
+     {
+      "w": "em",
+      "s": 2.995,
+      "e": 3.042
+     },
+     {
+      "w": "janeiro?",
+      "s": 3.1,
+      "e": 3.715
+     }
+    ],
+    "dur": 4.11
+   },
+   {
+    "type": "receipt",
+    "title": "1 bolo de 1,5 kg a R$ 120",
+    "kicker": "EXEMPLO · CONFEITARIA",
+    "lines": [
+     {
+      "l": "Ingredientes",
+      "v": "R$ 45,00",
+      "at": 3.321,
+      "cue": "ingredientes"
+     },
+     {
+      "l": "Gás e caixa",
+      "v": "R$ 10,00",
+      "at": 6.177,
+      "cue": "gás"
+     }
+    ],
+    "total": {
+     "l": "SOBRA",
+     "v": "R$ 65,00",
+     "tone": "good",
+     "cue": "sobram",
+     "at": 9.022
+    },
+    "say": "Bolo de um quilo e meio a cento e vinte. Ingredientes, quarenta e cinco. Gás e caixa, dez. Sobram sessenta e cinco.",
+    "voice": "voz/t58-02.mp3",
+    "words": [
+     {
+      "w": "Bolo",
+      "s": 0.244,
+      "e": 0.673
+     },
+     {
+      "w": "de",
+      "s": 0.731,
+      "e": 0.801
+     },
+     {
+      "w": "um",
+      "s": 0.859,
+      "e": 0.929
+     },
+     {
+      "w": "quilo",
+      "s": 1.01,
+      "e": 1.265
+     },
+     {
+      "w": "e",
+      "s": 1.289,
+      "e": 1.312
+     },
+     {
+      "w": "meio",
+      "s": 1.393,
+      "e": 1.683
+     },
+     {
+      "w": "a",
+      "s": 1.741,
+      "e": 1.788
+     },
+     {
+      "w": "cento",
+      "s": 1.858,
+      "e": 2.183
+     },
+     {
+      "w": "e",
+      "s": 2.206,
+      "e": 2.229
+     },
+     {
+      "w": "vinte.",
+      "s": 2.31,
+      "e": 3.053
+     },
+     {
+      "w": "Ingredientes,",
+      "s": 3.471,
+      "e": 4.702
+     },
+     {
+      "w": "quarenta",
+      "s": 4.783,
+      "e": 5.143
+     },
+     {
+      "w": "e",
+      "s": 5.166,
+      "e": 5.19
+     },
+     {
+      "w": "cinco.",
+      "s": 5.236,
+      "e": 5.84
+     },
+     {
+      "w": "Gás",
+      "s": 6.327,
+      "e": 6.838
+     },
+     {
+      "w": "e",
+      "s": 7.001,
+      "e": 7.117
+     },
+     {
+      "w": "caixa,",
+      "s": 7.187,
+      "e": 7.93
+     },
+     {
+      "w": "dez.",
+      "s": 8.162,
+      "e": 8.812
+     },
+     {
+      "w": "Sobram",
+      "s": 9.172,
+      "e": 9.509
+     },
+     {
+      "w": "sessenta",
+      "s": 9.555,
+      "e": 9.903
+     },
+     {
+      "w": "e",
+      "s": 9.927,
+      "e": 9.95
+     },
+     {
+      "w": "cinco.",
+      "s": 9.996,
+      "e": 10.542
+     }
+    ],
+    "dur": 10.77
+   },
+   {
+    "type": "headline",
+    "lines": [
+     "*47 bolos* no mês.",
+     "_12 por semana_ em janeiro."
+    ],
+    "who": "ana",
+    "mood": "shock",
+    "charTop": 640,
+    "size": 84,
+    "say": "Três mil divididos por sessenta e cinco: quarenta e sete bolos. Doze por semana, no mês mais fraco do ano.",
+    "voice": "voz/t58-03.mp3",
+    "words": [
+     {
+      "w": "Três",
+      "s": 0.081,
+      "e": 0.511
+     },
+     {
+      "w": "mil",
+      "s": 0.592,
+      "e": 0.824
+     },
+     {
+      "w": "divididos",
+      "s": 0.906,
+      "e": 1.405
+     },
+     {
+      "w": "por",
+      "s": 1.463,
+      "e": 1.567
+     },
+     {
+      "w": "sessenta",
+      "s": 1.626,
+      "e": 1.985
+     },
+     {
+      "w": "e",
+      "s": 2.009,
+      "e": 2.032
+     },
+     {
+      "w": "cinco:",
+      "s": 2.078,
+      "e": 2.658
+     },
+     {
+      "w": "quarenta",
+      "s": 2.856,
+      "e": 3.227
+     },
+     {
+      "w": "e",
+      "s": 3.25,
+      "e": 3.274
+     },
+     {
+      "w": "sete",
+      "s": 3.308,
+      "e": 3.552
+     },
+     {
+      "w": "bolos.",
+      "s": 3.599,
+      "e": 4.214
+     },
+     {
+      "w": "Doze",
+      "s": 4.446,
+      "e": 4.713
+     },
+     {
+      "w": "por",
+      "s": 4.76,
+      "e": 4.864
+     },
+     {
+      "w": "semana,",
+      "s": 4.911,
+      "e": 5.538
+     },
+     {
+      "w": "no",
+      "s": 5.7,
+      "e": 5.793
+     },
+     {
+      "w": "mês",
+      "s": 5.851,
+      "e": 6.002
+     },
+     {
+      "w": "mais",
+      "s": 6.06,
+      "e": 6.234
+     },
+     {
+      "w": "fraco",
+      "s": 6.281,
+      "e": 6.548
+     },
+     {
+      "w": "do",
+      "s": 6.582,
+      "e": 6.699
+     },
+     {
+      "w": "ano.",
+      "s": 6.757,
+      "e": 7.14
+     }
+    ],
+    "dur": 7.5
+   },
+   {
+    "type": "app",
+    "sub": "meta de janeiro",
+    "timer": 5,
+    "kicker": "EXEMPLO · CONFEITARIA",
+    "cards": [
+     {
+      "label": "1 · Bolo a R$ 120",
+      "value": "47 bolos",
+      "sub": "sobra R$ 65 cada",
+      "at": 0
+     },
+     {
+      "label": "2 · Bolo a R$ 135",
+      "value": "38 bolos",
+      "sub": "sobra R$ 80: 9 bolos a menos",
+      "tone": "good",
+      "color": "good",
+      "cue": "oitenta",
+      "at": 2.299
+     }
+    ],
+    "say": "Com o bolo a cento e trinta e cinco, sobram oitenta. Trinta e oito bolos. Nove a menos pra mesma meta.",
+    "voice": "voz/t58-04.mp3",
+    "words": [
+     {
+      "w": "Com",
+      "s": 0.209,
+      "e": 0.441
+     },
+     {
+      "w": "o",
+      "s": 0.464,
+      "e": 0.487
+     },
+     {
+      "w": "bolo",
+      "s": 0.534,
+      "e": 0.801
+     },
+     {
+      "w": "a",
+      "s": 0.836,
+      "e": 0.859
+     },
+     {
+      "w": "cento",
+      "s": 0.894,
+      "e": 1.126
+     },
+     {
+      "w": "e",
+      "s": 1.149,
+      "e": 1.172
+     },
+     {
+      "w": "trinta",
+      "s": 1.207,
+      "e": 1.486
+     },
+     {
+      "w": "e",
+      "s": 1.509,
+      "e": 1.532
+     },
+     {
+      "w": "cinco,",
+      "s": 1.567,
+      "e": 1.985
+     },
+     {
+      "w": "sobram",
+      "s": 2.02,
+      "e": 2.403
+     },
+     {
+      "w": "oitenta.",
+      "s": 2.449,
+      "e": 3.285
+     },
+     {
+      "w": "Trinta",
+      "s": 3.773,
+      "e": 4.145
+     },
+     {
+      "w": "e",
+      "s": 4.168,
+      "e": 4.191
+     },
+     {
+      "w": "oito",
+      "s": 4.226,
+      "e": 4.446
+     },
+     {
+      "w": "bolos.",
+      "s": 4.493,
+      "e": 5.155
+     },
+     {
+      "w": "Nove",
+      "s": 5.352,
+      "e": 5.654
+     },
+     {
+      "w": "a",
+      "s": 5.689,
+      "e": 5.712
+     },
+     {
+      "w": "menos",
+      "s": 5.77,
+      "e": 6.141
+     },
+     {
+      "w": "pra",
+      "s": 6.258,
+      "e": 6.42
+     },
+     {
+      "w": "mesma",
+      "s": 6.467,
+      "e": 6.722
+     },
+     {
+      "w": "meta.",
+      "s": 6.768,
+      "e": 7.279
+     }
+    ],
+    "dur": 7.76
+   },
+   {
+    "type": "end",
+    "question": "Qual é a sua *meta de janeiro*? Comenta!",
+    "say": "Qual é a sua meta pra janeiro? Comenta aqui. Curte, compartilha com quem precisa, e segue pra mais contas.",
+    "voice": "voz/t58-05.mp3",
+    "words": [
+     {
+      "w": "Qual",
+      "s": 0.331,
+      "e": 0.586
+     },
+     {
+      "w": "é",
+      "s": 0.61,
+      "e": 0.633
+     },
+     {
+      "w": "a",
+      "s": 0.691,
+      "e": 0.714
+     },
+     {
+      "w": "sua",
+      "s": 0.772,
+      "e": 0.981
+     },
+     {
+      "w": "meta",
+      "s": 1.051,
+      "e": 1.387
+     },
+     {
+      "w": "pra",
+      "s": 1.469,
+      "e": 1.98
+     },
+     {
+      "w": "janeiro?",
+      "s": 2.096,
+      "e": 2.839
+     },
+     {
+      "w": "Comenta",
+      "s": 3.001,
+      "e": 3.396
+     },
+     {
+      "w": "aqui.",
+      "s": 3.419,
+      "e": 3.849
+     },
+     {
+      "w": "Curte,",
+      "s": 4.267,
+      "e": 4.801
+     },
+     {
+      "w": "compartilha",
+      "s": 4.836,
+      "e": 5.439
+     },
+     {
+      "w": "com",
+      "s": 5.486,
+      "e": 5.602
+     },
+     {
+      "w": "quem",
+      "s": 5.648,
+      "e": 5.776
+     },
+     {
+      "w": "precisa,",
+      "s": 5.822,
+      "e": 6.496
+     },
+     {
+      "w": "e",
+      "s": 6.542,
+      "e": 6.658
+     },
+     {
+      "w": "segue",
+      "s": 6.74,
+      "e": 6.995
+     },
+     {
+      "w": "pra",
+      "s": 7.042,
+      "e": 7.158
+     },
+     {
+      "w": "mais",
+      "s": 7.204,
+      "e": 7.367
+     },
+     {
+      "w": "contas.",
+      "s": 7.436,
+      "e": 8.261
+     }
+    ],
+    "dur": 9.11
+   }
+  ],
+  "caption": "Quantos bolos pra tirar R$ 3.000 em janeiro?\n\nBolo de 1,5 kg a R$ 120: ingredientes R$ 45, gás e caixa R$ 10, sobram R$ 65. São 47 bolos no mês, uns 12 por semana. A R$ 135, sobram R$ 80: 38 bolos, 9 a menos pra mesma meta.\n\nQual é a sua meta de janeiro? Comenta 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#confeitaria #bolocaseiro #precificacao #metas #confeiteira",
+  "yt_title": "Quanto cobrar no bolo pra tirar R$ 3.000 em janeiro? #shorts",
+  "teste": "B: molde campeão (meta) na confeitaria",
+  "voz_usada": "RGymW84CSmfVugnA5tvA"
+ },
+ {
+  "id": "t59",
+  "dueAt": "2026-12-27T20:00:00-03:00",
+  "pilar": "educativo",
+  "nicho": "barbearia",
+  "voz": "victor",
+  "formato": "claro: manchete + cupom + personagem + app",
+  "gancho_tipo": "resultado com número (\"1 pomada por dia = +R$ 396\")",
+  "narrado": true,
+  "estilo": "claro",
+  "bg": "creme",
+  "nicho_selo": "BARBEARIA",
+  "music": "trilha0.m4a",
+  "scenes": [
+   {
+    "type": "headline",
+    "lines": [
+     "1 pomada por dia",
+     "= *+R$ 396* no mês."
+    ],
+    "who": "cliente",
+    "mood": "happy",
+    "charTop": 640,
+    "size": 80,
+    "say": "Uma pomada vendida por dia na barbearia. Quase quatrocentos reais a mais no mês.",
+    "voice": "voz/t59-01.mp3",
+    "words": [
+     {
+      "w": "Uma",
+      "s": 0,
+      "e": 0.221
+     },
+     {
+      "w": "pomada",
+      "s": 0.279,
+      "e": 0.766
+     },
+     {
+      "w": "vendida",
+      "s": 0.813,
+      "e": 1.242
+     },
+     {
+      "w": "por",
+      "s": 1.289,
+      "e": 1.451
+     },
+     {
+      "w": "dia",
+      "s": 1.567,
+      "e": 1.765
+     },
+     {
+      "w": "na",
+      "s": 1.811,
+      "e": 1.892
+     },
+     {
+      "w": "barbearia.",
+      "s": 1.95,
+      "e": 2.81
+     },
+     {
+      "w": "Quase",
+      "s": 3.123,
+      "e": 3.46
+     },
+     {
+      "w": "quatrocentos",
+      "s": 3.506,
+      "e": 4.214
+     },
+     {
+      "w": "reais",
+      "s": 4.284,
+      "e": 4.609
+     },
+     {
+      "w": "a",
+      "s": 4.679,
+      "e": 4.702
+     },
+     {
+      "w": "mais",
+      "s": 4.76,
+      "e": 4.957
+     },
+     {
+      "w": "no",
+      "s": 5.016,
+      "e": 5.097
+     },
+     {
+      "w": "mês.",
+      "s": 5.143,
+      "e": 5.677
+     }
+    ],
+    "dur": 5.94
+   },
+   {
+    "type": "receipt",
+    "title": "1 pomada a R$ 35",
+    "kicker": "EXEMPLO · BARBEARIA",
+    "lines": [
+     {
+      "l": "Custo da pomada",
+      "v": "−R$ 18,00",
+      "at": 2.079,
+      "cue": "custo"
+     },
+     {
+      "l": "Cartão (5%)",
+      "v": "−R$ 1,75",
+      "at": 3.879,
+      "cue": "cartão"
+     }
+    ],
+    "total": {
+     "l": "SOBRA",
+     "v": "R$ 15,25",
+     "tone": "good",
+     "cue": "sobram",
+     "at": 6.886
+    },
+    "say": "Pomada a trinta e cinco. Custo, dezoito. Cartão, um e setenta e cinco. Sobram quinze e vinte e cinco.",
+    "voice": "voz/t59-02.mp3",
+    "words": [
+     {
+      "w": "Pomada",
+      "s": 0.116,
+      "e": 0.697
+     },
+     {
+      "w": "a",
+      "s": 0.778,
+      "e": 0.836
+     },
+     {
+      "w": "trinta",
+      "s": 0.929,
+      "e": 1.254
+     },
+     {
+      "w": "e",
+      "s": 1.301,
+      "e": 1.347
+     },
+     {
+      "w": "cinco.",
+      "s": 1.382,
+      "e": 1.962
+     },
+     {
+      "w": "Custo,",
+      "s": 2.229,
+      "e": 2.833
+     },
+     {
+      "w": "dezoito.",
+      "s": 3.031,
+      "e": 3.762
+     },
+     {
+      "w": "Cartão,",
+      "s": 4.029,
+      "e": 4.819
+     },
+     {
+      "w": "um",
+      "s": 5.051,
+      "e": 5.283
+     },
+     {
+      "w": "e",
+      "s": 5.445,
+      "e": 5.562
+     },
+     {
+      "w": "setenta",
+      "s": 5.62,
+      "e": 6.072
+     },
+     {
+      "w": "e",
+      "s": 6.107,
+      "e": 6.142
+     },
+     {
+      "w": "cinco.",
+      "s": 6.177,
+      "e": 6.723
+     },
+     {
+      "w": "Sobram",
+      "s": 7.036,
+      "e": 7.512
+     },
+     {
+      "w": "quinze",
+      "s": 7.605,
+      "e": 8.034
+     },
+     {
+      "w": "e",
+      "s": 8.116,
+      "e": 8.174
+     },
+     {
+      "w": "vinte",
+      "s": 8.255,
+      "e": 8.58
+     },
+     {
+      "w": "e",
+      "s": 8.615,
+      "e": 8.638
+     },
+     {
+      "w": "cinco.",
+      "s": 8.685,
+      "e": 9.242
+     }
+    ],
+    "dur": 9.55
+   },
+   {
+    "type": "char",
+    "who": "cliente",
+    "mood": "neutral",
+    "cards": [
+     {
+      "title": "Pomada x corte",
+      "w": 720,
+      "rows": [
+       {
+        "l": "Corte de 40 min",
+        "v": "sobra R$ 35",
+        "at": 0.192,
+        "cue": "corte"
+       },
+       {
+        "l": "Pomada em 1 min",
+        "v": "sobra R$ 15,25",
+        "at": 4.151,
+        "cue": "pomada"
+       },
+       {
+        "l": "26 dias × R$ 15,25",
+        "v": "R$ 396,50",
+        "at": 9.48,
+        "cue": "dias",
+        "total": true
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "charTop": 660,
+    "cardsTop": 290,
+    "say": "Um corte de quarenta minutos deixa trinta e cinco. A pomada, em um minuto, deixa quinze e vinte e cinco. Vinte e seis dias: trezentos e noventa e seis e cinquenta.",
+    "voice": "voz/t59-03.mp3",
+    "words": [
+     {
+      "w": "Um",
+      "s": 0.156,
+      "e": 0.272
+     },
+     {
+      "w": "corte",
+      "s": 0.342,
+      "e": 0.667
+     },
+     {
+      "w": "de",
+      "s": 0.725,
+      "e": 0.794
+     },
+     {
+      "w": "quarenta",
+      "s": 0.841,
+      "e": 1.212
+     },
+     {
+      "w": "minutos",
+      "s": 1.259,
+      "e": 1.863
+     },
+     {
+      "w": "deixa",
+      "s": 2.176,
+      "e": 2.571
+     },
+     {
+      "w": "trinta",
+      "s": 2.64,
+      "e": 3.0
+     },
+     {
+      "w": "e",
+      "s": 3.047,
+      "e": 3.093
+     },
+     {
+      "w": "cinco.",
+      "s": 3.116,
+      "e": 3.778
+     },
+     {
+      "w": "A",
+      "s": 4.138,
+      "e": 4.219
+     },
+     {
+      "w": "pomada,",
+      "s": 4.301,
+      "e": 4.939
+     },
+     {
+      "w": "em",
+      "s": 5.009,
+      "e": 5.171
+     },
+     {
+      "w": "um",
+      "s": 5.288,
+      "e": 5.369
+     },
+     {
+      "w": "minuto,",
+      "s": 5.392,
+      "e": 6.042
+     },
+     {
+      "w": "deixa",
+      "s": 6.205,
+      "e": 6.53
+     },
+     {
+      "w": "quinze",
+      "s": 6.646,
+      "e": 7.133
+     },
+     {
+      "w": "e",
+      "s": 7.25,
+      "e": 7.366
+     },
+     {
+      "w": "vinte",
+      "s": 7.447,
+      "e": 7.76
+     },
+     {
+      "w": "e",
+      "s": 7.784,
+      "e": 7.807
+     },
+     {
+      "w": "cinco.",
+      "s": 7.842,
+      "e": 8.469
+     },
+     {
+      "w": "Vinte",
+      "s": 8.829,
+      "e": 9.212
+     },
+     {
+      "w": "e",
+      "s": 9.235,
+      "e": 9.258
+     },
+     {
+      "w": "seis",
+      "s": 9.328,
+      "e": 9.56
+     },
+     {
+      "w": "dias:",
+      "s": 9.63,
+      "e": 10.175
+     },
+     {
+      "w": "trezentos",
+      "s": 10.442,
+      "e": 11.151
+     },
+     {
+      "w": "e",
+      "s": 11.22,
+      "e": 11.243
+     },
+     {
+      "w": "noventa",
+      "s": 11.29,
+      "e": 11.894
+     },
+     {
+      "w": "e",
+      "s": 11.963,
+      "e": 12.079
+     },
+     {
+      "w": "seis",
+      "s": 12.161,
+      "e": 12.439
+     },
+     {
+      "w": "e",
+      "s": 12.521,
+      "e": 12.544
+     },
+     {
+      "w": "cinquenta.",
+      "s": 12.59,
+      "e": 13.414
+     }
+    ],
+    "dur": 13.72
+   },
+   {
+    "type": "app",
+    "sub": "preço do produto",
+    "timer": 5,
+    "kicker": "EXEMPLO · BARBEARIA",
+    "cards": [
+     {
+      "label": "1 · Custo da pomada",
+      "value": "R$ 18,00",
+      "sub": "+ R$ 1,75 de cartão",
+      "at": 0
+     },
+     {
+      "label": "2 · Preço com 50% de margem",
+      "value": "R$ 36,00",
+      "sub": "R$ 18 ÷ 0,50 (margem ≠ markup)",
+      "tone": "good",
+      "color": "good",
+      "cue": "trinta",
+      "at": 9.376
+     }
+    ],
+    "say": "No GPS do Preço, a margem é sobre o preço, não sobre o custo. Pra cinquenta por cento de margem, divide dezoito por meio: trinta e seis.",
+    "voice": "voz/t59-04.mp3",
+    "words": [
+     {
+      "w": "No",
+      "s": 0.157,
+      "e": 0.285
+     },
+     {
+      "w": "GPS",
+      "s": 0.343,
+      "e": 0.784
+     },
+     {
+      "w": "do",
+      "s": 0.9,
+      "e": 0.981
+     },
+     {
+      "w": "Preço,",
+      "s": 1.051,
+      "e": 1.597
+     },
+     {
+      "w": "a",
+      "s": 1.794,
+      "e": 1.875
+     },
+     {
+      "w": "margem",
+      "s": 1.957,
+      "e": 2.351
+     },
+     {
+      "w": "é",
+      "s": 2.409,
+      "e": 2.444
+     },
+     {
+      "w": "sobre",
+      "s": 2.514,
+      "e": 2.839
+     },
+     {
+      "w": "o",
+      "s": 2.874,
+      "e": 2.897
+     },
+     {
+      "w": "preço,",
+      "s": 2.955,
+      "e": 3.57
+     },
+     {
+      "w": "não",
+      "s": 3.802,
+      "e": 4.023
+     },
+     {
+      "w": "sobre",
+      "s": 4.069,
+      "e": 4.383
+     },
+     {
+      "w": "o",
+      "s": 4.406,
+      "e": 4.429
+     },
+     {
+      "w": "custo.",
+      "s": 4.487,
+      "e": 5.079
+     },
+     {
+      "w": "Pra",
+      "s": 5.393,
+      "e": 5.567
+     },
+     {
+      "w": "cinquenta",
+      "s": 5.614,
+      "e": 6.078
+     },
+     {
+      "w": "por",
+      "s": 6.124,
+      "e": 6.252
+     },
+     {
+      "w": "cento",
+      "s": 6.299,
+      "e": 6.542
+     },
+     {
+      "w": "de",
+      "s": 6.589,
+      "e": 6.647
+     },
+     {
+      "w": "margem,",
+      "s": 6.716,
+      "e": 7.227
+     },
+     {
+      "w": "divide",
+      "s": 7.39,
+      "e": 7.854
+     },
+     {
+      "w": "dezoito",
+      "s": 7.912,
+      "e": 8.446
+     },
+     {
+      "w": "por",
+      "s": 8.504,
+      "e": 8.655
+     },
+     {
+      "w": "meio:",
+      "s": 8.725,
+      "e": 9.213
+     },
+     {
+      "w": "trinta",
+      "s": 9.526,
+      "e": 9.863
+     },
+     {
+      "w": "e",
+      "s": 9.898,
+      "e": 9.921
+     },
+     {
+      "w": "seis.",
+      "s": 9.99,
+      "e": 10.548
+     }
+    ],
+    "dur": 10.91
+   },
+   {
+    "type": "end",
+    "question": "Você vende *produto* na barbearia? Comenta!",
+    "say": "Você vende produto na barbearia? Comenta sim ou não. Curte, compartilha com quem precisa, e segue pra mais contas.",
+    "voice": "voz/t59-05.mp3",
+    "words": [
+     {
+      "w": "Você",
+      "s": 0.209,
+      "e": 0.453
+     },
+     {
+      "w": "vende",
+      "s": 0.534,
+      "e": 0.766
+     },
+     {
+      "w": "produto",
+      "s": 0.812,
+      "e": 1.277
+     },
+     {
+      "w": "na",
+      "s": 1.323,
+      "e": 1.393
+     },
+     {
+      "w": "barbearia?",
+      "s": 1.451,
+      "e": 2.24
+     },
+     {
+      "w": "Comenta",
+      "s": 2.507,
+      "e": 3.042
+     },
+     {
+      "w": "sim",
+      "s": 3.123,
+      "e": 3.343
+     },
+     {
+      "w": "ou",
+      "s": 3.425,
+      "e": 3.494
+     },
+     {
+      "w": "não.",
+      "s": 3.564,
+      "e": 3.889
+     },
+     {
+      "w": "Curte,",
+      "s": 4.086,
+      "e": 4.69
+     },
+     {
+      "w": "compartilha",
+      "s": 4.829,
+      "e": 5.514
+     },
+     {
+      "w": "com",
+      "s": 5.561,
+      "e": 5.677
+     },
+     {
+      "w": "quem",
+      "s": 5.735,
+      "e": 5.874
+     },
+     {
+      "w": "precisa,",
+      "s": 5.909,
+      "e": 6.617
+     },
+     {
+      "w": "e",
+      "s": 6.71,
+      "e": 6.85
+     },
+     {
+      "w": "segue",
+      "s": 6.942,
+      "e": 7.244
+     },
+     {
+      "w": "pra",
+      "s": 7.302,
+      "e": 7.419
+     },
+     {
+      "w": "mais",
+      "s": 7.465,
+      "e": 7.651
+     },
+     {
+      "w": "contas.",
+      "s": 7.744,
+      "e": 8.545
+     }
+    ],
+    "dur": 9.37
+   }
+  ],
+  "caption": "1 pomada por dia = +R$ 396 no mês.\n\nPomada a R$ 35: custo R$ 18, cartão R$ 1,75, sobram R$ 15,25 em 1 minuto de venda. Em 26 dias, R$ 396,50. Pra 50% de margem: R$ 18 ÷ 0,50 = R$ 36 (margem é sobre o preço, não sobre o custo).\n\nVocê vende produto na barbearia? Comenta sim ou não 👇\n\nSegue o perfil pra mais contas de preço.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#barbearia #barbeiro #precificacao #pomada #revenda",
+  "yt_title": "Quanto cobrar na pomada da barbearia? +R$ 396 no mês #shorts",
+  "voz_usada": "YNOujSUmHtgN6anjqXPf"
+ }
+]

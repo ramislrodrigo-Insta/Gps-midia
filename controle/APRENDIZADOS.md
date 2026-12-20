@@ -4,6 +4,27 @@ A produção semanal acrescenta uma entrada datada no TOPO a cada domingo (ou qu
 números da semana por rede, por nicho, por formato/estilo, melhores e piores ganchos, e a decisão MANTER / TESTAR / MUDAR / PARAR.
 Nunca inventar números; dados do Buffer (`list_posts` com `includeMetrics`).
 
+## 2026-12-20 (domingo 14h40) — ciclo semanal (semana-alvo 21-27/12)
+Fonte: Buffer `list_posts` sent com `includeMetrics` (183 posts de 06/12 a 20/12; métricas do TikTok de 20/12 ~14h UTC, Instagram e YouTube de 20/12 ~06h UTC; vídeos de 19-20/12 ainda imaturos). Médias de vídeo no período: TikTok 214 views (mediana 231, n=34) · Reels 518 (mediana 221, n=33) · Shorts 42 (mediana 6,5, n=56, com duplicados).
+- **3 melhores** (mesmo vídeo somando as redes):
+  1. **Bia "Vendeu tudo, sobrou nada" Ep. 1** (entrada do Rodrigo, história com votação): Instagram **5.059** views, 3.962 alcance, 96 comentários · YouTube 1.163, 5 comentários · TikTok 237.
+  2. **t34 "Dia 23, 22h: 3 tortas pra amanhã"** (TESTE A, mini-história "comenta 1 ou 2", confeitaria): Instagram **1.257** views, 1.090 alcance, 45 curtidas, **4 comentários**, 16,1 s · TikTok 234, **12,2 s**, 11 curtidas · YouTube 10 (+6 no duplicado).
+  3. **t42 "Bolo inteiro a R$ 80 ou 16 fatias a R$ 8?"** (confeitaria, comparação com número): Instagram **1.152**, 73 curtidas, 3 salvamentos, 15,7 s · TikTok 245, 9,3 s, 22 curtidas, engajamento 9% (o maior do TikTok) · YouTube 7+4. Também forte: t40 "Make de festa a R$ 80" (salão) Instagram 924, 39 curtidas.
+- **3 piores** (14-18/12, maduros): t41 "Sobraram 15 kits de Natal" (TESTE A na loja) IG 113, 7,0 s · TT 249, **2,4 s** · YT 0+2 · t39 "Assinatura de R$ 99" (barb) IG 135 · TT 256 · YT 4+3 · t36 "20% off no Natal" (loja) IG 174 · TT 226 · YT 4+1.
+- **Testes da semana**:
+  - A (mini-história com escolha): **funcionou na confeitaria** (t34: o 2º reel automático mais visto, com comentários) e **falhou na loja** (t41, o pior). Fica só na confeitaria.
+  - B (fala de cliente no WhatsApp no frame 0): t35 barbearia IG **526** (2,4x a mediana), **21,3 s** de tempo médio (o maior entre os automáticos), 2 comentários; t38 confeitaria IG **568** (2,6x). No TikTok ficou no lote (211 e 241). **Passou: vira regra** (1-2 por semana).
+- **Por nicho no Instagram (14-19/12)**: confeitaria média 718 (n=5) · salão 924 (n=1 maduro) · barbearia 270 (n=4) · loja 144 (n=2). Loja abaixo da mediana pela 2ª semana seguida.
+- **TikTok**: segue no lote de 200-270 views em tudo (inclusive Beto Ep. 1: 267, 5,1 s, 0 comentários), mas o tempo médio subiu de 4-7 s para **6-12 s** com as histórias e as comparações.
+- **YouTube: o canal está postando cada Short 2 vezes.** A tarefa antiga "GPS · YouTube Shorts 12h e 20h" (de 24/11, ainda ativa) republica o vídeo do TikTok às 12:09 e 20:09 com shareNow, além do Short que a produção agenda às 12:00/20:00 — 13 dos 14 vídeos desta semana saíram duplicados. Desde então os Shorts caíram para 0-32 views (antes 36-256). Hipótese forte: duplicado derruba a distribuição. Depende do Rodrigo desativar a tarefa antiga (esta rotina não muda outras tarefas).
+- **Instagram estático**: posts de feed 12:30 com 1-17 views e stories com 2-11 views em 14 dias, contra 100-1.300 dos reels. Esforço alto, retorno quase zero. Proposta ao Rodrigo (cadência só muda com ele): trocar parte dos posts de feed por carrosséis com a conta do reel do dia ou reduzir.
+- **Pesquisa**: `referencias/pesquisa/` continua vazia (a tarefa de sábado rodou 19 s e não gravou arquivo; provavelmente sem o navegador do computador). Web: só relatórios gerais (TikTok Next 2026, Kwai/Forbes "do viral ao seriado", Meio & Mensagem). Datas da semana: véspera e dia de Natal, pós-Natal, encomendas de Réveillon, reajuste de janeiro. Nenhum número de outros perfis usado.
+- **MANTER**: 14 vídeos narrados, estilo claro; fala de cliente (t47 e t55); comparação com número e pergunta de dinheiro; "quanto cobrar" no título do Short; Barbearia do Beto (Ep. 1 passou do limite de 230 views no TikTok).
+- **TESTAR (2 variáveis)**: (A) mini-história "comenta 1 ou 2" **só na confeitaria** (t48 22/12 12h, t57 26/12 20h); (B) **molde campeão de meta na confeitaria** ("Quantos bolos pra tirar R$ 3.000 em janeiro?", t58 27/12 12h; o molde fez 1.380 no TikTok na barbearia e 1.131 no Instagram na loja).
+- **MUDAR**: mix 21-27/12 = confeitaria **7** (+1) · barbearia 4 · salão **2** · loja **1** (−1). Beto Ep. 2 sem votos no Ep. 1: a produção escolheu a opção 3 (combo).
+- **PARAR**: mini-história fora da confeitaria; loja com 2 vídeos por semana (volta a 2 se o t52 passar da mediana).
+- Produção desta rodada: t46-t59 (14 vídeos, todos narrados: Roberta 7, Victor 5, Viviane 2), Beto Ep. 2, 7 stories de 3 telas, 7 posts de feed. Nenhum vídeo novo em `producao/entrada/`.
+
 ## 2026-12-18 (sexta) — YouTube · série Ana
 Fonte: Buffer `list_posts` sent do canal YouTube, 24/11-18/12, com `includeMetrics` (75 posts; vídeos de 16-18/12 ainda imaturos).
 - Episódios da Ana: ep1 48 · ep2 20 · ep3 45 · ep4 36 · ep5 (panetone) 20 · ep6 (bolo de pote no app, 3 dias) 5. Mediana 28, média 29. Shorts comuns desde 24/11 (n=68): **mediana 16**, média 46 (puxada pela Bia ep. 1, 1.163). A série segue acima da mediana dos comuns, mas **caindo a cada episódio desde o ep3** e 0 comentários em 6 episódios.

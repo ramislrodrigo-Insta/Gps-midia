@@ -10,6 +10,19 @@
    "Sobe pra R$ 40",
    "Fica nos R$ 30 e cria um combo"
   ],
+  "escolhida": "3 (sem comentários no TikTok nem no YouTube até 20/12; a produção escolheu)"
+ },
+ {
+  "ep": 2,
+  "titulo": "O combo",
+  "id": "beto02",
+  "youtube": "2026-12-23 18:00",
+  "tiktok": "2026-12-26 09:00",
+  "opcoes": [
+   "Copia: corte grátis pro amigo",
+   "Ignora e segue com o combo",
+   "Barba grátis pro amigo no combo"
+  ],
   "escolhida": null
  }
 ]
