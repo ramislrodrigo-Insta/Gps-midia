@@ -1,0 +1,547 @@
+{
+ "items": [
+  {
+   "out": "stories/s21",
+   "kind": "story",
+   "slides": [
+    {
+     "t": "story",
+     "kicker": "pergunta do dia",
+     "title": "Quanto você cobra no *quilo da rabanada*?",
+     "body": "Responde no direct 👇",
+     "size": 104
+    },
+    {
+     "t": "story",
+     "kicker": "hoje 12h no reel",
+     "title": "Rabanada a *R$ 45* o quilo?",
+     "body": "pode estar dando prejuízo.\n\nÀs 20h: corte dia 24 às 20h, mesmo preço?",
+     "size": 100
+    },
+    {
+     "t": "story",
+     "title": "Segue e ativa *o sininho*",
+     "body": "Toda semana tem conta de preço\npra confeitaria, barbearia e salão.",
+     "end": "Segue o perfil",
+     "size": 112
+    }
+   ]
+  },
+  {
+   "out": "stories/s22",
+   "kind": "story",
+   "slides": [
+    {
+     "t": "story",
+     "kicker": "pergunta do dia",
+     "title": "Já virou a noite *por encomenda*?",
+     "body": "Responde no direct 👇",
+     "size": 104
+    },
+    {
+     "t": "story",
+     "kicker": "hoje 12h no reel",
+     "title": "Só *1 tarde livre*: qual pedido?",
+     "body": "bolo de R$ 220 ou 40 brownies. Você escolhe.\n\nÀs 20h: escova a R$ 50 no dia 23.",
+     "size": 100
+    },
+    {
+     "t": "story",
+     "title": "Manda *CONTA* no direct",
+     "body": "Eu te mostro onde a conta\ncostuma vazar.",
+     "end": "Segue o perfil",
+     "size": 112
+    }
+   ]
+  },
+  {
+   "out": "stories/s23",
+   "kind": "story",
+   "slides": [
+    {
+     "t": "story",
+     "kicker": "pergunta do dia",
+     "title": "Vai fazer *bolo gelado* no Ano Novo?",
+     "body": "Responde no direct 👇",
+     "size": 104
+    },
+    {
+     "t": "story",
+     "kicker": "hoje 12h no reel",
+     "title": "Bolo gelado a *R$ 60*?",
+     "body": "sobram R$ 3.\n\nÀs 20h: dezembro 280 cortes, janeiro 190.",
+     "size": 100
+    },
+    {
+     "t": "story",
+     "title": "Salva e *compartilha*",
+     "body": "Manda pra quem cobra no chute.",
+     "end": "Segue o perfil",
+     "size": 112
+    }
+   ]
+  },
+  {
+   "out": "stories/s24",
+   "kind": "story",
+   "slides": [
+    {
+     "t": "story",
+     "kicker": "pergunta do dia",
+     "title": "Vendeu bem *no Natal*?",
+     "body": "Responde no direct 👇",
+     "size": 104
+    },
+    {
+     "t": "story",
+     "kicker": "hoje 12h no reel",
+     "title": "Vendeu *R$ 6.000*. Quanto é seu?",
+     "body": "a conta da reposição.\n\nÀs 20h: o Natal inteiro na cozinha por R$ 12 a hora.",
+     "size": 100
+    },
+    {
+     "t": "story",
+     "title": "Segue e ativa *o sininho*",
+     "body": "Toda semana tem conta de preço\npra confeitaria, barbearia e salão.",
+     "end": "Segue o perfil",
+     "size": 112
+    }
+   ]
+  },
+  {
+   "out": "stories/s25",
+   "kind": "story",
+   "slides": [
+    {
+     "t": "story",
+     "kicker": "pergunta do dia",
+     "title": "Feliz Natal! 🎄 Você *trabalhou hoje*?",
+     "body": "Responde no direct 👇",
+     "size": 104
+    },
+    {
+     "t": "story",
+     "kicker": "hoje 12h no reel",
+     "title": "Pão de mel a *R$ 4*?",
+     "body": "sobram 10 centavos.\n\nÀs 20h: vai subir o preço em janeiro?",
+     "size": 100
+    },
+    {
+     "t": "story",
+     "title": "Manda *CONTA* no direct",
+     "body": "Eu te mostro onde a conta\ncostuma vazar.",
+     "end": "Segue o perfil",
+     "size": 112
+    }
+   ]
+  },
+  {
+   "out": "stories/s26",
+   "kind": "story",
+   "slides": [
+    {
+     "t": "story",
+     "kicker": "pergunta do dia",
+     "title": "Você aceita *parcelar*?",
+     "body": "Responde no direct 👇",
+     "size": 104
+    },
+    {
+     "t": "story",
+     "kicker": "hoje 12h no reel",
+     "title": "Progressiva em *3x sem juros*?",
+     "body": "os juros ficam com você.\n\nÀs 20h: 50 copinhos a preço de amiga.",
+     "size": 100
+    },
+    {
+     "t": "story",
+     "title": "Salva e *compartilha*",
+     "body": "Manda pra quem cobra no chute.",
+     "end": "Segue o perfil",
+     "size": 112
+    }
+   ]
+  },
+  {
+   "out": "stories/s27",
+   "kind": "story",
+   "slides": [
+    {
+     "t": "story",
+     "kicker": "pergunta do dia",
+     "title": "Qual é a sua *meta de janeiro*?",
+     "body": "Responde no direct 👇",
+     "size": 104
+    },
+    {
+     "t": "story",
+     "kicker": "hoje 12h no reel",
+     "title": "Quantos bolos pra *R$ 3.000*?",
+     "body": "a conta da meta.\n\nÀs 20h: 1 pomada por dia = +R$ 396.",
+     "size": 100
+    },
+    {
+     "t": "story",
+     "title": "Segue e ativa *o sininho*",
+     "body": "Toda semana tem conta de preço\npra confeitaria, barbearia e salão.",
+     "end": "Segue o perfil",
+     "size": 112
+    }
+   ]
+  },
+  {
+   "out": "posts/p21",
+   "kind": "post",
+   "slides": [
+    {
+     "t": "cover",
+     "title": "Rabanada: *a conta* do quilo",
+     "sub": "antes de fechar as encomendas da ceia",
+     "size": 108
+    },
+    {
+     "t": "rows",
+     "title": "1 kg de rabanada",
+     "sub": "pão, leite, ovos e leite condensado",
+     "rows": [
+      {
+       "l": "Ingredientes",
+       "v": "R$ 22"
+      },
+      {
+       "l": "Gás e embalagem",
+       "v": "R$ 5"
+      },
+      {
+       "l": "1 hora sua",
+       "v": "R$ 20"
+      },
+      {
+       "l": "Custo",
+       "v": "R$ 47",
+       "total": true
+      }
+     ],
+     "ex": true
+    },
+    {
+     "t": "text",
+     "title": "A R$ 45: _−R$ 2_ por quilo",
+     "body": "Em 20 kg na semana do Natal,\nR$ 40 a menos.",
+     "size": 92
+    },
+    {
+     "t": "rows",
+     "title": "Com 30% de lucro",
+     "sub": "R$ 47 ÷ 0,70",
+     "rows": [
+      {
+       "l": "Preço do quilo",
+       "v": "R$ 67,14"
+      },
+      {
+       "l": "Lucro por quilo",
+       "v": "R$ 20,14",
+       "tone": "good",
+       "total": true
+      }
+     ],
+     "ex": true
+    },
+    {
+     "t": "cta",
+     "title": "Comenta *RABANADA*",
+     "body": "e diz quanto você cobra no quilo."
+    }
+   ]
+  },
+  {
+   "out": "posts/p22",
+   "kind": "post",
+   "slides": [
+    {
+     "t": "table",
+     "title": "Fim de ano *com 30% de lucro*",
+     "sub": "já com a sua hora a R$ 20",
+     "head": [
+      "produto",
+      "custo",
+      "preço"
+     ],
+     "rows": [
+      [
+       "Rabanada (kg)",
+       "R$ 47,00",
+       "R$ 67,14"
+      ],
+      [
+       "Bolo gelado",
+       "R$ 57,00",
+       "R$ 81,43"
+      ],
+      [
+       "Pão de mel",
+       "R$ 3,90",
+       "R$ 5,57"
+      ],
+      [
+       "Copinho de mousse",
+       "R$ 3,30",
+       "R$ 4,71"
+      ],
+      [
+       "Brownie",
+       "R$ 5,00",
+       "R$ 7,14"
+      ]
+     ],
+     "note": "preço = custo ÷ (1 − *0,30*)",
+     "size": 80,
+     "ex": true
+    }
+   ]
+  },
+  {
+   "out": "posts/p23",
+   "kind": "post",
+   "slides": [
+    {
+     "t": "cover",
+     "title": "Duas encomendas, *1 tarde*: qual aceitar?",
+     "sub": "a conta por hora decide",
+     "size": 100
+    },
+    {
+     "t": "rows",
+     "title": "1 · Bolo de 3 kg",
+     "sub": "R$ 220, com entrega",
+     "rows": [
+      {
+       "l": "Ingredientes",
+       "v": "R$ 80"
+      },
+      {
+       "l": "Caixa e gás",
+       "v": "R$ 15"
+      },
+      {
+       "l": "Sobra em 5 horas",
+       "v": "R$ 125",
+       "total": true
+      }
+     ],
+     "ex": true
+    },
+    {
+     "t": "rows",
+     "title": "2 · 40 brownies",
+     "sub": "R$ 6 cada, cliente busca",
+     "rows": [
+      {
+       "l": "Ingredientes",
+       "v": "R$ 75"
+      },
+      {
+       "l": "Embalagens",
+       "v": "R$ 40"
+      },
+      {
+       "l": "Gás",
+       "v": "R$ 5"
+      },
+      {
+       "l": "Sobra em 4 horas",
+       "v": "R$ 120",
+       "total": true
+      }
+     ],
+     "ex": true
+    },
+    {
+     "t": "text",
+     "title": "Bolo: *R$ 25/h* · Brownies: *R$ 30/h*",
+     "body": "Quem fatura mais nem sempre\npaga melhor a sua hora.",
+     "size": 84
+    },
+    {
+     "t": "cta",
+     "title": "Comenta *1 ou 2*",
+     "body": "qual você aceitaria?"
+    }
+   ]
+  },
+  {
+   "out": "posts/p24",
+   "kind": "post",
+   "slides": [
+    {
+     "t": "quote",
+     "who": "neste Natal:",
+     "title": "“Preço baixo não é presente.”",
+     "sub": "É desconto no seu salário.\nFeliz Natal! 🎄",
+     "mark": false,
+     "size": 100
+    }
+   ]
+  },
+  {
+   "out": "posts/p25",
+   "kind": "post",
+   "slides": [
+    {
+     "t": "rows",
+     "title": "Reajuste: quantos clientes *você pode perder*?",
+     "sub": "corte de R$ 40 pra R$ 45, custo de R$ 8",
+     "rows": [
+      {
+       "l": "Hoje: 200 × R$ 32",
+       "v": "R$ 6.400"
+      },
+      {
+       "l": "A R$ 45: sobra por corte",
+       "v": "R$ 37"
+      },
+      {
+       "l": "Cortes pra empatar",
+       "v": "173"
+      },
+      {
+       "l": "Pode perder e ganhar igual",
+       "v": "27 clientes",
+       "tone": "good",
+       "total": true
+      }
+     ],
+     "ex": true
+    }
+   ]
+  },
+  {
+   "out": "posts/p26",
+   "kind": "post",
+   "slides": [
+    {
+     "t": "cover",
+     "title": "3x sem juros: *quem paga* os juros?",
+     "sub": "a conta da progressiva parcelada",
+     "size": 104
+    },
+    {
+     "t": "rows",
+     "title": "Progressiva de R$ 200",
+     "sub": "taxa de exemplo do 3x: 9,9%",
+     "rows": [
+      {
+       "l": "Produto",
+       "v": "R$ 45"
+      },
+      {
+       "l": "Taxa do 3x",
+       "v": "R$ 19,80"
+      },
+      {
+       "l": "Sobra",
+       "v": "R$ 135,20",
+       "tone": "bad",
+       "total": true
+      }
+     ],
+     "ex": true
+    },
+    {
+     "t": "text",
+     "title": "No Pix, sobram *R$ 155*",
+     "body": "10 progressivas parceladas:\n_R$ 198_ pra maquininha.",
+     "size": 92
+    },
+    {
+     "t": "rows",
+     "title": "Preço no 3x",
+     "sub": "R$ 200 ÷ (1 − 0,099)",
+     "rows": [
+      {
+       "l": "Pix",
+       "v": "R$ 200,00"
+      },
+      {
+       "l": "3x",
+       "v": "R$ 221,98",
+       "tone": "good",
+       "total": true
+      }
+     ],
+     "ex": true
+    },
+    {
+     "t": "cta",
+     "title": "Comenta *PARCELADO*",
+     "body": "se você cobra diferente no cartão."
+    }
+   ]
+  },
+  {
+   "out": "posts/p27",
+   "kind": "post",
+   "slides": [
+    {
+     "t": "cover",
+     "title": "Meta de janeiro: *R$ 3.000*",
+     "sub": "quantos bolos você precisa vender?",
+     "size": 104
+    },
+    {
+     "t": "rows",
+     "title": "Bolo de 1,5 kg a R$ 120",
+     "rows": [
+      {
+       "l": "Ingredientes",
+       "v": "R$ 45"
+      },
+      {
+       "l": "Gás e caixa",
+       "v": "R$ 10"
+      },
+      {
+       "l": "Sobra",
+       "v": "R$ 65",
+       "total": true
+      }
+     ],
+     "ex": true
+    },
+    {
+     "t": "text",
+     "title": "*47 bolos* no mês",
+     "body": "uns 12 por semana,\nno mês mais fraco do ano.",
+     "size": 96
+    },
+    {
+     "t": "rows",
+     "title": "A R$ 135",
+     "rows": [
+      {
+       "l": "Sobra por bolo",
+       "v": "R$ 80"
+      },
+      {
+       "l": "Bolos pra meta",
+       "v": "38"
+      },
+      {
+       "l": "Bolos a menos",
+       "v": "9",
+       "tone": "good",
+       "total": true
+      }
+     ],
+     "ex": true
+    },
+    {
+     "t": "cta",
+     "title": "Comenta *META*",
+     "body": "e diz quanto quer tirar em janeiro."
+    }
+   ]
+  }
+ ]
+}
