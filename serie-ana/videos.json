@@ -5824,5 +5824,1289 @@
   "buffer_post_id": "6b259c3c025ce1998cb6d03d",
   "enviado_em": "2026-12-18T17:49-03:00",
   "agendado_para": "2026-12-19T18:00-03:00"
+ },
+ {
+  "id": "ana-ep08",
+  "series": "Ana Confeiteira · Ep. 8",
+  "handle": " ",
+  "music": "trilha2.m4a",
+  "narrado": true,
+  "estilo": "claro",
+  "bg": "creme",
+  "nicho_selo": "CONFEITARIA",
+  "aviso": "Ana Confeiteira · Ep. 8 · Valores de exemplo",
+  "title": "Empresa pediu 15% de desconto em 50 cestas de Natal: quanto cobrar? #shorts",
+  "data": "2026-12-22",
+  "scenes": [
+   {
+    "type": "headline",
+    "lines": [
+     "*50 cestas*",
+     "de Natal e um",
+     "pedido: _15% OFF?_"
+    ],
+    "who": "ana",
+    "mood": "neutral",
+    "moods": [
+     {
+      "mood": "neutral",
+      "at": 0
+     },
+     {
+      "mood": "shock",
+      "cue": "pediu"
+     }
+    ],
+    "charTop": 700,
+    "size": 84,
+    "stickers": [
+     {
+      "text": "🧺 50 cestas",
+      "color": "y",
+      "top": 600,
+      "rot": -5,
+      "cue": "cinquenta"
+     },
+     {
+      "text": "15% OFF? 😬",
+      "color": "pink",
+      "top": 1020,
+      "rot": 5,
+      "cue": "quinze"
+     }
+    ],
+    "say": "Uma empresa encomendou cinquenta cestas de Natal com a Ana. E pediu quinze por cento de desconto.",
+    "voice": "voz/ep08-01.mp3",
+    "dur": 6.51,
+    "words": [
+     {
+      "w": "Uma",
+      "s": 0.39,
+      "e": 0.59
+     },
+     {
+      "w": "empresa",
+      "s": 0.61,
+      "e": 1.03
+     },
+     {
+      "w": "encomendou",
+      "s": 1.05,
+      "e": 1.65
+     },
+     {
+      "w": "cinquenta",
+      "s": 1.67,
+      "e": 2.2
+     },
+     {
+      "w": "cestas",
+      "s": 2.22,
+      "e": 2.59
+     },
+     {
+      "w": "de",
+      "s": 2.61,
+      "e": 2.76
+     },
+     {
+      "w": "Natal",
+      "s": 2.78,
+      "e": 3.09
+     },
+     {
+      "w": "com",
+      "s": 3.11,
+      "e": 3.32
+     },
+     {
+      "w": "a",
+      "s": 3.34,
+      "e": 3.43
+     },
+     {
+      "w": "Ana.",
+      "s": 3.45,
+      "e": 3.71
+     },
+     {
+      "w": "E",
+      "s": 3.94,
+      "e": 4.04
+     },
+     {
+      "w": "pediu",
+      "s": 4.06,
+      "e": 4.38
+     },
+     {
+      "w": "quinze",
+      "s": 4.4,
+      "e": 4.78
+     },
+     {
+      "w": "por",
+      "s": 4.8,
+      "e": 5.01
+     },
+     {
+      "w": "cento",
+      "s": 5.03,
+      "e": 5.35
+     },
+     {
+      "w": "de",
+      "s": 5.37,
+      "e": 5.52
+     },
+     {
+      "w": "desconto.",
+      "s": 5.54,
+      "e": 6.09
+     }
+    ]
+   },
+   {
+    "type": "chat",
+    "name": "Empresa · cestas de Natal",
+    "avatar": "🏢",
+    "input": false,
+    "msgs": [
+     {
+      "text": "São *50 cestas*, faz um precinho? 🙏",
+      "me": false,
+      "time": "10:12",
+      "cue": "são"
+     },
+     {
+      "text": "Deixa eu *fazer a conta* 🧮",
+      "me": true,
+      "time": "10:14",
+      "cue": "deixa"
+     }
+    ],
+    "say": "São cinquenta cestas, faz um precinho? A Ana respondeu: deixa eu fazer a conta.",
+    "voice": "voz/ep08-02.mp3",
+    "dur": 5.31,
+    "words": [
+     {
+      "w": "São",
+      "s": 0.0,
+      "e": 0.19
+     },
+     {
+      "w": "cinquenta",
+      "s": 0.21,
+      "e": 0.73
+     },
+     {
+      "w": "cestas,",
+      "s": 0.75,
+      "e": 1.16
+     },
+     {
+      "w": "faz",
+      "s": 1.18,
+      "e": 1.37
+     },
+     {
+      "w": "um",
+      "s": 1.39,
+      "e": 1.53
+     },
+     {
+      "w": "precinho?",
+      "s": 1.55,
+      "e": 2.07
+     },
+     {
+      "w": "A",
+      "s": 2.09,
+      "e": 2.17
+     },
+     {
+      "w": "Ana",
+      "s": 2.19,
+      "e": 2.73
+     },
+     {
+      "w": "respondeu:",
+      "s": 2.75,
+      "e": 3.32
+     },
+     {
+      "w": "deixa",
+      "s": 3.34,
+      "e": 3.93
+     },
+     {
+      "w": "eu",
+      "s": 3.95,
+      "e": 4.09
+     },
+     {
+      "w": "fazer",
+      "s": 4.11,
+      "e": 4.41
+     },
+     {
+      "w": "a",
+      "s": 4.43,
+      "e": 4.52
+     },
+     {
+      "w": "conta.",
+      "s": 4.54,
+      "e": 4.89
+     }
+    ]
+   },
+   {
+    "type": "receipt",
+    "title": "1 cesta de Natal",
+    "kicker": "PREÇO NORMAL",
+    "lines": [
+     {
+      "l": "Itens",
+      "v": "R$ 45",
+      "cue": "itens"
+     },
+     {
+      "l": "Cesta + laço",
+      "v": "R$ 12",
+      "cue": "laço"
+     },
+     {
+      "l": "1 hora de montagem",
+      "v": "R$ 15",
+      "cue": "montagem"
+     },
+     {
+      "l": "Custo",
+      "v": "R$ 72",
+      "tone": "bad",
+      "cue": "custo"
+     }
+    ],
+    "total": {
+     "l": "PREÇO",
+     "v": "R$ 90",
+     "cue": "normal"
+    },
+    "say": "Uma cesta: itens, quarenta e cinco reais. Cesta e laço, doze. Uma hora de montagem, quinze. Custo, setenta e dois. Preço normal, noventa.",
+    "voice": "voz/ep08-03.mp3",
+    "dur": 11.4,
+    "words": [
+     {
+      "w": "Uma",
+      "s": 0.0,
+      "e": 0.26
+     },
+     {
+      "w": "cesta:",
+      "s": 0.28,
+      "e": 0.74
+     },
+     {
+      "w": "itens,",
+      "s": 0.76,
+      "e": 1.53
+     },
+     {
+      "w": "quarenta",
+      "s": 1.55,
+      "e": 2.16
+     },
+     {
+      "w": "e",
+      "s": 2.18,
+      "e": 2.29
+     },
+     {
+      "w": "cinco",
+      "s": 2.31,
+      "e": 2.71
+     },
+     {
+      "w": "reais.",
+      "s": 2.73,
+      "e": 3.44
+     },
+     {
+      "w": "Cesta",
+      "s": 3.46,
+      "e": 3.85
+     },
+     {
+      "w": "e",
+      "s": 3.87,
+      "e": 3.99
+     },
+     {
+      "w": "laço,",
+      "s": 4.01,
+      "e": 4.41
+     },
+     {
+      "w": "doze.",
+      "s": 4.43,
+      "e": 4.82
+     },
+     {
+      "w": "Uma",
+      "s": 4.84,
+      "e": 5.4
+     },
+     {
+      "w": "hora",
+      "s": 5.42,
+      "e": 5.75
+     },
+     {
+      "w": "de",
+      "s": 5.77,
+      "e": 5.96
+     },
+     {
+      "w": "montagem,",
+      "s": 5.98,
+      "e": 6.65
+     },
+     {
+      "w": "quinze.",
+      "s": 6.67,
+      "e": 7.53
+     },
+     {
+      "w": "Custo,",
+      "s": 7.55,
+      "e": 8.01
+     },
+     {
+      "w": "setenta",
+      "s": 8.03,
+      "e": 8.56
+     },
+     {
+      "w": "e",
+      "s": 8.58,
+      "e": 8.7
+     },
+     {
+      "w": "dois.",
+      "s": 8.72,
+      "e": 9.38
+     },
+     {
+      "w": "Preço",
+      "s": 9.4,
+      "e": 9.8
+     },
+     {
+      "w": "normal,",
+      "s": 9.82,
+      "e": 10.35
+     },
+     {
+      "w": "noventa.",
+      "s": 10.37,
+      "e": 10.98
+     }
+    ]
+   },
+   {
+    "type": "receipt",
+    "title": "Com 15% de desconto",
+    "kicker": "CADA CESTA",
+    "lines": [
+     {
+      "l": "Preço normal",
+      "v": "R$ 90",
+      "at": 0.1
+     },
+     {
+      "l": "− 15%",
+      "v": "R$ 76,50",
+      "tone": "bad",
+      "cue": "setenta"
+     },
+     {
+      "l": "Custo",
+      "v": "− R$ 72",
+      "cue": "sobrariam"
+     }
+    ],
+    "total": {
+     "l": "SOBRA",
+     "v": "R$ 4,50",
+     "tone": "bad",
+     "cue": "quatro"
+    },
+    "stickers": [
+     {
+      "text": "só isso? 😳",
+      "color": "red",
+      "top": 1010,
+      "rot": -5,
+      "cue": "quatro"
+     }
+    ],
+    "say": "Com quinze por cento de desconto, a cesta cairia para setenta e seis e cinquenta. Sobrariam só quatro e cinquenta por cesta.",
+    "voice": "voz/ep08-04.mp3",
+    "dur": 7.9,
+    "words": [
+     {
+      "w": "Com",
+      "s": 0.0,
+      "e": 0.21
+     },
+     {
+      "w": "quinze",
+      "s": 0.23,
+      "e": 0.62
+     },
+     {
+      "w": "por",
+      "s": 0.64,
+      "e": 0.85
+     },
+     {
+      "w": "cento",
+      "s": 0.87,
+      "e": 1.19
+     },
+     {
+      "w": "de",
+      "s": 1.21,
+      "e": 1.37
+     },
+     {
+      "w": "desconto,",
+      "s": 1.39,
+      "e": 1.95
+     },
+     {
+      "w": "a",
+      "s": 1.97,
+      "e": 2.06
+     },
+     {
+      "w": "cesta",
+      "s": 2.08,
+      "e": 2.41
+     },
+     {
+      "w": "cairia",
+      "s": 2.43,
+      "e": 2.81
+     },
+     {
+      "w": "para",
+      "s": 2.83,
+      "e": 3.1
+     },
+     {
+      "w": "setenta",
+      "s": 3.12,
+      "e": 3.57
+     },
+     {
+      "w": "e",
+      "s": 3.59,
+      "e": 3.68
+     },
+     {
+      "w": "seis",
+      "s": 3.7,
+      "e": 3.97
+     },
+     {
+      "w": "e",
+      "s": 3.99,
+      "e": 4.09
+     },
+     {
+      "w": "cinquenta.",
+      "s": 4.11,
+      "e": 4.99
+     },
+     {
+      "w": "Sobrariam",
+      "s": 5.01,
+      "e": 5.57
+     },
+     {
+      "w": "só",
+      "s": 5.59,
+      "e": 5.74
+     },
+     {
+      "w": "quatro",
+      "s": 5.76,
+      "e": 6.15
+     },
+     {
+      "w": "e",
+      "s": 6.17,
+      "e": 6.26
+     },
+     {
+      "w": "cinquenta",
+      "s": 6.28,
+      "e": 6.84
+     },
+     {
+      "w": "por",
+      "s": 6.86,
+      "e": 7.07
+     },
+     {
+      "w": "cesta.",
+      "s": 7.09,
+      "e": 7.48
+     }
+    ]
+   },
+   {
+    "type": "char",
+    "who": "ana",
+    "mood": "neutral",
+    "moods": [
+     {
+      "mood": "happy",
+      "cue": "série"
+     }
+    ],
+    "charTop": 700,
+    "cardsTop": 290,
+    "cards": [
+     {
+      "title": "🧺 1 por vez",
+      "w": 440,
+      "cue": "quantidade",
+      "rows": [
+       {
+        "l": "Tempo",
+        "v": "1 hora",
+        "tone": "bad",
+        "cue": "hora"
+       }
+      ]
+     },
+     {
+      "title": "🧺🧺🧺 Em série",
+      "w": 440,
+      "border": "good",
+      "cue": "série",
+      "rows": [
+       {
+        "l": "Tempo",
+        "v": "½ hora",
+        "tone": "good",
+        "cue": "meia"
+       }
+      ]
+     }
+    ],
+    "stickers": [
+     {
+      "text": "monta em série ⚡",
+      "color": "y",
+      "top": 620,
+      "rot": -4,
+      "cue": "monta"
+     }
+    ],
+    "say": "Mas em grande quantidade uma coisa muda: ela monta em série. O tempo por cesta cai de uma hora para meia hora.",
+    "voice": "voz/ep08-05.mp3",
+    "dur": 7.95,
+    "words": [
+     {
+      "w": "Mas",
+      "s": 0.0,
+      "e": 0.21
+     },
+     {
+      "w": "em",
+      "s": 0.23,
+      "e": 0.39
+     },
+     {
+      "w": "grande",
+      "s": 0.41,
+      "e": 0.8
+     },
+     {
+      "w": "quantidade",
+      "s": 0.82,
+      "e": 1.45
+     },
+     {
+      "w": "uma",
+      "s": 1.47,
+      "e": 1.68
+     },
+     {
+      "w": "coisa",
+      "s": 1.7,
+      "e": 2.03
+     },
+     {
+      "w": "muda:",
+      "s": 2.05,
+      "e": 2.38
+     },
+     {
+      "w": "ela",
+      "s": 2.65,
+      "e": 2.88
+     },
+     {
+      "w": "monta",
+      "s": 2.9,
+      "e": 3.24
+     },
+     {
+      "w": "em",
+      "s": 3.26,
+      "e": 3.43
+     },
+     {
+      "w": "série.",
+      "s": 3.45,
+      "e": 3.86
+     },
+     {
+      "w": "O",
+      "s": 4.14,
+      "e": 4.26
+     },
+     {
+      "w": "tempo",
+      "s": 4.28,
+      "e": 4.67
+     },
+     {
+      "w": "por",
+      "s": 4.69,
+      "e": 4.94
+     },
+     {
+      "w": "cesta",
+      "s": 4.96,
+      "e": 5.35
+     },
+     {
+      "w": "cai",
+      "s": 5.37,
+      "e": 5.62
+     },
+     {
+      "w": "de",
+      "s": 5.64,
+      "e": 5.83
+     },
+     {
+      "w": "uma",
+      "s": 5.85,
+      "e": 6.1
+     },
+     {
+      "w": "hora",
+      "s": 6.12,
+      "e": 6.44
+     },
+     {
+      "w": "para",
+      "s": 6.46,
+      "e": 6.78
+     },
+     {
+      "w": "meia",
+      "s": 6.8,
+      "e": 7.12
+     },
+     {
+      "w": "hora.",
+      "s": 7.14,
+      "e": 7.53
+     }
+    ]
+   },
+   {
+    "type": "receipt",
+    "title": "Custo no lote",
+    "kicker": "50 CESTAS",
+    "lines": [
+     {
+      "l": "Itens",
+      "v": "R$ 45",
+      "at": 0.1
+     },
+     {
+      "l": "Cesta + laço",
+      "v": "R$ 12",
+      "at": 0.3
+     },
+     {
+      "l": "½ hora de montagem",
+      "v": "R$ 7,50",
+      "tone": "good",
+      "at": 0.5
+     },
+     {
+      "l": "Custo do lote",
+      "v": "R$ 64,50",
+      "cue": "sessenta"
+     },
+     {
+      "l": "Com lucro",
+      "v": "÷ 0,8",
+      "cue": "mínimo"
+     }
+    ],
+    "total": {
+     "l": "MÍNIMO",
+     "v": "R$ 80,63",
+     "tone": "good",
+     "cue": "oitenta"
+    },
+    "say": "Com o custo do lote, sessenta e quatro e cinquenta, o preço mínimo com lucro é oitenta reais e sessenta e três.",
+    "voice": "voz/ep08-06.mp3",
+    "dur": 7.14,
+    "words": [
+     {
+      "w": "Com",
+      "s": 0.0,
+      "e": 0.21
+     },
+     {
+      "w": "o",
+      "s": 0.23,
+      "e": 0.33
+     },
+     {
+      "w": "custo",
+      "s": 0.35,
+      "e": 0.68
+     },
+     {
+      "w": "do",
+      "s": 0.7,
+      "e": 0.86
+     },
+     {
+      "w": "lote,",
+      "s": 0.88,
+      "e": 1.21
+     },
+     {
+      "w": "sessenta",
+      "s": 1.23,
+      "e": 1.73
+     },
+     {
+      "w": "e",
+      "s": 1.75,
+      "e": 1.85
+     },
+     {
+      "w": "quatro",
+      "s": 1.87,
+      "e": 2.26
+     },
+     {
+      "w": "e",
+      "s": 2.28,
+      "e": 2.37
+     },
+     {
+      "w": "cinquenta,",
+      "s": 2.39,
+      "e": 3.21
+     },
+     {
+      "w": "o",
+      "s": 3.23,
+      "e": 3.33
+     },
+     {
+      "w": "preço",
+      "s": 3.35,
+      "e": 3.68
+     },
+     {
+      "w": "mínimo",
+      "s": 3.7,
+      "e": 4.09
+     },
+     {
+      "w": "com",
+      "s": 4.11,
+      "e": 4.32
+     },
+     {
+      "w": "lucro",
+      "s": 4.34,
+      "e": 4.68
+     },
+     {
+      "w": "é",
+      "s": 4.7,
+      "e": 4.79
+     },
+     {
+      "w": "oitenta",
+      "s": 4.81,
+      "e": 5.26
+     },
+     {
+      "w": "reais",
+      "s": 5.28,
+      "e": 5.61
+     },
+     {
+      "w": "e",
+      "s": 5.63,
+      "e": 5.73
+     },
+     {
+      "w": "sessenta",
+      "s": 5.75,
+      "e": 6.25
+     },
+     {
+      "w": "e",
+      "s": 6.27,
+      "e": 6.37
+     },
+     {
+      "w": "três.",
+      "s": 6.39,
+      "e": 6.72
+     }
+    ]
+   },
+   {
+    "type": "char",
+    "who": "ana",
+    "mood": "neutral",
+    "moods": [
+     {
+      "mood": "happy",
+      "cue": "dez"
+     }
+    ],
+    "charTop": 700,
+    "cardsTop": 290,
+    "cards": [
+     {
+      "title": "✅ 10% OFF",
+      "w": 440,
+      "border": "good",
+      "cue": "dez",
+      "rows": [
+       {
+        "l": "Cabe",
+        "v": "sim",
+        "tone": "good",
+        "cue": "cabe"
+       }
+      ]
+     },
+     {
+      "title": "❌ 15% OFF",
+      "w": 440,
+      "cue": "quinze",
+      "rows": [
+       {
+        "l": "Cabe",
+        "v": "não",
+        "tone": "bad",
+        "cue": "não"
+       }
+      ]
+     }
+    ],
+    "say": "Então dez por cento de desconto cabe. Quinze não.",
+    "voice": "voz/ep08-07.mp3",
+    "dur": 4.32,
+    "words": [
+     {
+      "w": "Então",
+      "s": 0.0,
+      "e": 0.65
+     },
+     {
+      "w": "dez",
+      "s": 0.67,
+      "e": 0.92
+     },
+     {
+      "w": "por",
+      "s": 0.94,
+      "e": 1.18
+     },
+     {
+      "w": "cento",
+      "s": 1.2,
+      "e": 1.57
+     },
+     {
+      "w": "de",
+      "s": 1.59,
+      "e": 1.77
+     },
+     {
+      "w": "desconto",
+      "s": 1.79,
+      "e": 2.36
+     },
+     {
+      "w": "cabe.",
+      "s": 2.38,
+      "e": 3.11
+     },
+     {
+      "w": "Quinze",
+      "s": 3.13,
+      "e": 3.57
+     },
+     {
+      "w": "não.",
+      "s": 3.59,
+      "e": 3.9
+     }
+    ]
+   },
+   {
+    "type": "chat",
+    "name": "Empresa · cestas de Natal",
+    "avatar": "🏢",
+    "input": false,
+    "msgs": [
+     {
+      "text": "15% não dá, mas faço *10%*: *R$ 81* a cesta 🧺",
+      "me": true,
+      "time": "10:31",
+      "cue": "quinze"
+     },
+     {
+      "text": "*Fechado!* 🤝",
+      "me": false,
+      "time": "10:33",
+      "cue": "empresa"
+     }
+    ],
+    "say": "A Ana propôs: quinze não dá, mas faço dez. Oitenta e um reais a cesta. E a empresa fechou.",
+    "voice": "voz/ep08-08.mp3",
+    "dur": 6.98,
+    "words": [
+     {
+      "w": "A",
+      "s": 0.0,
+      "e": 0.11
+     },
+     {
+      "w": "Ana",
+      "s": 0.13,
+      "e": 0.38
+     },
+     {
+      "w": "propôs:",
+      "s": 0.4,
+      "e": 0.92
+     },
+     {
+      "w": "quinze",
+      "s": 1.22,
+      "e": 1.57
+     },
+     {
+      "w": "não",
+      "s": 1.59,
+      "e": 1.79
+     },
+     {
+      "w": "dá,",
+      "s": 1.81,
+      "e": 2.0
+     },
+     {
+      "w": "mas",
+      "s": 2.22,
+      "e": 2.48
+     },
+     {
+      "w": "faço",
+      "s": 2.5,
+      "e": 2.82
+     },
+     {
+      "w": "dez.",
+      "s": 2.84,
+      "e": 3.16
+     },
+     {
+      "w": "Oitenta",
+      "s": 3.44,
+      "e": 3.86
+     },
+     {
+      "w": "e",
+      "s": 3.88,
+      "e": 3.97
+     },
+     {
+      "w": "um",
+      "s": 3.99,
+      "e": 4.14
+     },
+     {
+      "w": "reais",
+      "s": 4.16,
+      "e": 4.47
+     },
+     {
+      "w": "a",
+      "s": 4.49,
+      "e": 4.58
+     },
+     {
+      "w": "cesta.",
+      "s": 4.6,
+      "e": 4.97
+     },
+     {
+      "w": "E",
+      "s": 5.29,
+      "e": 5.4
+     },
+     {
+      "w": "a",
+      "s": 5.42,
+      "e": 5.53
+     },
+     {
+      "w": "empresa",
+      "s": 5.55,
+      "e": 6.04
+     },
+     {
+      "w": "fechou.",
+      "s": 6.06,
+      "e": 6.56
+     }
+    ]
+   },
+   {
+    "type": "app",
+    "top": "Pedido *fechado*",
+    "sub": "pedido",
+    "cards": [
+     {
+      "label": "50 cestas × R$ 81",
+      "value": "R$ 4.050",
+      "cue": "quatro"
+     },
+     {
+      "label": "Lucro, além do salário dela",
+      "value": "R$ 825",
+      "tone": "good",
+      "cue": "oitocentos"
+     }
+    ],
+    "say": "Quatro mil e cinquenta reais de pedido, com oitocentos e vinte e cinco de lucro, além do salário dela.",
+    "voice": "voz/ep08-09.mp3",
+    "dur": 6.3,
+    "words": [
+     {
+      "w": "Quatro",
+      "s": 0.0,
+      "e": 0.38
+     },
+     {
+      "w": "mil",
+      "s": 0.4,
+      "e": 0.61
+     },
+     {
+      "w": "e",
+      "s": 0.63,
+      "e": 0.73
+     },
+     {
+      "w": "cinquenta",
+      "s": 0.75,
+      "e": 1.3
+     },
+     {
+      "w": "reais",
+      "s": 1.32,
+      "e": 1.64
+     },
+     {
+      "w": "de",
+      "s": 1.66,
+      "e": 1.81
+     },
+     {
+      "w": "pedido,",
+      "s": 1.83,
+      "e": 2.27
+     },
+     {
+      "w": "com",
+      "s": 2.29,
+      "e": 2.5
+     },
+     {
+      "w": "oitocentos",
+      "s": 2.52,
+      "e": 3.13
+     },
+     {
+      "w": "e",
+      "s": 3.15,
+      "e": 3.25
+     },
+     {
+      "w": "vinte",
+      "s": 3.27,
+      "e": 3.59
+     },
+     {
+      "w": "e",
+      "s": 3.61,
+      "e": 3.71
+     },
+     {
+      "w": "cinco",
+      "s": 3.73,
+      "e": 4.05
+     },
+     {
+      "w": "de",
+      "s": 4.07,
+      "e": 4.22
+     },
+     {
+      "w": "lucro,",
+      "s": 4.24,
+      "e": 4.62
+     },
+     {
+      "w": "além",
+      "s": 4.64,
+      "e": 4.91
+     },
+     {
+      "w": "do",
+      "s": 4.93,
+      "e": 5.08
+     },
+     {
+      "w": "salário",
+      "s": 5.1,
+      "e": 5.54
+     },
+     {
+      "w": "dela.",
+      "s": 5.56,
+      "e": 5.88
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "lines": [
+     "Desconto por",
+     "quantidade só cabe",
+     "quando ela",
+     "_baixa o seu custo_"
+    ],
+    "who": "ana",
+    "mood": "happy",
+    "charTop": 780,
+    "size": 76,
+    "stickers": [],
+    "say": "Desconto por quantidade só cabe quando a quantidade baixa o seu custo.",
+    "voice": "voz/ep08-10.mp3",
+    "dur": 4.81,
+    "words": [
+     {
+      "w": "Desconto",
+      "s": 0.0,
+      "e": 0.54
+     },
+     {
+      "w": "por",
+      "s": 0.56,
+      "e": 0.79
+     },
+     {
+      "w": "quantidade",
+      "s": 0.81,
+      "e": 1.47
+     },
+     {
+      "w": "só",
+      "s": 1.49,
+      "e": 1.66
+     },
+     {
+      "w": "cabe",
+      "s": 1.68,
+      "e": 1.97
+     },
+     {
+      "w": "quando",
+      "s": 1.99,
+      "e": 2.4
+     },
+     {
+      "w": "a",
+      "s": 2.42,
+      "e": 2.53
+     },
+     {
+      "w": "quantidade",
+      "s": 2.55,
+      "e": 3.21
+     },
+     {
+      "w": "baixa",
+      "s": 3.23,
+      "e": 3.59
+     },
+     {
+      "w": "o",
+      "s": 3.61,
+      "e": 3.71
+     },
+     {
+      "w": "seu",
+      "s": 3.73,
+      "e": 3.96
+     },
+     {
+      "w": "custo.",
+      "s": 3.98,
+      "e": 4.39
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "question": "Já recebeu pedido grande com *pedido de desconto*? *Comenta!*",
+    "follow": "Se inscreve",
+    "bottom": "Se inscreve pro *próximo episódio* da Ana",
+    "say": "Você já recebeu pedido grande com pedido de desconto? Comenta aqui. Curte, compartilha com quem precisa, e se inscreve pro próximo episódio.",
+    "voice": "voz/ep08-11.mp3",
+    "dur": 9.26
+   }
+  ],
+  "description": "Uma empresa encomendou 50 cestas de Natal com a Ana. E pediu 15% de desconto.\n\nA conta de uma cesta: itens R$ 45, cesta e laço R$ 12, uma hora de montagem R$ 15. Custo R$ 72, preço normal R$ 90. Com 15% de desconto, a cesta cairia para R$ 76,50 e sobrariam só R$ 4,50 por cesta.\n\nMas em grande quantidade uma coisa muda: ela monta em série e o tempo por cesta cai de uma hora para meia hora. Com o custo do lote, R$ 64,50, o preço mínimo com lucro é R$ 80,63. Então 10% de desconto cabe. 15% não.\n\nA Ana propôs 10%: R$ 81 a cesta. E a empresa fechou. R$ 4.050 de pedido, com R$ 825 de lucro, além do salário dela.\n\nDesconto por quantidade só cabe quando a quantidade baixa o seu custo.\n\nValores de exemplo. Cada negócio tem sua conta. Mais contas de preço no canal.\n\nVocê já recebeu pedido grande com pedido de desconto? Comenta aqui. Curte, compartilha com quem precisa, e se inscreve pro próximo episódio da Ana.\n\n#confeitaria #cestadenatal #desconto #precificacao #quantocobrar #shorts",
+  "obs": "Legenda karaokê com tempos aproximados (silencedetect + proporção por palavra); voz em serie-ana/audio (ElevenLabs Jenifer)."
  }
 ]
