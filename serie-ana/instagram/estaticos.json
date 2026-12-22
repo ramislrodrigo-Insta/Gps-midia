@@ -1,0 +1,213 @@
+{
+ "items": [
+  {
+   "out": "story-card-ep01",
+   "kind": "story",
+   "slides": [
+    {
+     "t": "story",
+     "kicker": "Ana Confeiteira · Ep. 1",
+     "title": "Episódio completo\n*no Reel*",
+     "size": 110,
+     "end": "Toca no perfil e\nassiste até o fim"
+    }
+   ]
+  },
+  {
+   "out": "story-card-ep02",
+   "kind": "story",
+   "slides": [
+    {
+     "t": "story",
+     "kicker": "Ana Confeiteira · Ep. 2",
+     "title": "Episódio completo\n*no Reel*",
+     "size": 110,
+     "end": "Toca no perfil e\nassiste até o fim"
+    }
+   ]
+  },
+  {
+   "out": "story-card-ep03",
+   "kind": "story",
+   "slides": [
+    {
+     "t": "story",
+     "kicker": "Ana Confeiteira · Ep. 3",
+     "title": "Episódio completo\n*no Reel*",
+     "size": 110,
+     "end": "Toca no perfil e\nassiste até o fim"
+    }
+   ]
+  },
+  {
+   "out": "story-card-ep04",
+   "kind": "story",
+   "slides": [
+    {
+     "t": "story",
+     "kicker": "Ana Confeiteira · Ep. 4",
+     "title": "Episódio completo\n*no Reel*",
+     "size": 110,
+     "end": "Toca no perfil e\nassiste até o fim"
+    }
+   ]
+  },
+  {
+   "out": "story-card-ep05",
+   "kind": "story",
+   "slides": [
+    {
+     "t": "story",
+     "kicker": "Ana Confeiteira · Ep. 5",
+     "title": "Episódio completo\n*no Reel*",
+     "size": 110,
+     "end": "Toca no perfil e\nassiste até o fim"
+    }
+   ]
+  },
+  {
+   "out": "story-card-ep06",
+   "kind": "story",
+   "slides": [
+    {
+     "t": "story",
+     "kicker": "Ana Confeiteira · Ep. 6",
+     "title": "Episódio completo\n*no Reel*",
+     "size": 110,
+     "end": "Toca no perfil e\nassiste até o fim"
+    }
+   ]
+  },
+  {
+   "out": "story-card-ep07",
+   "kind": "story",
+   "slides": [
+    {
+     "t": "story",
+     "kicker": "Ana Confeiteira · Ep. 7",
+     "title": "Episódio completo\n*no Reel*",
+     "size": 110,
+     "end": "Toca no perfil e\nassiste até o fim"
+    }
+   ]
+  },
+  {
+   "out": "story-card-ep08",
+   "kind": "story",
+   "slides": [
+    {
+     "t": "story",
+     "kicker": "Ana Confeiteira · Ep. 8",
+     "title": "Episódio completo\n*no Reel*",
+     "size": 110,
+     "end": "Toca no perfil e\nassiste até o fim"
+    }
+   ]
+  },
+  {
+   "out": "aviso-ep02",
+   "kind": "post",
+   "slides": [
+    {
+     "t": "text",
+     "kicker": "Ana Confeiteira · nova série",
+     "title": "Amanhã, 18h:\n*Ep. 2*",
+     "size": 130,
+     "body": "30% de desconto na Black Friday.\nE _prejuízo_ em cada bolo.",
+     "bsize": 50,
+     "end": "Segue o perfil pra não perder"
+    }
+   ]
+  },
+  {
+   "out": "aviso-ep03",
+   "kind": "post",
+   "slides": [
+    {
+     "t": "text",
+     "kicker": "Ana Confeiteira · nova série",
+     "title": "Amanhã, 18h:\n*Ep. 3*",
+     "size": 130,
+     "body": "Bento cake a R$ 35:\nbolo pequeno, _prejuízo grande_.",
+     "bsize": 50,
+     "end": "Segue o perfil pra não perder"
+    }
+   ]
+  },
+  {
+   "out": "aviso-ep04",
+   "kind": "post",
+   "slides": [
+    {
+     "t": "text",
+     "kicker": "Ana Confeiteira · nova série",
+     "title": "Amanhã, 18h:\n*Ep. 4*",
+     "size": 130,
+     "body": "Cento de brigadeiro a R$ 90.\nEla esqueceu _as forminhas_.",
+     "bsize": 50,
+     "end": "Segue o perfil pra não perder"
+    }
+   ]
+  },
+  {
+   "out": "aviso-ep05",
+   "kind": "post",
+   "slides": [
+    {
+     "t": "text",
+     "kicker": "Ana Confeiteira · nova série",
+     "title": "Amanhã, 18h:\n*Ep. 5*",
+     "size": 130,
+     "body": "30 panetones a R$ 30.\nEla copiou _o preço do mercado_.",
+     "bsize": 50,
+     "end": "Segue o perfil pra não perder"
+    }
+   ]
+  },
+  {
+   "out": "aviso-ep06",
+   "kind": "post",
+   "slides": [
+    {
+     "t": "text",
+     "kicker": "Ana Confeiteira · nova série",
+     "title": "Amanhã, 18h:\n*Ep. 6*",
+     "size": 130,
+     "body": "Bolo de pote no app:\nvendeu muito e _perdeu em cada pote_.",
+     "bsize": 50,
+     "end": "Segue o perfil pra não perder"
+    }
+   ]
+  },
+  {
+   "out": "aviso-ep07",
+   "kind": "post",
+   "slides": [
+    {
+     "t": "text",
+     "kicker": "Ana Confeiteira · nova série",
+     "title": "Amanhã, 18h:\n*Ep. 7*",
+     "size": 130,
+     "body": "\"A vizinha faz por R$ 90.\"\nA Ana baixa o preço?",
+     "bsize": 50,
+     "end": "Segue o perfil pra não perder"
+    }
+   ]
+  },
+  {
+   "out": "aviso-ep08",
+   "kind": "post",
+   "slides": [
+    {
+     "t": "text",
+     "kicker": "Ana Confeiteira · nova série",
+     "title": "Amanhã, 18h:\n*Ep. 8*",
+     "size": 130,
+     "body": "Empresa pediu _15% de desconto_\nem 50 cestas de Natal.",
+     "bsize": 50,
+     "end": "Segue o perfil pra não perder"
+    }
+   ]
+  }
+ ]
+}

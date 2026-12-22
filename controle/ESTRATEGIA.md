@@ -30,6 +30,7 @@ Organização Buffer: `6b057ec86fac996102352894` (plano pago, sem limite de fila
 | 12:30 | Post de feed (carrossel, imagem ou texto) | Instagram |
 | 20:00 | **Vídeo B do dia** | TikTok + Instagram Reels + YouTube Shorts |
 | ter e sex ~18:00 | Episódio da série "Ana Confeiteira" | YouTube (tarefa própria, `serie-ana/`) |
+- **Ana no Instagram (Rodrigo, 22/12)**: eps. 1 a 8 da Ana, um por dia de 23/12 a 30/12: Reel 18:00, Story 18:01 (20 s + tela "episódio completo no Reel") e post de feed 21:00 avisando o próximo (eps. 1-7). Plano e ids em `serie-ana/instagram/publicacoes-instagram.json`. Não usar esses horários na produção.
 Por semana: 14 vídeos (= 42 publicações), 7 stories, 7 posts, 2 episódios da Ana.
 Mudar a frequência: só se a média de views das últimas 2 semanas se mantiver (para subir) ou o Rodrigo pedir.
 
