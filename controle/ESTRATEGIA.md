@@ -2,7 +2,7 @@
 
 Tudo o que as tarefas automáticas e o Claude precisam para produzir, publicar e melhorar o conteúdo.
 Mudou alguma regra? Muda **aqui** (o painel mostra este arquivo). Aprendizados: `controle/APRENDIZADOS.md`.
-Temas já usados: `controle/HISTORICO-TEMAS.md`. Atualizado: 20/12/2026 (ciclo semanal: fala de cliente vira regra; mini-história só na confeitaria; confeitaria 7, loja 1; Shorts duplicados pela tarefa antiga).
+Temas já usados: `controle/HISTORICO-TEMAS.md`. Atualizado: 23/12/2026 (virada de estilo pedida pelo Rodrigo: só 4 moldes, 25-35 s, frame 0 em movimento). Antes: 20/12/2026 (ciclo semanal: fala de cliente vira regra; mini-história só na confeitaria; confeitaria 7, loja 1; Shorts duplicados pela tarefa antiga).
 
 ## Contas e publicação (TUDO pelo Buffer)
 | Rede | Conta | Canal no Buffer |
@@ -47,6 +47,22 @@ Educativo genérico, sem nicho, PAROU (pior nas duas redes: TikTok 226, YouTube 
 ## Pilares (dentro dos nichos)
 Dor (gancho de dor + virada) · Educativo (conta animada) · Série numerada ("Erro de preço nº X") · Ferramenta (GPS do Preço como prova dentro de uma conta, nunca lista seca).
 Dor às 20:00, educativo às 12:00 de preferência.
+
+## Virada de estilo (Rodrigo, 23/12/2026: "pelo menos 1.000 views em todo vídeo e mais seguidores") — vale a partir da produção de 27/12
+Base: Buffer com métricas de 24/11 a 22/12 (62 vídeos no TikTok, 48 no Instagram, 88 no YouTube). Detalhes em `controle/APRENDIZADOS.md` (entrada de 23/12).
+1. **Só 4 moldes** (os que deram 800-5.000 no Instagram). Todo vídeo da grade usa um deles:
+   - **Fala de cliente** no WhatsApp no frame 0 (mediana 918 no IG: "Corta meu filho dia 24 às 20h? Mesmo preço né?" 1.300, "Faz por R$ 80 o bolo de 2 kg?" 1.267) — 4 por semana;
+   - **Escolha / comparação** "1 ou 2" (mediana 868: "Bolo inteiro a R$ 80 ou 16 fatias a R$ 8?" 1.166, "Só 1 tarde livre: qual pedido aceitar?" 569) — 4 por semana;
+   - **Meta em R$** "Quantos X pra tirar R$ 3.000?" (1.134 no IG; 1.380 no TikTok, o maior do TikTok) e **perda em R$ na 2ª pessoa** ("Você perdeu R$ 4 nesse bolo de pote" 1.310) — 3 por semana;
+   - **Mini-história com personagem e escolha** ("Dia 23, 22h: 3 tortas pra amanhã" 1.264; Bia ep. 1 5.078) — 3 por semana.
+   - **PAROU**: manchete-afirmação genérica + cupom ("Atenção, confeiteira" 77, "20% off no Natal" 174, "Barba de brinde" 141, "Vendeu 10 vales-presente" 234; mediana do molde 244).
+2. **Duração 25-35 s, no máximo 38 s** (os vídeos foram para 40-50 s e o tempo médio no TikTok é de 5-9 s: retenção de 8-15%). Roteiro falado de 55-70 palavras. Cortar o "Olha a conta" e todo contexto antes da tensão.
+3. **Frame 0 em movimento e já no conflito**: a bolha do WhatsApp entrando, o personagem reagindo, o número de R$ batendo na tela. Nada de manchete parada no 1º segundo. A 1ª frase falada termina antes de 2 s.
+4. **Final que pede resposta**: toda cena `end` termina numa escolha ("Comenta 1 ou 2", "Você aceitaria?") e o último quadro volta ao gancho (loop). Comentários estão perto de zero fora da Bia.
+5. **Pauta quente de preço (1 por semana, teste)**: reagir com a conta a um preço que virou notícia ou trend no nicho (ex.: "Barbeiro cobra R$ 637 no corte. Faz sentido? A conta."; produto da moda na confeitaria e quanto sobra). Fonte: notícia ou pesquisa de sábado; nunca usar vídeo, imagem ou nome de outro perfil.
+6. **Seguidores**: CTA de série ("segue pra ver o ep. 2") converte mais que "segue pra mais contas". 2 dos 14 vídeos por semana viram "parte 1 / parte 2" (a parte 2 no dia seguinte, mesmo horário), sempre em molde de fala de cliente ou escolha.
+7. Nichos: mantém confeitaria 7 · barbearia 4 · salão 2 · loja 1. O molde pesa mais que o nicho: barbearia com fala de cliente fez 812-1.300 no IG e com afirmação 135-151.
+8. Meta de acompanhamento: no domingo, contar quantos vídeos da semana passaram de 1.000 em cada rede (base: Instagram 7 de 30 reels desde 09/12, TikTok 1 de 62, YouTube 1 de 88).
 
 ## Estrutura de todo vídeo (25-35 s, narrado)
 1. **Gancho (0-3 s)**: texto visível no frame 0, até 8 palavras, falado nos 2 primeiros segundos. Mecânicas: R$ exato ("Perdeu R$ 50"), dor direta ("Agenda cheia. Conta vazia."), fala de cliente entre aspas, pergunta de dinheiro, série numerada. **Molde campeão (06/12): pergunta com meta ou resultado — "Quantos cortes pra tirar R$ 3.000 no mês?" (1.200 views) e "Vendeu 40 panetones. Sobrou quanto?" (657). Em teste em outros nichos (t29 loja).**
