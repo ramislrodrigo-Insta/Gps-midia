@@ -115,6 +115,7 @@ Vídeos especiais feitos pelo Rodrigo. Cada episódio sai num horário próprio,
 (base: estudos do Buffer de 2026 sobre milhões de posts; revisar com os números da própria conta). Ep. 1: TikTok 06/12 9h, Instagram 09/12 18h,
 YouTube 11/12 18h. Legenda pedindo para comentar 1, 2 ou 3 (o público escolhe o caminho) e "segue pra ver o próximo episódio". Não usar personagens
 nem temas da minissérie nos vídeos automáticos. Os próximos episódios entram por `producao/entrada/` (com `quando:` no .txt).
+- **Rodrigo, 24/12**: "Ana" no Instagram = a série da Bia (desenho). A fila da Ana Confeiteira (23-30/12) fica como está. Repostar episódios da Bia que renderam pouco em outro horário: Ep. 2 (346 views) reagendado no Instagram para sáb 26/12 15:00 (Buffer `6b2d227fb187c1e57cc52d46`), legenda avisando que o Ep. 3 vem aí. **Eps. 3 e 4 da Bia ainda não existem no repositório**: assim que chegarem em `producao/entrada/`, agendar no Instagram (quarta 18h ou próximo horário livre) com post de aviso na véspera.
 
 ## Minissérie da barbearia (Barbearia do Beto) — Rodrigo, 11/12/2026
 Série no formato da Bia (história com personagens, gancho no fim, público escolhe o caminho comentando 1, 2 ou 3), mas **produzida
