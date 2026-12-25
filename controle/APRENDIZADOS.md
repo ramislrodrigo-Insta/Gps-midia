@@ -4,6 +4,13 @@ A produção semanal acrescenta uma entrada datada no TOPO a cada domingo (ou qu
 números da semana por rede, por nicho, por formato/estilo, melhores e piores ganchos, e a decisão MANTER / TESTAR / MUDAR / PARAR.
 Nunca inventar números; dados do Buffer (`list_posts` com `includeMetrics`).
 
+## 2026-12-25 (sexta) — YouTube · série Ana
+Fonte: Buffer `list_posts` sent do canal YouTube, 24/11-25/12, com `includeMetrics` (95 posts; métricas de 24/12 23h UTC; vídeos de 22-25/12 ainda imaturos).
+- Episódios da Ana: ep1 48 · ep2 20 · ep3 45 · ep4 36 · ep5 28 · ep6 12 · ep7 20 · ep8 (cestas, 3 dias) 2. Mediana 24; 0 comentários em 8 episódios. Shorts comuns de 07-23/12 (n=58): mediana 6,5, média 39 (puxada pela Bia ep. 1, 1.163); só a grade de 14-23/12 (n=21): mediana 4. A série continua acima da mediana do canal, que segue no chão desde os duplicados.
+- Melhores ganchos do canal no período seguem os mesmos: história com escolha (Bia ep. 1, 1.163), perda em R$ na 2ª pessoa ("Você perdeu R$ 4 nesse bolo de pote", 168), dor direta com tempo ("Trabalhei 3 meses de graça e não sabia", 256). Os episódios da Ana que abrem com número no 1º segundo (ep1, ep3: 45-48) foram melhor que os que abrem narrando a cena (ep6, ep8: 2-12).
+- Duplicado ainda acontece: em 24/12 o Short "Natal inteiro na cozinha por R$ 12 a hora" saiu 2x (23h03 agendado + 23h09 shareNow, a tarefa antiga). Em 25/12 o Buffer barrou o ep9 por limite diário (3); ep9 agendado para sáb 26/12 18h.
+- Para os episódios de janeiro (hipótese, não testada): frame 0 com R$ e "você", ~45 s, terminar com "Comenta 1 ou 2" como a Bia.
+
 ## 2026-12-23 — reavaliação geral pedida pelo Rodrigo ("1.000 views em todo vídeo e mais seguidores")
 Fonte: Buffer `list_posts` sent com `includeMetrics`, 24/11 a 22/12 (TikTok 62 vídeos, métricas de 23/12 06h UTC; Instagram 48; YouTube 88). Vídeos de 21-22/12 ainda imaturos.
 - **Instagram (funciona)**: 7 de 30 reels desde 09/12 passaram de 1.000. Por molde (09-22/12): fala de cliente mediana **918** (n=4: 1.300, 1.267, 568, 528) · escolha/comparação **868** (n=2: 1.166, 569) · meta R$ 1.134 (n=1) · série/história 5.078 e 346 · **manchete-afirmação com R$ 244** (n=20; só 4 passaram de 800: "Você perdeu R$ 4" 1.310, "3 tortas" 1.264, "Make de festa" 927, "1 falta por dia" 812). Os vencedores têm 15-17 s de tempo médio; os fracos, 7-11 s.
