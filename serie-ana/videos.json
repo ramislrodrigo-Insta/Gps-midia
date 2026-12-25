@@ -7111,5 +7111,998 @@
   "published": true,
   "buffer_post_id": "6b2ae26f955a94e58bf018a5",
   "enviado_em": "2026-12-22T17:49-03:00"
+ },
+ {
+  "id": "ana-ep09",
+  "series": "Ana Confeiteira · Ep. 9",
+  "handle": " ",
+  "music": "trilha0.m4a",
+  "narrado": true,
+  "estilo": "claro",
+  "bg": "rosa",
+  "nicho_selo": "CONFEITARIA",
+  "aviso": "Ana Confeiteira · Ep. 9 · Valores de exemplo",
+  "title": "De R$ 4,40 para R$ 25 por hora: quanto cobrar pra confeitaria dar lucro #shorts",
+  "data": "2026-12-25",
+  "scenes": [
+   {
+    "type": "headline",
+    "lines": [
+     "*R$ 4,40*",
+     "por hora em",
+     "novembro.",
+     "Dezembro: _?_"
+    ],
+    "who": "ana",
+    "mood": "tired",
+    "moods": [
+     {
+      "mood": "tired",
+      "at": 0
+     },
+     {
+      "mood": "shock",
+      "cue": "olha"
+     }
+    ],
+    "charTop": 760,
+    "size": 84,
+    "stickers": [
+     {
+      "text": "😩 R$ 4,40/h",
+      "color": "red",
+      "top": 640,
+      "rot": -5,
+      "cue": "quatro"
+     },
+     {
+      "text": "dezembro 👀",
+      "color": "y",
+      "top": 1060,
+      "rot": 5,
+      "cue": "dezembro"
+     }
+    ],
+    "say": "Em novembro, a Ana ganhava quatro e quarenta por hora. Em dezembro, olha o que aconteceu.",
+    "voice": "voz/ep09-01.mp3",
+    "dur": 6.17,
+    "words": [
+     {
+      "w": "Em",
+      "s": 0.31,
+      "e": 0.45
+     },
+     {
+      "w": "novembro,",
+      "s": 0.47,
+      "e": 0.98
+     },
+     {
+      "w": "a",
+      "s": 1.0,
+      "e": 1.09
+     },
+     {
+      "w": "Ana",
+      "s": 1.11,
+      "e": 1.3
+     },
+     {
+      "w": "ganhava",
+      "s": 1.32,
+      "e": 1.73
+     },
+     {
+      "w": "quatro",
+      "s": 1.75,
+      "e": 2.1
+     },
+     {
+      "w": "e",
+      "s": 2.12,
+      "e": 2.21
+     },
+     {
+      "w": "quarenta",
+      "s": 2.23,
+      "e": 2.69
+     },
+     {
+      "w": "por",
+      "s": 2.71,
+      "e": 2.9
+     },
+     {
+      "w": "hora.",
+      "s": 2.92,
+      "e": 3.22
+     },
+     {
+      "w": "Em",
+      "s": 3.24,
+      "e": 3.68
+     },
+     {
+      "w": "dezembro,",
+      "s": 3.7,
+      "e": 4.22
+     },
+     {
+      "w": "olha",
+      "s": 4.24,
+      "e": 4.64
+     },
+     {
+      "w": "o",
+      "s": 4.66,
+      "e": 4.75
+     },
+     {
+      "w": "que",
+      "s": 4.77,
+      "e": 4.96
+     },
+     {
+      "w": "aconteceu.",
+      "s": 4.98,
+      "e": 5.55
+     }
+    ]
+   },
+   {
+    "type": "char",
+    "who": "ana",
+    "mood": "neutral",
+    "moods": [
+     {
+      "mood": "happy",
+      "cue": "copiar"
+     }
+    ],
+    "charTop": 760,
+    "cardsTop": 280,
+    "cards": [
+     {
+      "title": "A Ana parou de…",
+      "w": 820,
+      "at": 0.1,
+      "rows": [
+       {
+        "l": "❌ multiplicar por 3",
+        "v": "ep. 1",
+        "tone": "bad",
+        "cue": "multiplicar"
+       },
+       {
+        "l": "❌ desconto que não cabe",
+        "v": "ep. 2",
+        "tone": "bad",
+        "cue": "desconto"
+       },
+       {
+        "l": "❌ copiar a vizinha",
+        "v": "ep. 7",
+        "tone": "bad",
+        "cue": "copiar"
+       }
+      ]
+     }
+    ],
+    "say": "Ela parou de multiplicar por três. Parou de dar desconto que não cabe. Parou de copiar o preço da vizinha.",
+    "voice": "voz/ep09-02.mp3",
+    "dur": 7.06,
+    "words": [
+     {
+      "w": "Ela",
+      "s": 0.0,
+      "e": 0.2
+     },
+     {
+      "w": "parou",
+      "s": 0.22,
+      "e": 0.54
+     },
+     {
+      "w": "de",
+      "s": 0.56,
+      "e": 0.7
+     },
+     {
+      "w": "multiplicar",
+      "s": 0.72,
+      "e": 1.37
+     },
+     {
+      "w": "por",
+      "s": 1.39,
+      "e": 1.6
+     },
+     {
+      "w": "três.",
+      "s": 1.62,
+      "e": 1.93
+     },
+     {
+      "w": "Parou",
+      "s": 1.95,
+      "e": 2.48
+     },
+     {
+      "w": "de",
+      "s": 2.5,
+      "e": 2.65
+     },
+     {
+      "w": "dar",
+      "s": 2.67,
+      "e": 2.87
+     },
+     {
+      "w": "desconto",
+      "s": 2.89,
+      "e": 3.37
+     },
+     {
+      "w": "que",
+      "s": 3.39,
+      "e": 3.59
+     },
+     {
+      "w": "não",
+      "s": 3.61,
+      "e": 3.82
+     },
+     {
+      "w": "cabe.",
+      "s": 3.84,
+      "e": 4.15
+     },
+     {
+      "w": "Parou",
+      "s": 4.17,
+      "e": 4.79
+     },
+     {
+      "w": "de",
+      "s": 4.81,
+      "e": 4.96
+     },
+     {
+      "w": "copiar",
+      "s": 4.98,
+      "e": 5.35
+     },
+     {
+      "w": "o",
+      "s": 5.37,
+      "e": 5.46
+     },
+     {
+      "w": "preço",
+      "s": 5.48,
+      "e": 5.8
+     },
+     {
+      "w": "da",
+      "s": 5.82,
+      "e": 5.96
+     },
+     {
+      "w": "vizinha.",
+      "s": 5.98,
+      "e": 6.46
+     }
+    ]
+   },
+   {
+    "type": "receipt",
+    "title": "Novembro",
+    "kicker": "EXTRATO DA ANA",
+    "lines": [
+     {
+      "l": "Bolos",
+      "v": "40",
+      "cue": "quarenta"
+     },
+     {
+      "l": "Vendas",
+      "v": "R$ 880",
+      "cue": "oitocentos"
+     }
+    ],
+    "total": {
+     "l": "TRABALHO",
+     "v": "200 h",
+     "tone": "bad",
+     "cue": "duzentas"
+    },
+    "say": "Novembro: quarenta bolos, oitocentos e oitenta reais, duzentas horas de trabalho.",
+    "voice": "voz/ep09-03.mp3",
+    "dur": 6.07,
+    "words": [
+     {
+      "w": "Novembro:",
+      "s": 0.0,
+      "e": 0.6
+     },
+     {
+      "w": "quarenta",
+      "s": 0.62,
+      "e": 1.52
+     },
+     {
+      "w": "bolos,",
+      "s": 1.54,
+      "e": 1.95
+     },
+     {
+      "w": "oitocentos",
+      "s": 1.97,
+      "e": 2.64
+     },
+     {
+      "w": "e",
+      "s": 2.66,
+      "e": 2.76
+     },
+     {
+      "w": "oitenta",
+      "s": 2.78,
+      "e": 3.26
+     },
+     {
+      "w": "reais,",
+      "s": 3.28,
+      "e": 3.7
+     },
+     {
+      "w": "duzentas",
+      "s": 3.72,
+      "e": 4.26
+     },
+     {
+      "w": "horas",
+      "s": 4.28,
+      "e": 4.63
+     },
+     {
+      "w": "de",
+      "s": 4.65,
+      "e": 4.82
+     },
+     {
+      "w": "trabalho.",
+      "s": 4.84,
+      "e": 5.44
+     }
+    ]
+   },
+   {
+    "type": "char",
+    "who": "ana",
+    "mood": "happy",
+    "charTop": 820,
+    "cardsTop": 270,
+    "cards": [
+     {
+      "title": "Dezembro",
+      "w": 760,
+      "at": 0.1,
+      "rows": [
+       {
+        "l": "🎂 Bolos",
+        "v": "✓",
+        "tone": "good",
+        "cue": "bolos"
+       },
+       {
+        "l": "🍱 Bentos",
+        "v": "✓",
+        "tone": "good",
+        "cue": "bentos"
+       },
+       {
+        "l": "🎄 Panetones",
+        "v": "✓",
+        "tone": "good",
+        "cue": "panetones"
+       },
+       {
+        "l": "🧺 Cestas da empresa",
+        "v": "✓",
+        "tone": "good",
+        "cue": "cestas"
+       }
+      ],
+      "big": {
+       "label": "Vendas",
+       "value": "R$ 9.042",
+       "tone": "good",
+       "cue": "nove"
+      }
+     }
+    ],
+    "say": "Dezembro: bolos, bentos, panetones e as cestas da empresa. Nove mil e quarenta e dois reais em vendas.",
+    "voice": "voz/ep09-04.mp3",
+    "dur": 7.45,
+    "words": [
+     {
+      "w": "Dezembro:",
+      "s": 0.0,
+      "e": 0.6
+     },
+     {
+      "w": "bolos,",
+      "s": 0.62,
+      "e": 1.25
+     },
+     {
+      "w": "bentos,",
+      "s": 1.27,
+      "e": 1.74
+     },
+     {
+      "w": "panetones",
+      "s": 1.76,
+      "e": 2.36
+     },
+     {
+      "w": "e",
+      "s": 2.38,
+      "e": 2.48
+     },
+     {
+      "w": "as",
+      "s": 2.5,
+      "e": 2.67
+     },
+     {
+      "w": "cestas",
+      "s": 2.69,
+      "e": 3.1
+     },
+     {
+      "w": "da",
+      "s": 3.12,
+      "e": 3.28
+     },
+     {
+      "w": "empresa.",
+      "s": 3.3,
+      "e": 3.84
+     },
+     {
+      "w": "Nove",
+      "s": 3.86,
+      "e": 4.15
+     },
+     {
+      "w": "mil",
+      "s": 4.17,
+      "e": 4.69
+     },
+     {
+      "w": "e",
+      "s": 4.71,
+      "e": 4.81
+     },
+     {
+      "w": "quarenta",
+      "s": 4.83,
+      "e": 5.37
+     },
+     {
+      "w": "e",
+      "s": 5.39,
+      "e": 5.49
+     },
+     {
+      "w": "dois",
+      "s": 5.51,
+      "e": 5.8
+     },
+     {
+      "w": "reais",
+      "s": 5.82,
+      "e": 6.17
+     },
+     {
+      "w": "em",
+      "s": 6.19,
+      "e": 6.35
+     },
+     {
+      "w": "vendas.",
+      "s": 6.37,
+      "e": 6.84
+     }
+    ]
+   },
+   {
+    "type": "receipt",
+    "title": "Dezembro",
+    "kicker": "EXTRATO DA ANA",
+    "lines": [
+     {
+      "l": "Vendas",
+      "v": "R$ 9.042",
+      "at": 0.1
+     },
+     {
+      "l": "Sobrou, tirando custos",
+      "v": "R$ 4.511",
+      "tone": "good",
+      "cue": "quatro"
+     }
+    ],
+    "total": {
+     "l": "TRABALHO",
+     "v": "178 h",
+     "tone": "good",
+     "cue": "setenta"
+    },
+    "say": "Tirando os custos, sobraram quatro mil quinhentos e onze reais, por cento e setenta e oito horas.",
+    "voice": "voz/ep09-05.mp3",
+    "dur": 6.41,
+    "words": [
+     {
+      "w": "Tirando",
+      "s": 0.4,
+      "e": 0.82
+     },
+     {
+      "w": "os",
+      "s": 0.84,
+      "e": 0.99
+     },
+     {
+      "w": "custos,",
+      "s": 1.01,
+      "e": 1.43
+     },
+     {
+      "w": "sobraram",
+      "s": 1.45,
+      "e": 1.93
+     },
+     {
+      "w": "quatro",
+      "s": 1.95,
+      "e": 2.32
+     },
+     {
+      "w": "mil",
+      "s": 2.34,
+      "e": 2.54
+     },
+     {
+      "w": "quinhentos",
+      "s": 2.56,
+      "e": 3.15
+     },
+     {
+      "w": "e",
+      "s": 3.17,
+      "e": 3.26
+     },
+     {
+      "w": "onze",
+      "s": 3.28,
+      "e": 3.54
+     },
+     {
+      "w": "reais,",
+      "s": 3.56,
+      "e": 3.92
+     },
+     {
+      "w": "por",
+      "s": 3.94,
+      "e": 4.14
+     },
+     {
+      "w": "cento",
+      "s": 4.16,
+      "e": 4.48
+     },
+     {
+      "w": "e",
+      "s": 4.5,
+      "e": 4.59
+     },
+     {
+      "w": "setenta",
+      "s": 4.61,
+      "e": 5.03
+     },
+     {
+      "w": "e",
+      "s": 5.05,
+      "e": 5.14
+     },
+     {
+      "w": "oito",
+      "s": 5.16,
+      "e": 5.42
+     },
+     {
+      "w": "horas.",
+      "s": 5.44,
+      "e": 5.81
+     }
+    ]
+   },
+   {
+    "type": "app",
+    "top": "*R$ 25,34* por hora",
+    "sub": "por hora",
+    "cards": [
+     {
+      "label": "Novembro · 200 h",
+      "value": "R$ 4,40/h",
+      "tone": "bad",
+      "at": 0.2
+     },
+     {
+      "label": "Dezembro · 178 h",
+      "value": "R$ 25,34/h",
+      "tone": "good",
+      "cue": "vinte"
+     }
+    ],
+    "warn": {
+     "text": "Quase 6x mais, com menos horas 🚀",
+     "cue": "quase"
+    },
+    "say": "Vinte e cinco reais e trinta e quatro por hora. Quase seis vezes mais. E trabalhando menos horas que em novembro.",
+    "voice": "voz/ep09-06.mp3",
+    "dur": 7.58,
+    "words": [
+     {
+      "w": "Vinte",
+      "s": 0.0,
+      "e": 0.31
+     },
+     {
+      "w": "e",
+      "s": 0.33,
+      "e": 0.42
+     },
+     {
+      "w": "cinco",
+      "s": 0.44,
+      "e": 0.76
+     },
+     {
+      "w": "reais",
+      "s": 0.78,
+      "e": 1.09
+     },
+     {
+      "w": "e",
+      "s": 1.11,
+      "e": 1.2
+     },
+     {
+      "w": "trinta",
+      "s": 1.22,
+      "e": 1.59
+     },
+     {
+      "w": "e",
+      "s": 1.61,
+      "e": 1.7
+     },
+     {
+      "w": "quatro",
+      "s": 1.72,
+      "e": 2.09
+     },
+     {
+      "w": "por",
+      "s": 2.11,
+      "e": 2.31
+     },
+     {
+      "w": "hora.",
+      "s": 2.33,
+      "e": 2.96
+     },
+     {
+      "w": "Quase",
+      "s": 2.98,
+      "e": 3.29
+     },
+     {
+      "w": "seis",
+      "s": 3.31,
+      "e": 3.57
+     },
+     {
+      "w": "vezes",
+      "s": 3.59,
+      "e": 3.9
+     },
+     {
+      "w": "mais.",
+      "s": 3.92,
+      "e": 4.23
+     },
+     {
+      "w": "E",
+      "s": 4.25,
+      "e": 4.35
+     },
+     {
+      "w": "trabalhando",
+      "s": 4.37,
+      "e": 5.33
+     },
+     {
+      "w": "menos",
+      "s": 5.35,
+      "e": 5.67
+     },
+     {
+      "w": "horas",
+      "s": 5.69,
+      "e": 6.0
+     },
+     {
+      "w": "que",
+      "s": 6.02,
+      "e": 6.22
+     },
+     {
+      "w": "em",
+      "s": 6.24,
+      "e": 6.39
+     },
+     {
+      "w": "novembro.",
+      "s": 6.41,
+      "e": 6.94
+     }
+    ]
+   },
+   {
+    "type": "headline",
+    "lines": [
+     "Não foi",
+     "_sorte_.",
+     "Foi +conta+."
+    ],
+    "who": "ana",
+    "mood": "happy",
+    "charTop": 820,
+    "size": 110,
+    "stickers": [
+     {
+      "text": "🧮 conta",
+      "color": "y",
+      "top": 700,
+      "rot": -6,
+      "cue": "conta"
+     }
+    ],
+    "say": "Não foi sorte. Foi conta.",
+    "voice": "voz/ep09-07.mp3",
+    "dur": 2.41,
+    "words": [
+     {
+      "w": "Não",
+      "s": 0.0,
+      "e": 0.21
+     },
+     {
+      "w": "foi",
+      "s": 0.23,
+      "e": 0.44
+     },
+     {
+      "w": "sorte.",
+      "s": 0.46,
+      "e": 0.85
+     },
+     {
+      "w": "Foi",
+      "s": 1.19,
+      "e": 1.4
+     },
+     {
+      "w": "conta.",
+      "s": 1.42,
+      "e": 1.8
+     }
+    ]
+   },
+   {
+    "type": "char",
+    "who": "ana",
+    "mood": "happy",
+    "title": "Faz a *conta* antes de dar o *preço*",
+    "titleSize": 76,
+    "charTop": 720,
+    "cards": [],
+    "stickers": [
+     {
+      "text": "recado da Ana 💌",
+      "color": "pink",
+      "top": 600,
+      "rot": -4,
+      "cue": "recado"
+     }
+    ],
+    "say": "E a Ana deixa um recado: faz a conta antes de dar o preço.",
+    "voice": "voz/ep09-08.mp3",
+    "dur": 4.55,
+    "words": [
+     {
+      "w": "E",
+      "s": 0.0,
+      "e": 0.1
+     },
+     {
+      "w": "a",
+      "s": 0.12,
+      "e": 0.23
+     },
+     {
+      "w": "Ana",
+      "s": 0.25,
+      "e": 0.47
+     },
+     {
+      "w": "deixa",
+      "s": 0.49,
+      "e": 0.84
+     },
+     {
+      "w": "um",
+      "s": 0.86,
+      "e": 1.03
+     },
+     {
+      "w": "recado:",
+      "s": 1.05,
+      "e": 1.81
+     },
+     {
+      "w": "faz",
+      "s": 1.83,
+      "e": 2.06
+     },
+     {
+      "w": "a",
+      "s": 2.08,
+      "e": 2.18
+     },
+     {
+      "w": "conta",
+      "s": 2.2,
+      "e": 2.55
+     },
+     {
+      "w": "antes",
+      "s": 2.57,
+      "e": 2.92
+     },
+     {
+      "w": "de",
+      "s": 2.94,
+      "e": 3.1
+     },
+     {
+      "w": "dar",
+      "s": 3.12,
+      "e": 3.35
+     },
+     {
+      "w": "o",
+      "s": 3.37,
+      "e": 3.47
+     },
+     {
+      "w": "preço.",
+      "s": 3.49,
+      "e": 3.9
+     }
+    ]
+   },
+   {
+    "type": "char",
+    "who": "beto",
+    "mood": "happy",
+    "title": "Em janeiro: *Beto*, barbeiro ✂️",
+    "titleSize": 76,
+    "charTop": 720,
+    "cards": [],
+    "stickers": [
+     {
+      "text": "personagem novo! 💈",
+      "color": "y",
+      "top": 560,
+      "rot": 5,
+      "cue": "personagem"
+     }
+    ],
+    "say": "Em janeiro a série continua, e chega personagem novo: o Beto, barbeiro.",
+    "voice": "voz/ep09-09.mp3",
+    "dur": 5.18,
+    "words": [
+     {
+      "w": "Em",
+      "s": 0.0,
+      "e": 0.16
+     },
+     {
+      "w": "janeiro",
+      "s": 0.18,
+      "e": 0.64
+     },
+     {
+      "w": "a",
+      "s": 0.66,
+      "e": 0.76
+     },
+     {
+      "w": "série",
+      "s": 0.78,
+      "e": 1.13
+     },
+     {
+      "w": "continua,",
+      "s": 1.15,
+      "e": 1.73
+     },
+     {
+      "w": "e",
+      "s": 1.75,
+      "e": 1.85
+     },
+     {
+      "w": "chega",
+      "s": 1.87,
+      "e": 2.21
+     },
+     {
+      "w": "personagem",
+      "s": 2.23,
+      "e": 2.87
+     },
+     {
+      "w": "novo:",
+      "s": 2.89,
+      "e": 3.47
+     },
+     {
+      "w": "o",
+      "s": 3.49,
+      "e": 3.59
+     },
+     {
+      "w": "Beto,",
+      "s": 3.61,
+      "e": 3.95
+     },
+     {
+      "w": "barbeiro.",
+      "s": 3.97,
+      "e": 4.55
+     }
+    ]
+   },
+   {
+    "type": "end",
+    "question": "O que você quer ver no *próximo episódio*? *Comenta!*",
+    "follow": "Se inscreve",
+    "bottom": "Se inscreve pra *não perder* a série",
+    "say": "O que você quer ver no próximo episódio? Comenta aqui. Curte, compartilha com quem precisa, e se inscreve pra não perder.",
+    "voice": "voz/ep09-10.mp3",
+    "dur": 9.67
+   }
+  ],
+  "description": "Em novembro, a Ana ganhava R$ 4,40 por hora. Em dezembro, olha o que aconteceu.\n\nEla parou de multiplicar por três. Parou de dar desconto que não cabe. Parou de copiar o preço da vizinha.\n\nNovembro: 40 bolos, R$ 880, 200 horas de trabalho.\nDezembro: bolos, bentos, panetones e as cestas da empresa. R$ 9.042 em vendas. Tirando os custos, sobraram R$ 4.511, por 178 horas.\n\nR$ 25,34 por hora. Quase seis vezes mais, e trabalhando menos horas que em novembro. Não foi sorte. Foi conta.\n\nO recado da Ana: faz a conta antes de dar o preço. Em janeiro a série continua, com personagem novo: o Beto, barbeiro.\n\nValores de exemplo. Cada negócio tem sua conta. Mais contas de preço no canal.\n\nO que você quer ver no próximo episódio? Comenta aqui. Curte, compartilha com quem precisa, e se inscreve pra não perder.\n\n#confeitaria #precificacao #quantocobrar #confeiteira #shorts",
+  "obs": "Legenda karaokê com tempos aproximados (silencedetect + proporção por palavra); voz em serie-ana/audio (ElevenLabs Jenifer)."
  }
 ]
