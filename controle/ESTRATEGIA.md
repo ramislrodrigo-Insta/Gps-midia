@@ -27,11 +27,12 @@ Organização Buffer: `6b057ec86fac996102352894` (plano pago, sem limite de fila
 |---|---|---|
 | 09:00 | Story (3 telas) | Instagram |
 | 12:00 | **Vídeo A do dia** | TikTok + YouTube Shorts sempre; Instagram Reels **só se for confeitaria** |
-| 12:30 | Post de feed (carrossel, imagem ou texto) | Instagram |
+| 12:30 (ter, qui, sáb) | Carrossel com a conta do Reel do dia (só confeitaria) | Instagram |
 | 20:00 | **Vídeo B do dia** | TikTok + YouTube Shorts sempre; Instagram Reels **só se for confeitaria** |
 | ter e sex ~18:00 | Episódio da série "Ana Confeiteira" | YouTube (tarefa própria, `serie-ana/`) |
-- **Ana no Instagram (Rodrigo, 22/12)**: eps. 1 a 8 da Ana, um por dia de 23/12 a 30/12: Reel 18:00, Story 18:01 (20 s + tela "episódio completo no Reel") e post de feed 21:00 avisando o próximo (eps. 1-7). Plano e ids em `serie-ana/instagram/publicacoes-instagram.json`. Não usar esses horários na produção.
-Por semana: 14 vídeos no TikTok e no YouTube, 10 Reels de confeitaria no Instagram (= 38 publicações de vídeo), 7 stories, 7 posts, 2 episódios da Ana.
+- **Ana no Instagram (Rodrigo, 22/12)**: eps. 1 a 8 da Ana, um por dia de 23/12 a 30/12: Reel 18:00, Story 18:01 (20 s + tela "episódio completo no Reel") e aviso do próximo episódio às 21:00 **em story** (desde 27/12: os avisos no feed tinham ~10 views e enchiam a grade; eps. 5-7 trocados no Buffer). Plano e ids em `serie-ana/instagram/publicacoes-instagram.json`. Não usar esses horários na produção.
+Por semana: 14 vídeos no TikTok e no YouTube, 10 Reels de confeitaria no Instagram (= 38 publicações de vídeo), 7 stories, 3 carrosséis, 2 episódios da Ana.
+- **Avisos ("amanhã tem episódio", "vem aí") nunca vão para o feed**: só story.
 - Horário de vídeo que não é de confeitaria fica **vazio no Instagram** (de propósito, não é falha). Não preencher com outro nicho.
 Mudar a frequência: só se a média de views das últimas 2 semanas se mantiver (para subir) ou o Rodrigo pedir.
 
@@ -70,6 +71,7 @@ Base: Buffer com métricas de 24/11 a 22/12 (62 vídeos no TikTok, 48 no Instagr
 6. **Seguidores**: CTA de série ("segue pra ver o ep. 2") converte mais que "segue pra mais contas". 2 dos 14 vídeos por semana viram "parte 1 / parte 2" (a parte 2 no dia seguinte, mesmo horário), sempre em molde de fala de cliente ou escolha.
 7. Nichos (27/12): confeitaria 10 · barbearia 3 · salão 1 · loja 0, e no Instagram só confeitaria. O molde pesa mais que o nicho: barbearia com fala de cliente fez 812-1.300 no IG e com afirmação 135-151.
 8. Meta de acompanhamento: no domingo, contar quantos vídeos da semana passaram de 1.000 em cada rede (base: Instagram 7 de 30 reels desde 09/12, TikTok 1 de 62, YouTube 1 de 88).
+9. **Funil do Instagram (Rodrigo, 27/12)**: no domingo, além das views, medir por semana **seguidores novos e alcance** (Windsor `instagram`, conta `17841413748904784`, campos `follower_count_1d` e `reach_1d`, somar 7 dias) e, por Reel, `media_follows` e `media_profile_visits` (quais vídeos trazem seguidor). `profile_views_1d` e `website_clicks_1d` vêm vazios no Windsor: cliques no link só pelo print do painel do Instagram que o Rodrigo mandar, ou pelos utm `utm_source=instagram` no site. Base (13 a 26/12): **15 seguidores novos em 14 dias** com 17.777 de alcance somado; 25 e 26/12 tiveram o maior alcance (2.700 e 3.036) com 1 e 0 seguidores. Meta: subir seguidores por semana sem perder alcance. Registrar no APRENDIZADOS e no painel.
 
 ## Estrutura de todo vídeo (25-35 s, narrado)
 1. **Gancho (0-3 s)**: texto visível no frame 0, até 8 palavras, falado nos 2 primeiros segundos. Mecânicas: R$ exato ("Perdeu R$ 50"), dor direta ("Agenda cheia. Conta vazia."), fala de cliente entre aspas, pergunta de dinheiro, série numerada. **Molde campeão (06/12): pergunta com meta ou resultado — "Quantos cortes pra tirar R$ 3.000 no mês?" (1.200 views) e "Vendeu 40 panetones. Sobrou quanto?" (657). Em teste em outros nichos (t29 loja).**
@@ -102,7 +104,7 @@ O único caminho de compra hoje é o link da bio, e muita gente assiste sem segu
 
 ## Instagram: stories e posts
 - Story 09:00: 3 telas 1080x1920 (se a arte do Rodrigo ocupar a tela 1, a produção faz só as telas 2 e 3, às 09:01 e 09:02) — (1) pergunta/enquete em texto, (2) dica ou chamada para o vídeo do dia, (3) CTA "Segue" (o "Manda CONTA no direct" só com a automação LIGADA: ver "CTA de direct").
-- Post 12:30: formato varia (base: 4 carrosséis, 2 imagens, 1 texto por semana; os números decidem). Carrossel: capa com promessa, conta passo a passo, slide final "Comenta CONTA", "salva", "segue". Sem frase genérica para vários nichos.
+- Post 12:30 (desde 27/12): **3 carrosséis por semana (terça, quinta e sábado)**, cada um com a conta do Reel de confeitaria do dia contada passo a passo (quem viu o Reel salva a conta; quem chega pelo carrossel vai ver o Reel). Nada de imagem única nem post de texto: em 14 dias os posts de feed tiveram 1 a 17 views. Carrossel: capa com a promessa, a conta, slide final "salva" + "segue" (+ "Comenta CONTA" só com a automação LIGADA). Nos outros 4 dias, sem post de feed.
 - Gerador: `python3 motor/estatico/render_static.py producao/semana-AAAA-MM-DD/estaticos.json` (tipos cover, rows, quote, text, list, table, cta, story).
 
 ## Produção (como fazer)
@@ -143,6 +145,12 @@ automaticamente** pela tarefa de produção semanal. **Só TikTok e YouTube** (n
 - Continuidade em `serie-barbearia/` (`BIBLIA.md` com personagens e o que já aconteceu; `episodios.json`). Legenda TikTok sem @; YouTube com `isAiGenerated: true`.
 - O Beto passa a ser **exclusivo da série**: vídeos automáticos de barbearia usam outro personagem.
 - Teste de 4 episódios: segue se a média no TikTok passar de 230 views ou o tempo médio assistido ficar acima de 10 s.
+
+## Reel "Comece aqui" para fixar (Rodrigo, 27/12) — fazer UMA vez, na produção de 27/12
+Reel de confeitaria de 25-35 s que apresenta o perfil para quem chega: (1) gancho de dor no frame 0 ("Você vende bolo e não sabe quanto sobra?"), (2) a conta que quase ninguém faz (ingredientes + embalagem + gás/luz + a hora dela) com um bolo de exemplo conferido em Python, (3) o preço certo no app GPS do Preço, (4) "Aqui toda semana tem uma conta dessas. Segue o perfil e testa grátis pelo link." Molde: perda em R$ na 2ª pessoa. Personagem nova (não a Ana nem a Bia). Agendar **só no Instagram** num horário de vídeo que ficou vazio no Instagram na semana de 28/12, com legenda que termina em "Link do teste grátis no perfil". Id `comece-aqui`. Depois de sair, o Rodrigo fixa no lugar da Bia Ep. 2.
+
+## Destaques do Instagram (27/12)
+Capas e telas em `instagram/destaques/` (gerado por `estaticos.json`): capas COMECE AQUI, CONTAS, O APP, CLIENTES; stories "Comece aqui" (3 telas) e "O app" (3 telas, com link do teste na tela 3) agendados para 27/12 às 21:10 e 21:20. O Rodrigo cria os destaques no app. "Clientes" só com depoimento real enviado pelo Rodrigo.
 
 ## Painel
 `controle/painel/` — escala de 7 dias atrás a 7 dias à frente nas 3 redes, com os vídeos tocando, números por rede e o botão para o Claude reavaliar. Regerar: ver `controle/painel/LEIA.md`.

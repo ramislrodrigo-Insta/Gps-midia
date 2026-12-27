@@ -108,9 +108,11 @@
   },
   "aviso": {
    "quando": "2026-12-27 21:00",
-   "arquivo": "instagram/aviso-ep06.jpg",
-   "buffer_id": "6b2af710c966e5f43ce74c00",
-   "legenda": "ver Buffer (texto variado por dia)"
+   "arquivo": "instagram/story-aviso-ep06.jpg",
+   "legenda": "ver Buffer (texto variado por dia)",
+   "buffer_id_feed_removido": "6b2af710c966e5f43ce74c00",
+   "buffer_id": "6b3112e2cd21efd2629138d4",
+   "tipo": "story (27/12: saiu do feed)"
   },
   "status": "scheduled"
  },
@@ -131,9 +133,11 @@
   },
   "aviso": {
    "quando": "2026-12-28 21:00",
-   "arquivo": "instagram/aviso-ep07.jpg",
-   "buffer_id": "6b2af710e4cc67a486c4661c",
-   "legenda": "ver Buffer (texto variado por dia)"
+   "arquivo": "instagram/story-aviso-ep07.jpg",
+   "legenda": "ver Buffer (texto variado por dia)",
+   "buffer_id_feed_removido": "6b2af710e4cc67a486c4661c",
+   "buffer_id": "6b3112e2099bea9d03073bff",
+   "tipo": "story (27/12: saiu do feed)"
   },
   "status": "scheduled"
  },
@@ -154,9 +158,11 @@
   },
   "aviso": {
    "quando": "2026-12-29 21:00",
-   "arquivo": "instagram/aviso-ep08.jpg",
-   "buffer_id": "6b2af710c966e5f43ce74c01",
-   "legenda": "ver Buffer (texto variado por dia)"
+   "arquivo": "instagram/story-aviso-ep08.jpg",
+   "legenda": "ver Buffer (texto variado por dia)",
+   "buffer_id_feed_removido": "6b2af710c966e5f43ce74c01",
+   "buffer_id": "6b3112e4becfa98201768356",
+   "tipo": "story (27/12: saiu do feed)"
   },
   "status": "scheduled"
  },
