@@ -1,0 +1,17 @@
+{"items": [
+ {"out": "../../serie-ana/instagram/story-aviso-ep06", "kind": "story", "slides": [{"t": "story", "kicker": "Ana Confeiteira · amanhã, 18h", "title": "Ep. 6: *bolo de pote* no app", "body": "Vendeu muito.\nE perdeu em cada pote.", "end": "Segue pra não perder", "size": 104}]},
+ {"out": "../../serie-ana/instagram/story-aviso-ep07", "kind": "story", "slides": [{"t": "story", "kicker": "Ana Confeiteira · amanhã, 18h", "title": "\"A vizinha faz\npor *R$ 90*.\"", "body": "Ep. 7: a Ana baixa o preço?", "end": "Segue pra não perder", "size": 104}]},
+ {"out": "../../serie-ana/instagram/story-aviso-ep08", "kind": "story", "slides": [{"t": "story", "kicker": "Ana Confeiteira · amanhã, 18h", "title": "*15% de desconto* em 50 cestas", "body": "Ep. 8: uma empresa pediu.\nA Ana aceita?", "end": "Segue pra não perder", "size": 104}]},
+ {"out": "capa-comece", "kind": "story", "slides": [{"t": "story", "title": "*COMECE*\nAQUI", "size": 150}]},
+ {"out": "capa-contas", "kind": "story", "slides": [{"t": "story", "title": "*CONTAS*", "size": 160}]},
+ {"out": "capa-app", "kind": "story", "slides": [{"t": "story", "title": "*O APP*", "size": 160}]},
+ {"out": "capa-clientes", "kind": "story", "slides": [{"t": "story", "title": "*CLIENTES*", "size": 140}]},
+ {"out": "comece-aqui", "kind": "story", "slides": [
+   {"t": "story", "kicker": "comece aqui", "title": "Você cobra *no chute*?", "body": "Aqui toda semana tem a conta de verdade de bolo, doce e encomenda.\nValores de exemplo.", "size": 104},
+   {"t": "story", "kicker": "a conta que quase ninguém faz", "title": "Não é só *ingrediente*", "body": "Embalagem, gás, luz\ne a *sua hora*.\n\nSe não entra no preço,\nvocê paga pra trabalhar.", "size": 100},
+   {"t": "story", "kicker": "teste grátis", "title": "Calcule o preço do *seu bolo*", "body": "Toca no link aqui embaixo 👇", "end": "Segue o perfil", "size": 104}]},
+ {"out": "o-app", "kind": "story", "slides": [
+   {"t": "story", "kicker": "o app", "title": "*GPS do Preço* Confeitaria", "body": "Feito pra quem vende bolo, doce e encomenda.", "size": 104},
+   {"t": "story", "kicker": "como funciona", "title": "Você coloca *seus custos*", "body": "Ingredientes, embalagem,\ngás e o valor da sua hora.\n\nEle mostra quanto cobrar.", "size": 100},
+   {"t": "story", "kicker": "teste grátis", "title": "Faz a conta *antes* da próxima encomenda", "body": "Toca no link aqui embaixo 👇", "end": "Segue o perfil", "size": 96}]}
+]}
