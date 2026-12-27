@@ -23,6 +23,19 @@
    "Ignora e segue com o combo",
    "Barba grátis pro amigo no combo"
   ],
+  "escolhida": "3 (sem comentários no TikTok nem no YouTube até 27/12; a produção escolheu)"
+ },
+ {
+  "ep": 3,
+  "titulo": "O amigo",
+  "id": "beto03",
+  "youtube": "2026-12-30 18:00",
+  "tiktok": "2027-01-02 09:00",
+  "opcoes": [
+   "Sobe o combo pra R$ 55",
+   "Cria plano mensal",
+   "Segura o preço"
+  ],
   "escolhida": null
  }
 ]

@@ -1,0 +1,387 @@
+{
+ "items": [
+  {
+   "out": "stories/s28",
+   "kind": "story",
+   "slides": [
+    {
+     "t": "story",
+     "kicker": "pergunta do dia",
+     "title": "O ingrediente *subiu* aí também?",
+     "body": "Responde no direct 👇",
+     "size": 104
+    },
+    {
+     "t": "story",
+     "kicker": "hoje 12h no reel",
+     "title": "Ingrediente subiu 7%: *−R$ 140*",
+     "body": "no mês, num bolo de R$ 120.\n\nÀs 20h: a conta que quase ninguém faz.",
+     "size": 100
+    },
+    {
+     "t": "story",
+     "title": "Segue e ativa *o sininho*",
+     "body": "Toda semana tem uma conta de preço\npra confeitaria.",
+     "end": "Segue o perfil",
+     "size": 112
+    }
+   ]
+  },
+  {
+   "out": "stories/s29",
+   "kind": "story",
+   "slides": [
+    {
+     "t": "story",
+     "kicker": "pergunta do dia",
+     "title": "Você cobra *entrega* no Réveillon?",
+     "body": "Responde no direct 👇",
+     "size": 104
+    },
+    {
+     "t": "story",
+     "kicker": "hoje 12h no reel",
+     "title": "Entrega no dia 31: *grátis ou R$ 20*?",
+     "body": "cada entrega custa R$ 22.\n\nÀs 20h: 100 docinhos, pago depois da festa?",
+     "size": 100
+    },
+    {
+     "t": "story",
+     "title": "Salva e *compartilha*",
+     "body": "Manda pra quem faz entrega de graça.",
+     "end": "Segue o perfil",
+     "size": 112
+    }
+   ]
+  },
+  {
+   "out": "stories/s30",
+   "kind": "story",
+   "slides": [
+    {
+     "t": "story",
+     "kicker": "pergunta do dia",
+     "title": "Já ouviu *\"na padaria é mais barato\"*?",
+     "body": "Responde no direct 👇",
+     "size": 104
+    },
+    {
+     "t": "story",
+     "kicker": "hoje 12h no reel",
+     "title": "Na padaria é *R$ 60*. O seu, R$ 115?",
+     "body": "a conta que responde.\n\nÀs 20h: a parte 2 dos docinhos.",
+     "size": 100
+    },
+    {
+     "t": "story",
+     "title": "Segue e ativa *o sininho*",
+     "body": "Toda semana tem uma conta de preço\npra confeitaria.",
+     "end": "Segue o perfil",
+     "size": 112
+    }
+   ]
+  },
+  {
+   "out": "stories/s31",
+   "kind": "story",
+   "slides": [
+    {
+     "t": "story",
+     "kicker": "pergunta do dia",
+     "title": "Quantas encomendas *pro Réveillon*?",
+     "body": "Responde no direct 👇",
+     "size": 104
+    },
+    {
+     "t": "story",
+     "kicker": "hoje 20h no reel",
+     "title": "Bolo de *R$ 100*: Pix ou 3x?",
+     "body": "no cartão entram R$ 92.\n\nFeliz Ano Novo com o preço certo! 🥂",
+     "size": 100
+    },
+    {
+     "t": "story",
+     "title": "Salva e *compartilha*",
+     "body": "Manda pra quem parcela sem repassar a taxa.",
+     "end": "Segue o perfil",
+     "size": 112
+    }
+   ]
+  },
+  {
+   "out": "stories/s01",
+   "kind": "story",
+   "slides": [
+    {
+     "t": "story",
+     "kicker": "pergunta do dia",
+     "title": "Qual a sua *meta de 2027*?",
+     "body": "Responde no direct 👇",
+     "size": 104
+    },
+    {
+     "t": "story",
+     "kicker": "hoje 12h no reel",
+     "title": "Você pagou *R$ 2.880* de gás em 2026",
+     "body": "e ele está no seu preço?",
+     "size": 100
+    },
+    {
+     "t": "story",
+     "title": "Segue e ativa *o sininho*",
+     "body": "Toda semana tem uma conta de preço\npra confeitaria.",
+     "end": "Segue o perfil",
+     "size": 112
+    }
+   ]
+  },
+  {
+   "out": "stories/s02",
+   "kind": "story",
+   "slides": [
+    {
+     "t": "story",
+     "kicker": "pergunta do dia",
+     "title": "Já pediram bolo *\"igual da foto\"*?",
+     "body": "Responde no direct 👇",
+     "size": 104
+    },
+    {
+     "t": "story",
+     "kicker": "hoje 12h no reel",
+     "title": "Igual da foto por *R$ 80*?",
+     "body": "o custo é R$ 108.\n\nÀs 20h: janeiro chegou e a agenda caiu.",
+     "size": 100
+    },
+    {
+     "t": "story",
+     "title": "Salva e *compartilha*",
+     "body": "Manda pra quem faz bolo personalizado.",
+     "end": "Segue o perfil",
+     "size": 112
+    }
+   ]
+  },
+  {
+   "out": "stories/s03",
+   "kind": "story",
+   "slides": [
+    {
+     "t": "story",
+     "kicker": "pergunta do dia",
+     "title": "Você cobra *a caixa* à parte?",
+     "body": "Responde no direct 👇",
+     "size": 104
+    },
+    {
+     "t": "story",
+     "kicker": "hoje 20h no reel",
+     "title": "Caixa de *R$ 6*: embute ou cobra?",
+     "body": "R$ 4.320 por ano em caixa.",
+     "size": 100
+    },
+    {
+     "t": "story",
+     "title": "Segue e ativa *o sininho*",
+     "body": "Toda semana tem uma conta de preço\npra confeitaria.",
+     "end": "Segue o perfil",
+     "size": 112
+    }
+   ]
+  },
+  {
+   "out": "posts/p29",
+   "kind": "post",
+   "slides": [
+    {
+     "t": "cover",
+     "title": "Entrega no dia 31: *grátis ou R$ 20?*",
+     "sub": "a conta antes de fechar as encomendas do Réveillon",
+     "size": 100
+    },
+    {
+     "t": "rows",
+     "title": "1 entrega no Réveillon",
+     "sub": "com a sua hora a R$ 20",
+     "rows": [
+      {
+       "l": "Gasolina ida e volta",
+       "v": "R$ 9"
+      },
+      {
+       "l": "40 minutos seus",
+       "v": "R$ 13"
+      },
+      {
+       "l": "Custo da entrega",
+       "v": "R$ 22",
+       "total": true
+      }
+     ],
+     "ex": true
+    },
+    {
+     "t": "text",
+     "title": "10 entregas grátis: _−R$ 220_",
+     "body": "saindo do seu lucro,\nno dia mais corrido do ano.",
+     "size": 92
+    },
+    {
+     "t": "rows",
+     "title": "As 2 opções",
+     "sub": "por entrega",
+     "rows": [
+      {
+       "l": "1 · Grátis",
+       "v": "−R$ 22"
+      },
+      {
+       "l": "2 · Cobra R$ 20",
+       "v": "−R$ 2",
+       "tone": "good",
+       "total": true
+      }
+     ],
+     "ex": true
+    },
+    {
+     "t": "cta",
+     "title": "Salva *e segue*",
+     "body": "pra fazer essa conta antes do próximo pedido.\nQual você faz? Comenta 1 ou 2."
+    }
+   ]
+  },
+  {
+   "out": "posts/p31",
+   "kind": "post",
+   "slides": [
+    {
+     "t": "cover",
+     "title": "Bolo de R$ 100: *Pix ou 3x?*",
+     "sub": "quanto a maquininha leva do seu bolo",
+     "size": 104
+    },
+    {
+     "t": "rows",
+     "title": "O mesmo bolo de R$ 100",
+     "sub": "taxa de 8% no 3x (exemplo)",
+     "rows": [
+      {
+       "l": "No Pix",
+       "v": "R$ 100"
+      },
+      {
+       "l": "No 3x no cartão",
+       "v": "R$ 92"
+      },
+      {
+       "l": "Você perde",
+       "v": "R$ 8",
+       "total": true
+      }
+     ],
+     "ex": true
+    },
+    {
+     "t": "text",
+     "title": "30 bolos no cartão: _−R$ 240_",
+     "body": "por mês, só de taxa.",
+     "size": 92
+    },
+    {
+     "t": "rows",
+     "title": "Pra repassar a taxa",
+     "sub": "R$ 100 ÷ 0,92",
+     "rows": [
+      {
+       "l": "Preço no 3x",
+       "v": "R$ 108,70"
+      },
+      {
+       "l": "Arredondado",
+       "v": "R$ 109",
+       "tone": "good",
+       "total": true
+      }
+     ],
+     "ex": true
+    },
+    {
+     "t": "cta",
+     "title": "Salva *e segue*",
+     "body": "pra mais contas de preço.\nVocê cobra diferente no parcelado? Comenta."
+    }
+   ]
+  },
+  {
+   "out": "posts/p02",
+   "kind": "post",
+   "slides": [
+    {
+     "t": "cover",
+     "title": "\"Igual da foto *por R$ 80*?\"",
+     "sub": "a conta do bolo personalizado",
+     "size": 100
+    },
+    {
+     "t": "rows",
+     "title": "Bolo da foto, 1,5 kg",
+     "sub": "com a sua hora a R$ 15",
+     "rows": [
+      {
+       "l": "Ingredientes",
+       "v": "R$ 40"
+      },
+      {
+       "l": "Topo personalizado",
+       "v": "R$ 15"
+      },
+      {
+       "l": "Caixa",
+       "v": "R$ 8"
+      },
+      {
+       "l": "3 horas suas",
+       "v": "R$ 45"
+      },
+      {
+       "l": "Custo",
+       "v": "R$ 108",
+       "total": true
+      }
+     ],
+     "ex": true
+    },
+    {
+     "t": "text",
+     "title": "A R$ 80: _−R$ 28_",
+     "body": "você paga pra fazer o bolinho.",
+     "size": 92
+    },
+    {
+     "t": "rows",
+     "title": "Com 20% de lucro",
+     "sub": "R$ 108 ÷ 0,80",
+     "rows": [
+      {
+       "l": "Preço",
+       "v": "R$ 135"
+      },
+      {
+       "l": "Sobram",
+       "v": "R$ 27",
+       "tone": "good",
+       "total": true
+      }
+     ],
+     "ex": true
+    },
+    {
+     "t": "cta",
+     "title": "Salva *e segue*",
+     "body": "pra responder a próxima cliente com a conta.\nVocê faria por R$ 80? Comenta 1 ou 2."
+    }
+   ]
+  }
+ ]
+}

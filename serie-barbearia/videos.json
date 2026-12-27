@@ -1839,5 +1839,915 @@
    "tiktok": "2026-12-26T09:00:00-03:00"
   },
   "voz_usada": "YNOujSUmHtgN6anjqXPf"
+ },
+ {
+  "id": "beto03",
+  "serie": "Barbearia do Beto",
+  "episodio": 3,
+  "pilar": "dor",
+  "nicho": "barbearia",
+  "voz": "victor",
+  "formato": "minissérie: história com personagens + conta + votação 1/2/3",
+  "gancho_tipo": "continuação (decisão do ep. 2) + novo conflito",
+  "narrado": true,
+  "estilo": "claro",
+  "bg": "creme",
+  "nicho_selo": "BARBEARIA",
+  "music": "trilha0.m4a",
+  "scenes": [
+   {
+    "type": "headline",
+    "lines": [
+     "Barbearia do Beto",
+     "*Ep. 3*: o amigo"
+    ],
+    "who": "beto",
+    "mood": "neutral",
+    "charTop": 640,
+    "size": 84,
+    "say": "Barbearia do Beto, episódio três. Sem votos de novo, o Beto escolheu a três: barba grátis pro amigo de quem leva o combo.",
+    "voice": "voz/beto03-01.mp3",
+    "words": [
+     {
+      "w": "Barbearia",
+      "s": 0,
+      "e": 0.615
+     },
+     {
+      "w": "do",
+      "s": 0.662,
+      "e": 0.743
+     },
+     {
+      "w": "Beto,",
+      "s": 0.801,
+      "e": 1.335
+     },
+     {
+      "w": "episódio",
+      "s": 1.451,
+      "e": 2.02
+     },
+     {
+      "w": "três.",
+      "s": 2.078,
+      "e": 2.647
+     },
+     {
+      "w": "Sem",
+      "s": 2.914,
+      "e": 3.135
+     },
+     {
+      "w": "votos",
+      "s": 3.193,
+      "e": 3.518
+     },
+     {
+      "w": "de",
+      "s": 3.564,
+      "e": 3.634
+     },
+     {
+      "w": "novo,",
+      "s": 3.692,
+      "e": 4.168
+     },
+     {
+      "w": "o",
+      "s": 4.284,
+      "e": 4.354
+     },
+     {
+      "w": "Beto",
+      "s": 4.447,
+      "e": 4.737
+     },
+     {
+      "w": "escolheu",
+      "s": 4.772,
+      "e": 5.178
+     },
+     {
+      "w": "a",
+      "s": 5.248,
+      "e": 5.271
+     },
+     {
+      "w": "três:",
+      "s": 5.329,
+      "e": 5.921
+     },
+     {
+      "w": "barba",
+      "s": 6.118,
+      "e": 6.513
+     },
+     {
+      "w": "grátis",
+      "s": 6.583,
+      "e": 6.989
+     },
+     {
+      "w": "pro",
+      "s": 7.07,
+      "e": 7.221
+     },
+     {
+      "w": "amigo",
+      "s": 7.245,
+      "e": 7.593
+     },
+     {
+      "w": "de",
+      "s": 7.628,
+      "e": 7.697
+     },
+     {
+      "w": "quem",
+      "s": 7.744,
+      "e": 7.872
+     },
+     {
+      "w": "leva",
+      "s": 7.941,
+      "e": 8.162
+     },
+     {
+      "w": "o",
+      "s": 8.197,
+      "e": 8.22
+     },
+     {
+      "w": "combo.",
+      "s": 8.29,
+      "e": 8.812
+     }
+    ],
+    "dur": 9.08
+   },
+   {
+    "type": "receipt",
+    "title": "Amigo: corte + barba grátis",
+    "kicker": "EXEMPLO · BARBEARIA",
+    "lines": [
+     {
+      "l": "Corte",
+      "v": "R$ 30,00",
+      "cue": "corte",
+      "at": 0.814
+     },
+     {
+      "l": "Custo do corte",
+      "v": "−R$ 14,00",
+      "cue": "custo",
+      "at": 2.544
+     },
+     {
+      "l": "Barba grátis",
+      "v": "−R$ 7,00",
+      "cue": "barba",
+      "at": 5.017
+     }
+    ],
+    "total": {
+     "l": "SOBRA",
+     "v": "R$ 9,00",
+     "tone": "good",
+     "cue": "sobram",
+     "at": 6.99
+    },
+    "say": "O amigo paga o corte, trinta. Custo do corte, catorze. A barba grátis custa sete. Sobram nove.",
+    "voice": "voz/beto03-02.mp3",
+    "words": [
+     {
+      "w": "O",
+      "s": 0.116,
+      "e": 0.186
+     },
+     {
+      "w": "amigo",
+      "s": 0.267,
+      "e": 0.546
+     },
+     {
+      "w": "paga",
+      "s": 0.592,
+      "e": 0.848
+     },
+     {
+      "w": "o",
+      "s": 0.871,
+      "e": 0.894
+     },
+     {
+      "w": "corte,",
+      "s": 0.964,
+      "e": 1.579
+     },
+     {
+      "w": "trinta.",
+      "s": 1.695,
+      "e": 2.38
+     },
+     {
+      "w": "Custo",
+      "s": 2.694,
+      "e": 3.065
+     },
+     {
+      "w": "do",
+      "s": 3.123,
+      "e": 3.193
+     },
+     {
+      "w": "corte,",
+      "s": 3.262,
+      "e": 3.82
+     },
+     {
+      "w": "catorze.",
+      "s": 3.889,
+      "e": 4.69
+     },
+     {
+      "w": "A",
+      "s": 5.004,
+      "e": 5.085
+     },
+     {
+      "w": "barba",
+      "s": 5.167,
+      "e": 5.457
+     },
+     {
+      "w": "grátis",
+      "s": 5.515,
+      "e": 5.91
+     },
+     {
+      "w": "custa",
+      "s": 5.979,
+      "e": 6.304
+     },
+     {
+      "w": "sete.",
+      "s": 6.386,
+      "e": 6.943
+     },
+     {
+      "w": "Sobram",
+      "s": 7.14,
+      "e": 7.57
+     },
+     {
+      "w": "nove.",
+      "s": 7.616,
+      "e": 8.185
+     }
+    ],
+    "dur": 8.49
+   },
+   {
+    "type": "char",
+    "who": "beto",
+    "mood": "happy",
+    "cards": [
+     {
+      "title": "Quem ganha?",
+      "w": 760,
+      "rows": [
+       {
+        "l": "Navalha: corte grátis",
+        "v": "−R$ 14",
+        "cue": "navalha",
+        "at": 0.181
+       },
+       {
+        "l": "Beto: barba grátis",
+        "v": "+R$ 9",
+        "cue": "beto",
+        "total": true,
+        "at": 4.685
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "charTop": 660,
+    "cardsTop": 290,
+    "say": "Na Navalha de Ouro, o corte grátis custa catorze pro Thiago. No Beto, o amigo ainda deixa nove.",
+    "voice": "voz/beto03-03.mp3",
+    "words": [
+     {
+      "w": "Na",
+      "s": 0.157,
+      "e": 0.296
+     },
+     {
+      "w": "Navalha",
+      "s": 0.331,
+      "e": 0.737
+     },
+     {
+      "w": "de",
+      "s": 0.795,
+      "e": 0.876
+     },
+     {
+      "w": "Ouro,",
+      "s": 1.016,
+      "e": 1.399
+     },
+     {
+      "w": "o",
+      "s": 1.538,
+      "e": 1.619
+     },
+     {
+      "w": "corte",
+      "s": 1.689,
+      "e": 2.026
+     },
+     {
+      "w": "grátis",
+      "s": 2.084,
+      "e": 2.467
+     },
+     {
+      "w": "custa",
+      "s": 2.548,
+      "e": 2.838
+     },
+     {
+      "w": "catorze",
+      "s": 2.885,
+      "e": 3.465
+     },
+     {
+      "w": "pro",
+      "s": 3.512,
+      "e": 3.64
+     },
+     {
+      "w": "Thiago.",
+      "s": 3.698,
+      "e": 4.278
+     },
+     {
+      "w": "No",
+      "s": 4.638,
+      "e": 4.777
+     },
+     {
+      "w": "Beto,",
+      "s": 4.835,
+      "e": 5.404
+     },
+     {
+      "w": "o",
+      "s": 5.52,
+      "e": 5.602
+     },
+     {
+      "w": "amigo",
+      "s": 5.648,
+      "e": 6.02
+     },
+     {
+      "w": "ainda",
+      "s": 6.043,
+      "e": 6.275
+     },
+     {
+      "w": "deixa",
+      "s": 6.333,
+      "e": 6.635
+     },
+     {
+      "w": "nove.",
+      "s": 6.716,
+      "e": 7.285
+     }
+    ],
+    "dur": 7.59
+   },
+   {
+    "type": "chat",
+    "name": "Seu Jorge",
+    "avatar": "👴",
+    "status": "online",
+    "msgs": [
+     {
+      "text": "Beto, vieram *15 amigos* esse mês 👏",
+      "time": "08:02",
+      "at": 0
+     },
+     {
+      "text": "6 voltaram e pagaram o combo",
+      "time": "08:02",
+      "cue": "seis",
+      "at": 4.511
+     },
+     {
+      "text": "Mas o Thiago baixou o corte pra R$ 45...",
+      "time": "08:03",
+      "cue": "mas",
+      "at": 7.019
+     }
+    ],
+    "say": "Um mês depois, o Seu Jorge conta: vieram quinze amigos. Seis voltaram e pagaram o combo. Mas o Thiago baixou o corte pra quarenta e cinco.",
+    "voice": "voz/beto03-04.mp3",
+    "words": [
+     {
+      "w": "Um",
+      "s": 0.157,
+      "e": 0.342
+     },
+     {
+      "w": "mês",
+      "s": 0.366,
+      "e": 0.563
+     },
+     {
+      "w": "depois,",
+      "s": 0.621,
+      "e": 1.294
+     },
+     {
+      "w": "o",
+      "s": 1.41,
+      "e": 1.48
+     },
+     {
+      "w": "Seu",
+      "s": 1.538,
+      "e": 1.701
+     },
+     {
+      "w": "Jorge",
+      "s": 1.759,
+      "e": 2.13
+     },
+     {
+      "w": "conta:",
+      "s": 2.188,
+      "e": 2.78
+     },
+     {
+      "w": "vieram",
+      "s": 3.094,
+      "e": 3.419
+     },
+     {
+      "w": "quinze",
+      "s": 3.489,
+      "e": 3.756
+     },
+     {
+      "w": "amigos.",
+      "s": 3.779,
+      "e": 4.429
+     },
+     {
+      "w": "Seis",
+      "s": 4.661,
+      "e": 4.998
+     },
+     {
+      "w": "voltaram",
+      "s": 5.056,
+      "e": 5.567
+     },
+     {
+      "w": "e",
+      "s": 5.625,
+      "e": 5.648
+     },
+     {
+      "w": "pagaram",
+      "s": 5.706,
+      "e": 6.147
+     },
+     {
+      "w": "o",
+      "s": 6.205,
+      "e": 6.229
+     },
+     {
+      "w": "combo.",
+      "s": 6.298,
+      "e": 6.855
+     },
+     {
+      "w": "Mas",
+      "s": 7.169,
+      "e": 7.355
+     },
+     {
+      "w": "o",
+      "s": 7.436,
+      "e": 7.459
+     },
+     {
+      "w": "Thiago",
+      "s": 7.529,
+      "e": 7.958
+     },
+     {
+      "w": "baixou",
+      "s": 8.016,
+      "e": 8.434
+     },
+     {
+      "w": "o",
+      "s": 8.458,
+      "e": 8.481
+     },
+     {
+      "w": "corte",
+      "s": 8.551,
+      "e": 8.91
+     },
+     {
+      "w": "pra",
+      "s": 8.957,
+      "e": 9.073
+     },
+     {
+      "w": "quarenta",
+      "s": 9.119,
+      "e": 9.514
+     },
+     {
+      "w": "e",
+      "s": 9.549,
+      "e": 9.584
+     },
+     {
+      "w": "cinco.",
+      "s": 9.607,
+      "e": 10.153
+     }
+    ],
+    "dur": 10.48
+   },
+   {
+    "type": "char",
+    "who": "beto",
+    "mood": "tired",
+    "cards": [
+     {
+      "title": "O que o Beto faz?",
+      "w": 760,
+      "rows": [
+       {
+        "l": "1 · Sobe o combo pra R$ 55",
+        "v": "+R$ 5",
+        "cue": "sobe",
+        "at": 7.947
+       },
+       {
+        "l": "2 · Cria plano mensal",
+        "v": "fixo",
+        "cue": "cria",
+        "at": 11.082
+       },
+       {
+        "l": "3 · Segura o preço",
+        "v": "R$ 50",
+        "cue": "segura",
+        "at": 13.462
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "charTop": 660,
+    "cardsTop": 290,
+    "say": "Os quinze amigos deram cento e trinta e cinco a mais. Os seis do combo, cento e sessenta e oito. Agora, um: sobe o combo pra cinquenta e cinco. Dois: cria um plano mensal. Três: segura o preço.",
+    "voice": "voz/beto03-05.mp3",
+    "words": [
+     {
+      "w": "Os",
+      "s": 0.18,
+      "e": 0.342
+     },
+     {
+      "w": "quinze",
+      "s": 0.423,
+      "e": 0.714
+     },
+     {
+      "w": "amigos",
+      "s": 0.748,
+      "e": 1.178
+     },
+     {
+      "w": "deram",
+      "s": 1.248,
+      "e": 1.538
+     },
+     {
+      "w": "cento",
+      "s": 1.619,
+      "e": 1.967
+     },
+     {
+      "w": "e",
+      "s": 2.002,
+      "e": 2.025
+     },
+     {
+      "w": "trinta",
+      "s": 2.083,
+      "e": 2.397
+     },
+     {
+      "w": "e",
+      "s": 2.432,
+      "e": 2.467
+     },
+     {
+      "w": "cinco",
+      "s": 2.501,
+      "e": 2.815
+     },
+     {
+      "w": "a",
+      "s": 2.861,
+      "e": 2.885
+     },
+     {
+      "w": "mais.",
+      "s": 2.931,
+      "e": 3.488
+     },
+     {
+      "w": "Os",
+      "s": 3.802,
+      "e": 3.964
+     },
+     {
+      "w": "seis",
+      "s": 3.999,
+      "e": 4.22
+     },
+     {
+      "w": "do",
+      "s": 4.278,
+      "e": 4.347
+     },
+     {
+      "w": "combo,",
+      "s": 4.429,
+      "e": 4.951
+     },
+     {
+      "w": "cento",
+      "s": 5.218,
+      "e": 5.601
+     },
+     {
+      "w": "e",
+      "s": 5.636,
+      "e": 5.659
+     },
+     {
+      "w": "sessenta",
+      "s": 5.706,
+      "e": 6.147
+     },
+     {
+      "w": "e",
+      "s": 6.182,
+      "e": 6.205
+     },
+     {
+      "w": "oito.",
+      "s": 6.251,
+      "e": 6.716
+     },
+     {
+      "w": "Agora,",
+      "s": 7.029,
+      "e": 7.436
+     },
+     {
+      "w": "um:",
+      "s": 7.471,
+      "e": 7.83
+     },
+     {
+      "w": "sobe",
+      "s": 8.097,
+      "e": 8.469
+     },
+     {
+      "w": "o",
+      "s": 8.504,
+      "e": 8.527
+     },
+     {
+      "w": "combo",
+      "s": 8.608,
+      "e": 8.957
+     },
+     {
+      "w": "pra",
+      "s": 9.015,
+      "e": 9.154
+     },
+     {
+      "w": "cinquenta",
+      "s": 9.189,
+      "e": 9.665
+     },
+     {
+      "w": "e",
+      "s": 9.7,
+      "e": 9.734
+     },
+     {
+      "w": "cinco.",
+      "s": 9.769,
+      "e": 10.327
+     },
+     {
+      "w": "Dois:",
+      "s": 10.489,
+      "e": 11.07
+     },
+     {
+      "w": "cria",
+      "s": 11.232,
+      "e": 11.476
+     },
+     {
+      "w": "um",
+      "s": 11.499,
+      "e": 11.546
+     },
+     {
+      "w": "plano",
+      "s": 11.615,
+      "e": 11.882
+     },
+     {
+      "w": "mensal.",
+      "s": 11.917,
+      "e": 12.602
+     },
+     {
+      "w": "Três:",
+      "s": 12.834,
+      "e": 13.45
+     },
+     {
+      "w": "segura",
+      "s": 13.612,
+      "e": 14.042
+     },
+     {
+      "w": "o",
+      "s": 14.065,
+      "e": 14.088
+     },
+     {
+      "w": "preço.",
+      "s": 14.158,
+      "e": 14.75
+     }
+    ],
+    "dur": 15.03
+   },
+   {
+    "type": "end",
+    "question": "O que o Beto faz? *Comenta 1, 2 ou 3*",
+    "bottom": "Segue pra ver o *Ep. 4*",
+    "say": "O que o Beto faz? Comenta um, dois ou três. O episódio quatro segue o que vocês escolherem. Segue pra não perder.",
+    "voice": "voz/beto03-06.mp3",
+    "words": [
+     {
+      "w": "O",
+      "s": 0.134,
+      "e": 0.204
+     },
+     {
+      "w": "que",
+      "s": 0.285,
+      "e": 0.366
+     },
+     {
+      "w": "o",
+      "s": 0.401,
+      "e": 0.424
+     },
+     {
+      "w": "Beto",
+      "s": 0.482,
+      "e": 0.738
+     },
+     {
+      "w": "faz?",
+      "s": 0.807,
+      "e": 1.388
+     },
+     {
+      "w": "Comenta",
+      "s": 1.62,
+      "e": 2.108
+     },
+     {
+      "w": "um,",
+      "s": 2.224,
+      "e": 2.537
+     },
+     {
+      "w": "dois",
+      "s": 2.735,
+      "e": 3.164
+     },
+     {
+      "w": "ou",
+      "s": 3.327,
+      "e": 3.455
+     },
+     {
+      "w": "três.",
+      "s": 3.513,
+      "e": 4.07
+     },
+     {
+      "w": "O",
+      "s": 4.43,
+      "e": 4.511
+     },
+     {
+      "w": "episódio",
+      "s": 4.558,
+      "e": 5.011
+     },
+     {
+      "w": "quatro",
+      "s": 5.069,
+      "e": 5.498
+     },
+     {
+      "w": "segue",
+      "s": 5.568,
+      "e": 5.881
+     },
+     {
+      "w": "o",
+      "s": 5.916,
+      "e": 5.939
+     },
+     {
+      "w": "que",
+      "s": 5.986,
+      "e": 6.055
+     },
+     {
+      "w": "vocês",
+      "s": 6.102,
+      "e": 6.415
+     },
+     {
+      "w": "escolherem.",
+      "s": 6.485,
+      "e": 7.24
+     },
+     {
+      "w": "Segue",
+      "s": 7.472,
+      "e": 7.867
+     },
+     {
+      "w": "pra",
+      "s": 7.913,
+      "e": 8.041
+     },
+     {
+      "w": "não",
+      "s": 8.076,
+      "e": 8.192
+     },
+     {
+      "w": "perder.",
+      "s": 8.227,
+      "e": 8.958
+     }
+    ],
+    "dur": 9.8
+   }
+  ],
+  "caption": "Barbearia do Beto · Ep. 3: o amigo\n\nSem votos no Ep. 2, o Beto escolheu a 3: barba grátis pro amigo de quem leva o combo. O amigo paga o corte (R$ 30), o custo do corte é R$ 14 e a barba grátis custa R$ 7: sobram R$ 9. Na Navalha de Ouro, o corte grátis custa R$ 14 pro Thiago.\n\nUm mês depois: 15 amigos (+R$ 135) e 6 voltaram pagando o combo (+R$ 168). Mas o Thiago baixou o corte pra R$ 45. O que o Beto faz?\n1 · Sobe o combo pra R$ 55\n2 · Cria plano mensal\n3 · Segura o preço\n\nComenta 1, 2 ou 3: o Ep. 4 segue o mais comentado. Segue o perfil pra ver o próximo episódio.\n\nValores de exemplo. Cada negócio tem sua conta.\n\n#barbearia #barbeiro #precificacao #serie #barbeariadobeto",
+  "yt_title": "Barbearia do Beto ep. 3: quanto custa dar barba grátis pro amigo? #shorts",
+  "quando": {
+   "youtube": "2026-12-30T18:00:00-03:00",
+   "tiktok": "2027-01-02T09:00:00-03:00"
+  },
+  "voz_usada": "YNOujSUmHtgN6anjqXPf"
  }
 ]

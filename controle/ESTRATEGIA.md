@@ -2,7 +2,7 @@
 
 Tudo o que as tarefas automáticas e o Claude precisam para produzir, publicar e melhorar o conteúdo.
 Mudou alguma regra? Muda **aqui** (o painel mostra este arquivo). Aprendizados: `controle/APRENDIZADOS.md`.
-Temas já usados: `controle/HISTORICO-TEMAS.md`. Atualizado: 27/12/2026 (Rodrigo: Instagram só com confeitaria + CTA de direct "Comenta CONTA"). Antes: 23/12/2026 (virada de estilo pedida pelo Rodrigo: só 4 moldes, 25-35 s, frame 0 em movimento). Antes: 20/12/2026 (ciclo semanal: fala de cliente vira regra; mini-história só na confeitaria; confeitaria 7, loja 1; Shorts duplicados pela tarefa antiga).
+Temas já usados: `controle/HISTORICO-TEMAS.md`. Atualizado: 27/12/2026 à tarde (ciclo semanal: Comece aqui feito, teste parte 1/parte 2 e pauta quente, novos personagens Rafa e Lu, parou a dor sem conflito no frame 0). Antes: 27/12/2026 (Rodrigo: Instagram só com confeitaria + CTA de direct "Comenta CONTA"). Antes: 23/12/2026 (virada de estilo pedida pelo Rodrigo: só 4 moldes, 25-35 s, frame 0 em movimento). Antes: 20/12/2026 (ciclo semanal: fala de cliente vira regra; mini-história só na confeitaria; confeitaria 7, loja 1; Shorts duplicados pela tarefa antiga).
 
 ## Contas e publicação (TUDO pelo Buffer)
 | Rede | Conta | Canal no Buffer |
@@ -63,6 +63,7 @@ Base: Buffer com métricas de 24/11 a 22/12 (62 vídeos no TikTok, 48 no Instagr
    - **Escolha / comparação** "1 ou 2" (mediana 868: "Bolo inteiro a R$ 80 ou 16 fatias a R$ 8?" 1.166, "Só 1 tarde livre: qual pedido aceitar?" 569) — 4 por semana;
    - **Meta em R$** "Quantos X pra tirar R$ 3.000?" (1.134 no IG; 1.380 no TikTok, o maior do TikTok) e **perda em R$ na 2ª pessoa** ("Você perdeu R$ 4 nesse bolo de pote" 1.310) — 3 por semana;
    - **Mini-história com personagem e escolha** ("Dia 23, 22h: 3 tortas pra amanhã" 1.264; Bia ep. 1 5.078) — 3 por semana.
+   - **PAROU (27/12)**: dor sem conflito nem pessoa no frame 0 ("Natal inteiro na cozinha por R$ 12 a hora" IG 125, "Dezembro 280 cortes" 203) e "Sobra R$ X" sem cliente nem escolha (bolo gelado 190).
    - **PAROU**: manchete-afirmação genérica + cupom ("Atenção, confeiteira" 77, "20% off no Natal" 174, "Barba de brinde" 141, "Vendeu 10 vales-presente" 234; mediana do molde 244).
 2. **Duração 25-35 s, no máximo 38 s** (os vídeos foram para 40-50 s e o tempo médio no TikTok é de 5-9 s: retenção de 8-15%). Roteiro falado de 55-70 palavras. Cortar o "Olha a conta" e todo contexto antes da tensão.
 3. **Frame 0 em movimento e já no conflito**: a bolha do WhatsApp entrando, o personagem reagindo, o número de R$ batendo na tela. Nada de manchete parada no 1º segundo. A 1ª frase falada termina antes de 2 s.
@@ -84,6 +85,7 @@ Roteiro falado: ~60-80 palavras, números por extenso, a tela resume e a voz exp
 ## Estilo visual atual: "claro" (Rodrigo, 01/12/2026)
 Referências em `referencias/estilo-2026-12/`. Motor: `motor/src/Claro.jsx`. No `videos.json`: `"estilo":"claro"`, `"bg":"rosa|creme|blush|branco"`, `"nicho_selo":"CONFEITARIA|BARBEARIA|SALÃO|MEI|LOJA"`.
 - Fundo claro com grade/pontinhos, selo GPS do Preço embaixo, legenda karaokê das `words` da narração.
+- Personagens (`who`): ana (confeitaria), bia (só minissérie), beto (só série do Beto), cliente, **rafa** (barbeiro dos vídeos da grade, desde 27/12), **lu** (confeiteira do Comece aqui).
 - Cenas: `headline` (manchete gigante `*rosa*`, `_vermelho_`, `+verde+`, personagem `who`: ana, bia, beto, cliente; `mood`), `char` (personagem + cards; `until` em segundos), `receipt` (cupom), `chat` (WhatsApp: `msgs`, `me`), `app` (GPS do Preço), `end` (pergunta + Curte · Compartilha · Segue). `stickers` em qualquer cena. Sincronizar com `"cue":"palavra"` (narrado) ou `"at"` em segundos.
 - Rótulos de cupom curtos (até ~18 caracteres) para não quebrar linha.
 - Outros estilos disponíveis no motor (`src/Anim.jsx`: bolo fatiado, balança, relógio, moedas, pote) podem voltar como teste se os números pedirem.
@@ -147,7 +149,7 @@ automaticamente** pela tarefa de produção semanal. **Só TikTok e YouTube** (n
 - O Beto passa a ser **exclusivo da série**: vídeos automáticos de barbearia usam outro personagem.
 - Teste de 4 episódios: segue se a média no TikTok passar de 230 views ou o tempo médio assistido ficar acima de 10 s.
 
-## Reel "Comece aqui" para fixar (Rodrigo, 27/12) — fazer UMA vez, na produção de 27/12
+## Reel "Comece aqui" para fixar (Rodrigo, 27/12) — FEITO em 27/12 (`producao/semana-2026-12-28/videos/comece-aqui.mp4`, Instagram seg 28/12 20:00; personagem Lu). Não produzir de novo
 Reel de confeitaria de 25-35 s que apresenta o perfil para quem chega: (1) gancho de dor no frame 0 ("Você vende bolo e não sabe quanto sobra?"), (2) a conta que quase ninguém faz (ingredientes + embalagem + gás/luz + a hora dela) com um bolo de exemplo conferido em Python, (3) o preço certo no app GPS do Preço, (4) "Aqui toda semana tem uma conta dessas. Segue o perfil e testa grátis pelo link." Molde: perda em R$ na 2ª pessoa. Personagem nova (não a Ana nem a Bia). Agendar **só no Instagram** num horário de vídeo que ficou vazio no Instagram na semana de 28/12, com legenda que termina em "Link do teste grátis no perfil". Id `comece-aqui`. Depois de sair, o Rodrigo fixa no lugar da Bia Ep. 2.
 
 ## Destaques do Instagram (27/12)

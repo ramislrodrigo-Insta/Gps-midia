@@ -130,6 +130,8 @@ const LOOK = {
   bia: {skin: '#E8B892', hair: '#6B3B22', band: '#7FC8A9', shirt: '#9FD3C7', bun: false, long: true},
   beto: {skin: '#A86B45', hair: '#161616', band: null, shirt: '#2F3A4A', beard: true},
   cliente: {skin: '#D9A07A', hair: '#3A2A20', band: null, shirt: '#6FA8DC', long: true},
+  rafa: {skin: '#6B4226', hair: '#111111', band: null, shirt: '#3E7A5E', beard: false},
+  lu: {skin: '#C68863', hair: '#5A3218', band: '#F2B544', shirt: '#F7D08A', bun: true},
 };
 export const Char = ({who = 'ana', mood = 'neutral', talking = false, scale = 1}) => {
   const f = useCurrentFrame();
