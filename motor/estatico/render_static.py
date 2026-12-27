@@ -6,7 +6,9 @@ Spec: {"items": [{"out": "posts/p1", "kind": "post|story", "slides": [ {...}, ..
  - 1 slide  -> <out>.jpg ; 2+ slides -> <out>_1.jpg, <out>_2.jpg ...
 Tipos de slide: cover, rows, quote, text, list, table, cta, story.
 Marcação no texto: *amarelo*, _vermelho_, +verde+.
-Identidade igual à semana-2026-11-23 (fundo azul-escuro pontilhado, amarelo #F7B731, Anton + Inter).
+Tema padrão "rosa" (27/12/2026, pedido do Rodrigo: Instagram só confeitaria, mesma cara dos Reels do estilo "claro":
+fundo rosa #FBE3EA com grade, texto vinho #2A1A20, destaque rosa #D63A6E). "tema": "escuro" (no topo do JSON
+ou no item) volta à identidade antiga (azul-escuro pontilhado, amarelo #F7B731). Fontes: Anton + Inter.
 Fontes locais de motor/public (embutidas em base64; Google Fonts é bloqueado no ambiente).
 """
 import base64, html, json, os, re, sys
@@ -51,6 +53,30 @@ td {{background:rgba(255,255,255,0.06); font-family:A; font-size:52px;}}
 td:first-child {{border-radius:18px 0 0 18px; color:#C9D3E3;}} td:last-child {{border-radius:0 18px 18px 0;}}
 .kw {{display:inline-block; background:#F7B731; color:#0B1830; font-family:A; font-size:84px; padding:14px 44px; border-radius:24px; margin:30px 0;}}
 """
+
+
+ROSA_CSS = """
+body {color:#2A1A20;}
+.pg {background:#FBE3EA;}
+.pg:before {background-image: linear-gradient(rgba(214,58,110,0.08) 2px, transparent 2px), linear-gradient(90deg, rgba(214,58,110,0.08) 2px, transparent 2px);
+  background-size:60px 60px; background-position:0 0;}
+.badge {border-color:#D63A6E; color:#D63A6E; background:#FFFFFF;}
+.num, .foot, .ex, .m {color:#8C7F86;}
+.y {color:#D63A6E;} .r {color:#E0393E;} .g {color:#1E9E57;}
+.row {background:#FFFFFF; box-shadow:0 8px 24px rgba(80,40,50,0.10);}
+.row.tot {border-color:#D63A6E; background:#FFF0F5;}
+.li .n {color:#D63A6E;} .li .d {color:#6E5E66;}
+th {color:#D63A6E;}
+td {background:#FFFFFF;} td:first-child {color:#6E5E66;}
+.kw {background:#D63A6E; color:#FFFFFF;}
+"""
+
+
+def themed(doc, tema):
+    if tema != 'rosa':
+        return doc
+    doc = doc.replace('#DCE3EF', '#5A4A52').replace('#C9D3E3', '#6E5E66').replace('color:#F7B731', 'color:#D63A6E')
+    return doc.replace('</style>', ROSA_CSS + '</style>', 1)
 
 
 def rich(t):
@@ -143,6 +169,7 @@ def main():
             n = len(it['slides'])
             for i, s in enumerate(it['slides'], 1):
                 doc, H = slide_html(s, it['kind'], i, n)
+                doc = themed(doc, it.get('tema', spec.get('tema', 'rosa')))
                 pg.set_viewport_size({'width': 1080, 'height': H})
                 pg.set_content(doc); pg.evaluate('document.fonts.ready')
                 pg.wait_for_timeout(80)
