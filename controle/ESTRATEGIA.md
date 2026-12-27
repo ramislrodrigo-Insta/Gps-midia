@@ -2,7 +2,7 @@
 
 Tudo o que as tarefas automáticas e o Claude precisam para produzir, publicar e melhorar o conteúdo.
 Mudou alguma regra? Muda **aqui** (o painel mostra este arquivo). Aprendizados: `controle/APRENDIZADOS.md`.
-Temas já usados: `controle/HISTORICO-TEMAS.md`. Atualizado: 23/12/2026 (virada de estilo pedida pelo Rodrigo: só 4 moldes, 25-35 s, frame 0 em movimento). Antes: 20/12/2026 (ciclo semanal: fala de cliente vira regra; mini-história só na confeitaria; confeitaria 7, loja 1; Shorts duplicados pela tarefa antiga).
+Temas já usados: `controle/HISTORICO-TEMAS.md`. Atualizado: 27/12/2026 (Rodrigo: Instagram só com confeitaria + CTA de direct "Comenta CONTA"). Antes: 23/12/2026 (virada de estilo pedida pelo Rodrigo: só 4 moldes, 25-35 s, frame 0 em movimento). Antes: 20/12/2026 (ciclo semanal: fala de cliente vira regra; mini-história só na confeitaria; confeitaria 7, loja 1; Shorts duplicados pela tarefa antiga).
 
 ## Contas e publicação (TUDO pelo Buffer)
 | Rede | Conta | Canal no Buffer |
@@ -26,21 +26,28 @@ Organização Buffer: `6b057ec86fac996102352894` (plano pago, sem limite de fila
 | Horário | O quê | Onde |
 |---|---|---|
 | 09:00 | Story (3 telas) | Instagram |
-| 12:00 | **Vídeo A do dia** | TikTok + Instagram Reels + YouTube Shorts (o mesmo vídeo nas 3) |
+| 12:00 | **Vídeo A do dia** | TikTok + YouTube Shorts sempre; Instagram Reels **só se for confeitaria** |
 | 12:30 | Post de feed (carrossel, imagem ou texto) | Instagram |
-| 20:00 | **Vídeo B do dia** | TikTok + Instagram Reels + YouTube Shorts |
+| 20:00 | **Vídeo B do dia** | TikTok + YouTube Shorts sempre; Instagram Reels **só se for confeitaria** |
 | ter e sex ~18:00 | Episódio da série "Ana Confeiteira" | YouTube (tarefa própria, `serie-ana/`) |
 - **Ana no Instagram (Rodrigo, 22/12)**: eps. 1 a 8 da Ana, um por dia de 23/12 a 30/12: Reel 18:00, Story 18:01 (20 s + tela "episódio completo no Reel") e post de feed 21:00 avisando o próximo (eps. 1-7). Plano e ids em `serie-ana/instagram/publicacoes-instagram.json`. Não usar esses horários na produção.
-Por semana: 14 vídeos (= 42 publicações), 7 stories, 7 posts, 2 episódios da Ana.
+Por semana: 14 vídeos no TikTok e no YouTube, 10 Reels de confeitaria no Instagram (= 38 publicações de vídeo), 7 stories, 7 posts, 2 episódios da Ana.
+- Horário de vídeo que não é de confeitaria fica **vazio no Instagram** (de propósito, não é falha). Não preencher com outro nicho.
 Mudar a frequência: só se a média de views das últimas 2 semanas se mantiver (para subir) ou o Rodrigo pedir.
 
-## Mix de nichos dos 14 vídeos da semana (Rodrigo 04/12; ajustado pelos números em 06/12, a pedido do Rodrigo no painel)
+## Instagram só com confeitaria (Rodrigo, 27/12/2026)
+A bio do Instagram promete "Ajudo confeiteiras a precificar sem trabalhar de graça" e o link é o teste do GPS do Preço Confeitaria. Quem chega por um Reel de barbearia, salão ou loja não se identifica com o perfil, e a confeiteira que visita vê conteúdo que não é dela. Números do Instagram (14-19/12): confeitaria 718 de média, barbearia 270, loja 144.
+- **Tudo no Instagram é de confeitaria**: Reels, stories, posts de feed, e as séries Ana e Bia (já são). Barbearia, salão e loja saem **só no TikTok e no YouTube**. A Barbearia do Beto já era assim.
+- Stories e posts de feed do Instagram: sempre sobre confeitaria, mesmo que o vídeo do dia no TikTok seja de outro nicho.
+- Esta mudança de mix foi pedida pelo Rodrigo: vale de uma vez, sem a regra de "no máximo 2 vídeos de mudança por nicho por semana".
+
+## Mix de nichos dos 14 vídeos da semana (Rodrigo 27/12: confeitaria 10; antes, 04/12 e 06/12)
 | Nicho | Vídeos/semana |
 |---|---|
-| Confeitaria (foco nº 1; melhor média no Instagram: 718 em 14-19/12) | 7 |
-| Barbearia (melhor média no TikTok: 718 views, pico de 1.200) | 4 |
-| Loja de produtos / revenda (20/12: abaixo da mediana 2 semanas seguidas, t36 174 e t41 113; volta a 2 se o próximo passar da mediana) | 1 |
-| Salão (educativos de preço dentro do salão: t40 make de festa, 924 no Instagram) | 2 |
+| Confeitaria (foco nº 1; a única no Instagram; 718 de média no IG em 14-19/12) | 10 |
+| Barbearia (só TikTok + YouTube; melhor média no TikTok, pico de 1.380) | 3 |
+| Loja de produtos / revenda (saiu em 27/12: pior nicho 2 semanas seguidas; t36 174 e t41 113) | 0 |
+| Salão (só TikTok + YouTube; t40 make de festa) | 1 |
 Educativos de preço (margem, markup, valor percebido, desconto, ponto de equilíbrio) entram **sempre dentro de um nicho**, com personagem e produto.
 Educativo genérico, sem nicho, PAROU (pior nas duas redes: TikTok 226, YouTube 20). Salão e MEI entram como teste dentro dos educativos. Vídeos do Rodrigo (entrada) contam no mix: se a entrada lotar a confeitaria, os horários livres vão para os nichos que faltam. **Formato que mais rende (13/12): história com personagens + escolha do público** (minissérie Bia ep. 1: Instagram 4.511 views e 95 comentários, YouTube 1.148, TikTok 23,7 s de tempo médio). **Fala de cliente no WhatsApp como gancho no frame 0 virou regra (20/12)**: 1-2 por semana (t35 IG 526 com 21 s de tempo médio; t38 IG 568). **Mini-história com "Comenta 1 ou 2" só na confeitaria** (t34 IG 1.257 e 4 comentários; na loja, t41, foi o pior). Em teste na semana de 21/12: molde de meta na confeitaria (t58). Gancho preferido: pergunta de dinheiro com número ("Quantos cortes pra tirar R$ 3.000?", "Vendeu 40 panetones. Sobrou quanto?"). Ajuste semanal pelos números: no máximo 2 vídeos de mudança por nicho por semana.
 
@@ -61,7 +68,7 @@ Base: Buffer com métricas de 24/11 a 22/12 (62 vídeos no TikTok, 48 no Instagr
 4. **Final que pede resposta**: toda cena `end` termina numa escolha ("Comenta 1 ou 2", "Você aceitaria?") e o último quadro volta ao gancho (loop). Comentários estão perto de zero fora da Bia.
 5. **Pauta quente de preço (1 por semana, teste)**: reagir com a conta a um preço que virou notícia ou trend no nicho (ex.: "Barbeiro cobra R$ 637 no corte. Faz sentido? A conta."; produto da moda na confeitaria e quanto sobra). Fonte: notícia ou pesquisa de sábado; nunca usar vídeo, imagem ou nome de outro perfil.
 6. **Seguidores**: CTA de série ("segue pra ver o ep. 2") converte mais que "segue pra mais contas". 2 dos 14 vídeos por semana viram "parte 1 / parte 2" (a parte 2 no dia seguinte, mesmo horário), sempre em molde de fala de cliente ou escolha.
-7. Nichos: mantém confeitaria 7 · barbearia 4 · salão 2 · loja 1. O molde pesa mais que o nicho: barbearia com fala de cliente fez 812-1.300 no IG e com afirmação 135-151.
+7. Nichos (27/12): confeitaria 10 · barbearia 3 · salão 1 · loja 0, e no Instagram só confeitaria. O molde pesa mais que o nicho: barbearia com fala de cliente fez 812-1.300 no IG e com afirmação 135-151.
 8. Meta de acompanhamento: no domingo, contar quantos vídeos da semana passaram de 1.000 em cada rede (base: Instagram 7 de 30 reels desde 09/12, TikTok 1 de 62, YouTube 1 de 88).
 
 ## Estrutura de todo vídeo (25-35 s, narrado)
@@ -69,7 +76,7 @@ Base: Buffer com métricas de 24/11 a 22/12 (62 vídeos no TikTok, 48 no Instagr
 2. **Contexto**: a situação real (personagem, cliente no WhatsApp, agenda cheia).
 3. **Corpo**: 1 ideia por tela, a conta no cupom, re-fisgada no meio ("Parece bom, né?").
 4. **Virada**: o número que dói ou a regra em uma frase; o preço certo no app GPS do Preço.
-5. **CTA**: pergunta com palavra para comentar + "Curte, compartilha com quem precisa, e segue pra mais contas." Nunca oferta/preço do produto.
+5. **CTA**: pergunta com palavra para comentar + "Curte, compartilha com quem precisa, e segue pra mais contas." Nunca oferta/preço do produto. No Instagram, ver "CTA de direct" abaixo.
 Roteiro falado: ~60-80 palavras, números por extenso, a tela resume e a voz explica. No máximo 4 linhas por tabela/cupom.
 
 ## Estilo visual atual: "claro" (Rodrigo, 01/12/2026)
@@ -80,11 +87,21 @@ Referências em `referencias/estilo-2026-12/`. Motor: `motor/src/Claro.jsx`. No 
 - Outros estilos disponíveis no motor (`src/Anim.jsx`: bolo fatiado, balança, relógio, moedas, pote) podem voltar como teste se os números pedirem.
 Trocar de estilo: o Rodrigo pede no painel ou aqui; a próxima produção semanal aplica.
 
+## CTA de direct "Comenta CONTA" (Rodrigo, 27/12/2026)
+O único caminho de compra hoje é o link da bio, e muita gente assiste sem seguir nem clicar (42,7 mil views em 30 dias, 223 seguidores). A ponte é um comentário com uma palavra: quem comenta **CONTA** recebe no direct o link do teste grátis do GPS do Preço Confeitaria. Sem oferta nem preço no post: o link só vai no direct, para quem pediu. A palavra é a mesma dos stories ("Manda CONTA no direct"), para usar uma automação só. Texto do fluxo: `controle/AUTOMACAO-DIRECT.md`.
+- **STATUS: DESLIGADO.** O Rodrigo precisa montar a automação (ManyChat ou similar) e avisar no painel ou no chat. Enquanto estiver DESLIGADO, nenhum vídeo, legenda ou story pede "Comenta CONTA" (seria um pedido sem resposta). Quando o Rodrigo confirmar, trocar para LIGADO aqui.
+- **Com LIGADO**, nos Reels de confeitaria do Instagram:
+  - 5 dos 10 Reels da semana (os de molde meta em R$ ou perda em R$, onde a conta é o assunto) terminam com "Comenta CONTA que eu te mando a calculadora grátis" na fala e na tela, no lugar do "Comenta 1 ou 2". Os outros 5 mantêm a escolha "1 ou 2" (engajamento). Assim dá para comparar comentários, seguidores e cliques.
+  - Como a automação só existe no Instagram, esses 5 vídeos têm uma **versão Instagram** (`<id>-ig`): mesma peça, só a cena `end` e a fala final trocadas (`NARRATE_SCENES=last` no narrate.py). TikTok e YouTube recebem a versão normal, com "Comenta 1 ou 2".
+  - Legenda do Instagram de **todos** os Reels de confeitaria: logo depois do gancho, a linha "Comenta CONTA que eu te mando a calculadora grátis 👇" (nos 5 de escolha, depois da pergunta 1 ou 2).
+  - Stories: a tela 3 usa "Manda CONTA no direct" pelo menos 4 vezes por semana.
+  - Medir no domingo: comentários com CONTA, cliques no link e seguidores novos por semana.
+
 ## Legenda
 1ª linha = o gancho. 1-2 frases com a conta. Pergunta para comentar. "Segue o perfil pra mais contas de preço." "Valores de exemplo. Cada negócio tem sua conta." 3-5 hashtags (#precificacao + nicho). Instagram pode ter até 8 hashtags, variando de um post para outro, e "Segue o perfil" sem o @ do próprio perfil (a partir de 14/12; menção e hashtags repetidas podem acionar o filtro de spam). A mesma legenda vale para as 3 redes (no YouTube vira descrição).
 
 ## Instagram: stories e posts
-- Story 09:00: 3 telas 1080x1920 (se a arte do Rodrigo ocupar a tela 1, a produção faz só as telas 2 e 3, às 09:01 e 09:02) — (1) pergunta/enquete em texto, (2) dica ou chamada para o vídeo do dia, (3) CTA "Segue" ou "Manda CONTA no direct".
+- Story 09:00: 3 telas 1080x1920 (se a arte do Rodrigo ocupar a tela 1, a produção faz só as telas 2 e 3, às 09:01 e 09:02) — (1) pergunta/enquete em texto, (2) dica ou chamada para o vídeo do dia, (3) CTA "Segue" (o "Manda CONTA no direct" só com a automação LIGADA: ver "CTA de direct").
 - Post 12:30: formato varia (base: 4 carrosséis, 2 imagens, 1 texto por semana; os números decidem). Carrossel: capa com promessa, conta passo a passo, slide final "Comenta CONTA", "salva", "segue". Sem frase genérica para vários nichos.
 - Gerador: `python3 motor/estatico/render_static.py producao/semana-AAAA-MM-DD/estaticos.json` (tipos cover, rows, quote, text, list, table, cta, story).
 
@@ -133,6 +150,6 @@ automaticamente** pela tarefa de produção semanal. **Só TikTok e YouTube** (n
 ## Tarefas automáticas
 | Tarefa | Quando | Faz |
 |---|---|---|
-| GPS · Produção semanal (todas as redes) | domingo 14h | analisa a semana, ajusta esta estratégia, produz e agenda tudo da semana seguinte (inclui 1 episódio da Barbearia do Beto), atualiza o painel |
+| GPS · Produção semanal (todas as redes) | domingo 14h | analisa a semana, ajusta esta estratégia, produz e agenda tudo da semana seguinte (inclui 1 episódio da Barbearia do Beto), atualiza o painel. No Instagram só agenda confeitaria |
 | GPS · Reavaliar agora (botão do painel) | sob demanda | o mesmo ciclo quando o Rodrigo aperta o botão, com o pedido dele |
 | GPS · YouTube série de histórias | ter e sex 17h41 | episódio da Ana |
