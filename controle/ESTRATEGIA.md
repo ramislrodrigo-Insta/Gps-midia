@@ -67,7 +67,7 @@ Base: Buffer com métricas de 24/11 a 22/12 (62 vídeos no TikTok, 48 no Instagr
    - **PAROU**: manchete-afirmação genérica + cupom ("Atenção, confeiteira" 77, "20% off no Natal" 174, "Barba de brinde" 141, "Vendeu 10 vales-presente" 234; mediana do molde 244).
 2. **Duração 25-35 s, no máximo 38 s** (os vídeos foram para 40-50 s e o tempo médio no TikTok é de 5-9 s: retenção de 8-15%). Roteiro falado de 55-70 palavras. Cortar o "Olha a conta" e todo contexto antes da tensão.
 3. **Frame 0 em movimento e já no conflito**: a bolha do WhatsApp entrando, o personagem reagindo, o número de R$ batendo na tela. Nada de manchete parada no 1º segundo. A 1ª frase falada termina antes de 2 s.
-4. **Final que pede resposta**: toda cena `end` termina numa escolha ("Comenta 1 ou 2", "Você aceitaria?") e o último quadro volta ao gancho (loop). Comentários estão perto de zero fora da Bia.
+4. **Final que pede resposta**: toda cena `end` termina numa escolha ("Comenta 1 ou 2", "Você aceitaria?") e o último quadro volta ao gancho (loop). Comentários estão perto de zero fora da Bia. **Nos Reels de confeitaria, o final segue a "Regra de CTA da confeitaria" (28/12) abaixo.**
 5. **Pauta quente de preço (1 por semana, teste)**: reagir com a conta a um preço que virou notícia ou trend no nicho (ex.: "Barbeiro cobra R$ 637 no corte. Faz sentido? A conta."; produto da moda na confeitaria e quanto sobra). Fonte: notícia ou pesquisa de sábado; nunca usar vídeo, imagem ou nome de outro perfil.
 6. **Seguidores**: CTA de série ("segue pra ver o ep. 2") converte mais que "segue pra mais contas". 2 dos 14 vídeos por semana viram "parte 1 / parte 2" (a parte 2 no dia seguinte, mesmo horário), sempre em molde de fala de cliente ou escolha.
 7. Nichos (27/12): confeitaria 10 · barbearia 3 · salão 1 · loja 0, e no Instagram só confeitaria. O molde pesa mais que o nicho: barbearia com fala de cliente fez 812-1.300 no IG e com afirmação 135-151.
@@ -79,7 +79,7 @@ Base: Buffer com métricas de 24/11 a 22/12 (62 vídeos no TikTok, 48 no Instagr
 2. **Contexto**: a situação real (personagem, cliente no WhatsApp, agenda cheia).
 3. **Corpo**: 1 ideia por tela, a conta no cupom, re-fisgada no meio ("Parece bom, né?").
 4. **Virada**: o número que dói ou a regra em uma frase; o preço certo no app GPS do Preço.
-5. **CTA**: pergunta com palavra para comentar + "Curte, compartilha com quem precisa, e segue pra mais contas." Nunca oferta/preço do produto. No Instagram, ver "CTA de direct" abaixo.
+5. **CTA**: confeitaria → "Regra de CTA da confeitaria" abaixo (link, voto ou Comenta CONTA). Barbearia e salão → sem mudança: pergunta para comentar + "segue pra mais contas"; nunca mandar para o link. Nunca oferta/preço do produto.
 Roteiro falado: ~60-80 palavras, números por extenso, a tela resume e a voz explica. No máximo 4 linhas por tabela/cupom.
 
 ## Estilo visual atual: "claro" (Rodrigo, 01/12/2026)
@@ -91,18 +91,33 @@ Referências em `referencias/estilo-2026-12/`. Motor: `motor/src/Claro.jsx`. No 
 - Outros estilos disponíveis no motor (`src/Anim.jsx`: bolo fatiado, balança, relógio, moedas, pote) podem voltar como teste se os números pedirem.
 Trocar de estilo: o Rodrigo pede no painel ou aqui; a próxima produção semanal aplica.
 
+## Regra de CTA da confeitaria (Rodrigo, 28/12/2026) — SÓ confeitaria
+Motivo: 580 visitas ao perfil e só 7 cliques no link em 30 dias. O Reel de confeitaria não pode terminar só com "segue o perfil" ou "comenta". **Vale só para Reels de confeitaria**; barbearia e salão continuam como estão (seguir + votar, nunca o link, porque o teste grátis atual é só de confeitaria).
+- **Proporção a cada 10 Reels de confeitaria (5/3/2)**:
+  - **5 · link**: fecha com CTA falado e na tela para o link, variando a frase e mantendo "link no perfil" + "teste grátis". Base: "Link no perfil, testa grátis e descobre o preço certo do seu bolo em 2 minutos."
+  - **3 · voto**: fecha com o dilema de voto **1, 2 ou 3** (três opções), o formato que gera comentário.
+  - **2 · conta**: fecha com "Comenta CONTA" para a automação do direct. **Enquanto a automação estiver DESLIGADA** (ver "CTA de direct"), esses 2 viram **link** (fica 7/3/0) e o registro anota "conta→link".
+- **Em todos os Reels de confeitaria, sem exceção**:
+  - Legenda com a linha "Testa grátis o GPS do Preço no link do perfil 👆" (logo depois da pergunta ou do CTA).
+  - Comentário fixado com o CTA do link para o teste grátis, mesmo quando o CTA falado for voto ou CONTA. Pelo Buffer: `metadata.instagram.firstComment` (ex.: "👆 Testa grátis o GPS do Preço: o link tá no perfil. Descobre o preço certo do seu bolo em 2 minutos."). O Buffer só publica o comentário; **fixar é manual** (o Rodrigo fixa no app) — avisar no painel quais Reels têm comentário para fixar. Se o Buffer recusar o firstComment (recurso pago), avisar o Rodrigo e não tirar a linha da legenda.
+  - Nunca prometer resultado de venda nem inventar depoimento.
+- **Ana e Bia**: mantêm o voto 1, 2 ou 3 e **nunca revelam quem ganhou**; o link vai na legenda e no comentário fixado. Contam no registro como "voto".
+- **Onde vale cada versão**: o CTA de link e o de CONTA só fazem sentido no Instagram. Esses Reels têm **versão Instagram** (`<id>-ig`, só a cena `end` e a fala final trocadas, `NARRATE_SCENES=last`); TikTok e YouTube recebem a versão com voto.
+- **No roteiro e no `videos.json`**: campo `"cta": "link|voto|conta"` em todo vídeo de confeitaria, e no topo de cada roteiro entregue a linha "CTA: link | voto | Comenta CONTA" + a conta dos últimos 10 Reels de confeitaria (ex.: "últimos 10: link 5 · voto 3 · conta 2").
+- **Registro**: `controle/CTA-CONFEITARIA.md` (um Reel de confeitaria do Instagram por linha, em ordem de publicação). Antes de escolher o CTA de um Reel novo, ler as últimas 9 linhas e escolher o que mantém 5/3/2 na janela de 10. Começa na produção de 03/01/2027 (a semana de 28/12 foi feita antes da regra, toda com "1 ou 2").
+
 ## CTA de direct "Comenta CONTA" (Rodrigo, 27/12/2026)
 O único caminho de compra hoje é o link da bio, e muita gente assiste sem seguir nem clicar (42,7 mil views em 30 dias, 223 seguidores). A ponte é um comentário com uma palavra: quem comenta **CONTA** recebe no direct o link do teste grátis do GPS do Preço Confeitaria. Sem oferta nem preço no post: o link só vai no direct, para quem pediu. A palavra é a mesma dos stories ("Manda CONTA no direct"), para usar uma automação só. Texto do fluxo: `controle/AUTOMACAO-DIRECT.md`.
 - **STATUS: DESLIGADO.** O Rodrigo precisa montar a automação (ManyChat ou similar) e avisar no painel ou no chat. Enquanto estiver DESLIGADO, nenhum vídeo, legenda ou story pede "Comenta CONTA" (seria um pedido sem resposta). Quando o Rodrigo confirmar, trocar para LIGADO aqui.
 - **Com LIGADO**, nos Reels de confeitaria do Instagram:
-  - 5 dos 10 Reels da semana (os de molde meta em R$ ou perda em R$, onde a conta é o assunto) terminam com "Comenta CONTA que eu te mando a calculadora grátis" na fala e na tela, no lugar do "Comenta 1 ou 2". Os outros 5 mantêm a escolha "1 ou 2" (engajamento). Assim dá para comparar comentários, seguidores e cliques.
-  - Como a automação só existe no Instagram, esses 5 vídeos têm uma **versão Instagram** (`<id>-ig`): mesma peça, só a cena `end` e a fala final trocadas (`NARRATE_SCENES=last` no narrate.py). TikTok e YouTube recebem a versão normal, com "Comenta 1 ou 2".
-  - Legenda do Instagram de **todos** os Reels de confeitaria: logo depois do gancho, a linha "Comenta CONTA que eu te mando a calculadora grátis 👇" (nos 5 de escolha, depois da pergunta 1 ou 2).
+  - **2 de cada 10** Reels de confeitaria (desde 28/12; antes eram 5) terminam com "Comenta CONTA que eu te mando a calculadora grátis" na fala e na tela, de preferência os de molde meta em R$ ou perda em R$. Proporção completa na "Regra de CTA da confeitaria".
+  - Como a automação só existe no Instagram, esses vídeos têm uma **versão Instagram** (`<id>-ig`): mesma peça, só a cena `end` e a fala final trocadas (`NARRATE_SCENES=last` no narrate.py). TikTok e YouTube recebem a versão normal, com "Comenta 1 ou 2".
+  - Legenda: a linha "Comenta CONTA que eu te mando a calculadora grátis 👇" só nos Reels de CTA "conta". A linha do link ("Testa grátis o GPS do Preço no link do perfil 👆") vai em todos.
   - Stories: a tela 3 usa "Manda CONTA no direct" pelo menos 4 vezes por semana.
   - Medir no domingo: comentários com CONTA, cliques no link e seguidores novos por semana.
 
 ## Legenda
-1ª linha = o gancho. 1-2 frases com a conta. Pergunta para comentar. "Segue o perfil pra mais contas de preço." "Valores de exemplo. Cada negócio tem sua conta." 3-5 hashtags (#precificacao + nicho). Instagram pode ter até 8 hashtags, variando de um post para outro, e "Segue o perfil" sem o @ do próprio perfil (a partir de 14/12; menção e hashtags repetidas podem acionar o filtro de spam). A mesma legenda vale para as 3 redes (no YouTube vira descrição).
+1ª linha = o gancho. 1-2 frases com a conta. Pergunta para comentar. "Segue o perfil pra mais contas de preço." "Valores de exemplo. Cada negócio tem sua conta." 3-5 hashtags (#precificacao + nicho). Instagram pode ter até 8 hashtags, variando de um post para outro, e "Segue o perfil" sem o @ do próprio perfil (a partir de 14/12; menção e hashtags repetidas podem acionar o filtro de spam). A mesma legenda vale para as 3 redes (no YouTube vira descrição). **Confeitaria no Instagram**: + a linha "Testa grátis o GPS do Preço no link do perfil 👆" e o comentário fixado com o link (ver "Regra de CTA da confeitaria"). Barbearia e salão: nunca citam o link.
 
 ## Instagram: stories e posts
 - **Cor (Rodrigo, 27/12)**: stories, carrosséis, capas e avisos do Instagram no **tema rosa** (o padrão do `render_static.py` desde 27/12: fundo rosa com grade, texto vinho, destaque rosa), a mesma cara dos Reels "claro" de confeitaria. O azul-escuro antigo só com `"tema": "escuro"`.
