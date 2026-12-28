@@ -7,3 +7,6 @@ Começa na produção de 03/01/2027 (a semana de 28/12 foi feita antes da regra)
 
 | Data/hora | Id | CTA | Legenda com link | Comentário com link (Buffer) | Fixado pelo Rodrigo |
 |---|---|---|---|---|---|
+
+## Semana de 28/12 (feita antes da regra; ajustada no Buffer em 28/12 13h45)
+Vídeos não refeitos (fecham com "1 ou 2" na fala; ElevenLabs sem chave nesta sessão). Nos 13 Reels de confeitaria do Instagram (Comece aqui, t62-t65, t67, t68, t70, t71, t73 e Ana eps. 6-8) e nos 3 carrosséis (29/12, 31/12, 02/01): legenda com "Testa grátis o GPS do Preço no link do perfil 👆" e firstComment com o link do teste (texto variado por post). Não contam na janela 5/3/2.
