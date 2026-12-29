@@ -8107,5 +8107,1315 @@
   "published": true,
   "buffer_post_id": "6b2ed7751190b2fe84bd8ecb",
   "agendado_para": "2026-12-26T18:00-03:00"
+ },
+ {
+  "id": "ana-ep10",
+  "series": "Ana Confeiteira · Ep. 10",
+  "handle": " ",
+  "music": "trilha1.m4a",
+  "narrado": false,
+  "estilo": "claro",
+  "bg": "rosa",
+  "nicho_selo": "CONFEITARIA",
+  "aviso": "Ana Confeiteira · Ep. 10 · Valores de exemplo",
+  "title": "Ingrediente subiu: quanto cobrar no bolo em janeiro? A Ana não reajustou #shorts",
+  "data": "2026-12-29",
+  "scenes": [
+   {
+    "type": "headline",
+    "lines": [
+     "Ingrediente *subiu*.",
+     "Preço _parado_.",
+     "Lucro _encolheu_."
+    ],
+    "who": "ana",
+    "mood": "neutral",
+    "moods": [
+     {
+      "mood": "neutral",
+      "at": 0
+     },
+     {
+      "mood": "shock",
+      "cue": "encolheu"
+     }
+    ],
+    "charTop": 780,
+    "size": 78,
+    "stickers": [
+     {
+      "text": "quase 1/3 a menos 😬",
+      "color": "y",
+      "top": 660,
+      "rot": -4,
+      "size": 44,
+      "cue": "terço"
+     }
+    ],
+    "say": "Em janeiro, os ingredientes subiram. A Ana não mexeu no preço. E o lucro dela encolheu quase um terço.",
+    "words": [
+     {
+      "w": "Em",
+      "s": 0.3,
+      "e": 0.59
+     },
+     {
+      "w": "janeiro,",
+      "s": 0.61,
+      "e": 0.94
+     },
+     {
+      "w": "os",
+      "s": 1.11,
+      "e": 1.4
+     },
+     {
+      "w": "ingredientes",
+      "s": 1.42,
+      "e": 1.83
+     },
+     {
+      "w": "subiram.",
+      "s": 1.85,
+      "e": 2.18
+     },
+     {
+      "w": "A",
+      "s": 2.35,
+      "e": 2.64
+     },
+     {
+      "w": "Ana",
+      "s": 2.66,
+      "e": 2.95
+     },
+     {
+      "w": "não",
+      "s": 2.97,
+      "e": 3.26
+     },
+     {
+      "w": "mexeu",
+      "s": 3.28,
+      "e": 3.57
+     },
+     {
+      "w": "no",
+      "s": 3.59,
+      "e": 3.88
+     },
+     {
+      "w": "preço.",
+      "s": 3.9,
+      "e": 4.19
+     },
+     {
+      "w": "E",
+      "s": 4.36,
+      "e": 4.65
+     },
+     {
+      "w": "o",
+      "s": 4.67,
+      "e": 4.96
+     },
+     {
+      "w": "lucro",
+      "s": 4.98,
+      "e": 5.27
+     },
+     {
+      "w": "dela",
+      "s": 5.29,
+      "e": 5.58
+     },
+     {
+      "w": "encolheu",
+      "s": 5.6,
+      "e": 5.93
+     },
+     {
+      "w": "quase",
+      "s": 5.95,
+      "e": 6.24
+     },
+     {
+      "w": "um",
+      "s": 6.26,
+      "e": 6.55
+     },
+     {
+      "w": "terço.",
+      "s": 6.57,
+      "e": 6.86
+     }
+    ],
+    "dur": 8.03
+   },
+   {
+    "type": "receipt",
+    "title": "Bolo da Ana",
+    "kicker": "ANTES DO AUMENTO",
+    "lines": [
+     {
+      "l": "Custo",
+      "v": "R$ 113",
+      "cue": "cento"
+     },
+     {
+      "l": "Preço",
+      "v": "R$ 141",
+      "cue": "cobrava"
+     }
+    ],
+    "total": {
+     "l": "LUCRO",
+     "v": "R$ 28",
+     "tone": "good",
+     "cue": "lucro"
+    },
+    "say": "Lembra? O bolo dela custava cento e treze reais, e ela cobrava cento e quarenta e um. Lucro de vinte e oito por bolo.",
+    "words": [
+     {
+      "w": "Lembra?",
+      "s": 0.3,
+      "e": 0.61
+     },
+     {
+      "w": "O",
+      "s": 0.78,
+      "e": 1.07
+     },
+     {
+      "w": "bolo",
+      "s": 1.09,
+      "e": 1.38
+     },
+     {
+      "w": "dela",
+      "s": 1.4,
+      "e": 1.69
+     },
+     {
+      "w": "custava",
+      "s": 1.71,
+      "e": 2.02
+     },
+     {
+      "w": "cento",
+      "s": 2.04,
+      "e": 2.33
+     },
+     {
+      "w": "e",
+      "s": 2.35,
+      "e": 2.64
+     },
+     {
+      "w": "treze",
+      "s": 2.66,
+      "e": 2.95
+     },
+     {
+      "w": "reais,",
+      "s": 2.97,
+      "e": 3.26
+     },
+     {
+      "w": "e",
+      "s": 3.43,
+      "e": 3.72
+     },
+     {
+      "w": "ela",
+      "s": 3.74,
+      "e": 4.03
+     },
+     {
+      "w": "cobrava",
+      "s": 4.05,
+      "e": 4.36
+     },
+     {
+      "w": "cento",
+      "s": 4.38,
+      "e": 4.67
+     },
+     {
+      "w": "e",
+      "s": 4.69,
+      "e": 4.98
+     },
+     {
+      "w": "quarenta",
+      "s": 5.0,
+      "e": 5.33
+     },
+     {
+      "w": "e",
+      "s": 5.35,
+      "e": 5.64
+     },
+     {
+      "w": "um.",
+      "s": 5.66,
+      "e": 5.95
+     },
+     {
+      "w": "Lucro",
+      "s": 6.12,
+      "e": 6.41
+     },
+     {
+      "w": "de",
+      "s": 6.43,
+      "e": 6.72
+     },
+     {
+      "w": "vinte",
+      "s": 6.74,
+      "e": 7.03
+     },
+     {
+      "w": "e",
+      "s": 7.05,
+      "e": 7.34
+     },
+     {
+      "w": "oito",
+      "s": 7.36,
+      "e": 7.65
+     },
+     {
+      "w": "por",
+      "s": 7.67,
+      "e": 7.96
+     },
+     {
+      "w": "bolo.",
+      "s": 7.98,
+      "e": 8.27
+     }
+    ],
+    "dur": 9.44
+   },
+   {
+    "type": "char",
+    "who": "ana",
+    "mood": "neutral",
+    "moods": [
+     {
+      "mood": "shock",
+      "cue": "passaram"
+     }
+    ],
+    "charTop": 760,
+    "cardsTop": 280,
+    "cards": [
+     {
+      "title": "🛒 Mercado de janeiro",
+      "w": 820,
+      "at": 0.1,
+      "rows": [
+       {
+        "l": "🥫 Leite condensado",
+        "v": "↑",
+        "tone": "bad",
+        "cue": "leite"
+       },
+       {
+        "l": "🍫 Chocolate",
+        "v": "↑",
+        "tone": "bad",
+        "cue": "chocolate"
+       },
+       {
+        "l": "🧈 Manteiga",
+        "v": "↑",
+        "tone": "bad",
+        "cue": "manteiga"
+       }
+      ],
+      "big": {
+       "label": "Ingredientes do bolo (R$)",
+       "value": "60 → 69",
+       "tone": "bad",
+       "cue": "sessenta"
+      }
+     }
+    ],
+    "say": "Aí veio o mercado: leite condensado, chocolate, manteiga, tudo mais caro. Os ingredientes do bolo passaram de sessenta para sessenta e nove reais.",
+    "words": [
+     {
+      "w": "Aí",
+      "s": 0.3,
+      "e": 0.59
+     },
+     {
+      "w": "veio",
+      "s": 0.61,
+      "e": 0.9
+     },
+     {
+      "w": "o",
+      "s": 0.92,
+      "e": 1.21
+     },
+     {
+      "w": "mercado:",
+      "s": 1.23,
+      "e": 1.56
+     },
+     {
+      "w": "leite",
+      "s": 1.73,
+      "e": 2.02
+     },
+     {
+      "w": "condensado,",
+      "s": 2.04,
+      "e": 2.43
+     },
+     {
+      "w": "chocolate,",
+      "s": 2.6,
+      "e": 2.97
+     },
+     {
+      "w": "manteiga,",
+      "s": 3.14,
+      "e": 3.49
+     },
+     {
+      "w": "tudo",
+      "s": 3.66,
+      "e": 3.95
+     },
+     {
+      "w": "mais",
+      "s": 3.97,
+      "e": 4.26
+     },
+     {
+      "w": "caro.",
+      "s": 4.28,
+      "e": 4.57
+     },
+     {
+      "w": "Os",
+      "s": 4.74,
+      "e": 5.03
+     },
+     {
+      "w": "ingredientes",
+      "s": 5.05,
+      "e": 5.46
+     },
+     {
+      "w": "do",
+      "s": 5.48,
+      "e": 5.77
+     },
+     {
+      "w": "bolo",
+      "s": 5.79,
+      "e": 6.08
+     },
+     {
+      "w": "passaram",
+      "s": 6.1,
+      "e": 6.43
+     },
+     {
+      "w": "de",
+      "s": 6.45,
+      "e": 6.74
+     },
+     {
+      "w": "sessenta",
+      "s": 6.76,
+      "e": 7.09
+     },
+     {
+      "w": "para",
+      "s": 7.11,
+      "e": 7.4
+     },
+     {
+      "w": "sessenta",
+      "s": 7.42,
+      "e": 7.75
+     },
+     {
+      "w": "e",
+      "s": 7.77,
+      "e": 8.06
+     },
+     {
+      "w": "nove",
+      "s": 8.08,
+      "e": 8.37
+     },
+     {
+      "w": "reais.",
+      "s": 8.39,
+      "e": 8.68
+     }
+    ],
+    "dur": 9.85
+   },
+   {
+    "type": "char",
+    "who": "ana",
+    "mood": "sad",
+    "charTop": 720,
+    "title": "\"Se eu aumentar, a cliente *vai embora*\"",
+    "titleSize": 72,
+    "cards": [],
+    "stickers": [
+     {
+      "text": "melhor deixar como está? 😟",
+      "color": "pink",
+      "top": 600,
+      "rot": -4,
+      "size": 44,
+      "cue": "melhor"
+     }
+    ],
+    "say": "A Ana pensou: se eu aumentar, a cliente vai embora. Melhor deixar como está.",
+    "words": [
+     {
+      "w": "A",
+      "s": 0.3,
+      "e": 0.59
+     },
+     {
+      "w": "Ana",
+      "s": 0.61,
+      "e": 0.9
+     },
+     {
+      "w": "pensou:",
+      "s": 0.92,
+      "e": 1.23
+     },
+     {
+      "w": "se",
+      "s": 1.4,
+      "e": 1.69
+     },
+     {
+      "w": "eu",
+      "s": 1.71,
+      "e": 2.0
+     },
+     {
+      "w": "aumentar,",
+      "s": 2.02,
+      "e": 2.37
+     },
+     {
+      "w": "a",
+      "s": 2.54,
+      "e": 2.83
+     },
+     {
+      "w": "cliente",
+      "s": 2.85,
+      "e": 3.16
+     },
+     {
+      "w": "vai",
+      "s": 3.18,
+      "e": 3.47
+     },
+     {
+      "w": "embora.",
+      "s": 3.49,
+      "e": 3.8
+     },
+     {
+      "w": "Melhor",
+      "s": 3.97,
+      "e": 4.26
+     },
+     {
+      "w": "deixar",
+      "s": 4.28,
+      "e": 4.57
+     },
+     {
+      "w": "como",
+      "s": 4.59,
+      "e": 4.88
+     },
+     {
+      "w": "está.",
+      "s": 4.9,
+      "e": 5.19
+     }
+    ],
+    "dur": 6.36
+   },
+   {
+    "type": "receipt",
+    "title": "Bolo da Ana",
+    "kicker": "DEPOIS DO AUMENTO",
+    "lines": [
+     {
+      "l": "Custo novo",
+      "v": "R$ 122",
+      "tone": "bad",
+      "cue": "vinte"
+     },
+     {
+      "l": "Preço",
+      "v": "R$ 141",
+      "cue": "cobrando"
+     }
+    ],
+    "total": {
+     "l": "LUCRO",
+     "v": "R$ 19",
+     "tone": "bad",
+     "cue": "dezenove"
+    },
+    "say": "Só que o custo virou cento e vinte e dois. Cobrando cento e quarenta e um, sobram dezenove reais por bolo.",
+    "words": [
+     {
+      "w": "Só",
+      "s": 0.3,
+      "e": 0.59
+     },
+     {
+      "w": "que",
+      "s": 0.61,
+      "e": 0.9
+     },
+     {
+      "w": "o",
+      "s": 0.92,
+      "e": 1.21
+     },
+     {
+      "w": "custo",
+      "s": 1.23,
+      "e": 1.52
+     },
+     {
+      "w": "virou",
+      "s": 1.54,
+      "e": 1.83
+     },
+     {
+      "w": "cento",
+      "s": 1.85,
+      "e": 2.14
+     },
+     {
+      "w": "e",
+      "s": 2.16,
+      "e": 2.45
+     },
+     {
+      "w": "vinte",
+      "s": 2.47,
+      "e": 2.76
+     },
+     {
+      "w": "e",
+      "s": 2.78,
+      "e": 3.07
+     },
+     {
+      "w": "dois.",
+      "s": 3.09,
+      "e": 3.38
+     },
+     {
+      "w": "Cobrando",
+      "s": 3.55,
+      "e": 3.88
+     },
+     {
+      "w": "cento",
+      "s": 3.9,
+      "e": 4.19
+     },
+     {
+      "w": "e",
+      "s": 4.21,
+      "e": 4.5
+     },
+     {
+      "w": "quarenta",
+      "s": 4.52,
+      "e": 4.85
+     },
+     {
+      "w": "e",
+      "s": 4.87,
+      "e": 5.16
+     },
+     {
+      "w": "um,",
+      "s": 5.18,
+      "e": 5.47
+     },
+     {
+      "w": "sobram",
+      "s": 5.64,
+      "e": 5.93
+     },
+     {
+      "w": "dezenove",
+      "s": 5.95,
+      "e": 6.28
+     },
+     {
+      "w": "reais",
+      "s": 6.3,
+      "e": 6.59
+     },
+     {
+      "w": "por",
+      "s": 6.61,
+      "e": 6.9
+     },
+     {
+      "w": "bolo.",
+      "s": 6.92,
+      "e": 7.21
+     }
+    ],
+    "dur": 8.38
+   },
+   {
+    "type": "app",
+    "top": "Lucro que *some*",
+    "sub": "por mês",
+    "cards": [
+     {
+      "label": "Por bolo",
+      "value": "− R$ 9",
+      "tone": "bad",
+      "cue": "nove"
+     },
+     {
+      "label": "30 bolos no mês",
+      "value": "− R$ 270",
+      "tone": "bad",
+      "cue": "duzentos"
+     }
+    ],
+    "warn": {
+     "text": "Todo mês, sem perceber 💸",
+     "cue": "somem"
+    },
+    "say": "Nove reais a menos em cada bolo. Com trinta bolos no mês, são duzentos e setenta reais que somem.",
+    "words": [
+     {
+      "w": "Nove",
+      "s": 0.3,
+      "e": 0.59
+     },
+     {
+      "w": "reais",
+      "s": 0.61,
+      "e": 0.9
+     },
+     {
+      "w": "a",
+      "s": 0.92,
+      "e": 1.21
+     },
+     {
+      "w": "menos",
+      "s": 1.23,
+      "e": 1.52
+     },
+     {
+      "w": "em",
+      "s": 1.54,
+      "e": 1.83
+     },
+     {
+      "w": "cada",
+      "s": 1.85,
+      "e": 2.14
+     },
+     {
+      "w": "bolo.",
+      "s": 2.16,
+      "e": 2.45
+     },
+     {
+      "w": "Com",
+      "s": 2.62,
+      "e": 2.91
+     },
+     {
+      "w": "trinta",
+      "s": 2.93,
+      "e": 3.22
+     },
+     {
+      "w": "bolos",
+      "s": 3.24,
+      "e": 3.53
+     },
+     {
+      "w": "no",
+      "s": 3.55,
+      "e": 3.84
+     },
+     {
+      "w": "mês,",
+      "s": 3.86,
+      "e": 4.15
+     },
+     {
+      "w": "são",
+      "s": 4.32,
+      "e": 4.61
+     },
+     {
+      "w": "duzentos",
+      "s": 4.63,
+      "e": 4.96
+     },
+     {
+      "w": "e",
+      "s": 4.98,
+      "e": 5.27
+     },
+     {
+      "w": "setenta",
+      "s": 5.29,
+      "e": 5.6
+     },
+     {
+      "w": "reais",
+      "s": 5.62,
+      "e": 5.91
+     },
+     {
+      "w": "que",
+      "s": 5.93,
+      "e": 6.22
+     },
+     {
+      "w": "somem.",
+      "s": 6.24,
+      "e": 6.53
+     }
+    ],
+    "dur": 7.7
+   },
+   {
+    "type": "receipt",
+    "title": "A conta certa",
+    "kicker": "PREÇO NOVO",
+    "lines": [
+     {
+      "l": "Custo novo",
+      "v": "R$ 122",
+      "at": 0.1
+     },
+     {
+      "l": "Margem 20%",
+      "v": "÷ 0,8",
+      "cue": "margem"
+     }
+    ],
+    "total": {
+     "l": "PREÇO",
+     "v": "R$ 152,50",
+     "tone": "good",
+     "cue": "cinquenta"
+    },
+    "say": "A conta certa: custo dividido por um menos a margem de vinte por cento. Cento e vinte e dois dividido por zero vírgula oito: cento e cinquenta e dois e cinquenta.",
+    "words": [
+     {
+      "w": "A",
+      "s": 0.3,
+      "e": 0.59
+     },
+     {
+      "w": "conta",
+      "s": 0.61,
+      "e": 0.9
+     },
+     {
+      "w": "certa:",
+      "s": 0.92,
+      "e": 1.21
+     },
+     {
+      "w": "custo",
+      "s": 1.38,
+      "e": 1.67
+     },
+     {
+      "w": "dividido",
+      "s": 1.69,
+      "e": 2.02
+     },
+     {
+      "w": "por",
+      "s": 2.04,
+      "e": 2.33
+     },
+     {
+      "w": "um",
+      "s": 2.35,
+      "e": 2.64
+     },
+     {
+      "w": "menos",
+      "s": 2.66,
+      "e": 2.95
+     },
+     {
+      "w": "a",
+      "s": 2.97,
+      "e": 3.26
+     },
+     {
+      "w": "margem",
+      "s": 3.28,
+      "e": 3.57
+     },
+     {
+      "w": "de",
+      "s": 3.59,
+      "e": 3.88
+     },
+     {
+      "w": "vinte",
+      "s": 3.9,
+      "e": 4.19
+     },
+     {
+      "w": "por",
+      "s": 4.21,
+      "e": 4.5
+     },
+     {
+      "w": "cento.",
+      "s": 4.52,
+      "e": 4.81
+     },
+     {
+      "w": "Cento",
+      "s": 4.98,
+      "e": 5.27
+     },
+     {
+      "w": "e",
+      "s": 5.29,
+      "e": 5.58
+     },
+     {
+      "w": "vinte",
+      "s": 5.6,
+      "e": 5.89
+     },
+     {
+      "w": "e",
+      "s": 5.91,
+      "e": 6.2
+     },
+     {
+      "w": "dois",
+      "s": 6.22,
+      "e": 6.51
+     },
+     {
+      "w": "dividido",
+      "s": 6.53,
+      "e": 6.86
+     },
+     {
+      "w": "por",
+      "s": 6.88,
+      "e": 7.17
+     },
+     {
+      "w": "zero",
+      "s": 7.19,
+      "e": 7.48
+     },
+     {
+      "w": "vírgula",
+      "s": 7.5,
+      "e": 7.81
+     },
+     {
+      "w": "oito:",
+      "s": 7.83,
+      "e": 8.12
+     },
+     {
+      "w": "cento",
+      "s": 8.29,
+      "e": 8.58
+     },
+     {
+      "w": "e",
+      "s": 8.6,
+      "e": 8.89
+     },
+     {
+      "w": "cinquenta",
+      "s": 8.91,
+      "e": 9.26
+     },
+     {
+      "w": "e",
+      "s": 9.28,
+      "e": 9.57
+     },
+     {
+      "w": "dois",
+      "s": 9.59,
+      "e": 9.88
+     },
+     {
+      "w": "e",
+      "s": 9.9,
+      "e": 10.19
+     },
+     {
+      "w": "cinquenta.",
+      "s": 10.21,
+      "e": 10.58
+     }
+    ],
+    "dur": 11.75
+   },
+   {
+    "type": "app",
+    "top": "Reajuste de *8%*",
+    "sub": "reajuste",
+    "cards": [
+     {
+      "label": "Antes",
+      "value": "R$ 141",
+      "at": 0.1
+     },
+     {
+      "label": "Agora",
+      "value": "R$ 152,50",
+      "tone": "good",
+      "cue": "aumento"
+     },
+     {
+      "label": "Lucro por bolo",
+      "value": "R$ 30,50",
+      "tone": "good",
+      "cue": "lucro"
+     }
+    ],
+    "warn": {
+     "text": "+ R$ 11,50 por bolo ✅",
+     "cue": "onze"
+    },
+    "say": "Um aumento de onze reais e cinquenta, oito por cento. E o lucro volta para trinta reais e cinquenta por bolo.",
+    "words": [
+     {
+      "w": "Um",
+      "s": 0.3,
+      "e": 0.59
+     },
+     {
+      "w": "aumento",
+      "s": 0.61,
+      "e": 0.92
+     },
+     {
+      "w": "de",
+      "s": 0.94,
+      "e": 1.23
+     },
+     {
+      "w": "onze",
+      "s": 1.25,
+      "e": 1.54
+     },
+     {
+      "w": "reais",
+      "s": 1.56,
+      "e": 1.85
+     },
+     {
+      "w": "e",
+      "s": 1.87,
+      "e": 2.16
+     },
+     {
+      "w": "cinquenta,",
+      "s": 2.18,
+      "e": 2.55
+     },
+     {
+      "w": "oito",
+      "s": 2.72,
+      "e": 3.01
+     },
+     {
+      "w": "por",
+      "s": 3.03,
+      "e": 3.32
+     },
+     {
+      "w": "cento.",
+      "s": 3.34,
+      "e": 3.63
+     },
+     {
+      "w": "E",
+      "s": 3.8,
+      "e": 4.09
+     },
+     {
+      "w": "o",
+      "s": 4.11,
+      "e": 4.4
+     },
+     {
+      "w": "lucro",
+      "s": 4.42,
+      "e": 4.71
+     },
+     {
+      "w": "volta",
+      "s": 4.73,
+      "e": 5.02
+     },
+     {
+      "w": "para",
+      "s": 5.04,
+      "e": 5.33
+     },
+     {
+      "w": "trinta",
+      "s": 5.35,
+      "e": 5.64
+     },
+     {
+      "w": "reais",
+      "s": 5.66,
+      "e": 5.95
+     },
+     {
+      "w": "e",
+      "s": 5.97,
+      "e": 6.26
+     },
+     {
+      "w": "cinquenta",
+      "s": 6.28,
+      "e": 6.63
+     },
+     {
+      "w": "por",
+      "s": 6.65,
+      "e": 6.94
+     },
+     {
+      "w": "bolo.",
+      "s": 6.96,
+      "e": 7.25
+     }
+    ],
+    "dur": 8.42
+   },
+   {
+    "type": "chat",
+    "name": "Clientes da Ana",
+    "avatar": "🎂",
+    "input": false,
+    "msgs": [
+     {
+      "text": "Oi! A partir de *15/01* o bolo passa para *R$ 152,50*. Os ingredientes subiram 🙏",
+      "me": true,
+      "time": "09:10",
+      "cue": "avisou"
+     },
+     {
+      "text": "Obrigada por avisar! 💛",
+      "me": false,
+      "time": "09:22",
+      "cue": "mensagem"
+     }
+    ],
+    "say": "Ela avisou as clientes com quinze dias de antecedência, numa mensagem curta no WhatsApp.",
+    "words": [
+     {
+      "w": "Ela",
+      "s": 0.3,
+      "e": 0.59
+     },
+     {
+      "w": "avisou",
+      "s": 0.61,
+      "e": 0.9
+     },
+     {
+      "w": "as",
+      "s": 0.92,
+      "e": 1.21
+     },
+     {
+      "w": "clientes",
+      "s": 1.23,
+      "e": 1.56
+     },
+     {
+      "w": "com",
+      "s": 1.58,
+      "e": 1.87
+     },
+     {
+      "w": "quinze",
+      "s": 1.89,
+      "e": 2.18
+     },
+     {
+      "w": "dias",
+      "s": 2.2,
+      "e": 2.49
+     },
+     {
+      "w": "de",
+      "s": 2.51,
+      "e": 2.8
+     },
+     {
+      "w": "antecedência,",
+      "s": 2.82,
+      "e": 3.25
+     },
+     {
+      "w": "numa",
+      "s": 3.42,
+      "e": 3.71
+     },
+     {
+      "w": "mensagem",
+      "s": 3.73,
+      "e": 4.06
+     },
+     {
+      "w": "curta",
+      "s": 4.08,
+      "e": 4.37
+     },
+     {
+      "w": "no",
+      "s": 4.39,
+      "e": 4.68
+     },
+     {
+      "w": "WhatsApp.",
+      "s": 4.7,
+      "e": 5.05
+     }
+    ],
+    "dur": 6.22
+   },
+   {
+    "type": "headline",
+    "lines": [
+     "Ingrediente",
+     "sobe, +preço+",
+     "+acompanha+."
+    ],
+    "who": "ana",
+    "mood": "happy",
+    "charTop": 820,
+    "size": 86,
+    "stickers": [
+     {
+      "text": "1 reclamou, as outras pediram ✅",
+      "color": "y",
+      "top": 690,
+      "rot": -3,
+      "size": 40,
+      "cue": "outras"
+     }
+    ],
+    "say": "Uma cliente reclamou. As outras continuaram pedindo. Ingrediente sobe, preço acompanha.",
+    "words": [
+     {
+      "w": "Uma",
+      "s": 0.3,
+      "e": 0.59
+     },
+     {
+      "w": "cliente",
+      "s": 0.61,
+      "e": 0.92
+     },
+     {
+      "w": "reclamou.",
+      "s": 0.94,
+      "e": 1.29
+     },
+     {
+      "w": "As",
+      "s": 1.46,
+      "e": 1.75
+     },
+     {
+      "w": "outras",
+      "s": 1.77,
+      "e": 2.06
+     },
+     {
+      "w": "continuaram",
+      "s": 2.08,
+      "e": 2.47
+     },
+     {
+      "w": "pedindo.",
+      "s": 2.49,
+      "e": 2.82
+     },
+     {
+      "w": "Ingrediente",
+      "s": 2.99,
+      "e": 3.38
+     },
+     {
+      "w": "sobe,",
+      "s": 3.4,
+      "e": 3.69
+     },
+     {
+      "w": "preço",
+      "s": 3.86,
+      "e": 4.15
+     },
+     {
+      "w": "acompanha.",
+      "s": 4.17,
+      "e": 4.54
+     }
+    ],
+    "dur": 5.71
+   },
+   {
+    "type": "end",
+    "question": "Já reajustou o preço *este ano*? *Comenta!*",
+    "follow": "Se inscreve",
+    "bottom": "Se inscreve pro *próximo episódio* da Ana",
+    "say": "E você, já reajustou o preço este ano? Comenta aqui. Curte, compartilha com quem precisa, e se inscreve pro próximo episódio.",
+    "dur": 11.05
+   }
+  ],
+  "description": "Em janeiro, os ingredientes subiram. A Ana não mexeu no preço. E o lucro dela encolheu quase um terço.\n\nO bolo dela custava R$ 113 e ela cobrava R$ 141: lucro de R$ 28 por bolo. Aí leite condensado, chocolate e manteiga ficaram mais caros, e os ingredientes do bolo passaram de R$ 60 para R$ 69.\n\nA Ana pensou: se eu aumentar, a cliente vai embora. Só que o custo virou R$ 122. Cobrando R$ 141, sobram R$ 19 por bolo. São R$ 9 a menos em cada bolo: com 30 bolos no mês, R$ 270 que somem.\n\nA conta certa: custo ÷ (1 − margem). Com margem de 20%: R$ 122 ÷ 0,8 = R$ 152,50. Um aumento de R$ 11,50 (8%), e o lucro volta para R$ 30,50 por bolo.\n\nEla avisou as clientes com 15 dias de antecedência, numa mensagem curta no WhatsApp. Uma reclamou, as outras continuaram pedindo. Ingrediente sobe, preço acompanha.\n\nValores de exemplo. Cada negócio tem sua conta. Mais contas de preço no canal.\n\nE você, já reajustou o preço este ano? Comenta aqui. Curte, compartilha com quem precisa, e se inscreve pro próximo episódio da Ana.\n\n#confeitaria #reajuste #precificacao #quantocobrar #confeiteira #shorts",
+  "obs": "Sem narração: não havia ELEVEN_API_KEY no ambiente em 29/12. Legenda karaokê com tempos de leitura. Para narrar depois: gerar serie-ana/audio/ep10-01..11.mp3 e re-renderizar."
  }
 ]
