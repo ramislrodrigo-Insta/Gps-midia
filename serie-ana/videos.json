@@ -9416,6 +9416,9 @@
    }
   ],
   "description": "Em janeiro, os ingredientes subiram. A Ana não mexeu no preço. E o lucro dela encolheu quase um terço.\n\nO bolo dela custava R$ 113 e ela cobrava R$ 141: lucro de R$ 28 por bolo. Aí leite condensado, chocolate e manteiga ficaram mais caros, e os ingredientes do bolo passaram de R$ 60 para R$ 69.\n\nA Ana pensou: se eu aumentar, a cliente vai embora. Só que o custo virou R$ 122. Cobrando R$ 141, sobram R$ 19 por bolo. São R$ 9 a menos em cada bolo: com 30 bolos no mês, R$ 270 que somem.\n\nA conta certa: custo ÷ (1 − margem). Com margem de 20%: R$ 122 ÷ 0,8 = R$ 152,50. Um aumento de R$ 11,50 (8%), e o lucro volta para R$ 30,50 por bolo.\n\nEla avisou as clientes com 15 dias de antecedência, numa mensagem curta no WhatsApp. Uma reclamou, as outras continuaram pedindo. Ingrediente sobe, preço acompanha.\n\nValores de exemplo. Cada negócio tem sua conta. Mais contas de preço no canal.\n\nE você, já reajustou o preço este ano? Comenta aqui. Curte, compartilha com quem precisa, e se inscreve pro próximo episódio da Ana.\n\n#confeitaria #reajuste #precificacao #quantocobrar #confeiteira #shorts",
-  "obs": "Sem narração: não havia ELEVEN_API_KEY no ambiente em 29/12. Legenda karaokê com tempos de leitura. Para narrar depois: gerar serie-ana/audio/ep10-01..11.mp3 e re-renderizar."
+  "obs": "Sem narração: não havia ELEVEN_API_KEY no ambiente em 29/12. Legenda karaokê com tempos de leitura. Para narrar depois: gerar serie-ana/audio/ep10-01..11.mp3 e re-renderizar. Em 29/12 o YouTube já tinha 3 publicações (limite de 3/dia da ESTRATEGIA) e 30/12 também: agendado para qui 31/12 18h.",
+  "published": true,
+  "buffer_post_id": "6b341cf4131484acae296bcb",
+  "agendado_para": "2026-12-31T18:00-03:00"
  }
 ]
