@@ -10674,6 +10674,9 @@
    }
   ],
   "description": "A Ana vendia bolo de pote a R$ 12, com lucro de R$ 6 em cada. Mas toda semana, 10 potes iam pro lixo.\n\nEla fazia 40 potes por semana, a R$ 6 cada (com pote e colher): R$ 240. Vendia 30: 30 × R$ 12 = R$ 360 no caixa.\n\nEla achava que o lucro era R$ 6 por pote, R$ 180 na semana. Só que R$ 360 − R$ 240 = R$ 120 de lucro. Os 10 potes do lixo custaram R$ 60: em um mês, R$ 240 jogados fora. E o custo de verdade de cada pote vendido não é R$ 6: é R$ 240 ÷ 30 = R$ 8.\n\nA saída: olhar quanto vende e fazer só um pouco a mais. 32 potes em vez de 40: custo de R$ 192, venda de R$ 360, lucro de R$ 168 por semana. R$ 48 a mais por semana, sem vender nenhum pote a mais. Sobra também é custo.\n\nValores de exemplo. Cada negócio tem sua conta. Mais contas de preço no canal.\n\nE você, quanto da sua produção vai pro lixo? Comenta aqui. Curte, compartilha com quem precisa, e se inscreve pro próximo episódio da Ana.\n\n#confeitaria #bolodepote #precificacao #quantocobrar #confeiteira #shorts",
-  "obs": "Sem narração: não havia ELEVEN_API_KEY no ambiente em 01/01/2027. Legenda karaokê com tempos de leitura. Para narrar depois: gerar serie-ana/audio/ep11-01..11.mp3 e re-renderizar."
+  "obs": "Sem narração: não havia ELEVEN_API_KEY no ambiente em 01/01/2027. Legenda karaokê com tempos de leitura. Para narrar depois: gerar serie-ana/audio/ep11-01..11.mp3 e re-renderizar. Em 01/01 o YouTube já tinha 3 publicações (limite de 3/dia da ESTRATEGIA): agendado para sáb 02/01 18h.",
+  "published": true,
+  "buffer_post_id": "6b3810ab392b2fb2d3e6e8e4",
+  "agendado_para": "2027-01-02T18:00-03:00"
  }
 ]
