@@ -4,6 +4,13 @@ A produção semanal acrescenta uma entrada datada no TOPO a cada domingo (ou qu
 números da semana por rede, por nicho, por formato/estilo, melhores e piores ganchos, e a decisão MANTER / TESTAR / MUDAR / PARAR.
 Nunca inventar números; dados do Buffer (`list_posts` com `includeMetrics`).
 
+## 2027-01-01 (sexta 17h50) — YouTube · série Ana
+Fonte: Buffer `list_posts` sent com `includeMetrics` (canal YouTube, 11/12 a 01/01; métricas de 01/01 06h-15h UTC; posts de 26/12 em diante ainda imaturos).
+- **Episódios da Ana (views)**: ep. 5 panetone 29 · ep. 6 iFood 14 (cópia shareNow) · ep. 7 "a vizinha faz por R$ 90" 20 · ep. 8 cestas 2 · ep. 9 retrospectiva 2 · ep. 10 reajuste 1 (saiu 31/12). Nenhum comentário nem curtida.
+- **Shorts comuns da grade (45, agendados)**: média 39,9, mediana 8, máximo 1.163 (Bia "Vendeu tudo. Sobrou nada" ep. 1); depois vêm "Você perdeu R$ 4 nesse bolo de pote" 169, quiz do brigadeiro 72, pavê de Natal 52.
+- **Leitura**: os eps. 5-7 da Ana (14-29) ficaram acima da mediana da grade (8); os eps. 8-10 caíram para 1-2. A Ana tem 85-95 s, três vezes o tamanho dos Shorts comuns (28-35 s); o que puxou mais foram um número concreto na primeira frase (panetone: "Trinta panetones a R$ 30") e uma fala de cliente ("a vizinha faz por R$ 90"). Abrir com retrospectiva ou com o tema já explicado (eps. 9 e 10) não segurou.
+- **Decisão**: MANTER a Ana com fala de cliente ou número + perda na 1ª frase; TESTAR episódio mais curto (8-9 falas, ~60 s); bolo de pote rende no canal (169 views), por isso o ep. 11 (02/01) é bolo de pote que sobra. A minissérie com drama (Bia) segue sendo o melhor formato de história no YouTube.
+
 ## 2026-12-27 (domingo 14h40) — ciclo semanal (semana-alvo 28/12-03/01)
 Fonte: Buffer `list_posts` sent com `includeMetrics` (180 posts de 13/12 a 27/12; métricas do TikTok de 27/12 02h UTC, Instagram e YouTube de 26/12 23h a 27/12 06h UTC; vídeos de 26-27/12 ainda imaturos) e Windsor `instagram` (seguidores e alcance por dia). Vídeos da grade (sem duplicados shareNow):
 - **Instagram (21-26/12)**: 17 reels, média **708** (semana anterior 498), mediana **649** (314), **8 passaram de 1.000** (antes 2), tempo médio mediano 12,3 s. Desde a virada de estilo de 23/12, é a melhor semana do perfil fora a Bia ep. 1.
