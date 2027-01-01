@@ -27,6 +27,7 @@
 - Comece aqui (Instagram 28/12 20h, para fixar): bolo de 1 kg a R$ 70 sobra R$ 2, preço certo R$ 91
 - Barbearia do Beto ep. 3 (YouTube 30/12, TikTok 02/01): o amigo, barba grátis no combo, Thiago baixa pra R$ 45
 - Carrosséis 29/12, 31/12, 02/01: entrega no dia 31 · Pix ou 3x · bolo igual da foto
+- Ana Confeiteira ep. 11 (YouTube, 02/01): bolo de pote, 10 potes no lixo por semana, sobra também é custo (40 → 32 potes, lucro R$ 120 → R$ 168)
 ## Instagram (reels e posts até 06/12)
 - 23-27/11: bolo x3, escova, panetone, vizinho, corte de R$ 30 (reels/carrosséis); posts: preço te pagando, faturar≠lucrar, medo de aumentar, copiar concorrente, vender mais ganhar menos.
 - 30/11-06/12 (reels narrados): bolo de 2 andares R$ 150 (conf) · comissão x aluguel de cadeira, 71 cortes (barb) · cesta de Natal R$ 120 sobra 0 (conf) · pé e mão R$ 50 sobra R$ 2 (salão) · gás do forno R$ 203/mês (conf) · quem paga seu 13º (MEI) · caixa de brownie amigo secreto R$ 35 (conf). Posts: 5 custos esquecidos do bolo (car) · tabela preço com lucro (img) · combo corte+barba R$ 55 por minuto (car) · "preço baixo fideliza o desconto" (texto) · 4 regras encomenda de Natal (car) · "faz mais barato que eu indico" (img) · kit de Natal revenda R$ 40 (car).

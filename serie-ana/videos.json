@@ -9420,5 +9420,1260 @@
   "published": true,
   "buffer_post_id": "6b341cf4131484acae296bcb",
   "agendado_para": "2026-12-31T18:00-03:00"
+ },
+ {
+  "id": "ana-ep11",
+  "series": "Ana Confeiteira · Ep. 11",
+  "handle": " ",
+  "music": "trilha2.m4a",
+  "narrado": false,
+  "estilo": "claro",
+  "bg": "rosa",
+  "nicho_selo": "CONFEITARIA",
+  "aviso": "Ana Confeiteira · Ep. 11 · Valores de exemplo",
+  "title": "Bolo de pote: 10 potes no lixo toda semana e o lucro caiu de R$ 180 para R$ 120 #shorts",
+  "data": "2027-01-01",
+  "scenes": [
+   {
+    "type": "headline",
+    "lines": [
+     "Pote a *R$ 12*,",
+     "lucro de *R$ 6*...",
+     "_10 no lixo_."
+    ],
+    "who": "ana",
+    "mood": "neutral",
+    "moods": [
+     {
+      "mood": "neutral",
+      "at": 0
+     },
+     {
+      "mood": "shock",
+      "cue": "lixo"
+     }
+    ],
+    "charTop": 780,
+    "size": 76,
+    "stickers": [
+     {
+      "text": "toda semana 🗑️",
+      "color": "y",
+      "top": 660,
+      "rot": -4,
+      "size": 44,
+      "cue": "semana"
+     }
+    ],
+    "say": "A Ana vendia bolo de pote a doze reais, com lucro de seis em cada. Mas toda semana, dez potes iam pro lixo.",
+    "words": [
+     {
+      "w": "A",
+      "s": 0.3,
+      "e": 0.59
+     },
+     {
+      "w": "Ana",
+      "s": 0.61,
+      "e": 0.9
+     },
+     {
+      "w": "vendia",
+      "s": 0.92,
+      "e": 1.21
+     },
+     {
+      "w": "bolo",
+      "s": 1.23,
+      "e": 1.52
+     },
+     {
+      "w": "de",
+      "s": 1.54,
+      "e": 1.83
+     },
+     {
+      "w": "pote",
+      "s": 1.85,
+      "e": 2.14
+     },
+     {
+      "w": "a",
+      "s": 2.16,
+      "e": 2.45
+     },
+     {
+      "w": "doze",
+      "s": 2.47,
+      "e": 2.76
+     },
+     {
+      "w": "reais,",
+      "s": 2.78,
+      "e": 3.07
+     },
+     {
+      "w": "com",
+      "s": 3.24,
+      "e": 3.53
+     },
+     {
+      "w": "lucro",
+      "s": 3.55,
+      "e": 3.84
+     },
+     {
+      "w": "de",
+      "s": 3.86,
+      "e": 4.15
+     },
+     {
+      "w": "seis",
+      "s": 4.17,
+      "e": 4.46
+     },
+     {
+      "w": "em",
+      "s": 4.48,
+      "e": 4.77
+     },
+     {
+      "w": "cada.",
+      "s": 4.79,
+      "e": 5.08
+     },
+     {
+      "w": "Mas",
+      "s": 5.25,
+      "e": 5.54
+     },
+     {
+      "w": "toda",
+      "s": 5.56,
+      "e": 5.85
+     },
+     {
+      "w": "semana,",
+      "s": 5.87,
+      "e": 6.18
+     },
+     {
+      "w": "dez",
+      "s": 6.35,
+      "e": 6.64
+     },
+     {
+      "w": "potes",
+      "s": 6.66,
+      "e": 6.95
+     },
+     {
+      "w": "iam",
+      "s": 6.97,
+      "e": 7.26
+     },
+     {
+      "w": "pro",
+      "s": 7.28,
+      "e": 7.57
+     },
+     {
+      "w": "lixo.",
+      "s": 7.59,
+      "e": 7.88
+     }
+    ],
+    "dur": 9.05
+   },
+   {
+    "type": "receipt",
+    "title": "Produção da semana",
+    "kicker": "O QUE A ANA FAZIA",
+    "lines": [
+     {
+      "l": "Potes feitos",
+      "v": "40",
+      "cue": "quarenta"
+     },
+     {
+      "l": "Custo de cada",
+      "v": "R$ 6",
+      "cue": "custava"
+     }
+    ],
+    "total": {
+     "l": "GASTO",
+     "v": "R$ 240",
+     "tone": "bad",
+     "cue": "colher"
+    },
+    "say": "Ela fazia quarenta potes por semana. Cada um custava seis reais para fazer, com pote e colher.",
+    "words": [
+     {
+      "w": "Ela",
+      "s": 0.3,
+      "e": 0.59
+     },
+     {
+      "w": "fazia",
+      "s": 0.61,
+      "e": 0.9
+     },
+     {
+      "w": "quarenta",
+      "s": 0.92,
+      "e": 1.25
+     },
+     {
+      "w": "potes",
+      "s": 1.27,
+      "e": 1.56
+     },
+     {
+      "w": "por",
+      "s": 1.58,
+      "e": 1.87
+     },
+     {
+      "w": "semana.",
+      "s": 1.89,
+      "e": 2.2
+     },
+     {
+      "w": "Cada",
+      "s": 2.37,
+      "e": 2.66
+     },
+     {
+      "w": "um",
+      "s": 2.68,
+      "e": 2.97
+     },
+     {
+      "w": "custava",
+      "s": 2.99,
+      "e": 3.3
+     },
+     {
+      "w": "seis",
+      "s": 3.32,
+      "e": 3.61
+     },
+     {
+      "w": "reais",
+      "s": 3.63,
+      "e": 3.92
+     },
+     {
+      "w": "para",
+      "s": 3.94,
+      "e": 4.23
+     },
+     {
+      "w": "fazer,",
+      "s": 4.25,
+      "e": 4.54
+     },
+     {
+      "w": "com",
+      "s": 4.71,
+      "e": 5.0
+     },
+     {
+      "w": "pote",
+      "s": 5.02,
+      "e": 5.31
+     },
+     {
+      "w": "e",
+      "s": 5.33,
+      "e": 5.62
+     },
+     {
+      "w": "colher.",
+      "s": 5.64,
+      "e": 5.95
+     }
+    ],
+    "dur": 7.12
+   },
+   {
+    "type": "receipt",
+    "title": "Caixa da semana",
+    "kicker": "O QUE ELA VENDIA",
+    "lines": [
+     {
+      "l": "Potes vendidos",
+      "v": "30",
+      "cue": "vendia"
+     },
+     {
+      "l": "Preço",
+      "v": "R$ 12",
+      "cue": "doze"
+     }
+    ],
+    "total": {
+     "l": "NO CAIXA",
+     "v": "R$ 360",
+     "tone": "good",
+     "cue": "trezentos"
+    },
+    "say": "Vendia trinta. Trinta vezes doze: trezentos e sessenta reais no caixa.",
+    "words": [
+     {
+      "w": "Vendia",
+      "s": 0.3,
+      "e": 0.59
+     },
+     {
+      "w": "trinta.",
+      "s": 0.61,
+      "e": 0.92
+     },
+     {
+      "w": "Trinta",
+      "s": 1.09,
+      "e": 1.38
+     },
+     {
+      "w": "vezes",
+      "s": 1.4,
+      "e": 1.69
+     },
+     {
+      "w": "doze:",
+      "s": 1.71,
+      "e": 2.0
+     },
+     {
+      "w": "trezentos",
+      "s": 2.17,
+      "e": 2.52
+     },
+     {
+      "w": "e",
+      "s": 2.54,
+      "e": 2.83
+     },
+     {
+      "w": "sessenta",
+      "s": 2.85,
+      "e": 3.18
+     },
+     {
+      "w": "reais",
+      "s": 3.2,
+      "e": 3.49
+     },
+     {
+      "w": "no",
+      "s": 3.51,
+      "e": 3.8
+     },
+     {
+      "w": "caixa.",
+      "s": 3.82,
+      "e": 4.11
+     }
+    ],
+    "dur": 5.28
+   },
+   {
+    "type": "char",
+    "who": "ana",
+    "mood": "happy",
+    "charTop": 720,
+    "title": "\"Lucro de *R$ 6* por pote\"",
+    "titleSize": 72,
+    "cards": [],
+    "stickers": [
+     {
+      "text": "30 × R$ 6 = R$ 180? 🤔",
+      "color": "pink",
+      "top": 600,
+      "rot": -4,
+      "size": 46,
+      "cue": "cento"
+     }
+    ],
+    "say": "A Ana achava que o lucro era seis por pote: cento e oitenta reais na semana.",
+    "words": [
+     {
+      "w": "A",
+      "s": 0.3,
+      "e": 0.59
+     },
+     {
+      "w": "Ana",
+      "s": 0.61,
+      "e": 0.9
+     },
+     {
+      "w": "achava",
+      "s": 0.92,
+      "e": 1.21
+     },
+     {
+      "w": "que",
+      "s": 1.23,
+      "e": 1.52
+     },
+     {
+      "w": "o",
+      "s": 1.54,
+      "e": 1.83
+     },
+     {
+      "w": "lucro",
+      "s": 1.85,
+      "e": 2.14
+     },
+     {
+      "w": "era",
+      "s": 2.16,
+      "e": 2.45
+     },
+     {
+      "w": "seis",
+      "s": 2.47,
+      "e": 2.76
+     },
+     {
+      "w": "por",
+      "s": 2.78,
+      "e": 3.07
+     },
+     {
+      "w": "pote:",
+      "s": 3.09,
+      "e": 3.38
+     },
+     {
+      "w": "cento",
+      "s": 3.55,
+      "e": 3.84
+     },
+     {
+      "w": "e",
+      "s": 3.86,
+      "e": 4.15
+     },
+     {
+      "w": "oitenta",
+      "s": 4.17,
+      "e": 4.48
+     },
+     {
+      "w": "reais",
+      "s": 4.5,
+      "e": 4.79
+     },
+     {
+      "w": "na",
+      "s": 4.81,
+      "e": 5.1
+     },
+     {
+      "w": "semana.",
+      "s": 5.12,
+      "e": 5.43
+     }
+    ],
+    "dur": 6.6
+   },
+   {
+    "type": "receipt",
+    "title": "A conta de verdade",
+    "kicker": "LUCRO DA SEMANA",
+    "lines": [
+     {
+      "l": "No caixa",
+      "v": "R$ 360",
+      "cue": "trezentos"
+     },
+     {
+      "l": "Gasto com 40 potes",
+      "v": "− R$ 240",
+      "tone": "bad",
+      "cue": "gastou"
+     }
+    ],
+    "total": {
+     "l": "LUCRO",
+     "v": "R$ 120",
+     "tone": "bad",
+     "cue": "vinte"
+    },
+    "say": "Só que ela gastou duzentos e quarenta para fazer os quarenta. Trezentos e sessenta menos duzentos e quarenta: cento e vinte de lucro.",
+    "words": [
+     {
+      "w": "Só",
+      "s": 0.3,
+      "e": 0.59
+     },
+     {
+      "w": "que",
+      "s": 0.61,
+      "e": 0.9
+     },
+     {
+      "w": "ela",
+      "s": 0.92,
+      "e": 1.21
+     },
+     {
+      "w": "gastou",
+      "s": 1.23,
+      "e": 1.52
+     },
+     {
+      "w": "duzentos",
+      "s": 1.54,
+      "e": 1.87
+     },
+     {
+      "w": "e",
+      "s": 1.89,
+      "e": 2.18
+     },
+     {
+      "w": "quarenta",
+      "s": 2.2,
+      "e": 2.53
+     },
+     {
+      "w": "para",
+      "s": 2.55,
+      "e": 2.84
+     },
+     {
+      "w": "fazer",
+      "s": 2.86,
+      "e": 3.15
+     },
+     {
+      "w": "os",
+      "s": 3.17,
+      "e": 3.46
+     },
+     {
+      "w": "quarenta.",
+      "s": 3.48,
+      "e": 3.83
+     },
+     {
+      "w": "Trezentos",
+      "s": 4.0,
+      "e": 4.35
+     },
+     {
+      "w": "e",
+      "s": 4.37,
+      "e": 4.66
+     },
+     {
+      "w": "sessenta",
+      "s": 4.68,
+      "e": 5.01
+     },
+     {
+      "w": "menos",
+      "s": 5.03,
+      "e": 5.32
+     },
+     {
+      "w": "duzentos",
+      "s": 5.34,
+      "e": 5.67
+     },
+     {
+      "w": "e",
+      "s": 5.69,
+      "e": 5.98
+     },
+     {
+      "w": "quarenta:",
+      "s": 6.0,
+      "e": 6.35
+     },
+     {
+      "w": "cento",
+      "s": 6.52,
+      "e": 6.81
+     },
+     {
+      "w": "e",
+      "s": 6.83,
+      "e": 7.12
+     },
+     {
+      "w": "vinte",
+      "s": 7.14,
+      "e": 7.43
+     },
+     {
+      "w": "de",
+      "s": 7.45,
+      "e": 7.74
+     },
+     {
+      "w": "lucro.",
+      "s": 7.76,
+      "e": 8.05
+     }
+    ],
+    "dur": 9.22
+   },
+   {
+    "type": "app",
+    "top": "Dinheiro no *lixo*",
+    "sub": "10 potes por semana",
+    "cards": [
+     {
+      "label": "Por semana",
+      "value": "− R$ 60",
+      "tone": "bad",
+      "cue": "sessenta"
+     },
+     {
+      "label": "Por mês",
+      "value": "− R$ 240",
+      "tone": "bad",
+      "cue": "mês"
+     }
+    ],
+    "warn": {
+     "text": "Jogados fora 🗑️",
+     "cue": "jogados"
+    },
+    "say": "Os dez potes do lixo custaram sessenta reais. Em um mês, são duzentos e quarenta reais jogados fora.",
+    "words": [
+     {
+      "w": "Os",
+      "s": 0.3,
+      "e": 0.59
+     },
+     {
+      "w": "dez",
+      "s": 0.61,
+      "e": 0.9
+     },
+     {
+      "w": "potes",
+      "s": 0.92,
+      "e": 1.21
+     },
+     {
+      "w": "do",
+      "s": 1.23,
+      "e": 1.52
+     },
+     {
+      "w": "lixo",
+      "s": 1.54,
+      "e": 1.83
+     },
+     {
+      "w": "custaram",
+      "s": 1.85,
+      "e": 2.18
+     },
+     {
+      "w": "sessenta",
+      "s": 2.2,
+      "e": 2.53
+     },
+     {
+      "w": "reais.",
+      "s": 2.55,
+      "e": 2.84
+     },
+     {
+      "w": "Em",
+      "s": 3.01,
+      "e": 3.3
+     },
+     {
+      "w": "um",
+      "s": 3.32,
+      "e": 3.61
+     },
+     {
+      "w": "mês,",
+      "s": 3.63,
+      "e": 3.92
+     },
+     {
+      "w": "são",
+      "s": 4.09,
+      "e": 4.38
+     },
+     {
+      "w": "duzentos",
+      "s": 4.4,
+      "e": 4.73
+     },
+     {
+      "w": "e",
+      "s": 4.75,
+      "e": 5.04
+     },
+     {
+      "w": "quarenta",
+      "s": 5.06,
+      "e": 5.39
+     },
+     {
+      "w": "reais",
+      "s": 5.41,
+      "e": 5.7
+     },
+     {
+      "w": "jogados",
+      "s": 5.72,
+      "e": 6.03
+     },
+     {
+      "w": "fora.",
+      "s": 6.05,
+      "e": 6.34
+     }
+    ],
+    "dur": 7.51
+   },
+   {
+    "type": "receipt",
+    "title": "Custo de verdade",
+    "kicker": "POR POTE VENDIDO",
+    "lines": [
+     {
+      "l": "Gasto da semana",
+      "v": "R$ 240",
+      "cue": "duzentos"
+     },
+     {
+      "l": "Potes vendidos",
+      "v": "÷ 30",
+      "cue": "dividido"
+     }
+    ],
+    "total": {
+     "l": "CUSTO REAL",
+     "v": "R$ 8",
+     "tone": "bad",
+     "cue": "oito"
+    },
+    "say": "E o custo de verdade de cada pote vendido não é seis. É duzentos e quarenta dividido por trinta: oito reais.",
+    "words": [
+     {
+      "w": "E",
+      "s": 0.3,
+      "e": 0.59
+     },
+     {
+      "w": "o",
+      "s": 0.61,
+      "e": 0.9
+     },
+     {
+      "w": "custo",
+      "s": 0.92,
+      "e": 1.21
+     },
+     {
+      "w": "de",
+      "s": 1.23,
+      "e": 1.52
+     },
+     {
+      "w": "verdade",
+      "s": 1.54,
+      "e": 1.85
+     },
+     {
+      "w": "de",
+      "s": 1.87,
+      "e": 2.16
+     },
+     {
+      "w": "cada",
+      "s": 2.18,
+      "e": 2.47
+     },
+     {
+      "w": "pote",
+      "s": 2.49,
+      "e": 2.78
+     },
+     {
+      "w": "vendido",
+      "s": 2.8,
+      "e": 3.11
+     },
+     {
+      "w": "não",
+      "s": 3.13,
+      "e": 3.42
+     },
+     {
+      "w": "é",
+      "s": 3.44,
+      "e": 3.73
+     },
+     {
+      "w": "seis.",
+      "s": 3.75,
+      "e": 4.04
+     },
+     {
+      "w": "É",
+      "s": 4.21,
+      "e": 4.5
+     },
+     {
+      "w": "duzentos",
+      "s": 4.52,
+      "e": 4.85
+     },
+     {
+      "w": "e",
+      "s": 4.87,
+      "e": 5.16
+     },
+     {
+      "w": "quarenta",
+      "s": 5.18,
+      "e": 5.51
+     },
+     {
+      "w": "dividido",
+      "s": 5.53,
+      "e": 5.86
+     },
+     {
+      "w": "por",
+      "s": 5.88,
+      "e": 6.17
+     },
+     {
+      "w": "trinta:",
+      "s": 6.19,
+      "e": 6.5
+     },
+     {
+      "w": "oito",
+      "s": 6.67,
+      "e": 6.96
+     },
+     {
+      "w": "reais.",
+      "s": 6.98,
+      "e": 7.27
+     }
+    ],
+    "dur": 8.44
+   },
+   {
+    "type": "char",
+    "who": "ana",
+    "mood": "neutral",
+    "moods": [
+     {
+      "mood": "happy",
+      "cue": "trinta"
+     }
+    ],
+    "charTop": 760,
+    "cardsTop": 280,
+    "cards": [
+     {
+      "title": "📋 Produção pela venda",
+      "w": 820,
+      "at": 0.1,
+      "rows": [
+       {
+        "l": "🥄 Vende por semana",
+        "v": "30",
+        "cue": "vende"
+       },
+       {
+        "l": "➕ Margem de sobra",
+        "v": "2",
+        "cue": "pouco"
+       }
+      ],
+      "big": {
+       "label": "Potes por semana",
+       "value": "40 → 32",
+       "tone": "good",
+       "cue": "trinta"
+      }
+     }
+    ],
+    "say": "A saída: olhar quanto vende e fazer só um pouco a mais. Trinta e dois potes em vez de quarenta.",
+    "words": [
+     {
+      "w": "A",
+      "s": 0.3,
+      "e": 0.59
+     },
+     {
+      "w": "saída:",
+      "s": 0.61,
+      "e": 0.9
+     },
+     {
+      "w": "olhar",
+      "s": 1.07,
+      "e": 1.36
+     },
+     {
+      "w": "quanto",
+      "s": 1.38,
+      "e": 1.67
+     },
+     {
+      "w": "vende",
+      "s": 1.69,
+      "e": 1.98
+     },
+     {
+      "w": "e",
+      "s": 2.0,
+      "e": 2.29
+     },
+     {
+      "w": "fazer",
+      "s": 2.31,
+      "e": 2.6
+     },
+     {
+      "w": "só",
+      "s": 2.62,
+      "e": 2.91
+     },
+     {
+      "w": "um",
+      "s": 2.93,
+      "e": 3.22
+     },
+     {
+      "w": "pouco",
+      "s": 3.24,
+      "e": 3.53
+     },
+     {
+      "w": "a",
+      "s": 3.55,
+      "e": 3.84
+     },
+     {
+      "w": "mais.",
+      "s": 3.86,
+      "e": 4.15
+     },
+     {
+      "w": "Trinta",
+      "s": 4.32,
+      "e": 4.61
+     },
+     {
+      "w": "e",
+      "s": 4.63,
+      "e": 4.92
+     },
+     {
+      "w": "dois",
+      "s": 4.94,
+      "e": 5.23
+     },
+     {
+      "w": "potes",
+      "s": 5.25,
+      "e": 5.54
+     },
+     {
+      "w": "em",
+      "s": 5.56,
+      "e": 5.85
+     },
+     {
+      "w": "vez",
+      "s": 5.87,
+      "e": 6.16
+     },
+     {
+      "w": "de",
+      "s": 6.18,
+      "e": 6.47
+     },
+     {
+      "w": "quarenta.",
+      "s": 6.49,
+      "e": 6.84
+     }
+    ],
+    "dur": 8.01
+   },
+   {
+    "type": "receipt",
+    "title": "Semana nova",
+    "kicker": "FAZENDO 32 POTES",
+    "lines": [
+     {
+      "l": "Custo (32 × R$ 6)",
+      "v": "R$ 192",
+      "cue": "custo"
+     },
+     {
+      "l": "Venda (30 × R$ 12)",
+      "v": "R$ 360",
+      "cue": "venda"
+     }
+    ],
+    "total": {
+     "l": "LUCRO",
+     "v": "R$ 168",
+     "tone": "good",
+     "cue": "lucro"
+    },
+    "say": "Custo de cento e noventa e dois, venda de trezentos e sessenta. Lucro de cento e sessenta e oito por semana.",
+    "words": [
+     {
+      "w": "Custo",
+      "s": 0.3,
+      "e": 0.59
+     },
+     {
+      "w": "de",
+      "s": 0.61,
+      "e": 0.9
+     },
+     {
+      "w": "cento",
+      "s": 0.92,
+      "e": 1.21
+     },
+     {
+      "w": "e",
+      "s": 1.23,
+      "e": 1.52
+     },
+     {
+      "w": "noventa",
+      "s": 1.54,
+      "e": 1.85
+     },
+     {
+      "w": "e",
+      "s": 1.87,
+      "e": 2.16
+     },
+     {
+      "w": "dois,",
+      "s": 2.18,
+      "e": 2.47
+     },
+     {
+      "w": "venda",
+      "s": 2.64,
+      "e": 2.93
+     },
+     {
+      "w": "de",
+      "s": 2.95,
+      "e": 3.24
+     },
+     {
+      "w": "trezentos",
+      "s": 3.26,
+      "e": 3.61
+     },
+     {
+      "w": "e",
+      "s": 3.63,
+      "e": 3.92
+     },
+     {
+      "w": "sessenta.",
+      "s": 3.94,
+      "e": 4.29
+     },
+     {
+      "w": "Lucro",
+      "s": 4.46,
+      "e": 4.75
+     },
+     {
+      "w": "de",
+      "s": 4.77,
+      "e": 5.06
+     },
+     {
+      "w": "cento",
+      "s": 5.08,
+      "e": 5.37
+     },
+     {
+      "w": "e",
+      "s": 5.39,
+      "e": 5.68
+     },
+     {
+      "w": "sessenta",
+      "s": 5.7,
+      "e": 6.03
+     },
+     {
+      "w": "e",
+      "s": 6.05,
+      "e": 6.34
+     },
+     {
+      "w": "oito",
+      "s": 6.36,
+      "e": 6.65
+     },
+     {
+      "w": "por",
+      "s": 6.67,
+      "e": 6.96
+     },
+     {
+      "w": "semana.",
+      "s": 6.98,
+      "e": 7.29
+     }
+    ],
+    "dur": 8.46
+   },
+   {
+    "type": "headline",
+    "lines": [
+     "+R$ 48+ por semana.",
+     "Sobra também",
+     "é _custo_."
+    ],
+    "who": "ana",
+    "mood": "happy",
+    "charTop": 820,
+    "size": 84,
+    "stickers": [
+     {
+      "text": "sem vender 1 pote a mais ✅",
+      "color": "y",
+      "top": 690,
+      "rot": -3,
+      "size": 40,
+      "cue": "nenhum"
+     }
+    ],
+    "say": "Quarenta e oito reais a mais por semana, sem vender nenhum pote a mais. Sobra também é custo.",
+    "words": [
+     {
+      "w": "Quarenta",
+      "s": 0.3,
+      "e": 0.63
+     },
+     {
+      "w": "e",
+      "s": 0.65,
+      "e": 0.94
+     },
+     {
+      "w": "oito",
+      "s": 0.96,
+      "e": 1.25
+     },
+     {
+      "w": "reais",
+      "s": 1.27,
+      "e": 1.56
+     },
+     {
+      "w": "a",
+      "s": 1.58,
+      "e": 1.87
+     },
+     {
+      "w": "mais",
+      "s": 1.89,
+      "e": 2.18
+     },
+     {
+      "w": "por",
+      "s": 2.2,
+      "e": 2.49
+     },
+     {
+      "w": "semana,",
+      "s": 2.51,
+      "e": 2.82
+     },
+     {
+      "w": "sem",
+      "s": 2.99,
+      "e": 3.28
+     },
+     {
+      "w": "vender",
+      "s": 3.3,
+      "e": 3.59
+     },
+     {
+      "w": "nenhum",
+      "s": 3.61,
+      "e": 3.9
+     },
+     {
+      "w": "pote",
+      "s": 3.92,
+      "e": 4.21
+     },
+     {
+      "w": "a",
+      "s": 4.23,
+      "e": 4.52
+     },
+     {
+      "w": "mais.",
+      "s": 4.54,
+      "e": 4.83
+     },
+     {
+      "w": "Sobra",
+      "s": 5.0,
+      "e": 5.29
+     },
+     {
+      "w": "também",
+      "s": 5.31,
+      "e": 5.6
+     },
+     {
+      "w": "é",
+      "s": 5.62,
+      "e": 5.91
+     },
+     {
+      "w": "custo.",
+      "s": 5.93,
+      "e": 6.22
+     }
+    ],
+    "dur": 7.39
+   },
+   {
+    "type": "end",
+    "question": "Quanto da sua produção vai *pro lixo*? *Comenta!*",
+    "follow": "Se inscreve",
+    "bottom": "Se inscreve pro *próximo episódio* da Ana",
+    "say": "E você, quanto da sua produção vai pro lixo? Comenta aqui. Curte, compartilha com quem precisa, e se inscreve pro próximo episódio.",
+    "dur": 10.67
+   }
+  ],
+  "description": "A Ana vendia bolo de pote a R$ 12, com lucro de R$ 6 em cada. Mas toda semana, 10 potes iam pro lixo.\n\nEla fazia 40 potes por semana, a R$ 6 cada (com pote e colher): R$ 240. Vendia 30: 30 × R$ 12 = R$ 360 no caixa.\n\nEla achava que o lucro era R$ 6 por pote, R$ 180 na semana. Só que R$ 360 − R$ 240 = R$ 120 de lucro. Os 10 potes do lixo custaram R$ 60: em um mês, R$ 240 jogados fora. E o custo de verdade de cada pote vendido não é R$ 6: é R$ 240 ÷ 30 = R$ 8.\n\nA saída: olhar quanto vende e fazer só um pouco a mais. 32 potes em vez de 40: custo de R$ 192, venda de R$ 360, lucro de R$ 168 por semana. R$ 48 a mais por semana, sem vender nenhum pote a mais. Sobra também é custo.\n\nValores de exemplo. Cada negócio tem sua conta. Mais contas de preço no canal.\n\nE você, quanto da sua produção vai pro lixo? Comenta aqui. Curte, compartilha com quem precisa, e se inscreve pro próximo episódio da Ana.\n\n#confeitaria #bolodepote #precificacao #quantocobrar #confeiteira #shorts",
+  "obs": "Sem narração: não havia ELEVEN_API_KEY no ambiente em 01/01/2027. Legenda karaokê com tempos de leitura. Para narrar depois: gerar serie-ana/audio/ep11-01..11.mp3 e re-renderizar."
  }
 ]
